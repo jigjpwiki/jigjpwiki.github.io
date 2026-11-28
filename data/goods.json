@@ -8,7 +8,7 @@
         "tal-000010"
       ],
       "groupIds": [],
-      "image": null,
+      "image": "https://paletteproject.jp/wp-content/uploads/2026/11/0c0415a09d846dca6a2e7d723f0cb304-1024x1024.png",
       "identityUrl": "https://paletteproject.jp/goods_kotohabd2026/",
       "visibility": "public"
     },
@@ -555,7 +555,8 @@
     {
       "id": "campaign-000001",
       "title": "藤宮コトハ誕生日2026",
-      "visibility": "public"
+      "visibility": "public",
+      "image": "https://paletteproject.jp/wp-content/uploads/2026/11/9e39f92dad1c901885475796ba47ea25-1024x576.png"
     },
     {
       "id": "campaign-000002",

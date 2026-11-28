@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "batchId": "Wh7x_xyuq1PVinuxBJc3Or7vOvjJpTZwbpD7THQf4n0",
+  "actor": "900116782922894341339274276841604414178152",
+  "createdAt": "2026-11-28T15:39:26.308Z",
+  "baseCommit": "048cbe18d73df44aa3590b42fe8dc19057a45c4d",
+  "reason": null,
+  "submissionId": "Wh7x_xyuq1PVinuxBJc3Or7vOvjJpTZwbpD7THQf4n0",
+  "branch": "admin/change-Wh7x_xyuq1PVinuxBJc3Or7vOvjJpTZwbpD7THQf4n0",
+  "operations": [
+    {
+      "operationId": "cms-campaign-1a5ebabaffff468f8bff14a6",
+      "entity": "campaign",
+      "recordId": "campaign-000001",
+      "action": "edit",
+      "changedFields": [
+        "image"
+      ],
+      "before": {
+        "id": "campaign-000001",
+        "title": "藤宮コトハ誕生日2026",
+        "visibility": "public"
+      },
+      "after": {
+        "id": "campaign-000001",
+        "title": "藤宮コトハ誕生日2026",
+        "visibility": "public",
+        "image": "https://paletteproject.jp/wp-content/uploads/2026/11/9e39f92dad1c901885475796ba47ea25-1024x576.png"
+      }
+    },
+    {
+      "operationId": "cms-item-product-000001-1a5ebabaffff468f8bff14a6",
+      "entity": "product",
+      "recordId": "product-000001",
+      "action": "edit",
+      "changedFields": [
+        "image"
+      ],
+      "before": {
+        "id": "product-000001",
+        "title": "藤宮コトハ誕生日2026 アクリルジオラマ",
+        "talentIds": [
+          "tal-000010"
+        ],
+        "groupIds": [],
+        "image": null,
+        "identityUrl": "https://paletteproject.jp/goods_kotohabd2026/",
+        "visibility": "public"
+      },
+      "after": {
+        "id": "product-000001",
+        "title": "藤宮コトハ誕生日2026 アクリルジオラマ",
+        "talentIds": [
+          "tal-000010"
+        ],
+        "groupIds": [],
+        "image": "https://paletteproject.jp/wp-content/uploads/2026/11/0c0415a09d846dca6a2e7d723f0cb304-1024x1024.png",
+        "identityUrl": "https://paletteproject.jp/goods_kotohabd2026/",
+        "visibility": "public"
+      }
+    }
+  ]
+}

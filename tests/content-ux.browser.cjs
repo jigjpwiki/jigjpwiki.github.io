@@ -18,6 +18,7 @@ const goodsListingCount=publishedGoods.campaigns.length+publishedGoods.products.
   if(u.pathname==='/fixture-event-player/')return res.setHeader('Content-Type','text/html').end(eventPages.eventPage({...fixtureEvents.events[0],streamUrls:['https://youtube.com/live/cCaF5xDZ8Lc','https://youtu.be/cCaF5xDZ8Lc','https://example.com/live']},master,fixtureEvents));
   if(u.pathname==='/fixture-event-player-single/')return res.setHeader('Content-Type','text/html').end(eventPages.eventPage({...fixtureEvents.events[0],videoIds:[],streamUrls:['https://youtube.com/live/cCaF5xDZ8Lc']},master,fixtureEvents));
   if(u.pathname==='/fixture-event-online/')return res.setHeader('Content-Type','text/html').end(eventPages.eventPage({...fixtureEvents.events[0],format:'online',slots:[],thumbnailUrl:'https://i.ytimg.com/vi/cCaF5xDZ8Lc/maxresdefault.jpg',videoIds:[],streamUrls:['https://youtube.com/live/cCaF5xDZ8Lc']},master,fixtureEvents));
+  if(u.pathname==='/fixture-event-online-compact/')return res.setHeader('Content-Type','text/html').end(eventPages.eventPage({...fixtureEvents.events[0],format:'online',slots:[],thumbnailUrl:null,videoIds:[],streamUrls:['https://youtube.com/live/cCaF5xDZ8Lc'],talentIds:fixtureEvents.events[0].talentIds.slice(0,1),lineupComplete:true,organizerIds:[],relatedOrganizationIds:['org-000003'],groupIds:[],fee:{amount:null,currency:null,note:null}},master,fixtureEvents));
   if(u.pathname==='/fixture-campaign/'){
    const data=structuredClone(catalog);data.products[0].image='https://images.example/product.svg';
    return res.setHeader('Content-Type','text/html').end(pages.campaignPage(data.campaigns[0],master,data,now));
@@ -156,11 +157,21 @@ const goodsListingCount=publishedGoods.campaigns.length+publishedGoods.products.
   assert.equal(await p.locator('.event-cover-detail').count(),0);
   assert.equal(await p.locator('.event-primary-stream iframe').count(),1);
   assert.equal(await p.locator('.event-primary-stream h3').count(),0);
+  assert.equal(await p.locator('.event-primary-stream h2').count(),0);
+  assert.equal(await p.locator('.event-primary-context .event-official a').count(),1);
+  assert.equal(await p.locator('.event-detail-hero').evaluate(e=>getComputedStyle(e).boxShadow),'none');
+  assert.equal(await p.locator('.event-primary-info').count(),0);
   const primaryBox=await p.locator('.event-primary-stream').boundingBox(),sidebarBox=await p.locator('.event-primary-sidebar').boundingBox(),playerBox=await p.locator('.event-primary-stream iframe').boundingBox();
   assert(Math.abs(playerBox.width/playerBox.height-16/9)<0.03);
   if(width===1440){assert(sidebarBox.x>=primaryBox.x+primaryBox.width);assert(Math.abs(sidebarBox.y-primaryBox.y)<2);}
   else{assert(sidebarBox.y>=primaryBox.y+primaryBox.height);}
   if(process.env.EVENT_SCREENSHOTS&&javaScriptEnabled&&[390,1440].includes(width))await p.screenshot({path:path.join(process.env.EVENT_SCREENSHOTS,'event-online-'+width+'.png'),fullPage:true});
+  await p.goto(base+'/fixture-event-online-compact/');await size('event-online-compact');
+  assert.equal(await p.locator('.event-primary-info').count(),1);
+  assert.equal(await p.locator('.event-primary-info .event-cast-grid li').count(),1);
+  assert.equal(await p.locator('.event-primary-info .event-detail-facts dt').count(),1);
+  assert.equal(await p.locator('.event-primary-info .event-detail-section').first().evaluate(e=>getComputedStyle(e).boxShadow),'none');
+  if(process.env.EVENT_SCREENSHOTS&&javaScriptEnabled&&[390,1440].includes(width))await p.screenshot({path:path.join(process.env.EVENT_SCREENSHOTS,'event-online-compact-'+width+'.png'),fullPage:true});
   await p.goto(base+'/anniversaries/?date=2027-03-07&type=debut&organization=org-000001');await size('anniversaries');if(javaScriptEnabled){assert.equal(await p.locator('#month-label').innerText(),'2027-03');assert.equal(await p.locator('[data-day="2027-03-07"]').getAttribute('aria-pressed'),'true');await p.locator('#next-month').click();await p.goBack();assert.equal(await p.locator('#month-label').innerText(),'2027-03');await p.locator('[data-day="2027-03-07"]').focus();await p.keyboard.press('ArrowRight');assert.equal(await p.locator('[data-day="2027-03-08"]').getAttribute('aria-pressed'),'true');}
   if(!javaScriptEnabled){await p.goto(base+'/goods/campaigns/campaign-000001/');assert.match(await p.locator('main').innerText(),/販売状態の基準/);}
   assert.deepEqual(errors,[]);await context.close();console.log(`Content UX browser passed ${width}, JS=${javaScriptEnabled}`);

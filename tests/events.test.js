@@ -54,10 +54,16 @@ test('event detail chooses a player-first layout only for one playable online vi
  assert.match(page,/data-event-layout="stream"/);assert.doesNotMatch(page,/event-cover-detail/);
  assert.equal((page.match(/<iframe /g)||[]).length,1);assert.doesNotMatch(page,/<h3>Video title<\/h3>/);
  assert(page.indexOf('event-primary-stream')<page.indexOf('出演タレント'));
+ assert.match(page,/event-primary-context/);
+ assert.match(page,/event-primary-stream" aria-label="配信・アーカイブ"><ul/);
+ assert.doesNotMatch(page,/event-primary-stream-title/);
+ const compact={...e,lineupComplete:true,talentIds:e.talentIds.slice(0,1),organizerIds:[],relatedOrganizationIds:['org-000002'],groupIds:[],fee:{amount:null,currency:null,note:null}};
+ assert.match(eventPage(compact,t,media),/class="event-primary-info"/);
+ assert.doesNotMatch(eventPage({...compact,lineupComplete:false},t,media),/class="event-primary-info"/);
  assert.match(page,/autoplay=0/);assert.match(page,/公式サイト・告知/);
  assert.match(eventPage({...e,thumbnailUrl:'https://images.example/key.jpg'},t,media),/event-primary-cover/);
  for(const format of ['onsite','hybrid','unknown']){
-  const html=eventPage({...e,format},t,media);assert.match(html,/data-event-layout="standard"/);assert.match(html,/event-cover-detail/);
+  const html=eventPage({...e,format},t,media);assert.match(html,/data-event-layout="standard"/);assert.match(html,/event-cover-detail/);assert.doesNotMatch(html,/event-primary-context|event-primary-info/);
  }
  assert.match(eventPage({...e,streamUrls:['https://example.com/live']},t,media),/data-event-layout="standard"/);
  assert.match(eventPage({...e,streamUrls:['https://youtu.be/abcdefghijk']},t,media),/data-event-layout="standard"/);

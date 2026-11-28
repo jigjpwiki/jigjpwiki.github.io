@@ -45,3 +45,24 @@ test('event players accept only concrete HTTPS YouTube IDs, deduplicate and keep
  assert.match(eventStreamCards({videoIds:[],streamUrls:['https://youtube.com/live/'+id]},{videos:[]}),/data-event-player="cCaF5xDZ8Lc"/);
  media.videos[0].availability='unavailable';const missing=eventStreamCards({videoIds:[id],streamUrls:['https://youtu.be/'+id]},media);assert.doesNotMatch(missing,/data-event-player=|<iframe/);assert.match(missing,/現在の視聴不可/);
 });
+
+test('event detail chooses a player-first layout only for one playable online video without slots',()=>{
+ const m=model(),base=m.events.events[1],id='cCaF5xDZ8Lc';
+ const media={videos:[{youtubeId:id,title:'Video title',visibility:'public',availability:'public'}],groups:[]};
+ const e={...base,format:'online',slots:[],videoIds:[id],streamUrls:['https://youtu.be/'+id],thumbnailUrl:'https://i.ytimg.com/vi/'+id+'/maxresdefault.jpg'};
+ const page=eventPage(e,t,media);
+ assert.match(page,/data-event-layout="stream"/);assert.doesNotMatch(page,/event-cover-detail/);
+ assert.equal((page.match(/<iframe /g)||[]).length,1);assert.doesNotMatch(page,/<h3>Video title<\/h3>/);
+ assert(page.indexOf('event-primary-stream')<page.indexOf('出演タレント'));
+ assert.match(page,/autoplay=0/);assert.match(page,/公式サイト・告知/);
+ assert.match(eventPage({...e,thumbnailUrl:'https://images.example/key.jpg'},t,media),/event-primary-cover/);
+ for(const format of ['onsite','hybrid','unknown']){
+  const html=eventPage({...e,format},t,media);assert.match(html,/data-event-layout="standard"/);assert.match(html,/event-cover-detail/);
+ }
+ assert.match(eventPage({...e,streamUrls:['https://example.com/live']},t,media),/data-event-layout="standard"/);
+ assert.match(eventPage({...e,streamUrls:['https://youtu.be/abcdefghijk']},t,media),/data-event-layout="standard"/);
+ const slot={id:'slot-000001',title:'出演枠',starts:e.starts,ends:e.ends,talentIds:e.talentIds,videoIds:[],streamUrls:[]};
+ const relay=eventPage({...e,type:'relay',slots:[slot]},t,media);
+ assert.match(relay,/data-event-layout="timeline"/);assert(relay.indexOf('event-timeline-title')<relay.indexOf('event-detail-columns'));
+ media.videos[0].availability='unavailable';const unavailable=eventPage(e,t,media);assert.match(unavailable,/data-event-layout="standard"/);assert.doesNotMatch(unavailable,/<iframe/);
+});

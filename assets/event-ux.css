@@ -144,3 +144,23 @@
 .event-stream-external:hover{background:var(--site-subtle)}
 .event-slot-info .event-stream-grid{margin-top:10px}
 @media(max-width:700px){.event-stream-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Event detail: a single online broadcast is the main content, not a second hero. */
+.event-layout-stream .event-detail-hero{margin-bottom:18px}
+.event-primary-layout{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:20px;align-items:start}
+.event-primary-main,.event-primary-sidebar{display:grid;gap:14px;min-width:0}
+.event-primary-stream{min-width:0}
+.content-page .event-primary-stream>h2{font-size:19px;margin:0 0 10px;padding-bottom:9px;border-bottom:1px solid var(--site-line)}
+.event-primary-stream .event-stream-grid{grid-template-columns:minmax(0,1fr)}
+.event-primary-stream .event-stream-card:only-child{max-width:none}
+.event-primary-stream .event-stream-meta{padding:8px 12px}
+.event-primary-sidebar .event-cast-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.event-primary-sidebar .event-detail-section{padding:14px}
+.event-primary-cover .event-cover-detail{width:100%;max-width:none;margin:0;border-radius:12px}
+.event-layout-timeline .event-timeline{margin:0 0 18px}
+@media(max-width:900px){
+ .event-primary-layout{grid-template-columns:minmax(0,1fr);gap:14px}
+}
+@media(max-width:700px){
+ .event-primary-sidebar .event-detail-section{padding:12px}
+}

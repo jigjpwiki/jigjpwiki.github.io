@@ -1674,18 +1674,6 @@
     "url": "https://www.youtube.com/watch?v=rZffVZT9a9A"
   },
   {
-    "videoId": "FSz3YBfR6rw",
-    "name": "香桜あんにん",
-    "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
-    "title": "【初見さん待ち歌枠】かわいい曲を歌いたい歌枠 #あんにんたいむ #192【パレデミア学園/香桜あんにん/＃新人VTuber】",
-    "date": "2026-11-28T15:15:33.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/FSz3YBfR6rw/mqdefault.jpg?v=6b0af015",
-    "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=FSz3YBfR6rw"
-  },
-  {
     "videoId": "u7jtwmWod4M",
     "name": "陰山アゲハ",
     "youtubeid": "UCIw8aQVRBwi72yOrPLgkbRQ",
@@ -1835,7 +1823,7 @@
     "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
     "title": "【マイクラ耐久】ダークオークの森を伐採します",
     "date": "2026-11-29T07:55:45.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/ybFb-XKltSw/mqdefault.jpg?v=6b0bd844",
     "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
@@ -1948,6 +1936,30 @@
     "thumbnail": "https://i.ytimg.com/vi/lKlziWkKEvY/mqdefault.jpg?v=6b0b4acd",
     "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=lKlziWkKEvY"
+  },
+  {
+    "videoId": "FSz3YBfR6rw",
+    "name": "香桜あんにん",
+    "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
+    "title": "【メンバーシップ限定】11月お疲れ様！ #あんにんたいむ #193【パレデミア学園/香桜あんにん/＃新人VTuber】",
+    "date": "2026-11-29T11:34:39.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/FSz3YBfR6rw/mqdefault.jpg?v=6b0c0d22",
+    "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=FSz3YBfR6rw"
+  },
+  {
+    "videoId": "ep4aMYYNyTk",
+    "name": "飛渡ココ",
+    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
+    "title": "【マイクラ耐久】ダークオークの森を伐採します",
+    "date": "2026-11-29T11:44:58.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/ep4aMYYNyTk/mqdefault.jpg?v=6b0c103a",
+    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=ep4aMYYNyTk"
   },
   {
     "videoId": "1_etsD7WBDg",

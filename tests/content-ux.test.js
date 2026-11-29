@@ -102,9 +102,25 @@ test('goods registered price range preserves currencies and unknown prices',()=>
  assert.match(pages.priceSummary([o(700),o(10,'USD')]),/／/);
 });
 
-test('series catalogue retains every offer, centralizes shared terms and supports old URLs',()=>{
+test('series catalogue shows each offer's period and sales link inline and supports old URLs',()=>{
  const c=data.campaigns[0],e=pages.entries(data).find(x=>x.id===c.id),html=pages.campaignPage(c,master,data,new Date('2035-01-01'));
  assert.equal((html.match(/data-omit-common-state hidden/g)||[]).length,e.offers.length);
- assert.equal((html.match(/id="sale-window-\d+"/g)||[]).length,new Set(e.offers.map(o=>JSON.stringify([o.saleMode||'',o.startsAt,o.endsAt,o.url]))).size);
+ assert.doesNotMatch(html,/goods-sale-panel|sale-window-\d+|販売期間 [12]/);
+ assert.equal((html.match(/class="goods-item-period"/g)||[]).length,e.offers.length);
+ for(const o of e.offers){
+  const row=html.split('data-offer-id="'+o.id+'"')[1].split('</li>')[0].split('data-offer-id=')[0];
+  assert(row.includes(goods.date(o.startsAt)?.replace(/ JST$/,'')||'開始日時不明'));
+  assert(row.includes(goods.date(o.endsAt)?.replace(/ JST$/,'')||(o.saleMode==='first_come'?'終了日時未定':'終了日時不明')));
+  if(o.url)assert(row.includes('href="'+o.url+'"'));
+  if(o.periodNote)assert(row.includes('販売条件の補足'));
+ }
  for(const p of e.products){const old=pages.productPage(p,master,data);assert(!pages.isStandalone(p,data));assert.match(old,/name="robots" content="noindex"/);assert(old.includes('/goods/campaigns/'+c.id+'/#'+p.id));assert(!html.includes('href="/goods/'+p.id+'/"')); }
+});
+
+test('series item keeps repeat sales separately, including unknown dates and distinct URLs',()=>{
+ const d=structuredClone(data),c=d.campaigns[0],o=d.offers.find(o=>o.campaignId===c.id);
+ d.offers.push({...o,id:'offer-999999',startsAt:null,endsAt:null,url:'https://example.com/resale',periodNote:'再販条件',status:'unknown'});
+ const html=pages.campaignPage(c,master,d,now),row=html.split('data-offer-id="offer-999999"')[1].split('</li>')[0];
+ assert.equal((html.match(new RegExp('id="'+o.productId+'"','g'))||[]).length,2); // anchor and data-product-id
+ assert(row.includes('開始日時不明'));assert.match(row,/終了日時不明|終了日時未定/);assert(row.includes('href="https://example.com/resale"'));assert(row.includes('再販条件'));
 });

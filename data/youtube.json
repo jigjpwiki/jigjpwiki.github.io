@@ -1823,7 +1823,7 @@
     "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
     "title": "【#17 空の軌跡 the 1st】完全初見！終章のつづき！🎮✨地下探索！ひたすら魔獣討伐してレベル上げ🎶※ネタバレ注意【＃パレデミア学園】＃せなりるライブ",
     "date": "2026-11-29T04:00:32.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/uDMx31Lh2_Y/mqdefault.jpg?v=6b0b9a19",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
@@ -1854,16 +1854,64 @@
     "url": "https://www.youtube.com/watch?v=ybFb-XKltSw"
   },
   {
+    "videoId": "WKGEeWgA4hY",
+    "name": "露草なぎ",
+    "youtubeid": "UC9nhm1B-XhPaUO8W8oc4thQ",
+    "title": "【minecraft】拠点に帰るぞ！【露草なぎ/パレデミア学園】#初見さん大歓迎",
+    "date": "2026-11-29T07:59:58.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/WKGEeWgA4hY/mqdefault.jpg?v=6b0bdab0",
+    "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=WKGEeWgA4hY"
+  },
+  {
+    "videoId": "uPtH45F0NyM",
+    "name": "天堂ライラ",
+    "youtubeid": "UCpdWNjSU-onhmcARqgHIfpg",
+    "title": "ライラさん唸ってばかりやないかーいww #サクラ大戦 #shorts #vtuber #切り抜き #パレデミア学園",
+    "date": "2026-11-29T08:00:09.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/uPtH45F0NyM/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/6QXGvenKC_ssgHLjSjbxboEcVDgYLRoG529bCe5qbXnBc0Va-2qWJ2xvg3A7hOSQlOG0r5F9=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=uPtH45F0NyM"
+  },
+  {
+    "videoId": "-wH3kbKpGf8",
+    "name": "雪紫誉",
+    "youtubeid": "UCdbYinKlpkB_uMt_wPmYcsw",
+    "title": "【ガチ恋確定】ユニコーン牧場開園【#切り抜き#雑談#雪紫誉#ゆきむらじお#shorts 】",
+    "date": "2026-11-29T09:00:19.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/-wH3kbKpGf8/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=-wH3kbKpGf8"
+  },
+  {
     "videoId": "BMXHp4WRDiY",
     "name": "夏渚まはろ",
     "youtubeid": "UC_a00ml_EVDXSrtY8ZuyqGQ",
     "title": "【ラタタン ＃4】次の旋律を手に入れろ！エピソード2の物語をさらに先へ※ネタバレ注意【#夏渚まはろ￤#パレプロ】",
-    "date": "2026-11-29T09:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-11-29T09:01:04.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/BMXHp4WRDiY/mqdefault.jpg?v=6b041cec",
     "channelIcon": "https://yt3.ggpht.com/iktv-39nC7NDASD1WeXms-DEuHuVqB5RhwTtdDe26w-BCvqf6yq3r_8zBiv2i2CfNXCK0uE8=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=BMXHp4WRDiY"
+  },
+  {
+    "videoId": "zG6_ZFMoNmk",
+    "name": "鬼多見アユム",
+    "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
+    "title": "【#雑談 】ここだよ‼待ち合わせしたよね【鬼多見アユム🍊👹】",
+    "date": "2026-11-29T09:01:24.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/zG6_ZFMoNmk/mqdefault.jpg?v=6b0be32c",
+    "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=zG6_ZFMoNmk"
   },
   {
     "videoId": "FKKIGH4d_Bo",
@@ -1900,6 +1948,18 @@
     "thumbnail": "https://i.ytimg.com/vi/1_etsD7WBDg/mqdefault.jpg?v=6b0a8298",
     "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=1_etsD7WBDg"
+  },
+  {
+    "videoId": "FZyRu91GZ9w",
+    "name": "花晴りら",
+    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
+    "title": "【 #雑談 】初見さん10人と出会いたいっ！バレンタイイベ結果待ちつつ駄菓子パーティー🍫【花晴りら/パレデミア学園 】#れりライブ #新人vtuber",
+    "date": "2026-11-29T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/FZyRu91GZ9w/mqdefault.jpg?v=6b0be6b9",
+    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=FZyRu91GZ9w"
   },
   {
     "videoId": "EPlNs3OBAcY",

@@ -20,7 +20,7 @@ const { talentPage: renderTalentPage } = require('../lib/talent-details');
 const collaboration = require('../lib/collaboration');
 const collabIndex = collaboration.index(fullTalents.talents,{organizations:fullTalents.organizations,youtubeStreamers:JSON.parse(fs.readFileSync(path.join(root,'data','youtube_streamers.json'),'utf8'))});
 const readFeed = name => publicFeed(JSON.parse(fs.readFileSync(path.join(root,'data',name+'.json'),'utf8')),fullTalents).map(row=>collaboration.project(row,name,collabIndex,memberRanks));
-const { goodsPage, relatedGoods, productPage, campaignPage } = require('../lib/goods-pages');
+const { goodsPage, relatedGoods, productPage, campaignPage, isStandalone } = require('../lib/goods-pages');
 const feeds = { youtube: readFeed('youtube'), twitch: readFeed('twitch'), tiktok: readFeed('tiktok') };
 const { loadEvents, projectEvents } = require('../lib/feature-data');
 const { eventList, eventPage, talentEvents } = require('../lib/feature-pages');
@@ -84,7 +84,7 @@ fs.writeFileSync(path.join(output,'music/karaoke/index.html'),karaokeList(displa
 for(const k of karaokeData.karaokes){fs.mkdirSync(path.join(output,'music/karaoke',k.id));fs.writeFileSync(path.join(output,'music/karaoke',k.id,'index.html'),karaokePage(k,displayTalents,karaokeData,musicData));}
 fs.writeFileSync(path.join(output,'data/karaoke.json'),JSON.stringify(karaokeData)+'\n');
 fs.writeFileSync(path.join(output,'data/karaoke-links.json'),JSON.stringify(karaokeLinks(karaokeData))+'\n');
-const sitemap = fs.readFileSync(path.join(output, 'sitemap.xml'), 'utf8').replace('</urlset>', talents.talents.filter(t=>!t.profileHidden).map(t => `<url><loc>https://www.jigdule.jp/talents/${t.id}/</loc></url>`).join('\n') + '\n'+[...catalog.products.map(p=>'/goods/'+p.id+'/'),...catalog.campaigns.map(c=>'/goods/campaigns/'+c.id+'/'),'/events/',...eventData.events.map(e=>'/events/'+e.id+'/'),'/music/',...musicData.songs.map(s=>'/music/songs/'+s.id+'/'),...karaokeData.karaokes.map(k=>'/music/karaoke/'+k.id+'/')].map(route=>`<url><loc>https://www.jigdule.jp${route}</loc></url>`).join('\n')+'\n</urlset>');
+const sitemap = fs.readFileSync(path.join(output, 'sitemap.xml'), 'utf8').replace('</urlset>', talents.talents.filter(t=>!t.profileHidden).map(t => `<url><loc>https://www.jigdule.jp/talents/${t.id}/</loc></url>`).join('\n') + '\n'+[...catalog.products.filter(p=>isStandalone(p,catalog)).map(p=>'/goods/'+p.id+'/'),...catalog.campaigns.map(c=>'/goods/campaigns/'+c.id+'/'),'/events/',...eventData.events.map(e=>'/events/'+e.id+'/'),'/music/',...musicData.songs.map(s=>'/music/songs/'+s.id+'/'),...karaokeData.karaokes.map(k=>'/music/karaoke/'+k.id+'/')].map(route=>`<url><loc>https://www.jigdule.jp${route}</loc></url>`).join('\n')+'\n</urlset>');
 fs.writeFileSync(path.join(output, 'sitemap.xml'), sitemap);
 fs.mkdirSync(path.join(output, 'goods'));
 fs.writeFileSync(path.join(output, 'goods/index.html'), goodsPage(displayTalents, catalog));

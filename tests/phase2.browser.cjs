@@ -25,6 +25,12 @@ const goodsListingCount=publishedGoods.campaigns.length+publishedGoods.products.
    m.goods.products[0].image='https://images.example/unavailable.png';
    m.goods.offers.push({...m.goods.offers[0],id:'offer-000002',startsAt:'2027-01-01T00:00:00Z',endsAt:'2027-02-01T00:00:00Z'});
    m.goods.offers.push({...m.goods.offers[0],id:'offer-000003',status:'sold_out'});
+   // The standalone-product detail remains supported; campaign-only products now redirect.
+   // Keep the profile fixture campaign-linked and test standalone sales independently.
+   if(req.url==='/fixture-goods/'){
+    m.goods.offers=m.goods.offers.map(o=>({...o,campaignId:null}));
+    m.goods.campaigns=[];
+   }
    const data=require('../lib/catalog').publicCatalog(m);
    res.setHeader('Content-Type','text/html');
    if(req.url==='/fixture-profile/')return res.end(require('../lib/talent-details').talentPage(m.talents.talents[0],m.talents,data,{},id=>require('../lib/goods-pages').relatedGoods(id,m.talents,data)));
@@ -138,9 +144,9 @@ const goodsListingCount=publishedGoods.campaigns.length+publishedGoods.products.
    assert.equal(await directoryLink.getAttribute('href'),'/talents/');
    await directoryLink.click();await page.waitForURL(base+'/talents/');
    if(process.env.BROWSER_SCREENSHOT_DIR)await page.screenshot({path:path.join(process.env.BROWSER_SCREENSHOT_DIR,`profile-${width}.png`),fullPage:true});
-   await page.goto(base+'/goods/');assert.equal(await page.locator('.goods-library .goods-card').count(),goodsListingCount);assert.equal(await page.locator('[data-goods-product-id],.goods-library .content-tabs').count(),0);await page.locator('.goods-library .goods-card h2 a').first().click();await page.waitForURL('**/goods/campaigns/campaign-000001/');assert.equal(await page.locator('[data-product-id]').count(),campaignProducts('campaign-000001'));await page.locator('a[href="/goods/product-000001/"]').click();await page.waitForURL('**/goods/product-000001/');assert.equal(await page.locator('.goods-card').count(),1);
+   await page.goto(base+'/goods/');assert.equal(await page.locator('.goods-library .goods-card').count(),goodsListingCount);assert.equal(await page.locator('[data-goods-product-id],.goods-library .content-tabs').count(),0);await page.locator('.goods-library .goods-card h2 a').first().click();await page.waitForURL('**/goods/campaigns/campaign-000001/');assert.equal(await page.locator('[data-product-id]').count(),campaignProducts('campaign-000001'));assert.equal(await page.locator('a[href="/goods/product-000001/"]').count(),0);await page.goto(base+'/goods/product-000001/');await page.waitForURL(base+'/goods/campaigns/campaign-000001/#product-000001');assert.equal(await page.locator('#product-000001[data-product-id="product-000001"]').count(),1);assert.equal(await page.locator('[data-product-id]').count(),campaignProducts('campaign-000001'));
    await page.goto(base+'/fixture-goods/');
-   assert.equal(await page.locator('.goods-card').count(),1);assert.match(await page.locator('.goods-card').innerText(),/販売中/);assert.match(await page.locator('.goods-card').innerText(),/販売予定/);assert.match(await page.locator('.goods-card').innerText(),/売り切れ/);
+   assert.equal(await page.locator('.goods-single-detail .goods-card').count(),1);assert.equal(await page.locator('.goods-card [data-offer-id]').count(),3);assert.match(await page.locator('.goods-card').innerText(),/販売中/);assert.match(await page.locator('.goods-card').innerText(),/販売予定/);assert.match(await page.locator('.goods-card').innerText(),/売り切れ/);
    assert.match(await page.locator('.goods-card').innerText(),/終了：日時不明/);assert.equal(await page.locator('.goods-image img.is-loaded').count(),0);
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    if(process.env.BROWSER_SCREENSHOT_DIR)await page.screenshot({path:path.join(process.env.BROWSER_SCREENSHOT_DIR,`goods-fixture-${width}.png`),fullPage:true});

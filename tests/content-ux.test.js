@@ -11,7 +11,7 @@ test('campaign view groups all seven Kotoha products without changing IDs, price
  const before=structuredClone(data),rows=pages.entries(data),c=rows.find(e=>e.id==='campaign-000001');
  assert.equal(c.products.length,7);assert.equal(c.offers.length,7);assert.equal(rows.filter(e=>e.id==='campaign-000001').length,1);
  const html=pages.campaignPage(data.campaigns[0],master,data,now);
- for(const p of c.products)assert(html.includes(`/goods/${p.id}/`));
+ for(const p of c.products){assert(html.includes(`id="${p.id}"`));assert(!html.includes(`href="/goods/${p.id}/"`));}
  for(const o of c.offers){assert(html.includes(o.id));assert(html.includes(o.url));assert(html.includes(goods.price(o.price)));}
  assert.equal((html.match(/data-product-id=/g)||[]).length,7);
  const product=pages.productPage(c.products[0],master,data);assert(product.includes('/goods/campaigns/campaign-000001/'));
@@ -91,7 +91,7 @@ test('series-first goods browse retains standalone products, deduplicates repeat
  assert.match(html,/data-compact-catalog/);
  const normal=pages.goodsPage(master,data);
  assert(!normal.includes('data-entry-id="'+p.id+'"'));
- assert(pages.campaignPage(data.campaigns[0],master,data).includes('/goods/'+p.id+'/'));
+ assert(pages.campaignPage(data.campaigns[0],master,data).includes('id="'+p.id+'"'));
  assert.equal((pages.productPage(p,master,d).match(/<h1>/g)||[]).length,1);
 });
 test('goods registered price range preserves currencies and unknown prices',()=>{
@@ -100,4 +100,11 @@ test('goods registered price range preserves currencies and unknown prices',()=>
  assert.equal(pages.priceSummary([o(700),o(3700)]),goods.price(o(700).price)+' ～ '+goods.price(o(3700).price));
  assert.match(pages.priceSummary([o(700),o(null,null)]),/未確認価格あり/);
  assert.match(pages.priceSummary([o(700),o(10,'USD')]),/／/);
+});
+
+test('series catalogue retains every offer, centralizes shared terms and supports old URLs',()=>{
+ const c=data.campaigns[0],e=pages.entries(data).find(x=>x.id===c.id),html=pages.campaignPage(c,master,data,new Date('2035-01-01'));
+ assert.equal((html.match(/data-omit-common-state hidden/g)||[]).length,e.offers.length);
+ assert.equal((html.match(/id="sale-window-\d+"/g)||[]).length,new Set(e.offers.map(o=>JSON.stringify([o.saleMode||'',o.startsAt,o.endsAt,o.url]))).size);
+ for(const p of e.products){const old=pages.productPage(p,master,data);assert(!pages.isStandalone(p,data));assert.match(old,/name="robots" content="noindex"/);assert(old.includes('/goods/campaigns/'+c.id+'/#'+p.id));assert(!html.includes('href="/goods/'+p.id+'/"')); }
 });

@@ -55,3 +55,27 @@ test('explicit sale modes follow exact boundaries without inventing inventory, a
  assert.equal(core.productAggregate([{...o,status:'ended'},stock],new Date('2030-01-01')).code,'on_sale');
  const m=fixture();m.goods.offers[0]={...m.goods.offers[0],saleMode:'preorder',endsAt:null};assert.throws(()=>check(m),/sale mode/);
 });
+
+test('goods library uses shared member order, resolves unit-only subjects and omits multi-person text',()=>{
+ const {archiveCards}=require('../lib/goods-pages'),{orderedPeople}=require('../assets/js/member-order');
+ const person=(id,name,date)=>({id,displayName:name,visibility:'public',affiliations:[{organizationId:'org-000001',status:'current',from:date}],agencyStatus:{value:'affiliated'},activityStatus:{value:'active'}});
+ const master={organizations:[{id:'org-000001',name:'Agency'}],talents:[person('tal-000002','後輩','2025-01-01'),person('tal-000001','先輩','2024-01-01')]};
+ master.talents=orderedPeople(master);
+ const unit={id:'group-000001',name:'Test Unit',visibility:'public',organizationId:'org-000001',talentIds:['tal-000002','tal-000001']};
+ const product={id:'product-000001',title:'Test item',talentIds:[],groupIds:[unit.id],visibility:'public'};
+ const data={groups:[unit],campaigns:[],offers:[],products:[product]};
+ const card=p=>archiveCards([{...p,kind:'product',products:[p],offers:[]}],master,data,undefined,{library:true});
+ const line=html=>html.match(/<div class="goods-people">.*?<\/div>/)?.[0]||'';
+ const unitOnly=line(card(product));
+ assert.match(unitOnly,/関連タレント：先輩、後輩/);
+ assert.match(unitOnly,/>Test Unit<\/a>/);
+ assert.doesNotMatch(unitOnly,/>先輩<\/a>|>後輩<\/a>|ほか\d+名/);
+ assert.equal((unitOnly.match(/class="avatar-stack-item"/g)||[]).length,2);
+ assert.equal(line(card({...product,talentIds:['tal-000002']})),unitOnly);
+ const multi=line(card({...product,groupIds:[],talentIds:['tal-000002','tal-000001']}));
+ assert.match(multi,/関連タレント：先輩、後輩/);
+ assert.doesNotMatch(multi,/<a |ほか\d+名/);
+ assert.match(line(card({...product,groupIds:[],talentIds:['tal-000001']})),/>先輩<\/a>/);
+ assert.match(card(product),/&quot;talent&quot;:\[&quot;tal-000001&quot;,&quot;tal-000002&quot;\]/);
+ assert.deepEqual(product.talentIds,[]);
+});

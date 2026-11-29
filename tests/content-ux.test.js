@@ -78,14 +78,21 @@ test('anniversary dashboard groups dates, separates today, respects JST and filt
  assert.doesNotMatch(ann.todayEvents(m,'2026-12-01',{type:'debut'}),/data-event-id=/);
 });
 
-test('goods product library deduplicates repeat sales, includes offerless products and excludes drafts',()=>{
+test('series-first goods browse retains standalone products, deduplicates repeat sales and excludes drafts',()=>{
  const d=structuredClone(data),p=d.products[0];d.offers.push({...d.offers[0],id:'offer-999999',campaignId:null});
  d.products[1].visibility='draft';
  const rows=pages.productEntries(d);assert.equal(rows.filter(x=>x.id===p.id).length,1);
  assert.equal(rows.find(x=>x.id===p.id).offers.length,2);
  assert(!rows.some(x=>x.id===d.products[1].id));
- assert.match(pages.goodsPage(master,d),/data-category="products"/);
- assert.match(pages.goodsPage(master,d),/data-goods-product-id=/);
+ const html=pages.goodsPage(master,d);
+ assert.doesNotMatch(html,/data-category="products"|data-goods-product-id=|data-category-panel=/);
+ assert.match(html,/data-entry-id="campaign-000001"/);
+ assert.match(html,new RegExp('data-entry-id="'+p.id+'"'));
+ assert.match(html,/data-compact-catalog/);
+ const normal=pages.goodsPage(master,data);
+ assert(!normal.includes('data-entry-id="'+p.id+'"'));
+ assert(pages.campaignPage(data.campaigns[0],master,data).includes('/goods/'+p.id+'/'));
+ assert.equal((pages.productPage(p,master,d).match(/<h1>/g)||[]).length,1);
 });
 test('goods registered price range preserves currencies and unknown prices',()=>{
  const o=(amount,currency='JPY')=>({price:{amount,currency}});

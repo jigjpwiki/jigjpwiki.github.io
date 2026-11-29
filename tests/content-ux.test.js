@@ -111,7 +111,7 @@ test('series catalogue shows each offer period and sales link inline and support
   const row=html.split('data-offer-id="'+o.id+'"')[1].split('</li>')[0].split('data-offer-id=')[0];
   assert(row.includes(goods.date(o.startsAt)?.replace(/ JST$/,'')||'開始日時不明'));
   assert(row.includes(goods.date(o.endsAt)?.replace(/ JST$/,'')||(o.saleMode==='first_come'?'終了日時未定':'終了日時不明')));
-  if(o.url)assert(row.includes('href="'+o.url+'"'));
+  if(o.url){const card=html.split('data-product-id="'+o.productId+'"')[1].split('</li>')[0];assert(card.includes('href="'+o.url+'"'));}
   if(o.periodNote)assert(row.includes('販売条件の補足'));
  }
  for(const p of e.products){const old=pages.productPage(p,master,data);assert(!pages.isStandalone(p,data));assert.match(old,/name="robots" content="noindex"/);assert(old.includes('/goods/campaigns/'+c.id+'/#'+p.id));assert(!html.includes('href="/goods/'+p.id+'/"')); }
@@ -134,4 +134,21 @@ test('series products sort by chronological sale window then ascending price, wi
  const range=goods.date(start).replace(/ JST$/,'')+' ～ '+goods.date(end).replace(/ JST$/,'');
  assert(html.includes('<p class="goods-series-range">'+range+'</p>'));
  assert(pages.goodsPage(master,data).includes(range));assert.doesNotMatch(html,/<a class="goods-product-art"/);
+});
+
+test('series card links directly to a single sale destination and keeps ambiguous destinations explicit',()=>{
+ const d=structuredClone(data),c=d.campaigns[0],o=d.offers.find(o=>o.campaignId===c.id&&o.url),url='https://example.com/shop';
+ o.url=url;
+ const card=html=>html.split('data-product-id="'+o.productId+'"')[1].split('</li>')[0];
+ const first=card(pages.campaignPage(c,master,d,now));
+ assert(first.includes('class="goods-card-sale-link" href="'+url+'"'));
+ assert(!first.includes('goods-item-sale-link'));
+ assert(first.includes('aria-hidden="true">↗'));
+ d.offers.push({...o,id:'offer-999998',url:'https://example.com/resale'});
+ const multiple=card(pages.campaignPage(c,master,d,now));
+ assert(!multiple.includes('goods-card-sale-link'));
+ assert(multiple.includes('class="goods-item-sale-link" href="'+url+'"'));
+ assert(multiple.includes('class="goods-item-sale-link" href="https://example.com/resale"'));
+ d.offers=d.offers.filter(x=>x.id!=='offer-999998');o.url=null;
+ assert(!card(pages.campaignPage(c,master,d,now)).includes('goods-card-sale-link'));
 });

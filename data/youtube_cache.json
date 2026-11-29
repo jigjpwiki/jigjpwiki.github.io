@@ -173,7 +173,7 @@
   "UCPuZO9f0ai8szY72XagL_eQ": "2026-11-29T04:53:42.645Z",
   "UCDDYyCAWxccRh1QbjMd1NlQ": "2026-11-29T07:38:35.847Z",
   "UCIaZylf5L9MsCMOJX3BdTEg": "2026-11-29T07:38:35.847Z",
-  "UCGndc74kfWb_A-8hZBG534Q": "2026-11-29T02:08:33.405Z",
+  "UCGndc74kfWb_A-8hZBG534Q": "2026-11-29T08:12:31.320Z",
   "UChpkyQ3O21OnkcMcgCoNHCg": "2026-11-29T07:38:35.847Z",
   "UCnrJK-sb3gSn3kRLkmpmzaw": "2026-11-29T07:38:35.847Z",
   "UCbNEgJIF_ADD9e8-q7SoxCg": "2026-11-29T07:38:35.847Z",
@@ -406,10 +406,10 @@
     "UCYVPgR8PrA-DjOh36rLvSeg": "2026-11-29T03:38:38.564Z"
   },
   "__searchBudget__": {
-    "day": "2026-11-28",
-    "used": 50
+    "day": "2026-11-29",
+    "used": 0
   },
   "__upcomingCursor__": {},
-  "__lastDiscovery__": "2026-11-29T07:38:35.847Z",
-  "__lastStatusCheck__": "2026-11-29T08:08:48.813Z"
+  "__lastDiscovery__": "2026-11-29T08:12:31.320Z",
+  "__lastStatusCheck__": "2026-11-29T08:12:31.320Z"
 }

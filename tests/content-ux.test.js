@@ -102,7 +102,7 @@ test('goods registered price range preserves currencies and unknown prices',()=>
  assert.match(pages.priceSummary([o(700),o(10,'USD')]),/／/);
 });
 
-test('series catalogue shows each offer's period and sales link inline and supports old URLs',()=>{
+test('series catalogue shows each offer period and sales link inline and supports old URLs',()=>{
  const c=data.campaigns[0],e=pages.entries(data).find(x=>x.id===c.id),html=pages.campaignPage(c,master,data,new Date('2035-01-01'));
  assert.equal((html.match(/data-omit-common-state hidden/g)||[]).length,e.offers.length);
  assert.doesNotMatch(html,/goods-sale-panel|sale-window-\d+|販売期間 [12]/);
@@ -123,4 +123,15 @@ test('series item keeps repeat sales separately, including unknown dates and dis
  const html=pages.campaignPage(c,master,d,now),row=html.split('data-offer-id="offer-999999"')[1].split('</li>')[0];
  assert.equal((html.match(new RegExp('id="'+o.productId+'"','g'))||[]).length,2); // anchor and data-product-id
  assert(row.includes('開始日時不明'));assert.match(row,/終了日時不明|終了日時未定/);assert(row.includes('href="https://example.com/resale"'));assert(row.includes('再販条件'));
+});
+
+test('series products sort by chronological sale window then ascending price, with a complete range',()=>{
+ const c=data.campaigns[0],e=pages.entries(data).find(x=>x.id===c.id),html=pages.campaignPage(c,master,data);
+ const expected=[...e.offers].sort((a,b)=>Date.parse(a.startsAt)-Date.parse(b.startsAt)||Date.parse(a.endsAt)-Date.parse(b.endsAt)||a.price.amount-b.price.amount).map(o=>o.productId);
+ assert.deepEqual([...html.matchAll(/data-product-id="([^"]+)"/g)].map(m=>m[1]),expected);
+ const start=[...e.offers].sort((a,b)=>Date.parse(a.startsAt)-Date.parse(b.startsAt))[0].startsAt;
+ const end=[...e.offers].sort((a,b)=>Date.parse(b.endsAt)-Date.parse(a.endsAt))[0].endsAt;
+ const range=goods.date(start).replace(/ JST$/,'')+' ～ '+goods.date(end).replace(/ JST$/,'');
+ assert(html.includes('<p class="goods-series-range">'+range+'</p>'));
+ assert(pages.goodsPage(master,data).includes(range));assert.doesNotMatch(html,/<a class="goods-product-art"/);
 });

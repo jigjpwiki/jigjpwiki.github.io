@@ -1086,18 +1086,6 @@
     "url": "https://www.youtube.com/watch?v=vD5pdX93_mI"
   },
   {
-    "videoId": "ybFb-XKltSw",
-    "name": "飛渡ココ",
-    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
-    "title": "【マイクラ耐久】鉄を愛し、鉄に愛された女。空前絶後のグダグダ鉄集め",
-    "date": "2026-11-27T14:13:03.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/ybFb-XKltSw/mqdefault.jpg?v=6b098fef",
-    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=ybFb-XKltSw"
-  },
-  {
     "videoId": "eJEsfu8uyW4",
     "name": "香鳴ハノン",
     "youtubeid": "UCay6Y3oEoiC6ZEE2G0UZu_A",
@@ -1847,11 +1835,23 @@
     "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
     "title": "【 同時視聴/雑談 】1000円競馬！G1ジャパンカップを予想する🐎🎫【花晴りら/ #パレデミア学園 】#れりライブ",
     "date": "2026-11-29T05:59:39.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/k4FIel5eCIE/mqdefault.jpg?v=6b0ba475",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=k4FIel5eCIE"
+  },
+  {
+    "videoId": "ybFb-XKltSw",
+    "name": "飛渡ココ",
+    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
+    "title": "【マイクラ耐久】ダークオークの森を伐採します",
+    "date": "2026-11-29T07:55:45.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/ybFb-XKltSw/mqdefault.jpg?v=6b0bd844",
+    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=ybFb-XKltSw"
   },
   {
     "videoId": "BMXHp4WRDiY",

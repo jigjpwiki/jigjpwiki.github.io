@@ -1387,7 +1387,7 @@
     "date": "2026-11-30T11:59:04.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/FMBLDyXxW9g/mqdefault.jpg?v=6b0d1809",
+    "thumbnail": "https://i.ytimg.com/vi/FMBLDyXxW9g/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=FMBLDyXxW9g"
   },
@@ -1582,7 +1582,7 @@
     "date": "2026-11-30T13:16:53.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/V1RtiIWABo8/mqdefault.jpg?v=6b0d75f9",
+    "thumbnail": "https://i.ytimg.com/vi/V1RtiIWABo8/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/hl89JE2NAP5BVl-HV8uv5_W8GUXgnmJdhxXZv6En8GqzHMsdWHWRbxLsti6amESp6V-Uu0oZBmc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=V1RtiIWABo8"
   },
@@ -1630,7 +1630,7 @@
     "date": "2026-11-30T15:03:40.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/moGSzDmAbHI/mqdefault.jpg?v=6b0d9030",
+    "thumbnail": "https://i.ytimg.com/vi/moGSzDmAbHI/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=moGSzDmAbHI"
   },
@@ -1640,7 +1640,7 @@
     "youtubeid": "UCCCm2ueQtW3mYUMB7Excq8g",
     "title": "【#雑談 】まだ11月最後の雑談ってことにしたい【汐月永遠/パレデミア学園】#永遠との時間",
     "date": "2026-11-30T15:40:53.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/-Umyf_HfMtc/mqdefault.jpg?v=6b0d9717",
     "channelIcon": "https://yt3.ggpht.com/68oh3mZjSYRleiuocaxnF9VcHdbaxLQzjCq4QgdPlHe3083eTdmNkfXZ6YV81vTUA51qoNXH_g=s240-c-k-c0x00ffffff-no-rj",
@@ -1657,6 +1657,18 @@
     "thumbnail": "https://i.ytimg.com/vi/p930tMrnjMM/mqdefault.jpg?v=6b0dab31",
     "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=p930tMrnjMM"
+  },
+  {
+    "videoId": "0TwUznzyrSQ",
+    "name": "汐月永遠",
+    "youtubeid": "UCCCm2ueQtW3mYUMB7Excq8g",
+    "title": "【#雑談 】まだ11月最後の雑談ってことにしたい【汐月永遠/パレデミア学園】#永遠との時間",
+    "date": "2026-11-30T18:13:54.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/0TwUznzyrSQ/mqdefault.jpg?v=6b0dbce2",
+    "channelIcon": "https://yt3.ggpht.com/68oh3mZjSYRleiuocaxnF9VcHdbaxLQzjCq4QgdPlHe3083eTdmNkfXZ6YV81vTUA51qoNXH_g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=0TwUznzyrSQ"
   },
   {
     "videoId": "1juo7_v6Ig4",

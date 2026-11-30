@@ -1462,7 +1462,7 @@
     "date": "2026-11-29T12:01:34.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/1_etsD7WBDg/mqdefault.jpg?v=6b0a8298",
+    "thumbnail": "https://i.ytimg.com/vi/1_etsD7WBDg/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=1_etsD7WBDg"
   },
@@ -1827,6 +1827,18 @@
     "url": "https://www.youtube.com/watch?v=4-qHa4KfVBA"
   },
   {
+    "videoId": "fQ4va3oFcrI",
+    "name": "相栖るじゅ",
+    "youtubeid": "UCrpdBoGpa6g2WEtRWsIlhDQ",
+    "title": "【昼活/雑談】お昼を一緒に過ごそう～☕【相栖るじゅ/パレデミア学園】",
+    "date": "2026-11-30T03:32:30.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/fQ4va3oFcrI/mqdefault.jpg?v=6b0ce8ea",
+    "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=fQ4va3oFcrI"
+  },
+  {
     "videoId": "EPlNs3OBAcY",
     "name": "小澄くろまる",
     "youtubeid": "UC1Eq7ExEH0XO380it8cZYZg",
@@ -1927,11 +1939,23 @@
     "url": "https://www.youtube.com/watch?v=HncKygtZIrs"
   },
   {
+    "videoId": "QaoPGCCdXN4",
+    "name": "小澄くろまる",
+    "youtubeid": "UC1Eq7ExEH0XO380it8cZYZg",
+    "title": "【DARK SOULS REMASTERED】#02 完全初見ダークソウル！フロムゲーデビュー！！人生の楽しみ取り返してまいります！！！！！※スパチャNG【#小澄くろまる /ぷろのゔぁ】",
+    "date": "2026-12-04T12:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/QaoPGCCdXN4/mqdefault.jpg?v=6b0cf07b",
+    "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=QaoPGCCdXN4"
+  },
+  {
     "videoId": "xJjjdVi7rBY",
     "name": "小澄くろまる",
     "youtubeid": "UC1Eq7ExEH0XO380it8cZYZg",
     "title": "【参加型】じゃぁぁぁぁぁ～～～～～～んっﾀﾏｯ【#小澄くろまる /ぷろのゔぁ】",
-    "date": "2026-12-04T12:30:00.000Z",
+    "date": "2026-12-09T12:30:00.000Z",
     "status": "upcoming",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/xJjjdVi7rBY/mqdefault.jpg?v=6affc2c3",

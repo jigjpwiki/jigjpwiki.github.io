@@ -223,3 +223,6 @@
  .content-page .music-list-view[data-enhanced]:has([data-category="karaoke"][aria-current="page"]) .feature-filters{grid-template-columns:minmax(0,1.5fr) repeat(5,minmax(0,1fr)) auto}
  .music-list-view[data-enhanced]:has([data-category="karaoke"][aria-current="page"]) .feature-filters label:first-child{grid-column:auto}
 }
+
+.music-detail-extra p{margin:4px 0;line-height:1.5;overflow-wrap:anywhere}
+.music-detail-view .track-info .track-source{grid-column:1/-1;line-height:1.5;overflow-wrap:anywhere}

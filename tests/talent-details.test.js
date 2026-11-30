@@ -32,7 +32,7 @@ test('saved stream rows cannot be mistaken for current live status',()=>{
  for(const status of ['live','upcoming','archive']){
   const html=talentPage(person,master,data,{youtube:[{...video,status}]});
   assert.match(html,/サイト公開時点の保存データ/);assert.match(html,/サイト公開時点の保存データです/);
-  assert.doesNotMatch(html.match(/<details data-stream-fallback[\s\S]*?<\/details>/)[0],/配信中|配信予定（収集時点）/);assert.match(html,/<time datetime=/);
+  assert.doesNotMatch(html.match(/<section class="profile-section stream-saved" data-stream-fallback[\s\S]*?<\/section>/)[0],/配信中|配信予定（収集時点）/);assert.match(html,/<time datetime=/);
   assert.doesNotMatch(html,/情報源・確認日|sourceRefs/);
  }
 });

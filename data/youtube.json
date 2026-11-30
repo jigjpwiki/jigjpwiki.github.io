@@ -1467,18 +1467,6 @@
     "url": "https://www.youtube.com/watch?v=1_etsD7WBDg"
   },
   {
-    "videoId": "EPlNs3OBAcY",
-    "name": "小澄くろまる",
-    "youtubeid": "UC1Eq7ExEH0XO380it8cZYZg",
-    "title": "【完全初見】鉄拳に勇次郎が来るまでに学ぶ バキ#16話～【#小澄くろまる /ぷろのゔぁ】",
-    "date": "2026-11-29T12:30:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/EPlNs3OBAcY/mqdefault.jpg?v=6b0a62c8",
-    "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=EPlNs3OBAcY"
-  },
-  {
     "videoId": "1VsVBinLukg",
     "name": "冬星れんこん",
     "youtubeid": "UCy4tS4QJSyI-VOr9ImBEveg",
@@ -1582,7 +1570,7 @@
     "date": "2026-11-29T14:02:45.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/klsPBHHir1I/mqdefault.jpg?v=6b0c3051",
+    "thumbnail": "https://i.ytimg.com/vi/klsPBHHir1I/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/lTdispopc8pOEncTx9kn4np7w6VU3-cPBCzBs9ZGkfC2n57SHCgY9XyqR_Gs6cpBD7aqpYPGdHE=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=klsPBHHir1I"
   },
@@ -1618,7 +1606,7 @@
     "date": "2026-11-29T14:29:49.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/zHafyEfwqeo/mqdefault.jpg?v=6b0c33be",
+    "thumbnail": "https://i.ytimg.com/vi/zHafyEfwqeo/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=zHafyEfwqeo"
   },
@@ -1837,6 +1825,18 @@
     "thumbnail": "https://i.ytimg.com/vi/4-qHa4KfVBA/mqdefault.jpg?v=6b0cc06d",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=4-qHa4KfVBA"
+  },
+  {
+    "videoId": "EPlNs3OBAcY",
+    "name": "小澄くろまる",
+    "youtubeid": "UC1Eq7ExEH0XO380it8cZYZg",
+    "title": "【完全初見】鉄拳に勇次郎が来るまでに学ぶ バキ#16話～【#小澄くろまる /ぷろのゔぁ】",
+    "date": "2026-11-30T12:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/EPlNs3OBAcY/mqdefault.jpg?v=6b0a62c8",
+    "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=EPlNs3OBAcY"
   },
   {
     "videoId": "kZXj0Zgu1Rg",

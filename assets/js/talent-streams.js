@@ -207,16 +207,15 @@
               node("p", "保存データをご確認ください。", "empty-state"),
             );
         }
-        fallback.open = feedFailed;
+        fallback.hidden = !feedFailed;
       } else {
-        fallback.open = true;
+        fallback.hidden = false;
         if (!people)
           notices.push(
             "アカウント照合情報を取得できませんでした。保存データを表示しています。",
           );
       }
-      const metadataText = profile.querySelector("[data-stream-meta]");
-      if (metadataText) metadataText.textContent = notices.join(" ");
+
       const failures = result
         .slice(0, 2)
         .flatMap((r, i) =>

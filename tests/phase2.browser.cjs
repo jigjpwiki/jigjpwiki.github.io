@@ -118,7 +118,10 @@ const goodsListingCount=publishedGoods.campaigns.length+publishedGoods.products.
    await page.locator('#talent-group').selectOption('');
    await page.getByRole('link',{name:'真昼ねる',exact:true}).click();await page.waitForURL(base+'/talents/tal-000001/');
    assert.equal(await page.getByRole('heading',{name:'真昼ねる',exact:true}).count(),1);
-   assert.match(await page.locator('main').innerText(),/保存された配信・動画/);
+   const fallback=page.locator('[data-stream-fallback]');
+   assert.match(await fallback.locator('h3').textContent(),/保存された配信・動画（サイト公開時点）/);
+   await fallback.waitFor({state:'hidden'});
+   assert.equal(await fallback.isVisible(),false,'Successful feeds hide the saved snapshot');
    assert.doesNotMatch(await page.locator('main').innerText(),/tal-000001|activityStatus|VTuber活動：/);
    for(const withImage of [true,false]){
     await page.goto(base+(withImage?'/fixture-profile-image/':'/fixture-profile-no-image/'));

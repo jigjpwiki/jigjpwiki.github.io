@@ -140,3 +140,7 @@
 .content-page .goods-series-detail .goods-product-linked .goods-product-body h2{padding-right:24px}
 .goods-series-detail .goods-product-linked .goods-product-body a,.goods-series-detail .goods-product-linked .goods-item-note{position:relative;z-index:2}
 .goods-series-detail .goods-product-linked .goods-item-note{justify-self:start;max-width:100%}
+
+.goods-series-detail .goods-item-note{grid-column:1/-1;margin:2px 0;color:#595959;font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.goods-series-detail .goods-product-linked .goods-item-note{z-index:auto;position:static;justify-self:stretch}
+#goods-notice:empty{display:none}

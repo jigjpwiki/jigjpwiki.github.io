@@ -112,7 +112,7 @@ test('series catalogue shows each offer period and sales link inline and support
   assert(row.includes(goods.date(o.startsAt)?.replace(/ JST$/,'')||'開始日時不明'));
   assert(row.includes(goods.date(o.endsAt)?.replace(/ JST$/,'')||(o.saleMode==='first_come'?'終了日時未定':'終了日時不明')));
   if(o.url){const card=html.split('data-product-id="'+o.productId+'"')[1].split('</li>')[0];assert(card.includes('href="'+o.url+'"'));}
-  if(o.periodNote)assert(row.includes('販売条件の補足'));
+  assert(!row.includes('販売条件の補足'));assert(!row.includes('在庫と現在の受付状態は未確認'));
  }
  for(const p of e.products){const old=pages.productPage(p,master,data);assert(!pages.isStandalone(p,data));assert.match(old,/name="robots" content="noindex"/);assert(old.includes('/goods/campaigns/'+c.id+'/#'+p.id));assert(!html.includes('href="/goods/'+p.id+'/"')); }
 });
@@ -152,3 +152,5 @@ test('series card links directly to a single sale destination and keeps ambiguou
  d.offers=d.offers.filter(x=>x.id!=='offer-999998');o.url=null;
  assert(!card(pages.campaignPage(c,master,d,now)).includes('goods-card-sale-link'));
 });
+
+test("goods public pages omit repetitive notices",()=>{const c=data.campaigns[0];for(const html of [pages.goodsPage(master,data),pages.campaignPage(c,master,data)])assert.doesNotMatch(html,/販売状況について|在庫を常時確認していません|販売条件の補足/);});

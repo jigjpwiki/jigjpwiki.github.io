@@ -31,8 +31,11 @@ test('saved stream rows cannot be mistaken for current live status',()=>{
  const data=publicCatalog(loadCatalog(master,ruleRoot));
  for(const status of ['live','upcoming','archive']){
   const html=talentPage(person,master,data,{youtube:[{...video,status}]});
-  assert.match(html,/サイト公開時点の保存データ/);assert.match(html,/サイト公開時点の保存データです/);
-  assert.doesNotMatch(html.match(/<details data-stream-fallback[\s\S]*?<\/details>/)[0],/配信中|配信予定（収集時点）/);assert.match(html,/<time datetime=/);
+  const fallback=html.match(/<section class="profile-section stream-saved" data-stream-fallback>[\s\S]*?<\/section>/)?.[0];
+  assert.ok(fallback,'saved data must be available without expanding a disclosure');
+  assert.match(fallback,/<h3>保存された配信・動画（サイト公開時点）<\/h3>/);
+  assert.doesNotMatch(fallback,/<details\b|配信中|配信予定/);
+  assert.match(fallback,/<time datetime=/);assert.match(fallback,/<a href="https:\/\/www\.youtube\.com\/watch\?v=abcDEFG1234"/);
   assert.doesNotMatch(html,/情報源・確認日|sourceRefs/);
  }
 });

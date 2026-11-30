@@ -304,7 +304,7 @@ const yt = [
         assert.equal(await p.locator(".profile-provenance").count(),0);
         const sectionLinks=await p.locator(".profile-jumps a").evaluateAll(links=>links.map(a=>({href:a.getAttribute("href"),exists:!!document.getElementById(a.hash.slice(1))})));
         assert(sectionLinks.length>=2&&sectionLinks.every(l=>l.exists));
-        assert.equal(await p.locator(".profile-biography details").getAttribute("open"),"");
+        assert.equal(await p.locator(".profile-biography .profile-history").count(),1);
         if(person.activityStatus.value!=="unknown")assert.equal(await p.locator(".profile-activity").getAttribute("data-activity"),person.activityStatus.value);
       }
       if (width >= 1000 && !before) {
@@ -388,8 +388,8 @@ const yt = [
       );
       await p.goto(base + "/talents/" + person.id + "/");
       assert.equal(
-        await p.locator("[data-stream-fallback]").getAttribute("open"),
-        "",
+        await p.locator("[data-stream-fallback]").isVisible(),
+        true,
       );
       await context.close();
     }

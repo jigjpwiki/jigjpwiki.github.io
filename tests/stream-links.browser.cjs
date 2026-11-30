@@ -152,10 +152,12 @@ const twitch = {
           assert((await region.locator(".talent-stream-card").first().boundingBox()).width <= 400);
         }
         const fallback = region.locator("[data-stream-fallback]");
+        assert.equal(await fallback.evaluate(e=>e.tagName),"SECTION");
+        assert.equal(await fallback.locator("details").count(),0);
         assert.equal(
-          await fallback.getAttribute("open"),
-          null,
-          "Both successful feeds collapse fallback",
+          await fallback.isVisible(),
+            false,
+          "Both successful feeds hide fallback",
         );
         for (const service of ["youtube", "twitch"]) {
           failedService = service;
@@ -169,9 +171,9 @@ const twitch = {
             )
             .waitFor();
           assert.equal(
-            await fallback.getAttribute("open"),
-            "",
-            "Partial initial failure keeps fallback open",
+            await fallback.isVisible(),
+            true,
+            "Partial initial failure shows fallback",
           );
           assert.equal(
             await region.locator(".talent-stream-card").count(),
@@ -186,8 +188,8 @@ const twitch = {
           await p.reload();
           await region.getByText(/保存データをご確認ください/).waitFor();
           assert.equal(
-            await fallback.getAttribute("open"),
-            "",
+            await fallback.isVisible(),
+            true,
             "Empty success plus failed feed is not a global empty result",
           );
           empty = false;
@@ -200,9 +202,9 @@ const twitch = {
                 .hasAttribute("aria-busy"),
           );
           assert.equal(
-            await fallback.getAttribute("open"),
-            null,
-            "Manual successful recovery collapses fallback",
+            await fallback.isVisible(),
+            false,
+            "Manual successful recovery hides fallback",
           );
           failedService = service;
           revision = " 更新";
@@ -211,8 +213,8 @@ const twitch = {
             .getByText(/前回の情報がある場合は残しています/)
             .waitFor();
           assert.equal(
-            await fallback.getAttribute("open"),
-            "",
+            await fallback.isVisible(),
+            true,
             "Partial retry keeps fallback accessible",
           );
           assert.equal(
@@ -234,11 +236,7 @@ const twitch = {
         }
         stale = true;
         await region.getByRole("button", { name: "配信情報を更新" }).click();
-        await p.waitForFunction(() =>
-          document
-            .querySelector("[data-stream-meta]")
-            .textContent.includes("1時間以上"),
-        );
+        await region.getByText("更新が古い可能性があります。",{exact:true}).waitFor();
         assert.equal(
           await region.locator("[data-stream-status]").innerText(),
           "更新が古い可能性があります。",
@@ -257,8 +255,8 @@ const twitch = {
           1,
         );
         assert.equal(
-          await fallback.getAttribute("open"),
-          "",
+          await fallback.isVisible(),
+            true,
           "Both failed retries retain fallback",
         );
         failed = false;
@@ -266,24 +264,24 @@ const twitch = {
         await p.reload();
         await region.getByText(/配信情報を取得できません/).waitFor();
         assert.equal(
-          await region.locator("[data-stream-fallback]").getAttribute("open"),
-          "",
+          await region.locator("[data-stream-fallback]").isVisible(),
+            true,
         );
         badIndex = false;
         failed = true;
         await p.reload();
         await region.getByText(/YouTube：取得できませんでした/).waitFor();
         assert.equal(
-          await region.locator("[data-stream-fallback]").getAttribute("open"),
-          "",
+          await region.locator("[data-stream-fallback]").isVisible(),
+            true,
         );
         failed = false;
         empty = true;
         await p.reload();
         await region.getByText(/配信予定はありません。/).waitFor();
         assert.equal(
-          await fallback.getAttribute("open"),
-          null,
+          await fallback.isVisible(),
+            false,
           "Both successful empty arrays are a normal empty result",
         );
         empty = false;
@@ -291,8 +289,8 @@ const twitch = {
         await region.getByRole("button", { name: "配信情報を更新" }).click();
         await region.getByText(/保存データをご確認ください/).waitFor();
         assert.equal(
-          await fallback.getAttribute("open"),
-          "",
+          await fallback.isVisible(),
+            true,
           "Failed retries after empty success remain unknown, not empty",
         );
         failed = false;

@@ -1834,7 +1834,7 @@
     "date": "2026-11-30T03:32:30.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/fQ4va3oFcrI/mqdefault.jpg?v=6b0ce8ea",
+    "thumbnail": "https://i.ytimg.com/vi/fQ4va3oFcrI/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=fQ4va3oFcrI"
   },
@@ -1959,6 +1959,18 @@
     "url": "https://www.youtube.com/watch?v=QaoPGCCdXN4"
   },
   {
+    "videoId": "d35MBzpi-eQ",
+    "name": "藤森ちとせ",
+    "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
+    "title": "【壺おじ 】一緒におしゃべりしながら頂上を目指すのもり⛰✨｜#gettingoverit 【#vtuber 】#ちとせらいぶ #パレデミア学園",
+    "date": "2026-12-02T09:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/d35MBzpi-eQ/mqdefault.jpg?v=6b06a11d",
+    "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=d35MBzpi-eQ"
+  },
+  {
     "videoId": "wG8Qcf3zzGQ",
     "name": "愛乃宮ゆめ",
     "youtubeid": "UCttSjPiwPYpiPuCrgxK7c1g",
@@ -2069,18 +2081,6 @@
     "thumbnail": "https://i.ytimg.com/vi/TDTAUL6uluE/mqdefault.jpg?v=692d3c8c",
     "channelIcon": "https://yt3.ggpht.com/y0zP0Uz7HSLx5dv3xo488Suxk8rJQQUC1wXaymjUBIQIwa25WlVu_VmrsT1xAyVD-jgeL7hs=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=TDTAUL6uluE"
-  },
-  {
-    "videoId": "d35MBzpi-eQ",
-    "name": "藤森ちとせ",
-    "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
-    "title": "【壺おじ 】一緒におしゃべりしながら頂上を目指すのもり⛰✨｜#gettingoverit 【#vtuber 】#ちとせらいぶ #パレデミア学園",
-    "date": "2027-01-22T09:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/d35MBzpi-eQ/mqdefault.jpg?v=6b06a11d",
-    "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=d35MBzpi-eQ"
   },
   {
     "videoId": "nLjpdXkw--I",

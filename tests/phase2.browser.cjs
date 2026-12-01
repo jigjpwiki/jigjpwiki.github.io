@@ -118,6 +118,10 @@ const goodsListingCount=publishedGoods.campaigns.length+publishedGoods.products.
     assert.equal(await page.locator('#event-graduates').inputValue(),'show');
     await page.goto(base+'/talents/');
     assert.equal(await page.locator('#talent-graduates').isChecked(),true);
+    await page.locator('#talent-graduates').uncheck();
+    assert.equal(await page.locator('[data-person]:visible').count(),master.talents.filter(t=>!require('../assets/js/member-order').graduated(t)).length);
+    await page.locator('#talent-graduates').check();
+    assert.equal(await page.locator('[data-person]:visible').count(),master.talents.length);
    await page.locator('#talent-advanced summary').click();
    assert.equal(await page.locator('#talent-relation option[value="former"]').innerText(),`旧所属 (${formerCount})`);
    await page.locator('#talent-search').fill('真昼');assert.equal(await page.locator('.talent-card:visible').count(),1);

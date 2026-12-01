@@ -1258,7 +1258,7 @@
     "date": "2026-12-01T04:24:09.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/qnZOg5ANLwU/mqdefault.jpg?v=6b0e4b21",
+    "thumbnail": "https://i.ytimg.com/vi/qnZOg5ANLwU/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/hl89JE2NAP5BVl-HV8uv5_W8GUXgnmJdhxXZv6En8GqzHMsdWHWRbxLsti6amESp6V-Uu0oZBmc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=qnZOg5ANLwU"
   },
@@ -1342,7 +1342,7 @@
     "date": "2026-12-01T10:03:07.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/VvyJqj9dyRc/mqdefault.jpg?v=6b0e5e3a",
+    "thumbnail": "https://i.ytimg.com/vi/VvyJqj9dyRc/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=VvyJqj9dyRc"
   },
@@ -1474,7 +1474,7 @@
     "date": "2026-12-01T12:03:04.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/bZSdXMVDye4/mqdefault.jpg?v=6af9590c",
+    "thumbnail": "https://i.ytimg.com/vi/bZSdXMVDye4/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/iktv-39nC7NDASD1WeXms-DEuHuVqB5RhwTtdDe26w-BCvqf6yq3r_8zBiv2i2CfNXCK0uE8=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=bZSdXMVDye4"
   },
@@ -1693,6 +1693,18 @@
     "thumbnail": "https://i.ytimg.com/vi/zhqJZxP6LnA/mqdefault.jpg?v=6b0ec402",
     "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=zhqJZxP6LnA"
+  },
+  {
+    "videoId": "ava9sQkJfko",
+    "name": "猫乃間うと",
+    "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
+    "title": "【ほの暮しの庭】#81 🌸4年目の春🌸ストーリー完結後の村でスローライフを満喫したい朝活【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
+    "date": "2026-12-01T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/ava9sQkJfko/mqdefault.jpg?v=6b0f18c8",
+    "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=ava9sQkJfko"
   },
   {
     "videoId": "d35MBzpi-eQ",

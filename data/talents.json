@@ -1489,7 +1489,7 @@
         "value": "affiliated"
       },
       "activityStatus": {
-        "value": "active"
+        "value": "ended"
       },
       "accounts": [
         {
@@ -1841,7 +1841,7 @@
         "value": "affiliated"
       },
       "activityStatus": {
-        "value": "active"
+        "value": "ended"
       },
       "accounts": [
         {
@@ -2797,7 +2797,7 @@
         "value": "affiliated"
       },
       "activityStatus": {
-        "value": "active"
+        "value": "ended"
       },
       "accounts": [
         {

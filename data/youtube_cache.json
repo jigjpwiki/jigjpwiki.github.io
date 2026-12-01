@@ -101,7 +101,9 @@
     "UC1Eq7ExEH0XO380it8cZYZg": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
     "UCgod8po0u4P5hdCsLhJWFPQ": "https://yt3.ggpht.com/iALNmPjASsV2xJnNlRrlE2BGkGuehDoiW74MrfdHkHclqVJ7nn94i6z_D22LxzIK3Afilovs9w=s240-c-k-c0x00ffffff-no-rj",
     "UC0aNUh8VfQwgqj0taB8MDpg": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
-    "UCMX0Mn5PTjojdQL8MN1B5Vg": "https://yt3.ggpht.com/WpUR8zmDIYc32TI4TaCs4phlED_DjAO1EIivl_xFlgtMIvFtgusJGiYN9-PBeLpTkFlq2oUhm1U=s240-c-k-c0x00ffffff-no-rj"
+    "UCMX0Mn5PTjojdQL8MN1B5Vg": "https://yt3.ggpht.com/WpUR8zmDIYc32TI4TaCs4phlED_DjAO1EIivl_xFlgtMIvFtgusJGiYN9-PBeLpTkFlq2oUhm1U=s240-c-k-c0x00ffffff-no-rj",
+    "UCtmMsFjXCXSUqdg6dehYKnA": "https://yt3.ggpht.com/xBDxcsv8xJCJcqMIzU4rgIrGSk8o01nbi61ln8WzxdqZGB-yX4FfgW3_93BcwJvG8_mOnjH3=s240-c-k-c0x00ffffff-no-rj",
+    "UCOH9jshsynMeCSRlPhiCSvw": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj"
   },
   "UClUMpS4UZ_2VrKk3HdNtIBA": "2026-12-01T17:38:37.251Z",
   "UC6dbYB8hZyZe15ofN-KI6sg": "2026-12-01T17:38:37.251Z",
@@ -304,7 +306,9 @@
     "UCMX0Mn5PTjojdQL8MN1B5Vg": "UUMX0Mn5PTjojdQL8MN1B5Vg",
     "UCaolaxqG55OJhU8qwRHHtQg": "UUaolaxqG55OJhU8qwRHHtQg",
     "UCHBPF4eBZEAQ5MmiddmhM2w": "UUHBPF4eBZEAQ5MmiddmhM2w",
-    "UCJLYktDEOak1rSOGRVRKlLQ": "UUJLYktDEOak1rSOGRVRKlLQ"
+    "UCJLYktDEOak1rSOGRVRKlLQ": "UUJLYktDEOak1rSOGRVRKlLQ",
+    "UCtmMsFjXCXSUqdg6dehYKnA": "UUtmMsFjXCXSUqdg6dehYKnA",
+    "UCOH9jshsynMeCSRlPhiCSvw": "UUOH9jshsynMeCSRlPhiCSvw"
   },
   "__upcoming__": {
     "UClUMpS4UZ_2VrKk3HdNtIBA": "2026-11-30T17:23:33.524Z",
@@ -397,7 +401,9 @@
     "UC2X_mAVGw8e3N9JQZZDVBfQ": "2026-11-30T10:53:39.644Z",
     "UCObfu1e9xeIzisKCslx_XQA": "2026-11-30T10:53:39.644Z",
     "UCaolaxqG55OJhU8qwRHHtQg": "2026-11-30T10:53:39.644Z",
-    "UCMX0Mn5PTjojdQL8MN1B5Vg": "2026-11-30T12:08:44.532Z"
+    "UCMX0Mn5PTjojdQL8MN1B5Vg": "2026-11-30T12:08:44.532Z",
+    "UCtmMsFjXCXSUqdg6dehYKnA": "2026-12-01T18:14:09.004Z",
+    "UCOH9jshsynMeCSRlPhiCSvw": "2026-12-01T18:14:09.004Z"
   },
   "__unavailable__": {
     "UCOH9jshsynMeCSRlPhiC": "2026-12-01T05:08:37.394Z",
@@ -407,9 +413,11 @@
   },
   "__searchBudget__": {
     "day": "2026-12-01",
-    "used": 16
+    "used": 18
   },
   "__upcomingCursor__": {},
-  "__lastDiscovery__": "2026-12-01T17:38:37.251Z",
-  "__lastStatusCheck__": "2026-12-01T18:08:44.380Z"
+  "__lastDiscovery__": "2026-12-01T18:14:09.004Z",
+  "__lastStatusCheck__": "2026-12-01T18:14:09.004Z",
+  "UCtmMsFjXCXSUqdg6dehYKnA": "2026-12-01T18:14:09.004Z",
+  "UCOH9jshsynMeCSRlPhiCSvw": "2026-12-01T18:14:09.004Z"
 }

@@ -123,6 +123,10 @@
       for (const [key, input] of Object.entries(fields)) {
         let preference="hide";try{if(localStorage.getItem("jigdule:showGraduates")==="true")preference="show";}catch{}
         const value = params.get(key) || (key === "sort" ? "agency" : key==="graduates"?preference:"");
+        if (key === "graduates") {
+          input.checked = value === "show";
+          continue;
+        }
         input.value =
           input.options && ![...input.options].some((o) => o.value === value)
             ? key === "sort"
@@ -135,8 +139,12 @@
     const jumps = document.getElementById("directory-jumps");
     function draw(save = false, replace = false) {
       const f = Object.fromEntries(
-        Object.entries(fields).map(([key, input]) => [key, input.value]),
+        Object.entries(fields).map(([key, input]) => [key, key === "graduates" ? (input.checked ? "show" : "hide") : input.value]),
       );
+      const advancedCount = ["group", "relation", "activity"].filter(key => f[key]).length;
+      const badge = document.getElementById("talent-advanced-count");
+      badge.textContent = advancedCount ? `(${advancedCount})` : "";
+      badge.hidden = !advancedCount;
       let count = 0;
       for (const card of cards) {
         card.el.hidden = !matches(card.p, f);
@@ -203,7 +211,7 @@
       searchEditing = false;
     const change = (e) => {
       if (composing) return;
-      if(e.target===fields.graduates){try{localStorage.setItem("jigdule:showGraduates",String(fields.graduates.value==="show"));}catch{}}
+      if(e.target===fields.graduates){try{localStorage.setItem("jigdule:showGraduates",String(fields.graduates.checked));}catch{}}
       const search = e.target === fields.q;
       draw(true, search && searchEditing);
       searchEditing = search;
@@ -215,8 +223,8 @@
     });
     fields.q.addEventListener("blur", () => (searchEditing = false));
     form.onsubmit = (e) => e.preventDefault();
-    form.oninput = change;
-    form.onchange = change;
+    form.oninput = (e) => { if (e.target === fields.q) change(e); };
+    form.onchange = (e) => { if (e.target !== fields.q) change(e); };
     form.onreset = (e) => {
       e.preventDefault();
       searchEditing = false;

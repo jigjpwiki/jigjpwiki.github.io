@@ -351,11 +351,11 @@
     "UCXI0W_Os-BCIngpCb1YnOow": "2026-12-01T10:08:32.346Z",
     "UCLuPxPlM1v6IOTLxM1TRPzA": "2026-12-01T10:08:32.346Z",
     "UCdJmJxMfXrlnZabUkuss2EA": "2026-12-01T10:08:32.346Z",
-    "UCCqDErkWNs8yWjKS7zHYZBA": "2026-11-29T10:38:36.168Z",
-    "UCBq6MSUL-Ermvnoj3PtX7Iw": "2026-11-29T10:38:36.168Z",
-    "UCMElh_FlHyzp_obVe-b3Qrg": "2026-11-29T10:38:36.168Z",
-    "UCNb9zRVc1coFKxJAn9lVtsw": "2026-11-29T10:38:36.168Z",
-    "UCDutDfyKbX_ah4GF6kPNKmw": "2026-11-29T10:38:36.168Z",
+    "UCCqDErkWNs8yWjKS7zHYZBA": "2026-12-01T11:08:19.820Z",
+    "UCBq6MSUL-Ermvnoj3PtX7Iw": "2026-12-01T11:08:19.820Z",
+    "UCMElh_FlHyzp_obVe-b3Qrg": "2026-12-01T11:08:19.820Z",
+    "UCNb9zRVc1coFKxJAn9lVtsw": "2026-12-01T11:08:19.820Z",
+    "UCDutDfyKbX_ah4GF6kPNKmw": "2026-12-01T11:08:19.820Z",
     "UCT-r3Sqvmoxd_uZYmQEABJg": "2026-11-29T11:53:33.466Z",
     "UCiPOaOGhMEXaq0tiVftObBw": "2026-11-30T00:38:31.701Z",
     "UCDoAYyzd9aNnYOrURDuy3ww": "2026-11-30T00:38:31.701Z",
@@ -407,9 +407,9 @@
   },
   "__searchBudget__": {
     "day": "2026-12-01",
-    "used": 10
+    "used": 15
   },
   "__upcomingCursor__": {},
-  "__lastDiscovery__": "2026-12-01T10:08:32.346Z",
-  "__lastStatusCheck__": "2026-12-01T10:53:42.678Z"
+  "__lastDiscovery__": "2026-12-01T11:08:19.820Z",
+  "__lastStatusCheck__": "2026-12-01T11:08:19.820Z"
 }

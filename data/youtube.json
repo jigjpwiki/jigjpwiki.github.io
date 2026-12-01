@@ -1714,7 +1714,7 @@
     "date": "2026-11-30T22:06:55.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/Wrhtd3SfUgw/mqdefault.jpg?v=6b0d9c49",
+    "thumbnail": "https://i.ytimg.com/vi/Wrhtd3SfUgw/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Wrhtd3SfUgw"
   },
@@ -1858,9 +1858,21 @@
     "date": "2026-12-01T09:00:55.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/9qBIUhY1Y5U/mqdefault.jpg?v=6b0e7460",
+    "thumbnail": "https://i.ytimg.com/vi/9qBIUhY1Y5U/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=9qBIUhY1Y5U"
+  },
+  {
+    "videoId": "tW9wWMFyaYw",
+    "name": "天透あわ",
+    "youtubeid": "UCXI0W_Os-BCIngpCb1YnOow",
+    "title": "【恐応研式 恐怖診断】200万通りの中から、自分だけの恐怖を体験する👻【天透あわ/パレデミア学園】",
+    "date": "2026-12-01T09:30:23.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/tW9wWMFyaYw/mqdefault.jpg?v=6b0e8dff",
+    "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=tW9wWMFyaYw"
   },
   {
     "videoId": "3iyW8iq1GZM",
@@ -1909,6 +1921,42 @@
     "thumbnail": "https://i.ytimg.com/vi/VvyJqj9dyRc/mqdefault.jpg?v=6b0e5e3a",
     "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=VvyJqj9dyRc"
+  },
+  {
+    "videoId": "TclR1t8A4AY",
+    "name": "新巻るろな",
+    "youtubeid": "UCUd4wJjvPQflbLnsk_YHleA",
+    "title": "【#歌枠】好きに歌うのだよ【新巻るろな／パレデミア学園】　#vtuber",
+    "date": "2026-12-01T10:17:24.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/TclR1t8A4AY/mqdefault.jpg?v=6b0e9cff",
+    "channelIcon": "https://yt3.ggpht.com/-4sLuWCih-DlfhpwpDQEuB6eupCB6kTImkIPmKnh54vu5I0F49RkveNQGiqy0p8t0GDU6eiegGE=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=TclR1t8A4AY"
+  },
+  {
+    "videoId": "UQ7BdHVF1Rk",
+    "name": "雛菊のん",
+    "youtubeid": "UChccV6U0Tkx9de4YjXbEelw",
+    "title": "愉快にいきましょ愉快にね💕　#新人vtuber #雑談",
+    "date": "2026-12-01T10:30:22.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/UQ7BdHVF1Rk/mqdefault.jpg?v=6b0e9fbd",
+    "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=UQ7BdHVF1Rk"
+  },
+  {
+    "videoId": "FgHdo7-nXRA",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "【初見さん20人耐久！】※ふざけてます※低音ボイスでメンズボーカルのみの歌を歌う！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
+    "date": "2026-12-01T11:29:46.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/FgHdo7-nXRA/mqdefault.jpg?v=6b0eaca9",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=FgHdo7-nXRA"
   },
   {
     "videoId": "bZSdXMVDye4",

@@ -669,6 +669,7 @@
   color: var(--site-ink,#171717);
 }
 .talent-directory #talent-filters[hidden] { display:none; }
+#talent-filters .directory-search { grid-column:auto; }
 #talent-filters .directory-toolbar-main {
   display: grid; grid-template-columns: minmax(170px, 2fr) minmax(120px,1fr) minmax(130px,1fr) auto;
   gap: 8px; align-items: center; min-width: 0;

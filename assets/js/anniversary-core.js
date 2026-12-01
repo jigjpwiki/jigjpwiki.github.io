@@ -26,6 +26,7 @@
   function filtered(model, filters = {}) {
     return model.events.filter(event => {
       if (filters.type && event.type !== filters.type) return false;
+      if(filters.graduates!=='show'&&!event.groupIds.length&&event.talentIds.length&&event.talentIds.every(id=>model.people.find(p=>p.id===id)?.graduate===true))return false;
       if (!filters.organization) return true;
       const groups = model.groups.filter(g => event.groupIds.includes(g.id));
       const ids = new Set([...event.talentIds, ...groups.flatMap(g => g.talentIds)]);

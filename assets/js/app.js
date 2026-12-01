@@ -19,6 +19,9 @@
   const toggle = document.getElementById('show-videos-toggle');
   try { showVideos = localStorage.getItem('showVideos') === 'true'; } catch { /* storage may be disabled */ }
   toggle.checked = showVideos;
+  const graduateToggle=document.getElementById('show-graduates-toggle');
+  let showGraduates=false;try{showGraduates=localStorage.getItem('jigdule:showGraduates')==='true';}catch{}
+  if(graduateToggle)graduateToggle.checked=showGraduates;
 
   function element(tag, className, text) {
     const node = document.createElement(tag);
@@ -64,6 +67,7 @@
     const wrapper = element('div', 'live-wrapper');
     wrapper.dataset.contentType = item.type;
     wrapper.dataset.platform = item.platform;
+    wrapper.dataset.graduate=String(item.graduate===true);
     if(item.platform==='twitch')wrapper.dataset.twitchid=item.twitchid||'';
     if (item.platform === 'youtube') { wrapper.dataset.videoId = item.videoId || ''; wrapper.dataset.youtubeid = item.youtubeid || ''; }
     const live = item.status === 'live';
@@ -110,7 +114,7 @@
 
   function applyFilter() {
     document.querySelectorAll('.day-block').forEach(day => {
-      day.querySelectorAll('.live-wrapper').forEach(node => { node.hidden = !showVideos && node.dataset.contentType === 'video'; });
+      day.querySelectorAll('.live-wrapper').forEach(node => { node.hidden = (!showVideos && node.dataset.contentType === 'video') || (!showGraduates&&node.dataset.graduate==='true'); });
       day.querySelectorAll('.video-list').forEach(list => {
         const empty = !list.querySelector('.live-wrapper:not([hidden])');
         list.hidden = empty; list.previousElementSibling.hidden = empty;
@@ -195,6 +199,7 @@
     try { localStorage.setItem('showVideos', String(showVideos)); } catch { /* optional preference */ }
     applyFilter();
   });
+  graduateToggle?.addEventListener('change',()=>{showGraduates=graduateToggle.checked;try{localStorage.setItem('jigdule:showGraduates',String(showGraduates));}catch{}applyFilter();});
   refresh();
   setInterval(() => { if (!document.hidden) updateYouTube(); }, 60000);
   setInterval(() => { if (!document.hidden) refresh(); }, 5 * 60000);

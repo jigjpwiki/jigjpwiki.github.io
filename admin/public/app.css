@@ -620,3 +620,5 @@ nav a[aria-current="page"] {
   display: block;
   overflow-wrap: anywhere;
 }
+
+.cms-trash-button{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex-shrink:0;min-width:32px;min-height:32px;padding:6px 8px;color:var(--admin-error);background:transparent;border:1px solid transparent;border-radius:6px;cursor:pointer}.cms-trash-button:hover:not(:disabled){border-color:currentColor;background:color-mix(in srgb,var(--admin-error) 8%,transparent)}.cms-trash-button:disabled{opacity:.4;cursor:default}.cms-trash-button svg{flex-shrink:0}@media(max-width:600px){.cms-trash-button{min-width:44px;min-height:44px}}

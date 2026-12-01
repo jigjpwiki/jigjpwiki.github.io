@@ -23,3 +23,5 @@ test('display rank applies before truncating avatar stacks and preserves name li
  assert(peopleStack(ids,master).includes('関連タレント：先輩、後輩、別事務所'));
  assert(personLinks(ids,master).indexOf('先輩')<personLinks(ids,master).indexOf('後輩'));
 });
+
+test("ended talents are last in their final agency and active former members are separate",()=>{const ended={...person("ended","b","2010-01-01"),affiliations:[{organizationId:"b",status:"former",from:"2010-01-01",to:"2020-01-01"}],activityStatus:{value:"ended"}},active={...ended,id:"former",activityStatus:{value:"active"},agencyStatus:{value:"unaffiliated"}};assert.deepEqual(orderedPeople({organizations:orgs,talents:[ended,active,person("current","b","2025-01-01"),person("other","a","2010-01-01")]}).map(p=>p.id),["current","ended","other","former"]);});

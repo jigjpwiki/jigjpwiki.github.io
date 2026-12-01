@@ -44,6 +44,7 @@ export function projectedModels(models, ops) {
       field = o.entity === "video" ? "youtubeId" : "id";
     const index = rows.findIndex((r) => r[field] === id),
       v = { ...clone(o.value), [field]: id };
+    if(o.remove){if(index>=0)rows.splice(index,1);continue;}
     if (index < 0) rows.push(v);
     else rows[index] = v;
   }

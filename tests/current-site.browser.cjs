@@ -70,8 +70,9 @@ const { chromium } = require("playwright"),
         }
         await p.goto(base + "/talents/");
         assert.equal(await p.locator("[data-person]").count(), people.length);
+        assert.equal(await p.locator("[data-person]:visible").count(),people.filter(t=>!require("../assets/js/member-order").graduated(t)).length);
         if (width >= 1200 && people.length) {
-          const card = p.locator(".talent-card").first();
+          const card = p.locator(".talent-card:visible").first();
           assert.equal(await card.evaluate(e => getComputedStyle(e).flexDirection), "row");
           assert.equal(await card.locator(".talent-avatar").evaluate(e => e.getBoundingClientRect().width), 64);
           const historical = p.locator('.talent-directory .activity-label:is([data-activity="ended"],[data-activity="retired"])');
@@ -86,7 +87,7 @@ const { chromium } = require("playwright"),
             assert.equal(style.order, "2");
             assert.match(style.text, /^(活動終了|引退)$/);
           }
-          const primary = p.locator('.directory-primary-affiliation').first();
+          const primary = p.locator('[data-person]:not([hidden]) .directory-primary-affiliation').first();
           if (await primary.count()) assert.equal(await primary.isVisible(), false);
           if (process.env.EVENT_SCREENSHOTS && width === 1440 && javaScriptEnabled) {
             const out = path.join(process.env.EVENT_SCREENSHOTS,"talent-directory");
@@ -94,7 +95,8 @@ const { chromium } = require("playwright"),
             await p.screenshot({path:path.join(out,"desktop-1440.png")});
             await p.locator(".agency-section").first().scrollIntoViewIfNeeded();
             await p.screenshot({path:path.join(out,"agency-1440.png")});
-            const former = p.locator('[data-directory-section="former"]');
+            await p.locator("#talent-graduates").selectOption("show");
+            const former = p.locator('[data-directory-section="former"]:visible');
             if (await former.count()) {
               await former.evaluate(e => e.scrollIntoView({block:"start"}));
               await p.screenshot({path:path.join(out,"former-1440.png")});

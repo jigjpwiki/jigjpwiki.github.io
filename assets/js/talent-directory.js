@@ -15,8 +15,10 @@
       .replace(/\s/g, "");
   const ended = p => ["ended","retired"].includes(p.activity);
   const independent = p => p.unaffiliated === true && !ended(p);
+  const graduated = p => p.graduate ?? (ended(p)||(!p.current.length&&p.former.length>0));
   function matches(p, f = {}) {
     return (
+      (f.graduates !== 'hide' || !graduated(p)) &&
       (!f.q ||
         [p.name, ...p.aliases].some((s) =>
           normalize(s).includes(normalize(f.q)),
@@ -41,7 +43,7 @@
   function representative(p, organizations) {
     return (
       organizations.find((o) => p.current.includes(o.id))?.id ||
-      (ended(p) ? (p.former.length ? "former" : "ended") : independent(p) ? "unaffiliated" : p.former.length ? "former" : "unknown")
+      (ended(p) ? (p.lastOrganization || p.former[0] || "ended") : p.former.length ? "former" : independent(p) ? "unaffiliated" : "unknown")
     );
   }
   function arrange(people, organizations, sort = "agency") {
@@ -75,7 +77,7 @@
         people: rows
           .map((r) => r.p)
           .filter((p) => representative(p, organizations) === section.id)
-          .sort((a,b)=>(a.memberRank??Infinity)-(b.memberRank??Infinity)),
+          .sort((a,b)=>Number(ended(a))-Number(ended(b))||(a.memberRank??Infinity)-(b.memberRank??Infinity)),
       }))
       .filter((s) => s.people.length);
   }
@@ -102,6 +104,7 @@
       relation: document.getElementById("talent-relation"),
       activity: document.getElementById("talent-activity"),
       sort: document.getElementById("talent-sort"),
+      graduates: document.getElementById("talent-graduates"),
     };
     for (const [key, rows] of [
       ["organization", config.organizations],
@@ -118,12 +121,13 @@
     function readUrl() {
       const params = new URLSearchParams(location.search);
       for (const [key, input] of Object.entries(fields)) {
-        const value = params.get(key) || (key === "sort" ? "agency" : "");
+        let preference="hide";try{if(localStorage.getItem("jigdule:showGraduates")==="true")preference="show";}catch{}
+        const value = params.get(key) || (key === "sort" ? "agency" : key==="graduates"?preference:"");
         input.value =
           input.options && ![...input.options].some((o) => o.value === value)
             ? key === "sort"
               ? "agency"
-              : ""
+              : key==="graduates"?"hide":""
             : value;
       }
     }
@@ -187,7 +191,7 @@
       if (save) {
         const url = new URL(location.href);
         for (const [key, value] of Object.entries(f)) {
-          if (value && (key !== "sort" || value !== "agency"))
+          if (value && (key !== "sort" || value !== "agency") && (key!=="graduates"||value==="show"))
             url.searchParams.set(key, value);
           else url.searchParams.delete(key);
         }
@@ -199,6 +203,7 @@
       searchEditing = false;
     const change = (e) => {
       if (composing) return;
+      if(e.target===fields.graduates){try{localStorage.setItem("jigdule:showGraduates",String(fields.graduates.value==="show"));}catch{}}
       const search = e.target === fields.q;
       draw(true, search && searchEditing);
       searchEditing = search;
@@ -216,7 +221,7 @@
       e.preventDefault();
       searchEditing = false;
       for (const [key, input] of Object.entries(fields))
-        input.value = key === "sort" ? "agency" : "";
+        if(key!=="graduates")input.value = key === "sort" ? "agency" : "";
       draw(true);
     };
     window.addEventListener("popstate", () => {
@@ -228,5 +233,5 @@
     form.hidden = false;
     draw();
   }
-  return { normalize, matches, representative, arrange, mount };
+  return { normalize, matches, representative, arrange, graduated, mount };
 });

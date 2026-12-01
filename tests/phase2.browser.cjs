@@ -3,6 +3,8 @@ const { chromium }=require('playwright'); const assert=require('node:assert/stri
 const root=require('./fixtures/browser-site.cjs')();
 const master=require('./fixtures/admin-vnext-baseline.json').talents;const catalog=require('./fixtures/admin-vnext-baseline.json').catalog;const events=require('./fixtures/admin-vnext-baseline.json').anniversaries.events;
 const core=require('../assets/js/anniversary-core');
+const graduateIds=new Set(master.talents.filter(t=>require('../assets/js/member-order').graduated(t)).map(t=>t.id));
+const defaultEvents=events.filter(e=>e.groupIds.length||!e.talentIds.length||e.talentIds.some(id=>!graduateIds.has(id)));
 const formerCount=master.talents.filter(t=>t.affiliations.some(a=>a.status==='former')).length;
 const orgCurrent=master.talents.filter(t=>t.affiliations.some(a=>a.organizationId==='org-000001'&&a.status==='current')).length;
 const firstGroupCurrent=catalog.groups[0].talentIds.filter(id=>master.talents.find(t=>t.id===id).affiliations.some(a=>a.status==='current'&&a.organizationId==='org-000001')).length;
@@ -55,7 +57,7 @@ const goodsListingCount=publishedGoods.campaigns.length+publishedGoods.products.
    assert.equal(await page.locator('#calendar-reference').isVisible(),false);
    assert.equal(await page.locator('#today-heading').innerText(),'今日の記念日');
    assert.equal(await page.locator('#today-date').getAttribute('datetime'),'2026-12-25');
-   assert.equal(await page.locator('#today-events [data-event-id]').count(),core.between(events,'2026-12-25','2026-12-26').length);
+   assert.equal(await page.locator('#today-events [data-event-id]').count(),core.between(defaultEvents,'2026-12-25','2026-12-26').length);
    if(width>=1000){
     const monthBox=await page.locator('.anniversary-month').boundingBox(),overviewBox=await page.locator('.anniversary-overview').boundingBox();
     assert(monthBox.x+monthBox.width<=overviewBox.x,'Calendar and upcoming are side-by-side');
@@ -87,9 +89,18 @@ const goodsListingCount=publishedGoods.campaigns.length+publishedGoods.products.
    await page.getByRole('button',{name:'翌月',exact:true}).click();assert.equal(await page.locator('#month-label').innerText(),'2027-01');
    for(let i=0;i<2;i++)await page.getByRole('button',{name:'翌月',exact:true}).click();
    await page.locator('[data-day="2027-03-07"]').click();
-   await page.keyboard.press('ArrowRight');assert.equal(await page.locator('[data-day="2027-03-08"]').getAttribute('aria-pressed'),'true');assert.equal(await page.locator('#day-details [data-event-id]').count(),core.between(events,'2027-03-08','2027-03-09').length);
+   await page.keyboard.press('ArrowRight');assert.equal(await page.locator('[data-day="2027-03-08"]').getAttribute('aria-pressed'),'true');assert.equal(await page.locator('#day-details [data-event-id]').count(),core.between(defaultEvents,'2027-03-08','2027-03-09').length);
    await page.keyboard.press('ArrowLeft');
-   assert.equal(await page.locator('#day-details [data-event-id]').count(),core.between(events,'2027-03-07','2027-03-08').length);assert.match(await page.locator('#day-details').innerText(),/2周年/);
+   const expectedIds=rows=>core.between(rows,'2027-03-07','2027-03-08').map(x=>x.event.id).sort();
+    const renderedIds=()=>page.locator('#day-details [data-event-id]').evaluateAll(nodes=>nodes.map(n=>n.dataset.eventId).sort());
+    assert.equal(await page.locator('#event-graduates').inputValue(),'hide');
+    assert.deepEqual(await renderedIds(),expectedIds(defaultEvents));
+    assert(!expectedIds(defaultEvents).includes('ann-000007'));
+    await page.locator('#event-graduates').selectOption('show');
+    assert.deepEqual(await renderedIds(),expectedIds(events));assert.match(await page.locator('#day-details').innerText(),/2周年/);
+    assert(expectedIds(events).includes('ann-000007'));
+    await page.locator('#event-graduates').selectOption('hide');
+    assert.deepEqual(await renderedIds(),expectedIds(defaultEvents));
    assert.equal(await page.locator('#day-details details').count(),0);
    if(width>=1000 && process.env.EVENT_SCREENSHOTS){const out=path.join(process.env.EVENT_SCREENSHOTS,'anniversaries');fs.mkdirSync(out,{recursive:true});await page.screenshot({path:path.join(out,'selected-1440.png'),fullPage:true});}
    if(process.env.BROWSER_SCREENSHOT_DIR)await page.screenshot({path:path.join(process.env.BROWSER_SCREENSHOT_DIR,`calendar-filled-${width}.png`),fullPage:true});
@@ -99,6 +110,14 @@ const goodsListingCount=publishedGoods.campaigns.length+publishedGoods.products.
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    if(process.env.BROWSER_SCREENSHOT_DIR){fs.mkdirSync(process.env.BROWSER_SCREENSHOT_DIR,{recursive:true});await page.screenshot({path:path.join(process.env.BROWSER_SCREENSHOT_DIR,`calendar-${width}.png`),fullPage:true});}
    await page.goto(base+'/talents/');
+   assert.equal(await page.locator('#talent-graduates').inputValue(),'hide');
+   assert.equal(await page.locator('[data-person]:visible').count(),master.talents.filter(t=>!require('../assets/js/member-order').graduated(t)).length);
+   await page.locator('#talent-graduates').selectOption('show');
+    assert.equal(await page.locator('[data-person]:visible').count(),master.talents.length);
+    await page.goto(base+'/anniversaries/');
+    assert.equal(await page.locator('#event-graduates').inputValue(),'show');
+    await page.goto(base+'/talents/');
+    assert.equal(await page.locator('#talent-graduates').inputValue(),'show');
    assert.equal(await page.locator('#talent-relation option[value="former"]').innerText(),`旧所属 (${formerCount})`);
    await page.locator('#talent-search').fill('真昼');assert.equal(await page.locator('.talent-card:visible').count(),1);
    await page.locator('#talent-relation').selectOption('former');assert.equal(await page.locator('.talent-card:visible').count(),0);assert.equal(await page.locator('#talent-empty').isVisible(),true);

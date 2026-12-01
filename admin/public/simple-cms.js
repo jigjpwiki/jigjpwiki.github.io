@@ -51,6 +51,15 @@ export async function mountSimpleCms(panel, status, api, options = {}) {
     node.onclick = handler;
     return node;
   };
+  const trashButton = (label, handler, showLabel = false) => {
+    const node = button(label, handler);
+    node.className = "cms-trash-button";
+    node.title = label;
+    node.setAttribute("aria-label",label);
+    node.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M5 6l1 15h12l1-15M10 10v7M14 10v7"/></svg>';
+    if(showLabel)node.append(el("span",label));
+    return node;
+  };
   const view = options.view || "legacy";
   panel.dataset.cmsView = view;
   const selectedEntity = options.entity;
@@ -517,7 +526,7 @@ export async function mountSimpleCms(panel, status, api, options = {}) {
           for (const record of result.records) {
             const section = el("section");
             section.className = "stack";
-            section.append(el("h4", record.name));
+            section.append(el("h4", (record.action === "delete" ? "削除：" : "") + record.name));
             for (const change of record.changes) {
               const format = (value) => value === null ? "未設定" : JSON.stringify(value, null, 2);
               const diff = el("div");
@@ -619,10 +628,11 @@ export async function mountSimpleCms(panel, status, api, options = {}) {
       }
       const draftName = input?.title || input?.displayName || input?.rawSongTitle || input?.name || input?.rawLabel || input?.id || "下書き";
       const meta = el("span", (categories[input?.entity]?.label || "コンテンツ") + "・" +
-        (input?.id ? "既存更新" : input ? "新規登録" : "要確認") + (conflict ? "・競合あり" : reapplyJobId ? "・再適用が必要" : "・保存済み"));
+        (input?.remove ? "削除" : input?.id ? "既存更新" : input ? "新規登録" : "要確認") + (conflict ? "・競合あり" : reapplyJobId ? "・再適用が必要" : "・保存済み"));
       meta.className = "cms-draft-meta";
       row.append(meta);
       if (conflict) row.append(el("p", draftName + "：元の情報が変更されたか、現在の担当範囲外です。"));
+      else if (input?.remove) row.append(el("strong", draftName+"（削除予定）"));
       else if (input && Object.hasOwn(categories, input.entity)) row.append(button(draftName, () => edit(input.entity, input, draftId)));
       if (conflict) row.append(button("最新の情報と比較", async () => {
         try {
@@ -647,17 +657,7 @@ export async function mountSimpleCms(panel, status, api, options = {}) {
           }
         }));
       }
-      row.append(button("この下書きを破棄", async () => {
-        if (saving || !confirm(formArea.dataset.draftId === draftId && panel.dataset.cmsDirty ?
-          "未保存の入力を含め、この下書きを破棄しますか？" : "この下書きを破棄しますか？")) return;
-        try {
-          await api("/api/cms/draft", "DELETE", { draftId, revision });
-          if (formArea.dataset.draftId === draftId) closeEditor(true);
-          await refreshDrafts();
-        } catch {
-          status.textContent = "下書きを破棄できませんでした。";
-        }
-      }));
+      row.append(trashButton("この下書きを破棄", () => discardDraft(draftId), true));
       draftsArea.append(row);
     }
   }
@@ -688,6 +688,36 @@ export async function mountSimpleCms(panel, status, api, options = {}) {
       try{const result=await api("/api/cms/transfer","PUT",{entity,mode:"create",rows,revision,sha:catalog.sha});revision=result.revision;report.textContent="関連データの下書きを保存しました。";try{await refreshDrafts();}catch{saveAvailable=false;report.textContent+=" 再読み込みが必要です。";}submit.hidden=true;status.textContent="関連データを下書きに保存しました。元の入力は保持されています。";}
       catch(error){report.textContent="保存できませんでした："+error.message;}finally{saving=false;delete panel.dataset.cmsSaving;submit.disabled=false;close.disabled=false;}};
     dialog.addEventListener("cancel",event=>{if(saving)event.preventDefault()});dialog.addEventListener("close",()=>dialog.remove());dialog.append(bar,info,form);panel.append(dialog);dialog.showModal();controls.get(titleKey)?.focus();
+  }
+  async function discardDraft(draftId) {
+    if(saving || !saveAvailable || !confirm("この下書きを破棄しますか？ 公開済みデータは変更しません。"))return;
+    saving=true;panel.dataset.cmsSaving="true";
+    try {
+      await api("/api/cms/draft","DELETE",{draftId,revision});
+      saving=false;
+      if(formArea.dataset.draftId===draftId)closeEditor(true);
+      await refreshDrafts();
+      status.textContent="下書きを破棄しました。";
+    }catch(error){status.textContent="下書きを破棄できませんでした："+error.message;}
+    finally{saving=false;delete panel.dataset.cmsSaving;}
+  }
+  async function stageRemoval(entity,id,name) {
+    if(saving||!saveAvailable||!catalog.editable||catalog.contentPolicy!=="all-content-v1"||!id)return;
+    if(panel.dataset.cmsDirty){status.textContent="編集中の入力を保存または破棄してから削除してください。";return;}
+    if(saved?.drafts.some(d=>d.input?.entity===entity&&d.input.id===id)){status.textContent="この項目の既存の下書きを先に破棄してください。";return;}
+    const extra=entity==="campaign"?"\nこの企画の販売枠と、他の販売枠がない商品も削除対象です。":entity==="product"?"\n他の企画に含まれる販売枠も含め、この商品の販売情報を削除します。":entity==="karaoke"?"\nセットリストの歌唱記録も削除対象です。":"";
+    if(!confirm(name+"（"+id+"）の削除を下書きに登録しますか？"+extra+"\n公開前に対象を確認できます。"))return;
+    saving=true;panel.dataset.cmsSaving="true";
+    try{
+      const result=await api("/api/cms/draft","PUT",{entity,id,remove:true,sha:catalog.sha,revision});
+      revision=result.revision;
+      saving=false;closeEditor(true);
+      try{await refreshDrafts();status.textContent="削除の下書きを保存しました。公開確認で削除対象を確認してください。";}
+      catch{saveAvailable=false;status.textContent="削除の下書きは保存済みです。再読み込みしてください。";}
+    }catch(error){
+      const code=error.code||error.message;
+      status.textContent=String(code).includes("references_prevent_deletion")?"関連情報が残っているため削除できません。先に関連付けを整理してください。":"削除の下書きを保存できませんでした："+code;
+    }finally{saving=false;delete panel.dataset.cmsSaving;refreshList();}
   }
   function edit(entity, input = {}, draftId, forceUnified = false) {
     if (saving || !panel.isConnected || !Object.hasOwn(categories, entity)) return;
@@ -805,7 +835,7 @@ export async function mountSimpleCms(panel, status, api, options = {}) {
     for (const key of fieldNames) {
       const [label, type] = labels[key];
       const control = el(["textarea", "select"].includes(type) ? type : "input");
-      if (type === "select") control.append(...Object.entries(key === "status" ? { unknown: "不明", on_sale: "販売中", scheduled: "販売予定", ended: "販売終了", sold_out: "売り切れ" } : key === "verification" ? { unreviewed: "未確認", verified: "確認済み", rejected: "対象外" } : key === "videoKind" ? { original: "オリジナル", cover: "歌ってみた", collaboration: "コラボ楽曲", other: "その他" } : key === "activity" ? { unknown: "不明", active: "活動中", hiatus: "休止中", retired: "引退", ended: "活動終了" } : key === "kind" ? { birthday: "誕生日", debut: "デビュー記念日", group: "グループ記念日", other: "その他" } : {
+      if (type === "select") control.append(...Object.entries(key === "status" ? { unknown: "不明", on_sale: "販売中", scheduled: "販売予定", ended: "販売終了", sold_out: "売り切れ" } : key === "verification" ? { unreviewed: "未確認", verified: "確認済み", rejected: "対象外" } : key === "videoKind" ? { original: "オリジナル", cover: "歌ってみた", collaboration: "コラボ楽曲", other: "その他" } : key === "activity" ? { unknown: "不明", active: "活動中", hiatus: "休止中", retired: "引退", ended: "活動終了", terminated: "契約解除（完全非公開）" } : key === "kind" ? { birthday: "誕生日", debut: "デビュー記念日", group: "グループ記念日", other: "その他" } : {
         unknown: "未定・不明", onsite: "会場開催", online: "オンライン", hybrid: "会場とオンライン",
       }).map(([value, text]) => new Option(text, value)));
       else if (type !== "textarea") control.type = type;
@@ -1210,14 +1240,16 @@ export async function mountSimpleCms(panel, status, api, options = {}) {
           const extra=el("details");extra.append(el("summary","販売条件・補足（任意）"),pickerField("販売条件・補足",note));block.append(extra);
           const key=sale.key||(single?"cms-sale-":"")+crypto.randomUUID().replaceAll("-","").slice(0,12);
           const record={read:()=>({id:sale.id,key,...(own()?individual.read():commonSale.read()),price:price.value,currency:sale.currency||"JPY",status:manual.value,periodNote:note.value})};
-          if(!sale.id&&idx)block.append(button("追加販売を取り除く",()=>{saleRows.splice(saleRows.indexOf(record),1);block.remove();}));
+          if(!sale.id&&idx)block.append(trashButton("追加販売を取り除く",()=>{saleRows.splice(saleRows.indexOf(record),1);block.remove();},true));
+          if(sale.id&&catalog.editable&&catalog.contentPolicy==="all-content-v1")block.append(trashButton("販売枠を削除",()=>stageRemoval("offer",sale.id,sale.url||sale.id),true));
           saleRows.push(record);sales.append(block);
         }
         for(const s of value.sales||[])addSale(s);if(!saleRows.length)addSale();
         content.append(sales,button("再販・追加販売を登録",()=>addSale()));
         const key=value.key||value.id||crypto.randomUUID().replaceAll("-","").slice(0,12);
         const record={read:()=>({id:value.id,key,title:title.value,image:image.value,identityUrl:customIdentity(),...customSubject(),sales:saleRows.map(s=>s.read())})};
-        if(!single&&!value.id)content.append(button("追加した商品を取り除く",()=>{items.splice(items.indexOf(record),1);item.remove();}));
+        if(!single&&!value.id)content.append(trashButton("追加した商品を取り除く",()=>{items.splice(items.indexOf(record),1);item.remove();},true));
+        if(!single&&value.id&&catalog.editable&&catalog.contentPolicy==="all-content-v1")content.append(trashButton("商品自体を削除（他企画含む）",()=>stageRemoval("product",value.id,value.title||value.id),true));
         item.append(content);items.push(record);rows.append(item);
       }
       for(const p of initial)itemEditor(p,!campaign);
@@ -1299,6 +1331,7 @@ export async function mountSimpleCms(panel, status, api, options = {}) {
           tracks.splice(tracks.findIndex((item) => item.row === row), 1);
           row.remove();
         }));
+        if(track.id&&catalog.editable&&catalog.contentPolicy==="all-content-v1")row.append(trashButton("歌唱記録を削除",()=>stageRemoval("performance",track.id,track.label||track.id),true));
         tracks.push({ row, title, song, id: track.id, times, work: work.controls,
           key: track.key || crypto.randomUUID().replaceAll("-", "").slice(0, 16) });
         rows.append(row);
@@ -1633,6 +1666,10 @@ export async function mountSimpleCms(panel, status, api, options = {}) {
         edit(entity,seed,undefined,forceUnified||unifiedGoods);
       });if(catalog.contentPolicy==="all-content-v1")heading.append(duplicate);
     }
+    if(catalog.editable){
+      if(draftId||!input.id)heading.append(trashButton("下書きを破棄",()=>{const current=formArea.dataset.draftId;if(current)discardDraft(current);else if(confirm("入力を破棄しますか？"))closeEditor(true);}));
+      else if(catalog.contentPolicy==="all-content-v1")heading.append(trashButton(spec.label+"を削除",()=>{const current=formArea.dataset.draftId;if(current)discardDraft(current);else stageRemoval(entity,input.id,input.displayName||input.title||input.name||input.id);}));
+    }
     heading.append(button("閉じる", () => closeEditor()));
     if (view !== "legacy") {
       const body = el("div");
@@ -1805,7 +1842,7 @@ export async function mountSimpleCms(panel, status, api, options = {}) {
   }
   const stateLabels = {
     public: "公開", private: "非公開", draft: "非公開・下書き",
-    active: "活動中", hiatus: "活動休止", retired: "引退", ended: "終了",
+    active: "活動中", hiatus: "活動休止", retired: "引退", ended: "終了", terminated: "契約解除（完全非公開）",
     on_sale: "販売期間中", scheduled: "販売予定", actual: "実施日時", sold_out: "売り切れ", unknown: "未確認",
     partial_sale:"一部販売期間中",partial_scheduled:"一部販売予定",closed:"販売終了・売り切れ",
     verified: "確認済み", unreviewed: "未確認", rejected: "対象外",
@@ -2020,6 +2057,7 @@ export async function mountSimpleCms(panel, status, api, options = {}) {
       status.textContent = "このレコードには確認が必要な下書きがあります。「下書き」から比較・再適用してください。";
       return;
     }
+    if(draft?.input?.remove){status.textContent="削除予定です。編集するには削除の下書きを破棄してください。";return;}
     if (draft?.input) {
       edit(entity, draft.input, draft.draftId);
       return;
@@ -2084,6 +2122,10 @@ export async function mountSimpleCms(panel, status, api, options = {}) {
             catch { status.textContent="編集リンクをコピーできませんでした。"; }
           });
           link.className="cms-row-link-copy";link.title="編集リンクをコピー";link.setAttribute("aria-label",(item.title||item.id)+"の編集リンクをコピー");entry.append(link);
+        }
+        if(catalog.editable&&catalog.contentPolicy==="all-content-v1"){
+          const remove=trashButton((item.title||item.id)+"を削除",()=>stageRemoval(entity,item.id,item.title||item.id));
+          remove.disabled=Boolean(draft)||saving||!saveAvailable;entry.append(remove);
         }
         cell.append(entry);
       } else if (key === "visibility" || key === "state") {

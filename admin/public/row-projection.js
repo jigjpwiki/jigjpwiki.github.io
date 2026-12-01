@@ -27,6 +27,7 @@ export function referenceModels(models, operations) {
       const id = op.id || "@" + op.key,
         value = { ...structuredClone(op.value), id },
         index = rows.findIndex((r) => r.id === id);
+      if(op.remove){if(index>=0)rows.splice(index,1);continue;}
       if (index < 0) rows.push(value);
       else rows[index] = value;
     }

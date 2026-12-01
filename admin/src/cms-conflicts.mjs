@@ -4,6 +4,7 @@ import { equal, recordAt, threeWay } from "./submission-plan.mjs";
 
 export function inspectDraftConflicts(snapshot, member, operations, choices) {
   if (member.role !== "editor" || !operations?.length) fail(403, "cms_scope_denied");
+  if(operations.some(op=>op.remove))fail(409,"delete_baseline_changed");
   if (choices !== undefined && !Array.isArray(choices)) fail(400, "cms_conflict_choice");
   const access = cmsPermissions(snapshot.models, member);
   const conflicts = [], resolved = [];

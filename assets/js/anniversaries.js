@@ -4,7 +4,9 @@
   const model=JSON.parse(document.getElementById('anniversary-data').textContent),core=window.Anniversaries;
   let today=core.jstToday(),month=today.slice(0,7),selected=today;
   const type=document.getElementById('event-type'),org=document.getElementById('event-organization');
-  const filters=()=>({type:type.value,organization:org.value});
+  const graduates=document.getElementById('event-graduates');
+  try{if(localStorage.getItem('jigdule:showGraduates')==='true')graduates.value='show';}catch{}
+  const filters=()=>({type:type.value,organization:org.value,graduates:graduates.value});
   function restore(){
    const view=core.viewFromQuery(location.search,model,core.jstToday());month=view.month;selected=view.day;type.value=view.type;org.value=view.organization;
   }
@@ -36,6 +38,7 @@
   document.getElementById('current-month').onclick=()=>{selected=core.jstToday();month=selected.slice(0,7);draw(true);};
   document.getElementById('calendar-reset').onclick=()=>{type.value='';org.value='';draw(true);};
   type.onchange=org.onchange=()=>draw(true);
+  graduates.onchange=()=>{try{localStorage.setItem('jigdule:showGraduates',String(graduates.value==='show'));}catch{}draw(true);};
   const focus=()=>document.querySelector(`[data-day="${selected}"]`)?.focus();
   document.getElementById('calendar').addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(b){selected=b.dataset.day;draw(true);focus();}});
   document.getElementById('calendar').addEventListener('keydown',e=>{const b=e.target.closest('[data-day]'),delta={ArrowLeft:-1,ArrowRight:1,ArrowUp:-7,ArrowDown:7}[e.key];if(!b||!delta)return;const next=core.addDays(b.dataset.day,delta);if(Number(next.slice(0,4))<1900||Number(next.slice(0,4))>2200)return;e.preventDefault();selected=next;month=next.slice(0,7);draw(true);focus();});

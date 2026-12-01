@@ -75,18 +75,19 @@ for (const endpoint of Object.keys(kinds)) {
 }
 
 const now = new Date('2026-11-09T17:08:35Z');
-const streamer = { name: 'Fixture', youtubeChannelId: 'channel' };
-const knownVideo = { id: 'known', snippet: { channelId: 'channel', title: 'Keep', publishedAt: now.toISOString(), liveBroadcastContent: 'live' }, liveStreamingDetails: { actualStartTime: now.toISOString() } };
+const streamer = { name: 'Fixture', youtubeChannelId: 'UCabcdefghijklmnopqrstuv' };
+const knownVideo = { id: 'known', snippet: { channelId: 'UCabcdefghijklmnopqrstuv', title: 'Keep', publishedAt: now.toISOString(), liveBroadcastContent: 'live' }, liveStreamingDetails: { actualStartTime: now.toISOString() } };
 const normal = {
-  channels: { items: [{ id: 'channel', contentDetails: { relatedPlaylists: { uploads: 'uploads' } } }] },
+  channels: { items: [{ id: 'UCabcdefghijklmnopqrstuv', contentDetails: { relatedPlaylists: { uploads: 'uploads' } } }] },
   playlistItems: { items: [] }, search: { items: [] }, videos: { items: [knownVideo] }
 };
 async function fixture(t) {
   const directory = await fs.mkdtemp(path.join(os.tmpdir(), 'youtube-response-'));
   t.after(() => fs.rm(directory, { recursive: true, force: true }));
   const files = {
+    'talents.json': {organizations:[{id:'org-000001'}],talents:[{id:'tal-000001',displayName:'Fixture',activityStatus:{value:'active'},affiliations:[{organizationId:'org-000001',status:'current'}],accounts:[{service:'youtube',accountId:'UCabcdefghijklmnopqrstuv'},{service:'twitch',accountId:'fixture'}]}]},
     'youtube_streamers.json': [streamer],
-    'youtube.json': [{ youtubeid: 'channel', videoId: 'known', status: 'live', date: now.toISOString() }],
+    'youtube.json': [{ youtubeid: 'UCabcdefghijklmnopqrstuv', videoId: 'known', status: 'live', date: now.toISOString() }],
     'youtube_cache.json': {}, 'last_updated.json': { youtube: 'keep timestamp', twitch: 'keep timestamp' }
   };
   for (const [name, body] of Object.entries(files)) await fs.writeFile(path.join(directory, name), JSON.stringify(body));
@@ -110,13 +111,13 @@ test('observed channels.list zero-result omission continues discovery and refres
   const { directory } = await fixture(t);
   // A missing-only batch uses the exact kind/counters/items omission
   // observed when replaying the historical first request.
-  const result = await youtube.collect({ streamers: [streamer], existing: [{ youtubeid: 'channel', videoId: 'known' }], cache: {}, apiKey: 'PRIVATE_KEY', now,
+  const result = await youtube.collect({ streamers: [streamer], existing: [{ youtubeid: 'UCabcdefghijklmnopqrstuv', videoId: 'known' }], cache: {}, apiKey: 'PRIVATE_KEY', now,
     request: value => {
       const endpoint = new URL(value).pathname.split('/').at(-1);
       return request(endpoint, endpoint === 'channels' ? { ...empty('channels'), secret: 'PRIVATE_BODY' } : normal[endpoint]);
     } });
   assert.equal(result.data[0].videoId, 'known');
-  assert.equal(result.cache.__unavailable__.channel, now.toISOString());
+  assert.equal(result.cache.__unavailable__.UCabcdefghijklmnopqrstuv, now.toISOString());
   const calls = [];
   await youtube.main({ directory, now, env: { YOUTUBE_API_KEY: 'PRIVATE_KEY' }, request: value => {
     const endpoint = new URL(value).pathname.split('/').at(-1); calls.push(endpoint);

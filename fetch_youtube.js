@@ -151,9 +151,10 @@ async function collect({ streamers, existing, cache, apiKey, now, request = requ
 async function main({ directory = path.join(__dirname, 'data'), env = process.env, now = new Date(), request = requestJson } = {}) {
   const previousCache = await readJson(path.join(directory, 'youtube_cache.json'), {});
   const refreshOnly = env.YOUTUBE_REFRESH_ONLY === 'true' || (env.YOUTUBE_REFRESH_ONLY === 'auto' && now - new Date(previousCache.__lastDiscovery__ || 0) < 3600000);
-  const master=await readJson(path.join(directory, 'talents.json'), {talents:[],organizations:[]});
+  const master=await readJson(path.join(directory, 'talents.json'), null);
+  const streamers=require('./lib/stream-targets').targets(master,'youtube');
   const result = await collect({
-    streamers: await readJson(path.join(directory, 'youtube_streamers.json'), null),
+    streamers,
     existing: await readJson(path.join(directory, 'youtube.json'), []),
     cache: previousCache,
     people: master.talents, organizations: master.organizations || [],

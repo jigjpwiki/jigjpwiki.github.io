@@ -8,8 +8,8 @@ const youtube = require('../fetch_youtube');
 const twitch = require('../fetch_twitch');
 const { requestJson } = require('../lib/collection');
 const now = new Date('2026-11-07T16:00:00Z');
-const channel = { name: 'Fixture', youtubeChannelId: 'channel', twitchUserLogin: 'fixture' };
-const video = (id, details = {}) => ({ id, snippet: { channelId: 'channel', title: 'Test', publishedAt: '2026-11-01T00:00:00Z', liveBroadcastContent: 'none' }, liveStreamingDetails: details });
+const UCabcdefghijklmnopqrstuv = { name: 'Fixture', youtubeChannelId: 'UCabcdefghijklmnopqrstuv', twitchUserLogin: 'fixture' };
+const video = (id, details = {}) => ({ id, snippet: { channelId: 'UCabcdefghijklmnopqrstuv', title: 'Test', publishedAt: '2026-11-01T00:00:00Z', liveBroadcastContent: 'none' }, liveStreamingDetails: details });
 
 for (const status of [401, 403, 429, 500]) {
   test(`HTTP ${status} rejects without leaking request/response secrets`, async () => {
@@ -25,8 +25,9 @@ async function fixture(t) {
   const directory = await fs.mkdtemp(path.join(os.tmpdir(), 'jigdule-test-'));
   t.after(() => fs.rm(directory, { recursive: true, force: true }));
   const files = {
-    'youtube_streamers.json': [channel], 'twitch_streamers.json': [channel],
-    'youtube.json': [{ youtubeid: 'channel', url: 'https://www.youtube.com/watch?v=old', date: now.toISOString(), status: 'live' }],
+    'talents.json': {organizations:[{id:'org-000001'}],talents:[{id:'tal-000001',displayName:'Fixture',activityStatus:{value:'active'},affiliations:[{organizationId:'org-000001',status:'current'}],accounts:[{service:'youtube',accountId:'UCabcdefghijklmnopqrstuv'},{service:'twitch',accountId:'fixture'}]}]},
+    'youtube_streamers.json': [UCabcdefghijklmnopqrstuv], 'twitch_streamers.json': [UCabcdefghijklmnopqrstuv],
+    'youtube.json': [{ youtubeid: 'UCabcdefghijklmnopqrstuv', url: 'https://www.youtube.com/watch?v=old', date: now.toISOString(), status: 'live' }],
     'youtube_cache.json': {}, 'twitch.json': [{ title: 'keep me' }],
     'last_updated.json': { youtube: 'old', twitch: 'old' }
   };
@@ -44,10 +45,10 @@ for (const platform of ['youtube', 'twitch']) {
   }
 }
 test('YouTube refreshes known IDs despite search cache, removes unavailable and updates ended/long streams', async () => {
-  const cache = { channel: now.toISOString(), __uploads__: { channel: 'uploads' }, __upcoming__: { channel: now.toISOString() } };
-  const existing = ['ended', 'long', 'gone'].map(id => ({ youtubeid: 'channel', videoId: id, status: 'live', date: now.toISOString() }));
+  const cache = { UCabcdefghijklmnopqrstuv: now.toISOString(), __uploads__: { UCabcdefghijklmnopqrstuv: 'uploads' }, __upcoming__: { UCabcdefghijklmnopqrstuv: now.toISOString() } };
+  const existing = ['ended', 'long', 'gone'].map(id => ({ youtubeid: 'UCabcdefghijklmnopqrstuv', videoId: id, status: 'live', date: now.toISOString() }));
   const calls = [];
-  const result = await youtube.collect({ streamers: [channel], existing, cache, apiKey: 'fixture', now, request: async value => {
+  const result = await youtube.collect({ streamers: [UCabcdefghijklmnopqrstuv], existing, cache, apiKey: 'fixture', now, request: async value => {
     const url = new URL(value); calls.push(url.pathname);
     assert.equal(url.searchParams.get('id'), 'ended,long,gone');
     const long = video('long', { actualStartTime: '2026-11-06T00:00:00Z' }); long.snippet.liveBroadcastContent = 'live';
@@ -57,14 +58,14 @@ test('YouTube refreshes known IDs despite search cache, removes unavailable and 
   assert.equal(result.data.find(x => x.videoId === 'ended').status, 'archive');
   assert.equal(result.data.find(x => x.videoId === 'long').status, 'live');
   assert.equal(result.data.some(x => x.videoId === 'gone'), false);
-  assert.equal(cache.channel, now.toISOString());
+  assert.equal(cache.UCabcdefghijklmnopqrstuv, now.toISOString());
   assert.equal(cache.__searchBudget__, undefined);
 });
 test('YouTube consumes search pagination and uses details to replace scheduled times', async () => {
   const requests = [];
-  const result = await youtube.collect({ streamers: [channel], existing: [], cache: {}, apiKey: 'fixture', now, request: async value => {
+  const result = await youtube.collect({ streamers: [UCabcdefghijklmnopqrstuv], existing: [], cache: {}, apiKey: 'fixture', now, request: async value => {
     const url = new URL(value); requests.push(url);
-    if (url.pathname.endsWith('/channels')) return { items: [{ id: 'channel', contentDetails: { relatedPlaylists: { uploads: 'uploads' } } }] };
+    if (url.pathname.endsWith('/channels')) return { items: [{ id: 'UCabcdefghijklmnopqrstuv', contentDetails: { relatedPlaylists: { uploads: 'uploads' } } }] };
     if (url.pathname.endsWith('/playlistItems')) return { items: [] };
     if (url.pathname.endsWith('/search')) return url.searchParams.has('pageToken') ? { items: [{ id: { videoId: 'b' } }] } : { items: [{ id: { videoId: 'a' } }], nextPageToken: 'second' };
     return { items: [video('a', { scheduledStartTime: '2026-11-10T12:00:00Z' }), video('b', { scheduledStartTime: '2026-11-11T12:00:00Z' })] };
@@ -74,7 +75,7 @@ test('YouTube consumes search pagination and uses details to replace scheduled t
   assert.equal(requests.filter(x => x.pathname.endsWith('/search')).length, 2);
 });
 test('Twitch saves archive permalink and deduplicates live recording by stream ID', async () => {
-  const result = await twitch.collect({ streamers: [channel], clientId: 'fixture', clientSecret: 'fixture', now, request: async (value, options) => {
+  const result = await twitch.collect({ streamers: [UCabcdefghijklmnopqrstuv], clientId: 'fixture', clientSecret: 'fixture', now, request: async (value, options) => {
     const url = new URL(value);
     if (url.pathname.endsWith('/token')) { assert.equal(url.search, ''); assert.ok(options.body instanceof URLSearchParams); return { access_token: 'fixture' }; }
     if (url.pathname.endsWith('/users')) return { data: [{ id: 'user', login: 'fixture' }] };
@@ -99,7 +100,7 @@ test('late API failure cannot publish a partially collected snapshot', async t =
   const { directory, files } = await fixture(t);
   await assert.rejects(youtube.main({ directory, now, env: { YOUTUBE_API_KEY: 'fixture' }, request: async value => {
     const url = new URL(value);
-    if (url.pathname.endsWith('/channels')) return { items: [{ id: 'channel', contentDetails: { relatedPlaylists: { uploads: 'uploads' } } }] };
+    if (url.pathname.endsWith('/channels')) return { items: [{ id: 'UCabcdefghijklmnopqrstuv', contentDetails: { relatedPlaylists: { uploads: 'uploads' } } }] };
     if (url.pathname.endsWith('/playlistItems')) return { items: [] };
     if (url.pathname.endsWith('/search')) return { items: [{ id: { videoId: 'new' } }] };
     throw Error('API HTTP 429');
@@ -108,8 +109,8 @@ test('late API failure cannot publish a partially collected snapshot', async t =
 });
 
 test('rescheduled upcoming video stays known outside the visible window', async () => {
-  const result = await youtube.collect({ streamers: [channel], existing: [{ youtubeid: 'channel', videoId: 'future', status: 'upcoming' }],
-    cache: { channel: now.toISOString(), __uploads__: { channel: 'uploads' }, __upcoming__: { channel: now.toISOString() } }, apiKey: 'fixture', now,
+  const result = await youtube.collect({ streamers: [UCabcdefghijklmnopqrstuv], existing: [{ youtubeid: 'UCabcdefghijklmnopqrstuv', videoId: 'future', status: 'upcoming' }],
+    cache: { UCabcdefghijklmnopqrstuv: now.toISOString(), __uploads__: { UCabcdefghijklmnopqrstuv: 'uploads' }, __upcoming__: { UCabcdefghijklmnopqrstuv: now.toISOString() } }, apiKey: 'fixture', now,
     request: async () => ({ items: [video('future', { scheduledStartTime: '2027-01-01T00:00:00Z' })] }) });
   assert.equal(result.data[0].date, '2027-01-01T00:00:00.000Z');
   assert.equal(result.data[0].status, 'upcoming');
@@ -127,10 +128,10 @@ for (const platform of ['youtube', 'twitch']) {
 }
 
 test('discovers old unpublished reservations without a publication cutoff', async () => {
-  const result = await youtube.collect({ streamers: [channel], existing: [], cache: {}, apiKey: 'fixture', now,
+  const result = await youtube.collect({ streamers: [UCabcdefghijklmnopqrstuv], existing: [], cache: {}, apiKey: 'fixture', now,
     request: async value => {
       const url = new URL(value);
-      if (url.pathname.endsWith('/channels')) return { items: [{ id: 'channel', contentDetails: { relatedPlaylists: { uploads: 'uploads' } } }] };
+      if (url.pathname.endsWith('/channels')) return { items: [{ id: 'UCabcdefghijklmnopqrstuv', contentDetails: { relatedPlaylists: { uploads: 'uploads' } } }] };
       if (url.pathname.endsWith('/playlistItems')) return { items: [] };
       if (url.pathname.endsWith('/search')) {
         assert.equal(url.searchParams.get('eventType'), 'upcoming');
@@ -148,8 +149,8 @@ test('discovers old unpublished reservations without a publication cutoff', asyn
 
 test('exhausted discovery budget still refreshes known live streams', async () => {
   const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
-  const result = await youtube.collect({ streamers: [channel], existing: [{ youtubeid: 'channel', videoId: 'known' }],
-    cache: { channel: now.toISOString(), __uploads__: { channel: 'uploads' }, __searchBudget__: { day, used: 50 } }, apiKey: 'fixture', now,
+  const result = await youtube.collect({ streamers: [UCabcdefghijklmnopqrstuv], existing: [{ youtubeid: 'UCabcdefghijklmnopqrstuv', videoId: 'known' }],
+    cache: { UCabcdefghijklmnopqrstuv: now.toISOString(), __uploads__: { UCabcdefghijklmnopqrstuv: 'uploads' }, __searchBudget__: { day, used: 50 } }, apiKey: 'fixture', now,
     request: async value => { assert.ok(new URL(value).pathname.endsWith('/videos')); return { items: [video('known', { actualStartTime: now.toISOString() })] }; }
   });
   assert.equal(result.data.length, 1);
@@ -157,7 +158,7 @@ test('exhausted discovery budget still refreshes known live streams', async () =
 
 test('uploads discovery pages beyond 50 recent videos', async () => {
   let pages = 0;
-  const result = await youtube.collect({ streamers: [channel], existing: [], cache: { __uploads__: { channel: 'uploads' }, __upcoming__: { channel: now.toISOString() } }, apiKey: 'fixture', now,
+  const result = await youtube.collect({ streamers: [UCabcdefghijklmnopqrstuv], existing: [], cache: { __uploads__: { UCabcdefghijklmnopqrstuv: 'uploads' }, __upcoming__: { UCabcdefghijklmnopqrstuv: now.toISOString() } }, apiKey: 'fixture', now,
     request: async value => {
       const url = new URL(value);
       if (url.pathname.endsWith('/playlistItems')) {
@@ -171,16 +172,16 @@ test('uploads discovery pages beyond 50 recent videos', async () => {
   assert.equal(pages, 2); assert.equal(result.data.length, 2);
 });
 
-test('successfully missing/deleted channel does not block other YouTube channels', async () => {
-  const result = await youtube.collect({ streamers: [channel], existing: [], cache: {}, apiKey: 'fixture', now,
+test('successfully missing/deleted UCabcdefghijklmnopqrstuv does not block other YouTube channels', async () => {
+  const result = await youtube.collect({ streamers: [UCabcdefghijklmnopqrstuv], existing: [], cache: {}, apiKey: 'fixture', now,
     request: async value => { assert.ok(new URL(value).pathname.endsWith('/channels')); return { items: [] }; }
   });
   assert.deepEqual(result.data, []);
-  assert.equal(result.cache.__unavailable__.channel, now.toISOString());
+  assert.equal(result.cache.__unavailable__.UCabcdefghijklmnopqrstuv, now.toISOString());
 });
 
 test('missing uploads playlist still allows upcoming discovery; auth errors remain fatal', async () => {
-  const input = { streamers: [channel], existing: [], cache: { __uploads__: { channel: 'uploads' } }, apiKey: 'fixture', now };
+  const input = { streamers: [UCabcdefghijklmnopqrstuv], existing: [], cache: { __uploads__: { UCabcdefghijklmnopqrstuv: 'uploads' } }, apiKey: 'fixture', now };
   const calls = [];
   const request = async value => {
     const endpoint = new URL(value).pathname; calls.push(endpoint);
@@ -201,8 +202,8 @@ test('HTTP diagnostics contain endpoint but never credentials or query parameter
   });
 });
 
-test('status-only refresh bypasses discovery and updates live/ended states even without channel cache', async () => {
-  const result = await youtube.collect({ streamers: [channel], existing: [{ youtubeid: 'channel', videoId: 'ended' }], cache: {}, apiKey: 'fixture', now, refreshOnly: true,
+test('status-only refresh bypasses discovery and updates live/ended states even without UCabcdefghijklmnopqrstuv cache', async () => {
+  const result = await youtube.collect({ streamers: [UCabcdefghijklmnopqrstuv], existing: [{ youtubeid: 'UCabcdefghijklmnopqrstuv', videoId: 'ended' }], cache: {}, apiKey: 'fixture', now, refreshOnly: true,
     request: async value => { assert.ok(new URL(value).pathname.endsWith('/videos')); return { items: [video('ended', { actualStartTime: now.toISOString(), actualEndTime: now.toISOString() })] }; }
   });
   assert.equal(result.data[0].status, 'archive');

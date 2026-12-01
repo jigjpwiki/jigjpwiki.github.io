@@ -63,6 +63,22 @@ export async function prepareDraft(snapshot, member, input, lookup) {
   const before = id ? recordAt(snapshot.models, { entity, id }) : null;
   const access = cmsPermissions(snapshot.models, member);
   if (id && !access.canRead(entity, before)) fail(403, "cms_scope_denied");
+  if(input.remove===true){
+    if(!id||!before||!hasAllContent(member))fail(403,"cms_scope_denied");
+    const records=[{entity,id,record:before}];
+    const add=(kind,record)=>{if(!access.canRead(kind,record))fail(403,"cms_scope_denied");const rid=kind==="video"?record.youtubeId:record.id;if(!records.some(r=>r.entity===kind&&r.id===rid))records.push({entity:kind,id:rid,record});};
+    if(entity==="product")for(const offer of snapshot.models.goods.offers.filter(o=>o.productId===id))add("offer",offer);
+    if(entity==="campaign"){
+      const offers=snapshot.models.goods.offers.filter(o=>o.campaignId===id);
+      for(const offer of offers)add("offer",offer);
+      const productIds=new Set(offers.map(o=>o.productId));
+      for(const product of snapshot.models.goods.products.filter(p=>productIds.has(p.id)&&!snapshot.models.goods.offers.some(o=>o.productId===p.id&&o.campaignId!==id)))add("product",product);
+    }
+    if(entity==="karaoke")for(const performance of snapshot.models.karaoke.performances.filter(p=>p.karaokeId===id))add("performance",performance);
+    const ops=records.map(({entity:kind,id:rid,record},index)=>({key:"cms-delete-"+kind.toLowerCase()+(index?"-"+rid.toLowerCase():""),entity:kind,id:rid,remove:true,value:structuredClone(record),before:structuredClone(record),baseCommit:snapshot.sha}));
+    await planSubmission(snapshot,ops,{actor:"0",batchId:await hash(ops)});
+    return ops;
+  }
   if (["organization", "group", "offer", "performance"].includes(entity)) {
     let value = structuredClone(before);
     if (entity === "organization") value = { ...(before || {}), name: input.name };
@@ -644,6 +660,7 @@ export function draftInput(workspace) {
   const song = workspace?.operations.find((row) => row.entity === "song");
   const campaign = workspace?.operations.find((row) => row.entity === "campaign");
   if (!op || !Object.hasOwn(draftTypes, op.entity)) return null;
+  if(op.remove)return {entity:op.entity,id:op.id,sha:op.baseCommit,remove:true,title:op.before.displayName||op.before.name||op.before.title||op.before.rawLabel||op.before.rawSongTitle||op.id};
   return {
     entity: op.entity, id: op.id, sha: op.baseCommit, ...standaloneFields(op.entity, op.value),
     ...relationFields(op.entity, op.value),
@@ -701,6 +718,7 @@ export function draftGroups(operations = []) {
 export function draftConflict(draftId, previous, replacement) {
   const suffix = draftId.startsWith("legacy-") ? "" : "-" + draftId;
   const saved = new Map(previous.map((op) => [op.key, op]));
+  if(previous.some(op=>op.remove)&&(replacement.length!==previous.length||replacement.some(op=>!saved.has(op.key+suffix)||!op.remove)))return true;
   return replacement.some((op) => {
     const old = saved.get(op.key + suffix);
     return old &&
@@ -717,6 +735,7 @@ export function writeDraft(operations, draftId, replacement) {
   )?.[0]);
   if (draftId && !groups.has(draftId)) fail(409, "workspace_revision_conflict");
   const previous = groups.get(existing);
+  if(previous&&primary&&Boolean(previous[0].remove)!==Boolean(primary.remove))fail(409,"cms_draft_target_changed");
   if (previous && primary && (!replacement.some((op) => op.entity === previous[0].entity && op.id === previous[0].id &&
       op.key + (existing.startsWith("legacy-") ? "" : "-" + existing) === previous[0].key)))
     fail(409, "cms_draft_target_changed");

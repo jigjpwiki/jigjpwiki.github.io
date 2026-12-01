@@ -35,7 +35,7 @@ export class Workspace {
   replace(operations) {
     operations = operations.filter(
       (o) =>
-        o.before === null ||
+        o.remove === true || o.before === null ||
         JSON.stringify(o.before) !== JSON.stringify(o.value),
     );
     if (JSON.stringify(operations) === JSON.stringify(this.operations)) return;
@@ -138,7 +138,7 @@ export function withoutSubmitted(operations, submitted) {
         (v) =>
           v.entity === o.entity &&
           (v.key ? v.key === o.key : Boolean(v.id) && v.id === o.id) &&
-          JSON.stringify(v.value) === JSON.stringify(o.value),
+          Boolean(v.remove)===Boolean(o.remove) && JSON.stringify(v.value) === JSON.stringify(o.value),
       ),
   );
 }

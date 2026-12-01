@@ -5,6 +5,7 @@ import { workspaceOperations } from "./workspace.mjs";
 import validate from "./validate.cjs";
 import { assertPrivateUnreferenced } from "../../lib/talent-publication.js";
 import { hash, fail } from "./security.mjs";
+import { references, accountTargets, accountUsage } from "./model.mjs";
 export const entities = {
   ...contentTypes,
   talent: {
@@ -153,6 +154,7 @@ export async function planSubmission(
       });
       continue;
     }
+    if(op.remove&&!equal(op.before,current))fail(409,"delete_baseline_changed");
     const merged = op.id
       ? threeWay(op.before, op.value, current)
       : { value: structuredClone(op.value), conflicts: [] };
@@ -185,6 +187,13 @@ export async function planSubmission(
       id = ids.get(op.key),
       old = op.id ? recordAt(before, op) : null,
       record = resolveRefs(op.value, ids);
+    if(op.remove){
+      const rows=models[t.file][t.list],index=rows.findIndex(r=>r[field]===id);
+      if(index<0||!old)fail(409,"delete_baseline_changed");
+      rows.splice(index,1);
+      records.push({key:op.key,entity:op.entity,id,label:old.displayName||old.name||old.title||old.rawLabel||old.rawSongTitle||id,action:"delete",fields:Object.keys(old),before:old,value:null,visibilityChanged:true});
+      continue;
+    }
     record[field] = id;
     if (!old && models[t.file][t.list].some((r) => r[field] === id))
       fail(409, "record_exists_select_existing");
@@ -267,6 +276,11 @@ export async function planSubmission(
       )
         fail(409, "parent_relationship_mismatch");
     }
+  // Never recycle IDs or silently remove a reference belonging to a different record.
+  for(const op of ops.filter(o=>o.remove)){
+    if(references(models,op.id).length)fail(409,"references_prevent_deletion");
+    if(op.entity==="talent"){const targets=accountTargets(models,op.before);if(targets.youtube.length||targets.twitch.length||accountUsage(models,op.before).length)fail(409,"references_prevent_deletion");}
+  }
   const signatures = new Set();
   for (const o of models.goods.offers) {
     const sig = JSON.stringify([
@@ -482,7 +496,7 @@ export async function finalizeAudit(
       .map(([k, v]) => k + ": " + v + "件")
       .join(
         " / ",
-      )}\n新規 ${records.filter((r) => r.action === "create").length}件 / 編集 ${records.filter((r) => r.action === "edit").length}件 / 公開状態変更 ${records.filter((r) => r.visibilityChanged).length}件\n` +
+      )}\n新規 ${records.filter((r) => r.action === "create").length}件 / 編集 ${records.filter((r) => r.action === "edit").length}件 / 削除 ${records.filter((r) => r.action === "delete").length}件 / 公開状態変更 ${records.filter((r) => r.visibilityChanged).length}件\n` +
     records
       .map((r) => `- ${r.id}: ${r.label} (${r.fields.join(", ")})`)
       .join("\n") +

@@ -12,7 +12,7 @@ export async function publicationReview(snapshot, workspace, member, owner, inpu
   }, member, lookup);
   const records = plan.impact.records.map((row) => ({
     entity: row.entity, id: row.id, action: row.action,
-    name: row.value?.displayName || row.value?.title || row.value?.name || row.id,
+    name: row.value?.displayName || row.value?.title || row.value?.name || row.before?.displayName || row.before?.title || row.before?.name || row.before?.rawLabel || row.id,
     changes: row.fields.map((field) => ({
       field, before: row.before?.[field] ?? null, after: row.value?.[field] ?? null,
     })),

@@ -24,6 +24,7 @@ export async function publicationPlan(snapshot, job, member, lookup) {
     if (!["organization", "group", "event", "product", "offer", "anniversary", "campaign", "talent", "musicVideo", "video", "song", "karaoke", "performance"].includes(op.entity) ||
         (op.id && !before.canRead(op.entity, recordAt(snapshot.models, op))))
       fail(403, "cms_scope_denied");
+    if(op.remove){if(!hasAllContent(member))fail(403,"cms_scope_denied");continue;}
     if (["musicVideo", "karaoke"].includes(op.entity)) {
       const pending = job.operations.find((row) => row.entity === "video" && !row.id &&
         row.value.youtubeId === op.value.youtubeId);
@@ -70,6 +71,7 @@ export async function publicationPlan(snapshot, job, member, lookup) {
   const after = cmsPermissions({ ...snapshot.models, ...plan.files }, member);
   for (const row of plan.impact.records) {
     if (!entities[row.entity] || !["organization", "group", "event", "product", "offer", "anniversary", "campaign", "talent", "musicVideo", "video", "song", "karaoke", "performance"].includes(row.entity)) fail(403, "cms_scope_denied");
+    if(row.action==="delete"){if(!hasAllContent(member)||!before.canRead(row.entity,row.before))fail(403,"cms_scope_denied");continue;}
     if (row.entity === "song" && !member.owner && !hasAllContent(member)) assertSongEdit({ ...snapshot.models, ...plan.files }, after, row.id);
     else after.assertChange(row.entity, row.before, row.value, { publish: true });
   }

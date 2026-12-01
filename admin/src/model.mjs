@@ -77,7 +77,7 @@ function rewire(value, from, to) {
     );
   return value;
 }
-function accountTargets(models, talent) {
+export function accountTargets(models, talent) {
   const y = new Set(
       talent.accounts
         .filter((a) => a.service === "youtube")
@@ -91,8 +91,8 @@ function accountTargets(models, talent) {
         .filter(Boolean),
     );
   return {
-    youtube: models.youtube_streamers.filter((r) => y.has(r.youtubeChannelId)),
-    twitch: models.twitch_streamers.filter((r) =>
+    youtube: (models.youtube_streamers||[]).filter((r) => y.has(r.youtubeChannelId)),
+    twitch: (models.twitch_streamers||[]).filter((r) =>
       t.has(r.twitchUserLogin.toLowerCase()),
     ),
   };

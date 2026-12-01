@@ -34,6 +34,7 @@ export function workspaceOperations(values) {
             "before",
             "value",
             "parent",
+            "remove",
           ].includes(k),
       )
     )
@@ -81,6 +82,7 @@ export function workspaceOperations(values) {
         fail(400, "workspace_record_fields");
       safe(record);
     }
+    if(op.remove!==undefined && (op.remove!==true||!op.id||!op.before||op.parent||JSON.stringify(op.before)!==JSON.stringify(op.value)))fail(400,"workspace_delete_operation");
     if (Boolean(op.id) !== Boolean(op.before)) fail(400, "workspace_identity");
     const field = op.entity === "video" ? "youtubeId" : "id";
     if (op.before && op.id !== op.before[field])

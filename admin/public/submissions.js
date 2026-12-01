@@ -125,7 +125,7 @@ export function mountSubmissions({
           "summary",
           (record.label || title(record)) +
             " / " +
-            (record.action === "create" ? "新規登録" : "編集"),
+            (record.action === "delete" ? "削除" : record.action === "create" ? "新規登録" : "編集"),
         ),
       );
       const table = el("table"),
@@ -238,7 +238,7 @@ export function mountSubmissions({
       cell.append(target);
       const tools = el("td");
       tools.append(
-        action("編集を再開", () => resume(op)),
+        ...(op.remove?[]:[action("編集を再開", () => resume(op))]),
         action("下書きから除外", () => {
           if (confirm(title(op) + "の下書きを除外しますか？")) {
             workspace.replace(

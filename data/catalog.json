@@ -22,7 +22,6 @@
         "tal-000021",
         "tal-000026",
         "tal-000028",
-        "tal-000033",
         "tal-000036",
         "tal-000040",
         "tal-000043",
@@ -34,12 +33,15 @@
         "tal-000068",
         "tal-000075",
         "tal-000079",
-        "tal-000081",
-        "tal-000115",
-        "tal-000116"
+        "tal-000081"
       ],
       "membersComplete": false,
-      "visibility": "public"
+      "visibility": "public",
+      "formerTalentIds": [
+        "tal-000033",
+        "tal-000115",
+        "tal-000116"
+      ]
     },
     {
       "id": "group-000003",
@@ -80,22 +82,24 @@
         "tal-000034",
         "tal-000035",
         "tal-000038",
-        "tal-000039",
-        "tal-000041",
         "tal-000044",
         "tal-000049",
         "tal-000050",
         "tal-000055",
         "tal-000062",
+        "tal-000080"
+      ],
+      "membersComplete": false,
+      "visibility": "public",
+      "formerTalentIds": [
+        "tal-000039",
+        "tal-000041",
         "tal-000063",
-        "tal-000080",
         "tal-000117",
         "tal-000118",
         "tal-000119",
         "tal-000120"
-      ],
-      "membersComplete": false,
-      "visibility": "public"
+      ]
     },
     {
       "id": "group-000005",
@@ -115,16 +119,18 @@
         "tal-000070",
         "tal-000076",
         "tal-000077",
-        "tal-000082",
+        "tal-000082"
+      ],
+      "membersComplete": false,
+      "visibility": "public",
+      "formerTalentIds": [
         "tal-000112",
         "tal-000113",
         "tal-000114",
         "tal-000121",
         "tal-000122",
         "tal-000123"
-      ],
-      "membersComplete": false,
-      "visibility": "public"
+      ]
     },
     {
       "id": "group-000006",
@@ -132,25 +138,29 @@
       "organizationId": "org-000001",
       "talentIds": [
         "tal-000001",
-        "tal-000013",
-        "tal-000103",
-        "tal-000104"
+        "tal-000013"
       ],
       "membersComplete": false,
-      "visibility": "public"
+      "visibility": "public",
+      "formerTalentIds": [
+        "tal-000103",
+        "tal-000104"
+      ]
     },
     {
       "id": "group-000007",
       "name": "ProForma Nova METEOR",
       "organizationId": "org-000001",
       "talentIds": [
-        "tal-000014",
+        "tal-000014"
+      ],
+      "membersComplete": false,
+      "visibility": "public",
+      "formerTalentIds": [
         "tal-000105",
         "tal-000106",
         "tal-000107"
-      ],
-      "membersComplete": false,
-      "visibility": "public"
+      ]
     },
     {
       "id": "group-000008",

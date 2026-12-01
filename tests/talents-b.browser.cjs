@@ -118,9 +118,9 @@ const yt = [
       };
       await capture("agency");
       if (!before) {
-        assert.equal(await p.locator("#talent-graduates").inputValue(),"hide");
+        assert.equal(await p.locator("#talent-graduates").isChecked(),false);
         assert.equal(await p.locator("[data-person]:visible").count(),master.talents.filter(t=>!require("../assets/js/member-order").graduated(t)).length);
-        await p.locator("#talent-graduates").selectOption("show");
+        await p.locator("#talent-graduates").check();
         const sections = p.locator("[data-directory-section]:visible");
         assert.deepEqual(
           await sections.evaluateAll((ns) =>
@@ -145,7 +145,10 @@ const yt = [
         assert.equal(await p.locator("#directory-jumps a").count(),await sections.count());
         const jump=await p.locator("#directory-jumps a").first().getAttribute("href");
         assert.equal(await p.locator(jump).count(),1);
+        assert.equal(await p.locator("#talent-advanced").getAttribute("open"),null);
+        await p.locator("#talent-advanced summary").click();
         await p.locator("#talent-activity").selectOption("ended");
+        assert.equal(await p.locator("#talent-advanced-count").innerText(),"(1)");
         assert.equal(await p.locator(".talent-card:visible").count(),master.talents.filter(t=>t.activityStatus.value==="ended").length);
         assert.equal(new URL(p.url()).searchParams.get("activity"),"ended");
         await p.getByRole("button",{name:"条件を解除"}).click();
@@ -194,6 +197,7 @@ const yt = [
         await p.reload();
         assert.equal(await p.locator("#talent-search").inputValue(), "真昼");
         assert.equal(p.url(), shared);
+        await p.locator("#talent-advanced summary").click();
         await p.locator("#talent-relation").selectOption("former");
         assert.equal(await p.locator(".talent-card:visible").count(), 0);
         assert.equal(

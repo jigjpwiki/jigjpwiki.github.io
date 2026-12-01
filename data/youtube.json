@@ -1678,7 +1678,7 @@
     "date": "2026-11-30T21:30:25.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/1juo7_v6Ig4/mqdefault.jpg?v=6b0d848c",
+    "thumbnail": "https://i.ytimg.com/vi/1juo7_v6Ig4/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=1juo7_v6Ig4"
   },
@@ -1690,7 +1690,7 @@
     "date": "2026-11-30T21:53:43.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/P925yT6IHo0/mqdefault.jpg?v=6b0d3fe5",
+    "thumbnail": "https://i.ytimg.com/vi/P925yT6IHo0/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=P925yT6IHo0"
   },
@@ -1702,7 +1702,7 @@
     "date": "2026-11-30T22:00:00.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/fPjPirF_w3I/mqdefault.jpg?v=6b0d9a7b",
+    "thumbnail": "https://i.ytimg.com/vi/fPjPirF_w3I/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=fPjPirF_w3I"
   },
@@ -1868,7 +1868,7 @@
     "youtubeid": "UCXI0W_Os-BCIngpCb1YnOow",
     "title": "【恐応研式 恐怖診断】200万通りの中から、自分だけの恐怖を体験する👻【天透あわ/パレデミア学園】",
     "date": "2026-12-01T09:30:23.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/tW9wWMFyaYw/mqdefault.jpg?v=6b0e8dff",
     "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
@@ -1959,16 +1959,28 @@
     "url": "https://www.youtube.com/watch?v=FgHdo7-nXRA"
   },
   {
-    "videoId": "bZSdXMVDye4",
-    "name": "夏渚まはろ",
-    "youtubeid": "UC_a00ml_EVDXSrtY8ZuyqGQ",
-    "title": "【ReLIFE GTA】警察志望の真ッ波ロン、マッハを求めて新しい街へ！初ログイン！【#夏渚まはろ￤#パレプロ】",
-    "date": "2026-12-01T12:00:00.000Z",
-    "status": "upcoming",
+    "videoId": "qgRTSm4JXmA",
+    "name": "花晴りら",
+    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
+    "title": "【ほの暮しの庭 #13 】1年目冬⛄ストーリーも進めたいし鉱山にも行きたい⛏【花晴りら/パレデミア学園】#れりライブ #新人vtuber",
+    "date": "2026-12-01T11:59:47.000Z",
+    "status": "live",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/bZSdXMVDye4/mqdefault.jpg?v=6af9590c",
-    "channelIcon": "https://yt3.ggpht.com/iktv-39nC7NDASD1WeXms-DEuHuVqB5RhwTtdDe26w-BCvqf6yq3r_8zBiv2i2CfNXCK0uE8=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=bZSdXMVDye4"
+    "thumbnail": "https://i.ytimg.com/vi/qgRTSm4JXmA/mqdefault.jpg?v=6b0e702a",
+    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=qgRTSm4JXmA"
+  },
+  {
+    "videoId": "clzPASDQNQk",
+    "name": "香鳴ハノン",
+    "youtubeid": "UCay6Y3oEoiC6ZEE2G0UZu_A",
+    "title": "【肝試しオンライン】#みぃはおりこう で2回目の肝試し！いい動きしちゃうぞ☆【#パレプロ #香鳴ハノン】",
+    "date": "2026-12-01T11:59:54.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/clzPASDQNQk/mqdefault.jpg?v=6b0da74a",
+    "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=clzPASDQNQk"
   },
   {
     "videoId": "RrejepR1LrA",
@@ -1983,28 +1995,16 @@
     "url": "https://www.youtube.com/watch?v=RrejepR1LrA"
   },
   {
-    "videoId": "clzPASDQNQk",
-    "name": "香鳴ハノン",
-    "youtubeid": "UCay6Y3oEoiC6ZEE2G0UZu_A",
-    "title": "【肝試しオンライン】#みぃはおりこう で2回目の肝試し！いい動きしちゃうぞ☆【#パレプロ #香鳴ハノン】",
-    "date": "2026-12-01T12:00:00.000Z",
-    "status": "upcoming",
+    "videoId": "bZSdXMVDye4",
+    "name": "夏渚まはろ",
+    "youtubeid": "UC_a00ml_EVDXSrtY8ZuyqGQ",
+    "title": "【ReLIFE GTA】警察志望の真ッ波ロン、マッハを求めて新しい街へ！初ログイン！【#夏渚まはろ￤#パレプロ】",
+    "date": "2026-12-01T12:03:04.000Z",
+    "status": "live",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/clzPASDQNQk/mqdefault.jpg?v=6b0da74a",
-    "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=clzPASDQNQk"
-  },
-  {
-    "videoId": "qgRTSm4JXmA",
-    "name": "花晴りら",
-    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
-    "title": "【ほの暮しの庭 #13 】1年目冬⛄ストーリーも進めたいし鉱山にも行きたい⛏【花晴りら/パレデミア学園】#れりライブ #新人vtuber",
-    "date": "2026-12-01T12:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/qgRTSm4JXmA/mqdefault.jpg?v=6b0e702a",
-    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=qgRTSm4JXmA"
+    "thumbnail": "https://i.ytimg.com/vi/bZSdXMVDye4/mqdefault.jpg?v=6af9590c",
+    "channelIcon": "https://yt3.ggpht.com/iktv-39nC7NDASD1WeXms-DEuHuVqB5RhwTtdDe26w-BCvqf6yq3r_8zBiv2i2CfNXCK0uE8=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=bZSdXMVDye4"
   },
   {
     "videoId": "QaoPGCCdXN4",

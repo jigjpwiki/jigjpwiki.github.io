@@ -659,13 +659,13 @@
       "affiliations": [
         {
           "organizationId": "org-000001",
-          "status": "current",
+          "status": "former",
           "from": null,
-          "to": null
+          "to": "2026-11-30"
         }
       ],
       "agencyStatus": {
-        "value": "affiliated"
+        "value": "unaffiliated"
       },
       "activityStatus": {
         "value": "active"

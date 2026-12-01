@@ -74,8 +74,9 @@ async function collect({ streamers, clientId, clientSecret, now, request = reque
 }
 
 async function main({ directory = path.join(__dirname, 'data'), env = process.env, now = new Date(), request = requestJson } = {}) {
-  const data = await collect({ streamers: await readJson(path.join(directory, 'twitch_streamers.json'), null),
-    people: (await readJson(path.join(directory, 'talents.json'), {talents:[]})).talents,
+  const master=await readJson(path.join(directory, 'talents.json'), null);
+  const data = await collect({ streamers: require('./lib/stream-targets').targets(master,'twitch'),
+    people: master.talents,
     clientId: env.TWITCH_CLIENT_ID, clientSecret: env.TWITCH_CLIENT_SECRET, now, request });
   await saveResult(directory, 'twitch', data, now);
   console.log(`Twitch: saved ${data.length} items`);

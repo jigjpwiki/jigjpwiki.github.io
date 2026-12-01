@@ -30,7 +30,7 @@ test("agency grouping uses master agency and talent order, never duplicates mult
   const groups = directory.arrange(people, organizations);
   assert.deepEqual(
     groups.map((g) => g.id),
-    ["b", "a", "unaffiliated", "former", "unknown"],
+    ["b", "a", "former", "unknown"],
   );
   assert.deepEqual(
     groups[0].people.map((p) => p.id),
@@ -148,14 +148,14 @@ test("registration order survives reading an already grouped DOM", () => {
   );
 });
 
-test("ended former members stay in former section; active independent talents stay independent",()=>{
+test("ended former members stay in final agency; active former members stay in former section",()=>{
   const graduate={...row("g","卒業",[],["a"],true),activity:"ended"};
   const retired={...row("r","引退",[],[],true),activity:"retired"};
   const active={...row("a","個人活動",[],["b"],true),activity:"active"};
   const current={...row("c","所属中",["a"],[],false),activity:"ended"};
-  assert.equal(directory.representative(graduate,organizations),"former");
+  assert.equal(directory.representative(graduate,organizations),"a");
   assert.equal(directory.representative(retired,organizations),"ended");
-  assert.equal(directory.representative(active,organizations),"unaffiliated");
+  assert.equal(directory.representative(active,organizations),"former");
   assert.equal(directory.representative(current,organizations),"a");
   assert.equal(directory.matches(graduate,{relation:"unaffiliated"}),false);
   assert.equal(directory.matches(graduate,{relation:"former",organization:"a"}),true);
@@ -165,7 +165,7 @@ test("ended former members stay in former section; active independent talents st
   const html=talentCards(master);
   const card=html.split('id="'+t.id+'"')[1].split("</li>")[0];
   assert(!card.includes("<p>無所属</p>"));assert(card.includes("旧所属："));
-  const section=html.split('data-directory-section="former"')[1].split("</section>")[0];
+  const section=html.split('data-directory-section="'+t.affiliations[0].organizationId+'"')[1].split("</section>")[0];
   assert(section.includes('id="'+t.id+'"'));
 });
 
@@ -203,3 +203,5 @@ test("directory cards distinguish the representative affiliation and only abbrev
   assert(card.includes(primary.name+" 別企画"));
   assert(!card.includes('class="directory-group-short">別企画'));
 });
+
+test("graduation default filter excludes former-only or ended talents but retains current transfers",()=>{const active={...row("a","現役",["a"]),activity:"active"},transfer={...row("t","移籍",["b"],["a"]),activity:"active"},former={...row("f","旧所属",[],["a"]),activity:"active"},ended={...row("e","終了",[],["a"]),activity:"ended"};assert.deepEqual([active,transfer,former,ended].filter(p=>directory.matches(p,{graduates:"hide"})).map(p=>p.id),["a","t"]);assert.equal([active,transfer,former,ended].filter(p=>directory.matches(p,{graduates:"show"})).length,4);assert.deepEqual(directory.arrange([ended,active],organizations).find(s=>s.id==="a").people.map(p=>p.id),["a","e"]);});

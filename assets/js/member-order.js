@@ -10,31 +10,33 @@
   }
   return dates;
  }
+ const ended=t=>['ended','retired'].includes(t.activityStatus?.value);
+ const graduated=t=>ended(t)||(!(t.affiliations||[]).some(a=>a.status==='current')&&(t.affiliations||[]).some(a=>a.status==='former'));
  function membership(t,organizations,debut){
   const affiliations=t.affiliations||[];
   const current=organizations.find(o=>affiliations.some(a=>a.status==='current'&&a.organizationId===o.id));
   const former=affiliations.filter(a=>a.status==='former');
-  const ended=['ended','retired'].includes(t.activityStatus?.value);
-  const independent=t.agencyStatus?.value==='unaffiliated'&&!ended;
-  // Former-only records retain their existing separate section; group by former agency within it.
+  const finished=ended(t);
+  const independent=t.agencyStatus?.value==='unaffiliated'&&!finished&&!former.length;
+  // Ended careers retain their final agency; active former members have a separate section.
   const previous=[...former].sort((a,b)=>(b.to||'').localeCompare(a.to||'')||(b.from||'').localeCompare(a.from||'')||organizations.findIndex(o=>o.id===a.organizationId)-organizations.findIndex(o=>o.id===b.organizationId))[0];
   const org=current||(!independent&&previous?organizations.find(o=>o.id===previous.organizationId):null);
-  const section=current?organizations.indexOf(current):organizations.length+(independent?0:former.length?1:ended?2:3);
+  const section=current||finished&&org?organizations.indexOf(current||org):organizations.length+(independent?0:former.length?1:finished?2:3);
   const starts=affiliations.filter(a=>a.organizationId===org?.id&&a.status===(current?'current':'former')).map(a=>date(a.from)).filter(Boolean).sort();
   // If debut followed entry, use debut; if they were already active before entry, use entry.
   // An earlier agency history makes a missing current entry date unsafe to infer from debut.
   const joined=starts.at(-1);
   const d=joined?(debut&&debut>joined?debut:joined):(!current||!former.length?debut:null);
-  return {section,agency:org?organizations.indexOf(org):organizations.length,group:current?.id||(independent?'unaffiliated':former.length?'former':ended?'ended':'unknown'),date:d||null};
+  return {section,agency:org?organizations.indexOf(org):organizations.length,group:current?.id||(finished&&org?org.id:independent?'unaffiliated':former.length?'former':finished?'ended':'unknown'),finished:Number(finished),date:d||null};
  }
  function orderedPeople(master,events=[]){
   const orgs=master.organizations||[],debuts=debutDates(events);
-  return (master.talents||[]).map((person,i)=>({person,i,...membership(person,orgs,debuts.get(person.id))})).sort((a,b)=>a.section-b.section||a.agency-b.agency||String(a.date||'9999-99-99').localeCompare(b.date||'9999-99-99')||a.i-b.i).map(x=>x.person);
+  return (master.talents||[]).map((person,i)=>({person,i,...membership(person,orgs,debuts.get(person.id))})).sort((a,b)=>a.section-b.section||a.finished-b.finished||a.agency-b.agency||String(a.date||'9999-99-99').localeCompare(b.date||'9999-99-99')||a.i-b.i).map(x=>x.person);
  }
  function ranks(people){return new Map((people||[]).map((p,i)=>[p.id,i]));}
  function sortIds(ids,people){
   const rank=people instanceof Map?people:ranks(people);
   return [...(ids||[])].sort((a,b)=>(rank.get(a)??Infinity)-(rank.get(b)??Infinity));
  }
- return {debutDates,membership,orderedPeople,ranks,sortIds};
+ return {debutDates,membership,orderedPeople,ranks,sortIds,graduated};
 });

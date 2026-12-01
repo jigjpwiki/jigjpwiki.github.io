@@ -118,6 +118,9 @@ const yt = [
       };
       await capture("agency");
       if (!before) {
+        assert.equal(await p.locator("#talent-graduates").inputValue(),"hide");
+        assert.equal(await p.locator("[data-person]:visible").count(),master.talents.filter(t=>!require("../assets/js/member-order").graduated(t)).length);
+        await p.locator("#talent-graduates").selectOption("show");
         const sections = p.locator("[data-directory-section]:visible");
         assert.deepEqual(
           await sections.evaluateAll((ns) =>
@@ -129,7 +132,7 @@ const yt = [
             .filter((o) =>
               master.talents.some((t) =>
                 t.affiliations.some(
-                  (a) => a.status === "current" && a.organizationId === o.id,
+                  (a) => a.organizationId === o.id && (a.status === "current" || (["ended","retired"].includes(t.activityStatus.value)&&require("../assets/js/member-order").membership(t,master.organizations).group===o.id)),
                 ),
               ),
             )

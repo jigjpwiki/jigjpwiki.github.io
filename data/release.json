@@ -1,15 +1,11 @@
 {
-  "version": "2.31.0",
+  "version": "2.32.0",
   "changes": [
-    "公開ページの補足・注意書きを整理し、必要な情報を折りたたまずに表示するようにしました。",
-    "グッズの共通注意事項を利用規約に集約し、個別の販売条件のみ商品欄に表示しました。"
+    "卒業者の表示設定を追加し、活動終了者を最終所属事務所の末尾に整理しました。"
   ],
   "featurePaths": [
-    "/goods/",
-    "/goods/campaigns/campaign-000001/",
-    "/music/",
-    "/music/karaoke/karaoke-000001/",
+    "/",
     "/talents/",
-    "/terms/"
+    "/anniversaries/"
   ]
 }

@@ -95,7 +95,7 @@ const { chromium } = require("playwright"),
             await p.screenshot({path:path.join(out,"desktop-1440.png")});
             await p.locator(".agency-section").first().scrollIntoViewIfNeeded();
             await p.screenshot({path:path.join(out,"agency-1440.png")});
-            await p.locator("#talent-graduates").selectOption("show");
+            await p.locator("#talent-graduates").check();
             const former = p.locator('[data-directory-section="former"]:visible');
             if (await former.count()) {
               await former.evaluate(e => e.scrollIntoView({block:"start"}));

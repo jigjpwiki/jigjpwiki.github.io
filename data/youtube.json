@@ -1870,7 +1870,7 @@
     "date": "2026-12-01T09:30:23.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/tW9wWMFyaYw/mqdefault.jpg?v=6b0e8dff",
+    "thumbnail": "https://i.ytimg.com/vi/tW9wWMFyaYw/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=tW9wWMFyaYw"
   },
@@ -1928,7 +1928,7 @@
     "youtubeid": "UCUd4wJjvPQflbLnsk_YHleA",
     "title": "【#歌枠】好きに歌うのだよ【新巻るろな／パレデミア学園】　#vtuber",
     "date": "2026-12-01T10:17:24.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/TclR1t8A4AY/mqdefault.jpg?v=6b0e9cff",
     "channelIcon": "https://yt3.ggpht.com/-4sLuWCih-DlfhpwpDQEuB6eupCB6kTImkIPmKnh54vu5I0F49RkveNQGiqy0p8t0GDU6eiegGE=s240-c-k-c0x00ffffff-no-rj",
@@ -1995,6 +1995,18 @@
     "url": "https://www.youtube.com/watch?v=RrejepR1LrA"
   },
   {
+    "videoId": "93GBJWntCtQ",
+    "name": "夜雨ねむる",
+    "youtubeid": "UC1hxdM37vjjqr-IfZuDn1iw",
+    "title": "【キミガシネ多数決デスゲーム】＃17　4階に降りれた。【夜雨ねむる】",
+    "date": "2026-12-01T12:00:00.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/93GBJWntCtQ/mqdefault.jpg?v=6b0eb4e2",
+    "channelIcon": "https://yt3.ggpht.com/1if2rdJdkKHQBsQt5RZ4twlSmWQPwGGt0mxNiloT9Ee7L8caGbGaIVy3HnJdXX-BUhHUeBAo-xY=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=93GBJWntCtQ"
+  },
+  {
     "videoId": "bZSdXMVDye4",
     "name": "夏渚まはろ",
     "youtubeid": "UC_a00ml_EVDXSrtY8ZuyqGQ",
@@ -2029,6 +2041,18 @@
     "thumbnail": "https://i.ytimg.com/vi/Qvs-kS6QtSI/mqdefault.jpg?v=6b0d89cd",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Qvs-kS6QtSI"
+  },
+  {
+    "videoId": "dBdj3YuZZeI",
+    "name": "灯野ぺけ。",
+    "youtubeid": "UCldoz5HLh6BMW29HGnRpC0Q",
+    "title": "【 #第五人格 】久々一緒に遊ぼう！初見さん/ROMさん大歓迎☆ ≪パレデミア学園 / 灯野ぺけ。≫ #vtuber #ゲーム配信",
+    "date": "2026-12-01T13:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/dBdj3YuZZeI/mqdefault.jpg?v=6b0ec060",
+    "channelIcon": "https://yt3.ggpht.com/sYbvo_2nSCW162VEArIwu7v1B3bl159gmEnGgGei8I8drc4l7huPP7q6aWZ4AfXi5wTMACmGow=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=dBdj3YuZZeI"
   },
   {
     "videoId": "gufwRQ7aTBk",

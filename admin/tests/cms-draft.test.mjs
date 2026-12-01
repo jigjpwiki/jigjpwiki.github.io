@@ -337,3 +337,24 @@ test("new talent accepts copied Unicode YouTube handle profile links and normali
   await assert.rejects(prepareDraft(snapshot,editor,{...input,agencyState:"unknown"}),/cms_affiliation_state_mismatch/);
   await assert.rejects(prepareDraft(snapshot,editor,{...input,affiliations:[{organizationId:"org-000002",status:"current",from:null,to:"2026-11-01"}]}),/cms_affiliation_current_end/);
 });
+
+test("deletion draft removes only the confirmed record, preserves IDs, rejects scope and stale data",async()=>{
+  const {writeDraft,draftGroups}=await import("../src/cms-draft.mjs");
+  const {publicationPlan}=await import("../src/cms-publish.mjs");
+  const editor={role:"editor",directPublish:true,contentPolicy:"all-content-v1",scope:{}};
+  const record=fixture.anniversaries.events[0];
+  const input={entity:"anniversary",id:record.id,sha:snapshot.sha,remove:true};
+  await assert.rejects(prepareDraft(snapshot,member,input),/cms_scope_denied/);
+  const ops=await prepareDraft(snapshot,editor,input);
+  assert.equal(ops[0].remove,true);
+  const saved=writeDraft([],undefined,ops);
+  assert.equal(draftInput({operations:draftGroups(saved.operations).get(saved.id)}).remove,true);
+  const job={id:"delete-test",owner:"8ebf4fde-85a4-4d34-9feb-d1ba5c4de026",operations:saved.operations};
+  const {plan,batchId}=await publicationPlan(snapshot,job,editor);
+  assert.equal(plan.files.anniversaries.events.some(x=>x.id===record.id),false);
+  assert.equal(plan.impact.records[0].action,"delete");
+  assert.equal(plan.files["audit:"+batchId].operations[0].action,"delete");
+  const changed=structuredClone(fixture);changed.anniversaries.events[0].title+="変更";
+  await assert.rejects(publicationPlan({...snapshot,models:changed},job,editor),/delete_baseline_changed/);
+  assert.ok(fixture.anniversaries.events.some(x=>x.id===record.id));
+});

@@ -131,3 +131,15 @@ test("single merchandise registration produces only a product and its sale, with
   assert.ok(!rows.some(r=>r.id==="product-000001"&&r.entity==="product"));
   assert.deepEqual(scopedGoodsEntries({...fixture,...plan.files},{role:"viewer",scope:{organizations:[],categories:[]}}),[]);
 });
+
+test("product deletion includes its sales, retains unrelated goods and records deletions",async()=>{
+ const all={role:"editor",directPublish:true,contentPolicy:"all-content-v1",scope:{}};
+ const id=fixture.goods.products[0].id;
+ const sales=fixture.goods.offers.filter(o=>o.productId===id);
+ const ops=await prepareDraft(snapshot,all,{entity:"product",id,sha:snapshot.sha,remove:true});
+ assert.equal(ops.length,1+sales.length);
+ const {plan}=await publicationPlan(snapshot,job(writeDraft([],undefined,ops).operations),all);
+ assert.equal(plan.files.goods.products.length,fixture.goods.products.length-1);
+ assert.equal(plan.files.goods.offers.some(o=>o.productId===id),false);
+ assert.ok(plan.impact.records.every(r=>r.action==="delete"));
+});

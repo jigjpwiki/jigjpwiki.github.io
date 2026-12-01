@@ -34,7 +34,9 @@
         "tal-000068",
         "tal-000075",
         "tal-000079",
-        "tal-000081"
+        "tal-000081",
+        "tal-000115",
+        "tal-000116"
       ],
       "membersComplete": false,
       "visibility": "public"
@@ -86,7 +88,11 @@
         "tal-000055",
         "tal-000062",
         "tal-000063",
-        "tal-000080"
+        "tal-000080",
+        "tal-000117",
+        "tal-000118",
+        "tal-000119",
+        "tal-000120"
       ],
       "membersComplete": false,
       "visibility": "public"
@@ -109,7 +115,13 @@
         "tal-000070",
         "tal-000076",
         "tal-000077",
-        "tal-000082"
+        "tal-000082",
+        "tal-000112",
+        "tal-000113",
+        "tal-000114",
+        "tal-000121",
+        "tal-000122",
+        "tal-000123"
       ],
       "membersComplete": false,
       "visibility": "public"
@@ -120,7 +132,9 @@
       "organizationId": "org-000001",
       "talentIds": [
         "tal-000001",
-        "tal-000013"
+        "tal-000013",
+        "tal-000103",
+        "tal-000104"
       ],
       "membersComplete": false,
       "visibility": "public"
@@ -130,7 +144,10 @@
       "name": "ProForma Nova METEOR",
       "organizationId": "org-000001",
       "talentIds": [
-        "tal-000014"
+        "tal-000014",
+        "tal-000105",
+        "tal-000106",
+        "tal-000107"
       ],
       "membersComplete": false,
       "visibility": "public"

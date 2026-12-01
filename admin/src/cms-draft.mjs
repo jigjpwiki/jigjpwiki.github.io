@@ -199,6 +199,7 @@ export async function prepareDraft(snapshot, member, input, lookup) {
     }
     value.activityStatus = { ...value.activityStatus, value: input.activity };
     applyVisibility(entity, value, input, member);
+    if(input.activity==="terminated"){if(!hasAllContent(member))fail(403,"cms_scope_denied");value.visibility="draft";delete value.historyNamePublic;}
     if (!(hasAllContent(member) && input.affiliations !== undefined) && before && input.organization && input.organization !== talentFields(before).organization) {
       const current = value.affiliations.filter(({ status }) => status === "current");
       if (current.length !== 1) fail(403, "cms_scope_denied");

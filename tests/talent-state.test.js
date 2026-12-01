@@ -49,3 +49,5 @@ test('current public master validates and rendering/catalog projection preserve 
   for (const t of m.talents.filter(t => t.visibility === 'public')) talentPage(t, m, data, {});
   assert.deepEqual(m, before);
 });
+
+require("node:test")("terminated talent is never public even with history name approval",()=>{const assert=require("node:assert/strict"),{publicTalents,publicFeed,historyName,assertPrivateUnreferenced}=require("../lib/talent-publication");const t={id:"tal-999999",displayName:"契約解除テスト",activityStatus:{value:"terminated"},visibility:"draft",historyNamePublic:true,accounts:[],aliases:[]};assert.equal(historyName(t),false);assert.equal(publicTalents({talents:[t]}).talents.length,0);assert.equal(publicFeed([{title:t.displayName}],{talents:[t]}).length,0);assert.throws(()=>assertPrivateUnreferenced({talents:[t]},[{visibility:"public",talentIds:[t.id]}]));});

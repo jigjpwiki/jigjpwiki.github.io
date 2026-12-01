@@ -19,7 +19,10 @@ const memberRanks=memberOrder.ranks(displayTalents.talents);
 const { talentPage: renderTalentPage } = require('../lib/talent-details');
 const collaboration = require('../lib/collaboration');
 const collabIndex = collaboration.index(fullTalents.talents,{organizations:fullTalents.organizations,youtubeStreamers:JSON.parse(fs.readFileSync(path.join(root,'data','youtube_streamers.json'),'utf8'))});
-const readFeed = name => publicFeed(JSON.parse(fs.readFileSync(path.join(root,'data',name+'.json'),'utf8')),fullTalents).map(row=>collaboration.project(row,name,collabIndex,memberRanks));
+const readFeed = name => publicFeed(JSON.parse(fs.readFileSync(path.join(root,'data',name+'.json'),'utf8')),fullTalents).map(row=>{
+  const projected=collaboration.project(row,name,collabIndex,memberRanks),owner=collabIndex.byId.get(collaboration.owner(row,name,collabIndex));
+  return owner&&memberOrder.graduated(owner)?{...projected,graduate:true}:projected;
+});
 const { goodsPage, relatedGoods, productPage, campaignPage, isStandalone } = require('../lib/goods-pages');
 const feeds = { youtube: readFeed('youtube'), twitch: readFeed('twitch'), tiktok: readFeed('tiktok') };
 const { loadEvents, projectEvents } = require('../lib/feature-data');

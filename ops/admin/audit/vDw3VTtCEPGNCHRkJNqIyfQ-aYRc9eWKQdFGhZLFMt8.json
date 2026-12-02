@@ -1,0 +1,155 @@
+{
+  "version": 2,
+  "batchId": "vDw3VTtCEPGNCHRkJNqIyfQ-aYRc9eWKQdFGhZLFMt8",
+  "actor": "900122208316251340881522085640042137117242",
+  "createdAt": "2026-12-02T03:37:32.691Z",
+  "baseCommit": "43efba270e1c626ba90aaa6229abc17932a4a0de",
+  "reason": null,
+  "submissionId": "vDw3VTtCEPGNCHRkJNqIyfQ-aYRc9eWKQdFGhZLFMt8",
+  "branch": "admin/change-vDw3VTtCEPGNCHRkJNqIyfQ-aYRc9eWKQdFGhZLFMt8",
+  "operations": [
+    {
+      "operationId": "cms-event-9850d347360644c19d277d06",
+      "entity": "event",
+      "recordId": "evt-000007",
+      "action": "create",
+      "changedFields": [
+        "type",
+        "timing",
+        "starts",
+        "ends",
+        "organizerIds",
+        "relatedOrganizationIds",
+        "groupIds",
+        "talentIds",
+        "lineupComplete",
+        "slots",
+        "videoIds",
+        "streamUrls",
+        "format",
+        "fee",
+        "visibility",
+        "title",
+        "venue",
+        "announcementUrl",
+        "summary",
+        "thumbnailUrl",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "type": "other",
+        "timing": "unknown",
+        "starts": {
+          "precision": "instant",
+          "value": "2026-12-08T09:15:00.000Z"
+        },
+        "ends": {
+          "precision": "instant",
+          "value": "2026-12-08T14:00:00.000Z"
+        },
+        "organizerIds": [],
+        "relatedOrganizationIds": [
+          "org-000003"
+        ],
+        "groupIds": [],
+        "talentIds": [
+          "tal-000005",
+          "tal-000006",
+          "tal-000007",
+          "tal-000008",
+          "tal-000009",
+          "tal-000010",
+          "tal-000011",
+          "tal-000012"
+        ],
+        "lineupComplete": false,
+        "slots": [],
+        "videoIds": [],
+        "streamUrls": [],
+        "format": "online",
+        "fee": {
+          "amount": null,
+          "currency": null,
+          "note": null
+        },
+        "visibility": "public",
+        "title": "Palette Project歌枠リレー Road to “Make it Luminous”",
+        "venue": "パレプロメンバー各チャンネル",
+        "announcementUrl": "https://x.com/PaletteProject_/status/2127596043684413860",
+        "summary": "Palette Project歌枠リレー開催決定🎉\n\n✼••┈┈┈┈••✼••┈┈┈┈••✼\n  6th ワンマンが待ちきれない！\n   Road to “Make it Luminous”\n✼••┈┈┈┈••✼••┈┈┈┈••✼\n【12月8日（火）18:15　START】\n\n✮Palette Project全員でつなぐ歌枠リレーです\n✮各スケジュールはツリーをご確認ください\n\n#パレプロルミナスリレー #パレプロ",
+        "thumbnailUrl": "https://pbs.twimg.com/media/HYWIr4ObMAANgPs.jpg",
+        "id": "evt-000007"
+      }
+    },
+    {
+      "operationId": "cms-event-9760cac6e9dd4a3b93fae9fe",
+      "entity": "event",
+      "recordId": "evt-000008",
+      "action": "create",
+      "changedFields": [
+        "type",
+        "timing",
+        "starts",
+        "ends",
+        "organizerIds",
+        "relatedOrganizationIds",
+        "groupIds",
+        "talentIds",
+        "lineupComplete",
+        "slots",
+        "videoIds",
+        "streamUrls",
+        "format",
+        "fee",
+        "visibility",
+        "title",
+        "venue",
+        "announcementUrl",
+        "summary",
+        "thumbnailUrl",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "type": "other",
+        "timing": "unknown",
+        "starts": {
+          "precision": "instant",
+          "value": "2027-02-14T06:00:00.000Z"
+        },
+        "ends": {
+          "precision": "instant",
+          "value": "2027-02-14T08:00:00.000Z"
+        },
+        "organizerIds": [],
+        "relatedOrganizationIds": [
+          "org-000003"
+        ],
+        "groupIds": [],
+        "talentIds": [
+          "tal-000007",
+          "tal-000008",
+          "tal-000011"
+        ],
+        "lineupComplete": false,
+        "slots": [],
+        "videoIds": [],
+        "streamUrls": [],
+        "format": "hybrid",
+        "fee": {
+          "amount": 3000,
+          "currency": "JPY",
+          "note": null
+        },
+        "visibility": "public",
+        "title": "Palette Project PRESENTS 「Sweet♡Canvas」",
+        "venue": "品川ザ・グランドホール",
+        "announcementUrl": "https://x.com/PaletteProject_/status/2122661031805878696",
+        "summary": "＼🍫イベント開催決定🍫／\n\nPalette Project PRESENTS\n「Sweet♡Canvas」\n\n🗓️2027年2月14日(日)\n📍品川ザ・グランドホール\n🎤出演：Sputrip（暁月クララ、常磐カナメ、香鳴ハノン）\n\nバレンタイン限定オリジナルチョコ付き♡\n\n続報をお楽しみに💝\n#パレプロ",
+        "thumbnailUrl": "https://pbs.twimg.com/media/HXNa5EZa4AA_Dq-.jpg",
+        "id": "evt-000008"
+      }
+    }
+  ]
+}

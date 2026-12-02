@@ -1599,7 +1599,7 @@
     "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
     "title": "【♯19アイコン描き】アイコン描き！🌟2026年のうちにやっておきたいこと考えたりしながら描きます🎶✨【＃パレデミア学園】＃せなりるライブ #vtuber",
     "date": "2026-12-02T13:01:11.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/inSho2oWMY8/mqdefault.jpg?v=6b101273",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
@@ -1640,7 +1640,7 @@
     "date": "2026-12-02T13:40:19.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/27FTe-I6zUY/mqdefault.jpg?v=6b101f2a",
+    "thumbnail": "https://i.ytimg.com/vi/27FTe-I6zUY/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=27FTe-I6zUY"
   },
@@ -1720,6 +1720,18 @@
     "url": "https://www.youtube.com/watch?v=JO4t9Zda_Ao"
   },
   {
+    "videoId": "3mKleMpBgBw",
+    "name": "香桜あんにん",
+    "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
+    "title": "【ささやきホラー実況】どんなに怖くても叫んではいけない つぐのひ 初見プレイ　※ネタバレあり #あんにんたいむ #197【パレデミア学園/香桜あんにん/＃新人VTuber】",
+    "date": "2026-12-02T17:04:42.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/3mKleMpBgBw/mqdefault.jpg?v=6b104faa",
+    "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=3mKleMpBgBw"
+  },
+  {
     "videoId": "wVCCWkOmGlQ",
     "name": "桜庭羽奈",
     "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
@@ -1778,6 +1790,18 @@
     "thumbnail": "https://i.ytimg.com/vi/P450xxkOZl4/mqdefault.jpg?v=6b102e70",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=P450xxkOZl4"
+  },
+  {
+    "videoId": "zFKrFOqgKEA",
+    "name": "猫乃間うと",
+    "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
+    "title": "【ほの暮しの庭】#82 🌸4年目の春🌸ストーリー完結後の村でスローライフを満喫したい朝活【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
+    "date": "2026-12-02T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/zFKrFOqgKEA/mqdefault.jpg?v=6b104ce0",
+    "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=zFKrFOqgKEA"
   },
   {
     "videoId": "MPSR8qMTqfY",

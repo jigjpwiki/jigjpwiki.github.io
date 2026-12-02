@@ -1832,7 +1832,7 @@
     "youtubeid": "UCy4tS4QJSyI-VOr9ImBEveg",
     "title": "【雑談♡】おはなししよう　冬星れんこん/パレデミア学園　#新人vtuber",
     "date": "2026-12-02T09:00:32.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/96IsmVdqCGs/mqdefault.jpg?v=6b0fdd84",
     "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
@@ -1878,28 +1878,28 @@
     "url": "https://www.youtube.com/watch?v=6Yw5bZh_78c"
   },
   {
-    "videoId": "je8CNIiWxhI",
-    "name": "銘兎目あう",
-    "youtubeid": "UCpr-9ssUUgSb0EpDA8bRuTA",
-    "title": "【Project Zomboid】#3PZ スト鯖 ２日目🧟‍♀️助けて～🔰【#銘兎目あう/#ぷろのゔぁ】#VTuber",
-    "date": "2026-12-02T10:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/je8CNIiWxhI/mqdefault.jpg?v=6b0ed505",
-    "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=je8CNIiWxhI"
-  },
-  {
     "videoId": "UoXYskpUzJo",
     "name": "水透ユウ",
     "youtubeid": "UCOah55SQYynzPgQQ4wxuzkA",
     "title": "【#ブループロトコルスターレゾナンス  】参加〇 完全初見🔰～＃１３最終回ラストスパート編～【水透ユウ】【PR/ぶいきゃす】",
-    "date": "2026-12-02T10:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-02T10:00:18.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/UoXYskpUzJo/mqdefault.jpg?v=6b0fe8f0",
     "channelIcon": "https://yt3.ggpht.com/eVD8Ygm7KVyh3dvWnyebfYlbYpD13ZYQ-Bos8WdR5LDE61A3svHVHCLEY-rM3IQgw9O4uvdd=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=UoXYskpUzJo"
+  },
+  {
+    "videoId": "je8CNIiWxhI",
+    "name": "銘兎目あう",
+    "youtubeid": "UCpr-9ssUUgSb0EpDA8bRuTA",
+    "title": "【Project Zomboid】#3PZ スト鯖 ２日目🧟‍♀️助けて～🔰【#銘兎目あう/#ぷろのゔぁ】#VTuber",
+    "date": "2026-12-02T10:01:13.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/je8CNIiWxhI/mqdefault.jpg?v=6b0ed505",
+    "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=je8CNIiWxhI"
   },
   {
     "videoId": "wG8Qcf3zzGQ",
@@ -2069,7 +2069,7 @@
     "date": "2026-12-31T15:00:00.000Z",
     "status": "upcoming",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/wvO4pBQRIpg/mqdefault.jpg?v=6b0f69b5",
+    "thumbnail": "https://i.ytimg.com/vi/wvO4pBQRIpg/mqdefault.jpg?v=6b0fef41",
     "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=wvO4pBQRIpg"
   },

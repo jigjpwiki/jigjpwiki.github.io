@@ -1,0 +1,179 @@
+{
+  "version": 2,
+  "batchId": "UP3lAqz7JseT_enxVnXBGkSNe7dE0O3_6UlEKNqt2rU",
+  "actor": "900122208316251340881522085640042137117242",
+  "createdAt": "2026-12-02T03:51:19.710Z",
+  "baseCommit": "c4c6652541f87b3657bc6896f2be9c44dfbc8195",
+  "reason": null,
+  "submissionId": "UP3lAqz7JseT_enxVnXBGkSNe7dE0O3_6UlEKNqt2rU",
+  "branch": "admin/change-UP3lAqz7JseT_enxVnXBGkSNe7dE0O3_6UlEKNqt2rU",
+  "operations": [
+    {
+      "operationId": "cms-event-1d5d8b3c5f0348c681d23e74",
+      "entity": "event",
+      "recordId": "evt-000009",
+      "action": "create",
+      "changedFields": [
+        "type",
+        "timing",
+        "starts",
+        "ends",
+        "organizerIds",
+        "relatedOrganizationIds",
+        "groupIds",
+        "talentIds",
+        "lineupComplete",
+        "slots",
+        "videoIds",
+        "streamUrls",
+        "format",
+        "fee",
+        "visibility",
+        "title",
+        "venue",
+        "announcementUrl",
+        "summary",
+        "thumbnailUrl",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "type": "other",
+        "timing": "unknown",
+        "starts": {
+          "precision": "instant",
+          "value": "2026-11-26T12:00:00.000Z"
+        },
+        "ends": {
+          "precision": "unknown",
+          "value": null
+        },
+        "organizerIds": [],
+        "relatedOrganizationIds": [
+          "org-000001"
+        ],
+        "groupIds": [],
+        "talentIds": [
+          "tal-000014",
+          "tal-000018"
+        ],
+        "lineupComplete": false,
+        "slots": [],
+        "videoIds": [],
+        "streamUrls": [
+          "https://www.twitch.tv/videos/2941253996"
+        ],
+        "format": "online",
+        "fee": {
+          "amount": null,
+          "currency": null,
+          "note": null
+        },
+        "visibility": "public",
+        "title": "STREET FIGHTER 6  3on3イベント 「なかあうCUP」",
+        "venue": "オンライン",
+        "announcementUrl": "https://x.com/41futon/status/2120843771000848716",
+        "summary": "📅開催日時\n2026年11月26日（木）21:00～\n\n🎮ゲームタイトル\nSTREET FIGHTER 6\n\n🌷主催\nProForma Nova\nなかもとおまち / 銘兎目あう\n\n🎤実況・MC\nなかもとおまち (#41futon)\n銘兎目あう(#Metome_Au)\n\n🎙️解説\nうりょ(#uryoryon)",
+        "thumbnailUrl": "https://pbs.twimg.com/media/HW7AI56boAAx6rv.jpg",
+        "id": "evt-000009"
+      }
+    },
+    {
+      "operationId": "cms-event-44b4aa8b18be45a399759ca4",
+      "entity": "event",
+      "recordId": "evt-000001",
+      "action": "edit",
+      "changedFields": [
+        "format"
+      ],
+      "before": {
+        "organizerIds": [
+          "org-000003"
+        ],
+        "relatedOrganizationIds": [],
+        "groupIds": [],
+        "lineupComplete": false,
+        "streamUrls": [],
+        "slots": [],
+        "visibility": "public",
+        "id": "evt-000001",
+        "title": "Palette Project 6th One Man Live -Make it Luminous-",
+        "type": "concert",
+        "starts": {
+          "precision": "instant",
+          "value": "2026-12-26T09:00:00Z"
+        },
+        "ends": {
+          "precision": "instant",
+          "value": "2026-12-26T11:00:00Z"
+        },
+        "timing": "scheduled",
+        "talentIds": [
+          "tal-000008",
+          "tal-000005",
+          "tal-000007",
+          "tal-000010",
+          "tal-000009",
+          "tal-000012",
+          "tal-000011",
+          "tal-000006"
+        ],
+        "announcementUrl": "https://paletteproject.jp/makeitluminous/",
+        "videoIds": [],
+        "format": "onsite",
+        "venue": "品川インターシティホール",
+        "fee": {
+          "amount": 8500,
+          "currency": "JPY",
+          "note": "通常チケット。別券種・手数料・販売条件は公式サイトをご確認ください。"
+        },
+        "summary": "開場17:00、開演18:00、終了20:00予定。",
+        "thumbnailUrl": "https://pbs.twimg.com/media/HVEpVQqaUAA8XHA?format=jpg&name=large"
+      },
+      "after": {
+        "organizerIds": [
+          "org-000003"
+        ],
+        "relatedOrganizationIds": [],
+        "groupIds": [],
+        "lineupComplete": false,
+        "streamUrls": [],
+        "slots": [],
+        "visibility": "public",
+        "id": "evt-000001",
+        "title": "Palette Project 6th One Man Live -Make it Luminous-",
+        "type": "concert",
+        "starts": {
+          "precision": "instant",
+          "value": "2026-12-26T09:00:00Z"
+        },
+        "ends": {
+          "precision": "instant",
+          "value": "2026-12-26T11:00:00Z"
+        },
+        "timing": "scheduled",
+        "talentIds": [
+          "tal-000008",
+          "tal-000005",
+          "tal-000007",
+          "tal-000010",
+          "tal-000009",
+          "tal-000012",
+          "tal-000011",
+          "tal-000006"
+        ],
+        "announcementUrl": "https://paletteproject.jp/makeitluminous/",
+        "videoIds": [],
+        "format": "hybrid",
+        "venue": "品川インターシティホール",
+        "fee": {
+          "amount": 8500,
+          "currency": "JPY",
+          "note": "通常チケット。別券種・手数料・販売条件は公式サイトをご確認ください。"
+        },
+        "summary": "開場17:00、開演18:00、終了20:00予定。",
+        "thumbnailUrl": "https://pbs.twimg.com/media/HVEpVQqaUAA8XHA?format=jpg&name=large"
+      }
+    }
+  ]
+}

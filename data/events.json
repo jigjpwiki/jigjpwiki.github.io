@@ -35,7 +35,7 @@
       ],
       "announcementUrl": "https://paletteproject.jp/makeitluminous/",
       "videoIds": [],
-      "format": "onsite",
+      "format": "hybrid",
       "venue": "品川インターシティホール",
       "fee": {
         "amount": 8500,
@@ -327,6 +327,46 @@
       "summary": "＼🍫イベント開催決定🍫／\n\nPalette Project PRESENTS\n「Sweet♡Canvas」\n\n🗓️2027年2月14日(日)\n📍品川ザ・グランドホール\n🎤出演：Sputrip（暁月クララ、常磐カナメ、香鳴ハノン）\n\nバレンタイン限定オリジナルチョコ付き♡\n\n続報をお楽しみに💝\n#パレプロ",
       "thumbnailUrl": "https://pbs.twimg.com/media/HXNa5EZa4AA_Dq-.jpg",
       "id": "evt-000008"
+    },
+    {
+      "type": "other",
+      "timing": "unknown",
+      "starts": {
+        "precision": "instant",
+        "value": "2026-11-26T12:00:00.000Z"
+      },
+      "ends": {
+        "precision": "unknown",
+        "value": null
+      },
+      "organizerIds": [],
+      "relatedOrganizationIds": [
+        "org-000001"
+      ],
+      "groupIds": [],
+      "talentIds": [
+        "tal-000014",
+        "tal-000018"
+      ],
+      "lineupComplete": false,
+      "slots": [],
+      "videoIds": [],
+      "streamUrls": [
+        "https://www.twitch.tv/videos/2941253996"
+      ],
+      "format": "online",
+      "fee": {
+        "amount": null,
+        "currency": null,
+        "note": null
+      },
+      "visibility": "public",
+      "title": "STREET FIGHTER 6  3on3イベント 「なかあうCUP」",
+      "venue": "オンライン",
+      "announcementUrl": "https://x.com/41futon/status/2120843771000848716",
+      "summary": "📅開催日時\n2026年11月26日（木）21:00～\n\n🎮ゲームタイトル\nSTREET FIGHTER 6\n\n🌷主催\nProForma Nova\nなかもとおまち / 銘兎目あう\n\n🎤実況・MC\nなかもとおまち (#41futon)\n銘兎目あう(#Metome_Au)\n\n🎙️解説\nうりょ(#uryoryon)",
+      "thumbnailUrl": "https://pbs.twimg.com/media/HW7AI56boAAx6rv.jpg",
+      "id": "evt-000009"
     }
   ]
 }

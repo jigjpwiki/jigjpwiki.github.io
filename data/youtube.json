@@ -1453,7 +1453,7 @@
     "date": "2026-12-02T11:31:13.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/t3GonhyZo4g/mqdefault.jpg?v=6b0ffce2",
+    "thumbnail": "https://i.ytimg.com/vi/t3GonhyZo4g/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=t3GonhyZo4g"
   },
@@ -1852,18 +1852,6 @@
     "url": "https://www.youtube.com/watch?v=8u6KvK4uXCE"
   },
   {
-    "videoId": "jS7U6z-Wa8k",
-    "name": "新巻るろな",
-    "youtubeid": "UCUd4wJjvPQflbLnsk_YHleA",
-    "title": "【 #朝活 】一週間ぶりの朝配信【新巻るろな／パレデミア学園】#VTuber #雑談",
-    "date": "2026-12-02T23:34:19.000Z",
-    "status": "live",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/jS7U6z-Wa8k/mqdefault.jpg?v=6b10aa88",
-    "channelIcon": "https://yt3.ggpht.com/-4sLuWCih-DlfhpwpDQEuB6eupCB6kTImkIPmKnh54vu5I0F49RkveNQGiqy0p8t0GDU6eiegGE=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=jS7U6z-Wa8k"
-  },
-  {
     "videoId": "MPSR8qMTqfY",
     "name": "無月いお",
     "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
@@ -1910,6 +1898,24 @@
     "thumbnail": "https://i.ytimg.com/vi/H5Zfj2sreOs/mqdefault.jpg?v=6b103f68",
     "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=H5Zfj2sreOs"
+  },
+  {
+    "videoId": "C6obFwJguww",
+    "name": "堂下さとり",
+    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
+    "title": "【コラボ】ラーメン屋共同経営【堂下さとり/パレデミア学園】",
+    "date": "2026-12-03T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/C6obFwJguww/mqdefault.jpg?v=6b10c4a1",
+    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=C6obFwJguww",
+    "descriptionPartnerIds": [
+      "tal-000071",
+      "tal-000067",
+      "tal-000062",
+      "tal-000055"
+    ]
   },
   {
     "videoId": "HncKygtZIrs",

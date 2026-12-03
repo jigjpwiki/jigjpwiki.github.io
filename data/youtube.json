@@ -1585,7 +1585,7 @@
     "date": "2026-12-03T12:01:44.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/C6obFwJguww/mqdefault.jpg?v=6b10c4a1",
+    "thumbnail": "https://i.ytimg.com/vi/C6obFwJguww/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=C6obFwJguww",
     "descriptionPartnerIds": [
@@ -1615,7 +1615,7 @@
     "date": "2026-12-03T12:08:13.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/zd_ybxthgEg/mqdefault.jpg?v=6b11572a",
+    "thumbnail": "https://i.ytimg.com/vi/zd_ybxthgEg/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=zd_ybxthgEg"
   },
@@ -1649,7 +1649,7 @@
     "youtubeid": "UCay6Y3oEoiC6ZEE2G0UZu_A",
     "title": "【作業】ちょこっとやる【#パレプロ #香鳴ハノン】",
     "date": "2026-12-03T14:03:24.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/kqrXHP5UeOc/mqdefault.jpg?v=6b1175c8",
     "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
@@ -1690,6 +1690,30 @@
     "thumbnail": "https://i.ytimg.com/vi/_npbWLl6W6w/mqdefault.jpg?v=6b11855d",
     "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=_npbWLl6W6w"
+  },
+  {
+    "videoId": "92-oGlPc0QE",
+    "name": "相栖るじゅ",
+    "youtubeid": "UCrpdBoGpa6g2WEtRWsIlhDQ",
+    "title": "【合いの手練習歌枠】リアイベ（架空）の練習しちゃお！【相栖るじゅ/パレデミア学園】",
+    "date": "2026-12-03T15:45:05.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/92-oGlPc0QE/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=92-oGlPc0QE"
+  },
+  {
+    "videoId": "HztLMOAr_A8",
+    "name": "藤森ちとせ",
+    "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
+    "title": "【雑談】ロズブレちゃんとオフコラボお喋りするらしい🥀【#vtuber 】#ちとせらいぶ #パレデミア学園",
+    "date": "2026-12-03T15:45:38.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/HztLMOAr_A8/mqdefault.jpg?v=6b118c69",
+    "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=HztLMOAr_A8"
   },
   {
     "videoId": "SmVXoPQOUgI",
@@ -1906,18 +1930,6 @@
     "thumbnail": "https://i.ytimg.com/vi/r_29UwjiiBI/mqdefault.jpg?v=6b0d9cb2",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=r_29UwjiiBI"
-  },
-  {
-    "videoId": "47uph6tGmkg",
-    "name": "天辻ゆらぐ",
-    "youtubeid": "UCeOFQCn_QZJMTszlRYRg3rQ",
-    "title": "運動会グッズ限定受注販売中🏃11/30(月)23:59まで！【天辻ゆらぐ/パレデミア学園】 #新人Vtuber #ゆらぐっどたいむ",
-    "date": "2027-08-31T14:59:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/47uph6tGmkg/mqdefault.jpg?v=6b05a76e",
-    "channelIcon": "https://yt3.ggpht.com/Am7YiPKV2mx_EEJ8AGa3NXbU8sHgrB6sX4AnL75tKxTJq2MtA18t3NVK3S9-h6d3UKZHy7Bh=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=47uph6tGmkg"
   },
   {
     "videoId": "paxNCK9lT-0",

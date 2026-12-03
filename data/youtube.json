@@ -1517,7 +1517,7 @@
     "date": "2026-12-02T12:00:37.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/iHEUaaS46II/mqdefault.jpg?v=6b0ffeae",
+    "thumbnail": "https://i.ytimg.com/vi/iHEUaaS46II/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=iHEUaaS46II"
   },
@@ -1613,7 +1613,7 @@
     "date": "2026-12-02T13:01:45.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/Jn7H_M9syE4/mqdefault.jpg?v=6b0f04d0",
+    "thumbnail": "https://i.ytimg.com/vi/Jn7H_M9syE4/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/sYbvo_2nSCW162VEArIwu7v1B3bl159gmEnGgGei8I8drc4l7huPP7q6aWZ4AfXi5wTMACmGow=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Jn7H_M9syE4"
   },
@@ -1761,7 +1761,7 @@
     "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
     "title": "【 毎日朝活 】初見さん大歓迎✨もくもくよーび！300人におはよう言いたいっ＆全員の名前呼ぶ朝活🌷【 花晴りら / パレデミア学園 】#れりライブ #新人vtuber",
     "date": "2026-12-02T21:59:47.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/5xqjgB_9Jxk/mqdefault.jpg?v=6b0feb9c",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
@@ -1852,28 +1852,28 @@
     "url": "https://www.youtube.com/watch?v=8u6KvK4uXCE"
   },
   {
-    "videoId": "MPSR8qMTqfY",
-    "name": "無月いお",
-    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
-    "title": "【#低音女子】コーヒー飲みながらちる雑談《#パレデミア学園》#雑談#新人VTuber#vtuber#縦型Live#初見さん大歓迎",
-    "date": "2026-12-03T03:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/MPSR8qMTqfY/mqdefault.jpg?v=6b102ec8",
-    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=MPSR8qMTqfY"
-  },
-  {
     "videoId": "p1xhkuqA04o",
     "name": "瀬奈りるか",
     "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
     "title": "【#2 テニスの王子様ドキドキサバイバル】クリアまでやりたい！開業医の息子と恋愛する🎾※ネタバレ注意【＃パレデミア学園】＃せなりるライブ",
-    "date": "2026-12-03T03:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-03T03:00:41.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/p1xhkuqA04o/mqdefault.jpg?v=6b1081e5",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=p1xhkuqA04o"
+  },
+  {
+    "videoId": "MPSR8qMTqfY",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "【#低音女子】コーヒー飲みながらちる雑談《#パレデミア学園》#雑談#新人VTuber#vtuber#縦型Live#初見さん大歓迎",
+    "date": "2026-12-03T03:01:25.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/MPSR8qMTqfY/mqdefault.jpg?v=6b102ec8",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=MPSR8qMTqfY"
   },
   {
     "videoId": "HDDI9lRfNOI",

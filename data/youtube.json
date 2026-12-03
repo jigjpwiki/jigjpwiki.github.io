@@ -1376,7 +1376,7 @@
     "date": "2026-12-03T05:16:02.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/4Rg669DHSBU/mqdefault.jpg?v=6b10fa6c",
+    "thumbnail": "https://i.ytimg.com/vi/4Rg669DHSBU/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=4Rg669DHSBU"
   },
@@ -1520,7 +1520,7 @@
     "date": "2026-12-03T11:30:34.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/nfi4U8yTe0o/mqdefault.jpg?v=6b115179",
+    "thumbnail": "https://i.ytimg.com/vi/nfi4U8yTe0o/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=nfi4U8yTe0o"
   },
@@ -1568,7 +1568,7 @@
     "date": "2026-12-03T12:01:02.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/vo8SlN6DnOo/mqdefault.jpg?v=6b111b1f",
+    "thumbnail": "https://i.ytimg.com/vi/vo8SlN6DnOo/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=vo8SlN6DnOo",
     "descriptionPartnerIds": [
@@ -1651,7 +1651,7 @@
     "date": "2026-12-03T14:03:24.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/kqrXHP5UeOc/mqdefault.jpg?v=6b1175c8",
+    "thumbnail": "https://i.ytimg.com/vi/kqrXHP5UeOc/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=kqrXHP5UeOc"
   },
@@ -1774,6 +1774,18 @@
     "thumbnail": "https://i.ytimg.com/vi/x9wPmcMRw8U/mqdefault.jpg?v=6b11a1e9",
     "channelIcon": "https://yt3.ggpht.com/6QXGvenKC_ssgHLjSjbxboEcVDgYLRoG529bCe5qbXnBc0Va-2qWJ2xvg3A7hOSQlOG0r5F9=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=x9wPmcMRw8U"
+  },
+  {
+    "videoId": "HRW8gDlmuWE",
+    "name": "江波キョウカ",
+    "youtubeid": "UChpkyQ3O21OnkcMcgCoNHCg",
+    "title": "꒰ঌ 歌枠 ┆ 冬に聴きたい曲を歌っちゃうぞ⛄【 #江波キョウカ / パレプロ 】",
+    "date": "2026-12-04T02:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/HRW8gDlmuWE/mqdefault.jpg?v=6b11ae59",
+    "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=HRW8gDlmuWE"
   },
   {
     "videoId": "DP03obq5ub8",

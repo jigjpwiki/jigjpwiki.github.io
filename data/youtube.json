@@ -1907,7 +1907,7 @@
     "date": "2026-12-03T07:29:35.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/fnY2bMDjXDg/mqdefault.jpg?v=6b1113fa",
+    "thumbnail": "https://i.ytimg.com/vi/fnY2bMDjXDg/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=fnY2bMDjXDg"
   },
@@ -1991,17 +1991,82 @@
     "date": "2026-12-03T11:07:52.000Z",
     "status": "live",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/aE_7GmXZaTo/mqdefault.jpg?v=9",
+    "thumbnail": "https://i.ytimg.com/vi/aE_7GmXZaTo/mqdefault.jpg?v=12",
     "channelIcon": "https://yt3.ggpht.com/INy08-sy4lc_VdFTnVS-UPNN_GEq6QlR7G4csb265LOfP97BLr1C7Z8uqU9CX28UILGPsrqTmiQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=aE_7GmXZaTo"
+  },
+  {
+    "videoId": "nfi4U8yTe0o",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "【高評価123目指す！】「伯方の塩」の音色で大喜利大会！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
+    "date": "2026-12-03T11:30:34.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/nfi4U8yTe0o/mqdefault.jpg?v=6b115179",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=nfi4U8yTe0o"
+  },
+  {
+    "videoId": "qoiHfCbLKnU",
+    "name": "緋雨柚",
+    "youtubeid": "UCrB-SfrqB5ChY8aAT99grXw",
+    "title": "【Japanese Ramen Simulator】ラーメン屋経営します！！！！【パレデミア学園/緋雨柚】",
+    "date": "2026-12-03T11:59:59.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/qoiHfCbLKnU/mqdefault.jpg?v=6b115216",
+    "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=qoiHfCbLKnU"
+  },
+  {
+    "videoId": "8aRpNnsbz1A",
+    "name": "鈴木沙透",
+    "youtubeid": "UCj5nRzNFXZn9GRhITRkKElA",
+    "title": "【Japanese Ramen Simulator】トロイの木馬でラーメン屋経営【パレデミア学園/鈴木沙透】",
+    "date": "2026-12-03T12:00:11.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/8aRpNnsbz1A/mqdefault.jpg?v=6b113455",
+    "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=8aRpNnsbz1A"
+  },
+  {
+    "videoId": "XYvsH3VgEOc",
+    "name": "猫乃間うと",
+    "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
+    "title": "【Japanese Ramen Simulator】ラーメン屋さん始めました！【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
+    "date": "2026-12-03T12:00:22.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/XYvsH3VgEOc/mqdefault.jpg?v=6b113dcf",
+    "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=XYvsH3VgEOc"
+  },
+  {
+    "videoId": "vo8SlN6DnOo",
+    "name": "瀬奈りるか",
+    "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
+    "title": "【Japanese Ramen Simulator】ラーメン屋さん、3度目の正直でついに開店します！🌟パレ学生５人でラーメンコラボ！🍜【パレデミア学園】 ＃せなりるライブ",
+    "date": "2026-12-03T12:01:02.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/vo8SlN6DnOo/mqdefault.jpg?v=6b111b1f",
+    "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=vo8SlN6DnOo",
+    "descriptionPartnerIds": [
+      "tal-000062",
+      "tal-000028",
+      "tal-000067"
+    ]
   },
   {
     "videoId": "C6obFwJguww",
     "name": "堂下さとり",
     "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
     "title": "【コラボ】ラーメン屋共同経営【堂下さとり/パレデミア学園】",
-    "date": "2026-12-03T12:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-03T12:01:44.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/C6obFwJguww/mqdefault.jpg?v=6b10c4a1",
     "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
@@ -2014,57 +2079,28 @@
     ]
   },
   {
-    "videoId": "vo8SlN6DnOo",
-    "name": "瀬奈りるか",
-    "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
-    "title": "【Japanese Ramen Simulator】ラーメン屋さん、3度目の正直でついに開店します！🌟パレ学生５人でラーメンコラボ！🍜【パレデミア学園】 ＃せなりるライブ",
-    "date": "2026-12-03T12:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/vo8SlN6DnOo/mqdefault.jpg?v=6b111b1f",
-    "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=vo8SlN6DnOo",
-    "descriptionPartnerIds": [
-      "tal-000062",
-      "tal-000028",
-      "tal-000067"
-    ]
-  },
-  {
-    "videoId": "XYvsH3VgEOc",
-    "name": "猫乃間うと",
-    "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
-    "title": "【Japanese Ramen Simulator】ラーメン屋さん始めました！【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
-    "date": "2026-12-03T12:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/XYvsH3VgEOc/mqdefault.jpg?v=6b113dcf",
-    "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=XYvsH3VgEOc"
-  },
-  {
-    "videoId": "8aRpNnsbz1A",
-    "name": "鈴木沙透",
-    "youtubeid": "UCj5nRzNFXZn9GRhITRkKElA",
-    "title": "【Japanese Ramen Simulator】トロイの木馬でラーメン屋経営【パレデミア学園/鈴木沙透】",
-    "date": "2026-12-03T12:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/8aRpNnsbz1A/mqdefault.jpg?v=6b113455",
-    "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=8aRpNnsbz1A"
-  },
-  {
     "videoId": "zbYTg4J182s",
     "name": "雪紫誉",
     "youtubeid": "UCdbYinKlpkB_uMt_wPmYcsw",
     "title": "【#ゲーム】時間が死ぬほど溶けるゲームやってく！#vampiresurvivors  #初見さん大歓迎 ◎【#パレデミア学園/#ゆきむらじお】＃新人VTuber＃雑談#耐久",
-    "date": "2026-12-03T12:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-03T12:02:34.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/zbYTg4J182s/mqdefault.jpg?v=6b114957",
     "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=zbYTg4J182s"
+  },
+  {
+    "videoId": "zd_ybxthgEg",
+    "name": "冬星れんこん",
+    "youtubeid": "UCy4tS4QJSyI-VOr9ImBEveg",
+    "title": "＃82【モンハンワイルズ】　参加型☆ゴグマ周回しよう！！　雑魚ガンサー(勉強中)　　冬星れんこん/パレデミア学園 　#モンスターハンターワイルズ　#新人vtuber",
+    "date": "2026-12-03T12:08:13.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/zd_ybxthgEg/mqdefault.jpg?v=6b11572a",
+    "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=zd_ybxthgEg"
   },
   {
     "videoId": "HncKygtZIrs",
@@ -2113,6 +2149,18 @@
     "thumbnail": "https://i.ytimg.com/vi/QaoPGCCdXN4/mqdefault.jpg?v=6b0cf07b",
     "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QaoPGCCdXN4"
+  },
+  {
+    "videoId": "Y0YYjBsRePU",
+    "name": "常磐カナメ",
+    "youtubeid": "UCbNEgJIF_ADD9e8-q7SoxCg",
+    "title": "【Öoo】あたしの頭が柔らかければ今日完結できるはずのｳｩ~!【パレプロ/常磐カナメ】",
+    "date": "2026-12-07T13:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/Y0YYjBsRePU/mqdefault.jpg?v=6b11528e",
+    "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=Y0YYjBsRePU"
   },
   {
     "videoId": "xJjjdVi7rBY",

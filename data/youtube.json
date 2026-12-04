@@ -1363,7 +1363,7 @@
     "date": "2026-12-04T09:01:16.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/5a0UNlxn_OE/mqdefault.jpg?v=6b127b27",
+    "thumbnail": "https://i.ytimg.com/vi/5a0UNlxn_OE/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=5a0UNlxn_OE"
   },
@@ -1817,7 +1817,7 @@
     "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
     "title": "【おはよう100目標！】休みの日も早起き！みんなのおはよう待ってます！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
     "date": "2026-12-04T21:29:31.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/YBGBWiiP7W8/mqdefault.jpg?v=6b12c55c",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
@@ -1884,18 +1884,6 @@
     "url": "https://www.youtube.com/watch?v=oBAdzcx0NqQ"
   },
   {
-    "videoId": "6ATdFsXGEUM",
-    "name": "新巻るろな",
-    "youtubeid": "UCUd4wJjvPQflbLnsk_YHleA",
-    "title": "【 #朝活 】DokiDoki☆ASAKATSU Club!【新巻るろな／パレデミア学園】#VTuber #雑談",
-    "date": "2026-12-04T22:45:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/6ATdFsXGEUM/mqdefault.jpg?v=6b1333ef",
-    "channelIcon": "https://yt3.ggpht.com/-4sLuWCih-DlfhpwpDQEuB6eupCB6kTImkIPmKnh54vu5I0F49RkveNQGiqy0p8t0GDU6eiegGE=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=6ATdFsXGEUM"
-  },
-  {
     "videoId": "VCVU7HKAy_c",
     "name": "翡翠あかね",
     "youtubeid": "UCaADm-qI6khKDIX8AIek1-w",
@@ -1906,6 +1894,30 @@
     "thumbnail": "https://i.ytimg.com/vi/VCVU7HKAy_c/mqdefault.jpg?v=6b12f5f8",
     "channelIcon": "https://yt3.ggpht.com/2E-UxKp7QECcvHR_COfspS7CdTnTxUHM9TRVCA7HPy_wdEfSwcZOxW0NIIKElrXq8J7bR_Huxw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=VCVU7HKAy_c"
+  },
+  {
+    "videoId": "j4DZOrj83PQ",
+    "name": "夕凪万夜",
+    "youtubeid": "UCJLYktDEOak1rSOGRVRKlLQ",
+    "title": "【チャンネル登録1310人目標】おはよう言いたい！！9：00まで！！珍しいプチ朝活【パレデミア学園/夕凪万夜】",
+    "date": "2026-12-04T23:09:51.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/j4DZOrj83PQ/mqdefault.jpg?v=6b1347f3",
+    "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=j4DZOrj83PQ"
+  },
+  {
+    "videoId": "6ATdFsXGEUM",
+    "name": "新巻るろな",
+    "youtubeid": "UCUd4wJjvPQflbLnsk_YHleA",
+    "title": "【 #朝活 】DokiDoki☆ASAKATSU Club!【新巻るろな／パレデミア学園】#VTuber #雑談",
+    "date": "2026-12-04T23:22:42.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/6ATdFsXGEUM/mqdefault.jpg?v=6b1333ef",
+    "channelIcon": "https://yt3.ggpht.com/-4sLuWCih-DlfhpwpDQEuB6eupCB6kTImkIPmKnh54vu5I0F49RkveNQGiqy0p8t0GDU6eiegGE=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=6ATdFsXGEUM"
   },
   {
     "videoId": "S31DkpdqV8M",

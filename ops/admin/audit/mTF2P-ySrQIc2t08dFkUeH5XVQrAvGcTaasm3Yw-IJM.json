@@ -1,0 +1,835 @@
+{
+  "version": 2,
+  "batchId": "mTF2P-ySrQIc2t08dFkUeH5XVQrAvGcTaasm3Yw-IJM",
+  "actor": "900122208316251340881522085640042137117242",
+  "createdAt": "2026-12-04T01:16:05.977Z",
+  "baseCommit": "1fb6d93fae308796a53d86f0a0dd6c0fb82aa49a",
+  "reason": null,
+  "submissionId": "mTF2P-ySrQIc2t08dFkUeH5XVQrAvGcTaasm3Yw-IJM",
+  "branch": "admin/change-mTF2P-ySrQIc2t08dFkUeH5XVQrAvGcTaasm3Yw-IJM",
+  "operations": [
+    {
+      "operationId": "cms-musicvideo-4c059bebbf234e2e86d10edd",
+      "entity": "musicVideo",
+      "recordId": "mv-000064",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000008"
+        ],
+        "visibility": "public",
+        "youtubeId": "cRwde4E51t8",
+        "type": "collaboration",
+        "songId": "song-000117",
+        "registeredAt": "2026-12-04T01:03:45.031Z",
+        "rawSongTitle": "HAPPYの魔法☆☆",
+        "id": "mv-000064"
+      }
+    },
+    {
+      "operationId": "cms-media-4c059bebbf234e2e86d10edd",
+      "entity": "video",
+      "recordId": "cRwde4E51t8",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "cRwde4E51t8",
+        "channelId": "UC7yNXdp7H9uqpK4kvf4yI_w",
+        "title": "HAPPYの魔法☆☆ (feat. 暁月クララ)",
+        "publishedAt": "2021-05-27T10:30:44.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-c9b3726decd74d61997a389c",
+      "entity": "musicVideo",
+      "recordId": "mv-000065",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000008"
+        ],
+        "visibility": "public",
+        "youtubeId": "RRjXsqCc_jM",
+        "type": "collaboration",
+        "songId": "song-000118",
+        "registeredAt": "2026-12-04T01:04:54.983Z",
+        "rawSongTitle": "smile!!",
+        "id": "mv-000065"
+      }
+    },
+    {
+      "operationId": "cms-media-c9b3726decd74d61997a389c",
+      "entity": "video",
+      "recordId": "RRjXsqCc_jM",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "RRjXsqCc_jM",
+        "channelId": "UCJj26bQ8jdD-9LL80f3_1XA",
+        "title": "【full MV】fono feat.暁月クララ/smile!!",
+        "publishedAt": "2024-10-09T10:00:40.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-c9b3726decd74d61997a389c",
+      "entity": "song",
+      "recordId": "song-000118",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "smile!!",
+        "originalArtists": [
+          "暁月クララ"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=RRjXsqCc_jM",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000118"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-bbe987dd61e84f6bbdf971ee",
+      "entity": "musicVideo",
+      "recordId": "mv-000066",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000008"
+        ],
+        "visibility": "public",
+        "youtubeId": "v9zOAnlZIeE",
+        "type": "collaboration",
+        "songId": "song-000119",
+        "registeredAt": "2026-12-04T01:05:53.284Z",
+        "rawSongTitle": "ひと時の魔法",
+        "id": "mv-000066"
+      }
+    },
+    {
+      "operationId": "cms-media-bbe987dd61e84f6bbdf971ee",
+      "entity": "video",
+      "recordId": "v9zOAnlZIeE",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "v9zOAnlZIeE",
+        "channelId": "UCJj26bQ8jdD-9LL80f3_1XA",
+        "title": "【full MV】fono feat.暁月クララ/ひと時の魔法",
+        "publishedAt": "2025-03-27T11:00:38.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-bbe987dd61e84f6bbdf971ee",
+      "entity": "song",
+      "recordId": "song-000119",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "ひと時の魔法",
+        "originalArtists": [
+          "暁月クララ"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=v9zOAnlZIeE",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000119"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-2a968970dfe041a1a2771c2a",
+      "entity": "musicVideo",
+      "recordId": "mv-000067",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000008"
+        ],
+        "visibility": "public",
+        "youtubeId": "rLUmfjM42eY",
+        "type": "collaboration",
+        "songId": "song-000120",
+        "registeredAt": "2026-12-04T01:08:50.550Z",
+        "rawSongTitle": "Girls★go-round",
+        "id": "mv-000067"
+      }
+    },
+    {
+      "operationId": "cms-media-2a968970dfe041a1a2771c2a",
+      "entity": "video",
+      "recordId": "rLUmfjM42eY",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "rLUmfjM42eY",
+        "channelId": "UCspS-i_ZdkMN0oMiSJcoT6A",
+        "title": "Girls★go-round",
+        "publishedAt": "2023-07-06T10:03:13.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-2a968970dfe041a1a2771c2a",
+      "entity": "song",
+      "recordId": "song-000120",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "Girls★go-round",
+        "originalArtists": [
+          "姫熊りぼん、暁月クララ"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=rLUmfjM42eY",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000120"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-ad2262cabe5a4d828920187e",
+      "entity": "musicVideo",
+      "recordId": "mv-000068",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000008"
+        ],
+        "visibility": "public",
+        "youtubeId": "zG8TahOz2cw",
+        "type": "collaboration",
+        "songId": "song-000121",
+        "registeredAt": "2026-12-04T01:09:51.961Z",
+        "rawSongTitle": "ひびきつなぐうた。",
+        "id": "mv-000068"
+      }
+    },
+    {
+      "operationId": "cms-media-ad2262cabe5a4d828920187e",
+      "entity": "video",
+      "recordId": "zG8TahOz2cw",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "zG8TahOz2cw",
+        "channelId": "UCjNoG_sD2lQqiro0gdo8McA",
+        "title": "暁月クララ＆難波 研 - ひびきつなぐうた。",
+        "publishedAt": "2022-04-10T17:30:12.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-ad2262cabe5a4d828920187e",
+      "entity": "song",
+      "recordId": "song-000121",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "ひびきつなぐうた。",
+        "originalArtists": [
+          "暁月クララ"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=zG8TahOz2cw",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000121"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-988347088a414b32a7a4c394",
+      "entity": "musicVideo",
+      "recordId": "mv-000069",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000005"
+        ],
+        "visibility": "public",
+        "youtubeId": "syvU7Mh8QY0",
+        "type": "collaboration",
+        "songId": "song-000122",
+        "registeredAt": "2026-12-04T01:10:45.425Z",
+        "rawSongTitle": "secret of moonlight",
+        "id": "mv-000069"
+      }
+    },
+    {
+      "operationId": "cms-media-988347088a414b32a7a4c394",
+      "entity": "video",
+      "recordId": "syvU7Mh8QY0",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "syvU7Mh8QY0",
+        "channelId": "UCJj26bQ8jdD-9LL80f3_1XA",
+        "title": "【full MV】fono feat.七海ロナ /  secret of moonlight",
+        "publishedAt": "2026-07-24T11:00:31.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-988347088a414b32a7a4c394",
+      "entity": "song",
+      "recordId": "song-000122",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "secret of moonlight",
+        "originalArtists": [
+          "七海ロナ"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=syvU7Mh8QY0",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000122"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-6074f15318164aacbbef7ec6",
+      "entity": "musicVideo",
+      "recordId": "mv-000070",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000010"
+        ],
+        "visibility": "public",
+        "youtubeId": "7pvqS1e8NAU",
+        "type": "collaboration",
+        "songId": "song-000123",
+        "registeredAt": "2026-12-04T01:12:30.488Z",
+        "rawSongTitle": "shooting star",
+        "id": "mv-000070"
+      }
+    },
+    {
+      "operationId": "cms-media-6074f15318164aacbbef7ec6",
+      "entity": "video",
+      "recordId": "7pvqS1e8NAU",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "7pvqS1e8NAU",
+        "channelId": "UCJj26bQ8jdD-9LL80f3_1XA",
+        "title": "【full MV】fono feat.藤宮コトハ /  shooting star",
+        "publishedAt": "2026-07-31T11:00:19.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-6074f15318164aacbbef7ec6",
+      "entity": "song",
+      "recordId": "song-000123",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "shooting star",
+        "originalArtists": [
+          "藤宮コトハ"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=7pvqS1e8NAU",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000123"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-a4a639b843ad47888b18fde9",
+      "entity": "musicVideo",
+      "recordId": "mv-000071",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000007"
+        ],
+        "visibility": "public",
+        "youtubeId": "HdJQrnv9Fn8",
+        "type": "collaboration",
+        "songId": "song-000124",
+        "registeredAt": "2026-12-04T01:13:38.407Z",
+        "rawSongTitle": "will",
+        "id": "mv-000071"
+      }
+    },
+    {
+      "operationId": "cms-media-a4a639b843ad47888b18fde9",
+      "entity": "video",
+      "recordId": "HdJQrnv9Fn8",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "HdJQrnv9Fn8",
+        "channelId": "UC7yNXdp7H9uqpK4kvf4yI_w",
+        "title": "will (feat. 常磐カナメ)",
+        "publishedAt": "2021-05-27T10:31:18.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-a4a639b843ad47888b18fde9",
+      "entity": "song",
+      "recordId": "song-000124",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "will",
+        "originalArtists": [
+          "常磐カナメ"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=HdJQrnv9Fn8",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000124"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-b4a74718e1bd4458b0fb5b66",
+      "entity": "musicVideo",
+      "recordId": "mv-000072",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000007"
+        ],
+        "visibility": "public",
+        "youtubeId": "Qcqp9yqPHss",
+        "type": "collaboration",
+        "songId": "song-000125",
+        "registeredAt": "2026-12-04T01:14:18.232Z",
+        "rawSongTitle": "黄昏wonderland",
+        "id": "mv-000072"
+      }
+    },
+    {
+      "operationId": "cms-media-b4a74718e1bd4458b0fb5b66",
+      "entity": "video",
+      "recordId": "Qcqp9yqPHss",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "Qcqp9yqPHss",
+        "channelId": "UCJj26bQ8jdD-9LL80f3_1XA",
+        "title": "【full MV】fono feat.常磐カナメ/黄昏wonderland",
+        "publishedAt": "2024-10-02T11:00:27.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-b4a74718e1bd4458b0fb5b66",
+      "entity": "song",
+      "recordId": "song-000125",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "黄昏wonderland",
+        "originalArtists": [
+          "常磐カナメ"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=Qcqp9yqPHss",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000125"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-da9989402a9d4486a6ea8d05",
+      "entity": "musicVideo",
+      "recordId": "mv-000073",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000007"
+        ],
+        "visibility": "public",
+        "youtubeId": "NZt3gFHuGdY",
+        "type": "collaboration",
+        "songId": "song-000126",
+        "registeredAt": "2026-12-04T01:14:48.787Z",
+        "rawSongTitle": "dream diary",
+        "id": "mv-000073"
+      }
+    },
+    {
+      "operationId": "cms-media-da9989402a9d4486a6ea8d05",
+      "entity": "video",
+      "recordId": "NZt3gFHuGdY",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "NZt3gFHuGdY",
+        "channelId": "UCJj26bQ8jdD-9LL80f3_1XA",
+        "title": "【full MV】fono feat.常磐カナメ/dream diary",
+        "publishedAt": "2025-03-13T11:00:19.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-da9989402a9d4486a6ea8d05",
+      "entity": "song",
+      "recordId": "song-000126",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "dream diary",
+        "originalArtists": [
+          "常磐カナメ"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=NZt3gFHuGdY",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000126"
+      }
+    }
+  ]
+}

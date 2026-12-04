@@ -1747,7 +1747,7 @@
     "date": "2026-12-03T22:01:02.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/88TK3CbFI0g/mqdefault.jpg?v=6b119f15",
+    "thumbnail": "https://i.ytimg.com/vi/88TK3CbFI0g/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=88TK3CbFI0g"
   },
@@ -1932,6 +1932,30 @@
     "url": "https://www.youtube.com/watch?v=8ApMRNdxQwk"
   },
   {
+    "videoId": "NcwvR1OOoKs",
+    "name": "新巻るろな",
+    "youtubeid": "UCUd4wJjvPQflbLnsk_YHleA",
+    "title": "【#歌枠】今晩のトーシロのカラオケ配信【新巻るろな／パレデミア学園】　#vtuber",
+    "date": "2026-12-04T10:26:32.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/NcwvR1OOoKs/mqdefault.jpg?v=6b1291a8",
+    "channelIcon": "https://yt3.ggpht.com/-4sLuWCih-DlfhpwpDQEuB6eupCB6kTImkIPmKnh54vu5I0F49RkveNQGiqy0p8t0GDU6eiegGE=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=NcwvR1OOoKs"
+  },
+  {
+    "videoId": "36f5ppR_loc",
+    "name": "雛菊のん",
+    "youtubeid": "UChccV6U0Tkx9de4YjXbEelw",
+    "title": "ドタバタ華金を支えるギャル　#新人vtuber #雑談",
+    "date": "2026-12-04T10:45:42.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/36f5ppR_loc/mqdefault.jpg?v=6b12999d",
+    "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=36f5ppR_loc"
+  },
+  {
     "videoId": "C-hvF6x7txk",
     "name": "常磐カナメ",
     "youtubeid": "UCbNEgJIF_ADD9e8-q7SoxCg",
@@ -1954,6 +1978,54 @@
     "thumbnail": "https://i.ytimg.com/vi/_npbWLl6W6w/mqdefault.jpg?v=6b129d12",
     "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=_npbWLl6W6w"
+  },
+  {
+    "videoId": "sBMN9l_9WaA",
+    "name": "翡翠あかね",
+    "youtubeid": "UCaADm-qI6khKDIX8AIek1-w",
+    "title": "【雑談】学内イベント開始👏🏻初見さん大歓迎❣️Tiktokと同時配信中！【翡翠あかね/パレデミア学園】",
+    "date": "2026-12-04T11:02:13.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/sBMN9l_9WaA/mqdefault.jpg?v=6b129ac2",
+    "channelIcon": "https://yt3.ggpht.com/2E-UxKp7QECcvHR_COfspS7CdTnTxUHM9TRVCA7HPy_wdEfSwcZOxW0NIIKElrXq8J7bR_Huxw=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=sBMN9l_9WaA"
+  },
+  {
+    "videoId": "zqX7RTifF8M",
+    "name": "火狐むい",
+    "youtubeid": "UCaolaxqG55OJhU8qwRHHtQg",
+    "title": "【 #雑談  】初見さん10人と会いたい！【 #パレデミア学園 】#新人vtuber #初見さん歓迎",
+    "date": "2026-12-04T11:17:55.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/zqX7RTifF8M/mqdefault.jpg?v=6b12a0e6",
+    "channelIcon": "https://yt3.ggpht.com/hl89JE2NAP5BVl-HV8uv5_W8GUXgnmJdhxXZv6En8GqzHMsdWHWRbxLsti6amESp6V-Uu0oZBmc=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=zqX7RTifF8M"
+  },
+  {
+    "videoId": "SM3r_4DKGhQ",
+    "name": "火狐むい",
+    "youtubeid": "UCaolaxqG55OJhU8qwRHHtQg",
+    "title": "【 #雑談  】初見さん10人と会いたい【 #パレデミア学園 】#新人vtuber #初見さん歓迎",
+    "date": "2026-12-04T11:17:57.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/SM3r_4DKGhQ/mqdefault.jpg?v=6b12a107",
+    "channelIcon": "https://yt3.ggpht.com/hl89JE2NAP5BVl-HV8uv5_W8GUXgnmJdhxXZv6En8GqzHMsdWHWRbxLsti6amESp6V-Uu0oZBmc=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=SM3r_4DKGhQ"
+  },
+  {
+    "videoId": "54PR37mC8js",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "【チャンネル登録者5555人目指す】今週もお疲れ様！疲れたあなたを癒す歌枠！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
+    "date": "2026-12-04T11:30:47.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/54PR37mC8js/mqdefault.jpg?v=6b12a10f",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=54PR37mC8js"
   },
   {
     "videoId": "HncKygtZIrs",
@@ -2002,6 +2074,30 @@
     "thumbnail": "https://i.ytimg.com/vi/By241y8iWnU/mqdefault.jpg?v=6b128857",
     "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=By241y8iWnU"
+  },
+  {
+    "videoId": "YjH47xOaFZg",
+    "name": "七海ロナ",
+    "youtubeid": "UCIaZylf5L9MsCMOJX3BdTEg",
+    "title": "#5【LOST JUDGMENT:裁かれざる記憶】完全初見！またしてもジャッジさせて頂きます！※ネタバレ注意【七海ロナ／パレプロ】",
+    "date": "2026-12-04T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/YjH47xOaFZg/mqdefault.jpg?v=6b129dbb",
+    "channelIcon": "https://yt3.ggpht.com/86cM_4q1A56pIYgdKxh776hM0nropjiZIlmXbfroWHXQ-MjdGGsjLcL5hMDOFL-T2EJHmybT=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=YjH47xOaFZg"
+  },
+  {
+    "videoId": "FE23lN0WIkQ",
+    "name": "冬星れんこん",
+    "youtubeid": "UCy4tS4QJSyI-VOr9ImBEveg",
+    "title": "＃83【モンハンワイルズ】　アーティアガンス作成する　雑魚ガンサー(勉強中)　　冬星れんこん/パレデミア学園 　#モンスターハンターワイルズ　#新人vtuber",
+    "date": "2026-12-04T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/FE23lN0WIkQ/mqdefault.jpg?v=6b12a2b5",
+    "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=FE23lN0WIkQ"
   },
   {
     "videoId": "iH3EkRBnP9Q",
@@ -2086,6 +2182,18 @@
     "thumbnail": "https://i.ytimg.com/vi/QaoPGCCdXN4/mqdefault.jpg?v=6b0cf07b",
     "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QaoPGCCdXN4"
+  },
+  {
+    "videoId": "1gVSSKuAzVY",
+    "name": "江波キョウカ",
+    "youtubeid": "UChpkyQ3O21OnkcMcgCoNHCg",
+    "title": "꒰ঌ #雑談┆ついにイベント盛りだくさんの12月じゃ～！🎉雑談＆12月生写真紹介！📷✨【#江波キョウカ / パレプロ 】",
+    "date": "2026-12-07T11:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/1gVSSKuAzVY/mqdefault.jpg?v=6b129b49",
+    "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=1gVSSKuAzVY"
   },
   {
     "videoId": "Y0YYjBsRePU",

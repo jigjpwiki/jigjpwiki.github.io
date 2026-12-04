@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "batchId": "nnG8REbSXyRaLiDrsM19y6qonQPoyvEKTf8kFwflnQ8",
+  "actor": "900122208316251340881522085640042137117242",
+  "createdAt": "2026-12-04T00:33:02.345Z",
+  "baseCommit": "a30c1f19655d94d320390e038deaa2c4549494e9",
+  "reason": null,
+  "submissionId": "nnG8REbSXyRaLiDrsM19y6qonQPoyvEKTf8kFwflnQ8",
+  "branch": "admin/change-nnG8REbSXyRaLiDrsM19y6qonQPoyvEKTf8kFwflnQ8",
+  "operations": [
+    {
+      "operationId": "cms-song-3c70362f825b49d7ad4b6816",
+      "entity": "song",
+      "recordId": "song-000117",
+      "action": "create",
+      "changedFields": [
+        "visibility",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "originalArtists",
+        "title",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "visibility": "public",
+        "identityUrl": "https://www.youtube.com/watch?v=cRwde4E51t8",
+        "aliases": [],
+        "readings": [
+          "はっぴーのまほう"
+        ],
+        "originalArtists": [
+          "暁月クララ"
+        ],
+        "title": "HAPPYの魔法☆☆",
+        "id": "song-000117"
+      }
+    }
+  ]
+}

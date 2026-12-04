@@ -1443,6 +1443,19 @@
       "readings": [],
       "visibility": "public",
       "id": "song-000116"
+    },
+    {
+      "visibility": "public",
+      "identityUrl": "https://www.youtube.com/watch?v=cRwde4E51t8",
+      "aliases": [],
+      "readings": [
+        "はっぴーのまほう"
+      ],
+      "originalArtists": [
+        "暁月クララ"
+      ],
+      "title": "HAPPYの魔法☆☆",
+      "id": "song-000117"
     }
   ],
   "musicVideos": [

@@ -1663,7 +1663,7 @@
     "date": "2026-12-03T14:20:12.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/h1P15NQJ6I4/mqdefault.jpg?v=6b1174c8",
+    "thumbnail": "https://i.ytimg.com/vi/h1P15NQJ6I4/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/K9NG8yMDYt1GGoQjhc9c-XEBm1PxGVkEhIQxos6ODhB_pk5HpUvETjUOe5LLkzzJ3biot_nWwQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=h1P15NQJ6I4"
   },
@@ -1759,7 +1759,7 @@
     "date": "2026-12-03T21:59:46.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/CiUyCdWZ7SE/mqdefault.jpg?v=6b116a6a",
+    "thumbnail": "https://i.ytimg.com/vi/CiUyCdWZ7SE/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=CiUyCdWZ7SE"
   },
@@ -1841,7 +1841,7 @@
     "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
     "title": "【#低音女子】コーヒー飲みながらちる雑談《#パレデミア学園》#雑談#新人VTuber#vtuber#縦型Live#初見さん大歓迎",
     "date": "2026-12-04T03:01:28.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/oaeN39GqGvU/mqdefault.jpg?v=6b1203b6",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
@@ -1865,11 +1865,23 @@
     "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
     "title": "【耐久】赤坂サカス早口言葉1000回言います※事務所サーカスイベのため【堂下さとり/パレデミア学園】",
     "date": "2026-12-04T03:32:23.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/DP03obq5ub8/mqdefault.jpg?v=6b119c5d",
     "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=DP03obq5ub8"
+  },
+  {
+    "videoId": "QTer9bHHan8",
+    "name": "陰山アゲハ",
+    "youtubeid": "UCIw8aQVRBwi72yOrPLgkbRQ",
+    "title": "【#apex 】お昼ソロランエペ#2【陰山アゲハ/#パレデミア学園 】",
+    "date": "2026-12-04T05:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/QTer9bHHan8/mqdefault.jpg?v=6b124096",
+    "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=QTer9bHHan8"
   },
   {
     "videoId": "HncKygtZIrs",
@@ -1896,16 +1908,16 @@
     "url": "https://www.youtube.com/watch?v=RY_5voKcJ3Y"
   },
   {
-    "videoId": "Qvs-kS6QtSI",
+    "videoId": "iH3EkRBnP9Q",
     "name": "無月いお",
     "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
-    "title": "【#低音女子】マイクラ初心者が１ブロックで生き延びるらしい《#パレデミア学園》#雑談#新人VTuber#寝落ち#マイクラ#oneblock",
+    "title": "【#低音女子】雀士２が近くて遠い。《#パレデミア学園》#雑談#新人VTuber#麻雀#雀魂",
     "date": "2026-12-04T12:30:00.000Z",
     "status": "upcoming",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/Qvs-kS6QtSI/mqdefault.jpg?v=6b0d89cd",
+    "thumbnail": "https://i.ytimg.com/vi/iH3EkRBnP9Q/mqdefault.jpg?v=6b124145",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=Qvs-kS6QtSI"
+    "url": "https://www.youtube.com/watch?v=iH3EkRBnP9Q"
   },
   {
     "videoId": "hQUMotCP0_o",
@@ -1918,6 +1930,18 @@
     "thumbnail": "https://i.ytimg.com/vi/hQUMotCP0_o/mqdefault.jpg?v=6b0f5b02",
     "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=hQUMotCP0_o"
+  },
+  {
+    "videoId": "Qvs-kS6QtSI",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "【#低音女子】マイクラ初心者が１ブロックで生き延びるらしい《#パレデミア学園》#雑談#新人VTuber#寝落ち#マイクラ#oneblock",
+    "date": "2026-12-05T12:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/Qvs-kS6QtSI/mqdefault.jpg?v=6b0d89cd",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=Qvs-kS6QtSI"
   },
   {
     "videoId": "QaoPGCCdXN4",

@@ -1627,7 +1627,7 @@
     "date": "2026-12-03T13:46:17.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/wXgycASwWx8/mqdefault.jpg?v=6b116e5b",
+    "thumbnail": "https://i.ytimg.com/vi/wXgycASwWx8/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=wXgycASwWx8"
   },
@@ -1836,18 +1836,6 @@
     "url": "https://www.youtube.com/watch?v=HRW8gDlmuWE"
   },
   {
-    "videoId": "DP03obq5ub8",
-    "name": "堂下さとり",
-    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
-    "title": "【耐久】赤坂サカス早口言葉1000回言います※事務所サーカスイベのため【堂下さとり/パレデミア学園】",
-    "date": "2026-12-04T03:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/DP03obq5ub8/mqdefault.jpg?v=6b119c5d",
-    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=DP03obq5ub8"
-  },
-  {
     "videoId": "oaeN39GqGvU",
     "name": "無月いお",
     "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
@@ -1864,12 +1852,24 @@
     "name": "相栖るじゅ",
     "youtubeid": "UCrpdBoGpa6g2WEtRWsIlhDQ",
     "title": "【昼活/雑談】お昼を一緒に過ごそう～☕【相栖るじゅ/パレデミア学園】",
-    "date": "2026-12-04T03:30:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-04T03:32:18.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/Ymo14Q4phoU/mqdefault.jpg?v=6b122b99",
     "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Ymo14Q4phoU"
+  },
+  {
+    "videoId": "DP03obq5ub8",
+    "name": "堂下さとり",
+    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
+    "title": "【耐久】赤坂サカス早口言葉1000回言います※事務所サーカスイベのため【堂下さとり/パレデミア学園】",
+    "date": "2026-12-04T03:32:23.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/DP03obq5ub8/mqdefault.jpg?v=6b119c5d",
+    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=DP03obq5ub8"
   },
   {
     "videoId": "HncKygtZIrs",

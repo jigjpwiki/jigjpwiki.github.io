@@ -1555,6 +1555,72 @@
       "readings": [],
       "visibility": "public",
       "id": "song-000126"
+    },
+    {
+      "title": "サインをください！",
+      "originalArtists": [
+        "ぷりさい（甘葛すもあ、あまねまい、江波キョウカ、荻谷まりあ、鏡愛しゅくり、透々ルチカ、まりなる、夜乃すみ）"
+      ],
+      "identityUrl": "https://www.youtube.com/watch?v=BW04jL-jIvs",
+      "aliases": [],
+      "readings": [],
+      "visibility": "public",
+      "id": "song-000127"
+    },
+    {
+      "title": "天使の夢",
+      "originalArtists": [
+        "江波キョウカ"
+      ],
+      "identityUrl": "https://www.youtube.com/watch?v=Kceycl4cAaA",
+      "aliases": [],
+      "readings": [],
+      "visibility": "public",
+      "id": "song-000128"
+    },
+    {
+      "title": "存在証明",
+      "originalArtists": [
+        "鬼多見アユム"
+      ],
+      "identityUrl": "https://www.youtube.com/watch?v=3szAaESgaZ4",
+      "aliases": [],
+      "readings": [],
+      "visibility": "public",
+      "id": "song-000129"
+    },
+    {
+      "title": "yell",
+      "originalArtists": [
+        "香鳴ハノン"
+      ],
+      "identityUrl": "https://www.youtube.com/watch?v=w50dBW1ghJ0",
+      "aliases": [],
+      "readings": [],
+      "visibility": "public",
+      "id": "song-000130"
+    },
+    {
+      "title": "greatest night",
+      "originalArtists": [
+        "香鳴ハノン"
+      ],
+      "identityUrl": "https://www.youtube.com/watch?v=w63EKC8Qtw0",
+      "aliases": [],
+      "readings": [],
+      "visibility": "public",
+      "id": "song-000131"
+    },
+    {
+      "title": "voice",
+      "originalArtists": [
+        "香鳴ハノン"
+      ],
+      "identityUrl": "https://www.youtube.com/watch?v=bUl4N6u9zVI",
+      "aliases": [],
+      "readings": [],
+      "visibility": "public",
+      "id": "song-000132"
     }
   ],
   "musicVideos": [
@@ -2528,6 +2594,78 @@
       "registeredAt": "2026-12-04T01:14:48.787Z",
       "rawSongTitle": "dream diary",
       "id": "mv-000073"
+    },
+    {
+      "talentIds": [
+        "tal-000009"
+      ],
+      "visibility": "public",
+      "youtubeId": "BW04jL-jIvs",
+      "type": "collaboration",
+      "songId": "song-000127",
+      "registeredAt": "2026-12-04T01:18:32.705Z",
+      "rawSongTitle": "サインをください！",
+      "id": "mv-000074"
+    },
+    {
+      "talentIds": [
+        "tal-000009"
+      ],
+      "visibility": "public",
+      "youtubeId": "Kceycl4cAaA",
+      "type": "collaboration",
+      "songId": "song-000128",
+      "registeredAt": "2026-12-04T01:19:12.200Z",
+      "rawSongTitle": "天使の夢",
+      "id": "mv-000075"
+    },
+    {
+      "talentIds": [
+        "tal-000012"
+      ],
+      "visibility": "public",
+      "youtubeId": "3szAaESgaZ4",
+      "type": "collaboration",
+      "songId": "song-000129",
+      "registeredAt": "2026-12-04T01:19:47.246Z",
+      "rawSongTitle": "存在証明",
+      "id": "mv-000076"
+    },
+    {
+      "talentIds": [
+        "tal-000011"
+      ],
+      "visibility": "public",
+      "youtubeId": "w50dBW1ghJ0",
+      "type": "collaboration",
+      "songId": "song-000130",
+      "registeredAt": "2026-12-04T01:20:24.513Z",
+      "rawSongTitle": "yell",
+      "id": "mv-000077"
+    },
+    {
+      "talentIds": [
+        "tal-000011"
+      ],
+      "visibility": "public",
+      "youtubeId": "w63EKC8Qtw0",
+      "type": "collaboration",
+      "songId": "song-000131",
+      "registeredAt": "2026-12-04T01:20:55.775Z",
+      "rawSongTitle": "greatest night",
+      "id": "mv-000078"
+    },
+    {
+      "talentIds": [
+        "tal-000011"
+      ],
+      "visibility": "public",
+      "youtubeId": "bUl4N6u9zVI",
+      "type": "collaboration",
+      "songId": "song-000132",
+      "registeredAt": "2026-12-04T01:21:25.772Z",
+      "rawSongTitle": "voice",
+      "id": "mv-000079"
     }
   ]
 }

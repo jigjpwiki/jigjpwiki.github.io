@@ -1,0 +1,522 @@
+{
+  "version": 2,
+  "batchId": "Clgl6v7shzi80LBcNhzoeMX9Gy0KTwgb_3NjPT0KXfc",
+  "actor": "900122208316251340881522085640042137117242",
+  "createdAt": "2026-12-04T01:50:21.580Z",
+  "baseCommit": "9141bc9d9a7d932437d0f4126329b101cf6bd607",
+  "reason": null,
+  "submissionId": "Clgl6v7shzi80LBcNhzoeMX9Gy0KTwgb_3NjPT0KXfc",
+  "branch": "admin/change-Clgl6v7shzi80LBcNhzoeMX9Gy0KTwgb_3NjPT0KXfc",
+  "operations": [
+    {
+      "operationId": "cms-musicvideo-b78134cb76284a628792c833",
+      "entity": "musicVideo",
+      "recordId": "mv-000074",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000009"
+        ],
+        "visibility": "public",
+        "youtubeId": "BW04jL-jIvs",
+        "type": "collaboration",
+        "songId": "song-000127",
+        "registeredAt": "2026-12-04T01:18:32.705Z",
+        "rawSongTitle": "サインをください！",
+        "id": "mv-000074"
+      }
+    },
+    {
+      "operationId": "cms-media-b78134cb76284a628792c833",
+      "entity": "video",
+      "recordId": "BW04jL-jIvs",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "BW04jL-jIvs",
+        "channelId": "UCDeGFlzenOpI2aFDH0mry9A",
+        "title": "【ボカデュオ2025】サインをください！/ #ぷりさい🏰💓",
+        "publishedAt": "2025-07-01T11:00:06.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-b78134cb76284a628792c833",
+      "entity": "song",
+      "recordId": "song-000127",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "サインをください！",
+        "originalArtists": [
+          "ぷりさい（甘葛すもあ、あまねまい、江波キョウカ、荻谷まりあ、鏡愛しゅくり、透々ルチカ、まりなる、夜乃すみ）"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=BW04jL-jIvs",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000127"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-c5137370b31f41e08b6bc2d9",
+      "entity": "musicVideo",
+      "recordId": "mv-000075",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000009"
+        ],
+        "visibility": "public",
+        "youtubeId": "Kceycl4cAaA",
+        "type": "collaboration",
+        "songId": "song-000128",
+        "registeredAt": "2026-12-04T01:19:12.200Z",
+        "rawSongTitle": "天使の夢",
+        "id": "mv-000075"
+      }
+    },
+    {
+      "operationId": "cms-media-c5137370b31f41e08b6bc2d9",
+      "entity": "video",
+      "recordId": "Kceycl4cAaA",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "Kceycl4cAaA",
+        "channelId": "UCJj26bQ8jdD-9LL80f3_1XA",
+        "title": "【full MV】fono feat.江波キョウカ /  天使の夢",
+        "publishedAt": "2026-08-07T11:36:52.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-c5137370b31f41e08b6bc2d9",
+      "entity": "song",
+      "recordId": "song-000128",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "天使の夢",
+        "originalArtists": [
+          "江波キョウカ"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=Kceycl4cAaA",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000128"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-679fc19fa2634331be7be443",
+      "entity": "musicVideo",
+      "recordId": "mv-000076",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000012"
+        ],
+        "visibility": "public",
+        "youtubeId": "3szAaESgaZ4",
+        "type": "collaboration",
+        "songId": "song-000129",
+        "registeredAt": "2026-12-04T01:19:47.246Z",
+        "rawSongTitle": "存在証明",
+        "id": "mv-000076"
+      }
+    },
+    {
+      "operationId": "cms-media-679fc19fa2634331be7be443",
+      "entity": "video",
+      "recordId": "3szAaESgaZ4",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "3szAaESgaZ4",
+        "channelId": "UCJj26bQ8jdD-9LL80f3_1XA",
+        "title": "【full MV】fono feat.鬼多見アユム /  存在証明",
+        "publishedAt": "2026-08-14T11:00:27.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-679fc19fa2634331be7be443",
+      "entity": "song",
+      "recordId": "song-000129",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "存在証明",
+        "originalArtists": [
+          "鬼多見アユム"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=3szAaESgaZ4",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000129"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-3f9d64d9c5f748f7b804b603",
+      "entity": "musicVideo",
+      "recordId": "mv-000077",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000011"
+        ],
+        "visibility": "public",
+        "youtubeId": "w50dBW1ghJ0",
+        "type": "collaboration",
+        "songId": "song-000130",
+        "registeredAt": "2026-12-04T01:20:24.513Z",
+        "rawSongTitle": "yell",
+        "id": "mv-000077"
+      }
+    },
+    {
+      "operationId": "cms-media-3f9d64d9c5f748f7b804b603",
+      "entity": "video",
+      "recordId": "w50dBW1ghJ0",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "w50dBW1ghJ0",
+        "channelId": "UC7yNXdp7H9uqpK4kvf4yI_w",
+        "title": "yell (feat. 香鳴ハノン)",
+        "publishedAt": "2021-05-27T10:30:44.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-3f9d64d9c5f748f7b804b603",
+      "entity": "song",
+      "recordId": "song-000130",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "yell",
+        "originalArtists": [
+          "香鳴ハノン"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=w50dBW1ghJ0",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000130"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-0c79c827aba54b1e92a583b0",
+      "entity": "musicVideo",
+      "recordId": "mv-000078",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000011"
+        ],
+        "visibility": "public",
+        "youtubeId": "w63EKC8Qtw0",
+        "type": "collaboration",
+        "songId": "song-000131",
+        "registeredAt": "2026-12-04T01:20:55.775Z",
+        "rawSongTitle": "greatest night",
+        "id": "mv-000078"
+      }
+    },
+    {
+      "operationId": "cms-media-0c79c827aba54b1e92a583b0",
+      "entity": "video",
+      "recordId": "w63EKC8Qtw0",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "w63EKC8Qtw0",
+        "channelId": "UCJj26bQ8jdD-9LL80f3_1XA",
+        "title": "【full MV】fono feat.香鳴ハノン/greatest night",
+        "publishedAt": "2024-10-05T10:01:28.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-0c79c827aba54b1e92a583b0",
+      "entity": "song",
+      "recordId": "song-000131",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "greatest night",
+        "originalArtists": [
+          "香鳴ハノン"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=w63EKC8Qtw0",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000131"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-5c0fd17a01664b0dbd6605b6",
+      "entity": "musicVideo",
+      "recordId": "mv-000079",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000011"
+        ],
+        "visibility": "public",
+        "youtubeId": "bUl4N6u9zVI",
+        "type": "collaboration",
+        "songId": "song-000132",
+        "registeredAt": "2026-12-04T01:21:25.772Z",
+        "rawSongTitle": "voice",
+        "id": "mv-000079"
+      }
+    },
+    {
+      "operationId": "cms-media-5c0fd17a01664b0dbd6605b6",
+      "entity": "video",
+      "recordId": "bUl4N6u9zVI",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "bUl4N6u9zVI",
+        "channelId": "UCJj26bQ8jdD-9LL80f3_1XA",
+        "title": "【full MV】fono feat.香鳴ハノン/voice",
+        "publishedAt": "2025-03-20T11:00:18.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-5c0fd17a01664b0dbd6605b6",
+      "entity": "song",
+      "recordId": "song-000132",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "voice",
+        "originalArtists": [
+          "香鳴ハノン"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=bUl4N6u9zVI",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000132"
+      }
+    }
+  ]
+}

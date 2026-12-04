@@ -1680,18 +1680,6 @@
     "url": "https://www.youtube.com/watch?v=jltIHR6NNI4"
   },
   {
-    "videoId": "_npbWLl6W6w",
-    "name": "飛渡ココ",
-    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
-    "title": "【マイクラ耐久】エリトラを集めたい女",
-    "date": "2026-12-03T15:06:05.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/_npbWLl6W6w/mqdefault.jpg?v=6b11855d",
-    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=_npbWLl6W6w"
-  },
-  {
     "videoId": "92-oGlPc0QE",
     "name": "相栖るじゅ",
     "youtubeid": "UCrpdBoGpa6g2WEtRWsIlhDQ",
@@ -1735,7 +1723,7 @@
     "date": "2026-12-03T21:30:11.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/SmVXoPQOUgI/mqdefault.jpg?v=6b1172d3",
+    "thumbnail": "https://i.ytimg.com/vi/SmVXoPQOUgI/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=SmVXoPQOUgI"
   },
@@ -1879,7 +1867,7 @@
     "date": "2026-12-04T05:31:47.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/QTer9bHHan8/mqdefault.jpg?v=6b124096",
+    "thumbnail": "https://i.ytimg.com/vi/QTer9bHHan8/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QTer9bHHan8"
   },
@@ -1891,7 +1879,7 @@
     "date": "2026-12-04T07:30:13.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/3GjxQyQbCdQ/mqdefault.jpg?v=6b126321",
+    "thumbnail": "https://i.ytimg.com/vi/3GjxQyQbCdQ/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=3GjxQyQbCdQ"
   },
@@ -1913,7 +1901,7 @@
     "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
     "title": "【#雑談 】二日ぶりだああああ金曜日だあああ✨【鬼多見アユム🍊👹】",
     "date": "2026-12-04T09:01:16.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/5a0UNlxn_OE/mqdefault.jpg?v=6b127b27",
     "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
@@ -1948,12 +1936,24 @@
     "name": "常磐カナメ",
     "youtubeid": "UCbNEgJIF_ADD9e8-q7SoxCg",
     "title": "【Big Walk】だいぶ寒くなり、ありんこももう見なくなりました w/上水流宇宙・日向奈央・音門るき・家入ポポ【パレプロ/常磐カナメ】#みつあみ部",
-    "date": "2026-12-04T11:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-04T10:59:29.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/C-hvF6x7txk/mqdefault.jpg?v=6b129431",
     "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=C-hvF6x7txk"
+  },
+  {
+    "videoId": "_npbWLl6W6w",
+    "name": "飛渡ココ",
+    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
+    "title": "【マイクラ】トラップタワーでのんびり過ごす",
+    "date": "2026-12-04T11:00:00.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/_npbWLl6W6w/mqdefault.jpg?v=6b129d12",
+    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=_npbWLl6W6w"
   },
   {
     "videoId": "HncKygtZIrs",

@@ -1937,7 +1937,7 @@
     "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
     "title": "【#1 空の軌跡 the 2nd】完全初見！✨1stを衝撃で終え、ついに2ndの物語を開始します！🎶※ネタバレ注意【＃パレデミア学園】＃せなりるライブ",
     "date": "2026-12-05T04:00:00.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/2je-k0ZxPsI/mqdefault.jpg?v=6b132e1c",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
@@ -1975,7 +1975,7 @@
     "date": "2026-12-05T05:00:05.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/FhrCk_LrTrg/mqdefault.jpg?v=6b138f28",
+    "thumbnail": "https://i.ytimg.com/vi/FhrCk_LrTrg/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=FhrCk_LrTrg"
   },
@@ -2050,6 +2050,18 @@
     "thumbnail": "https://i.ytimg.com/vi/qYJqzOVxrHg/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=qYJqzOVxrHg"
+  },
+  {
+    "videoId": "6g3RUxYoJvs",
+    "name": "堂下さとり",
+    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
+    "title": "【手元配信】サーカス団子作り＆麻辣湯【堂下さとり/パレデミア学園】",
+    "date": "2026-12-05T10:25:25.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/6g3RUxYoJvs/mqdefault.jpg?v=6b13e665",
+    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=6g3RUxYoJvs"
   },
   {
     "videoId": "hQUMotCP0_o",
@@ -2134,6 +2146,18 @@
     "thumbnail": "https://i.ytimg.com/vi/QaoPGCCdXN4/mqdefault.jpg?v=6b0cf07b",
     "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QaoPGCCdXN4"
+  },
+  {
+    "videoId": "3hmXhNS6MXM",
+    "name": "相栖るじゅ",
+    "youtubeid": "UCrpdBoGpa6g2WEtRWsIlhDQ",
+    "title": "【水上走り⁉】夢をかなえる！【相栖るじゅ/パレデミア学園】",
+    "date": "2026-12-05T13:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/3hmXhNS6MXM/mqdefault.jpg?v=6b13e772",
+    "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=3hmXhNS6MXM"
   },
   {
     "videoId": "Vlz7teyH4Ms",

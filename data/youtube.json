@@ -1606,7 +1606,7 @@
     "date": "2026-12-05T12:34:56.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/Tr8QN1U979s/mqdefault.jpg?v=6b1402eb",
+    "thumbnail": "https://i.ytimg.com/vi/Tr8QN1U979s/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Tr8QN1U979s"
   },
@@ -1645,18 +1645,6 @@
     "thumbnail": "https://i.ytimg.com/vi/sMn_ZYVN4Ew/mqdefault.jpg?v=19",
     "channelIcon": "https://yt3.ggpht.com/YuJRsXSyHIynSK5aH1253OBr92rKWvJFTLtED75w2KOY8dyS2DczAFECSGdeC4XV4D_Y_MYh=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=sMn_ZYVN4Ew"
-  },
-  {
-    "videoId": "3hmXhNS6MXM",
-    "name": "相栖るじゅ",
-    "youtubeid": "UCrpdBoGpa6g2WEtRWsIlhDQ",
-    "title": "【水上走り⁉】夢をかなえる！【相栖るじゅ/パレデミア学園】",
-    "date": "2026-12-05T13:43:42.000Z",
-    "status": "live",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/3hmXhNS6MXM/mqdefault.jpg?v=6b13e772",
-    "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=3hmXhNS6MXM"
   },
   {
     "videoId": "ch1CP_jepLI",
@@ -1719,6 +1707,18 @@
     "url": "https://www.youtube.com/watch?v=dDGZuAK1tbk"
   },
   {
+    "videoId": "Z3bBeX7r1To",
+    "name": "飛渡ココ",
+    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
+    "title": "【マイクラ】集めてぇもんがいっぱいありすぎんのよ。",
+    "date": "2026-12-05T16:27:01.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/Z3bBeX7r1To/mqdefault.jpg?v=6b143b55",
+    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=Z3bBeX7r1To"
+  },
+  {
     "videoId": "uzzgGOPHthU",
     "name": "桜庭羽奈",
     "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
@@ -1765,6 +1765,18 @@
     "thumbnail": "https://i.ytimg.com/vi/ljKIrmn6bNs/mqdefault.jpg?v=6b142d41",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=ljKIrmn6bNs"
+  },
+  {
+    "videoId": "5rmiZ9-xtwU",
+    "name": "猫乃間うと",
+    "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
+    "title": "【ほの暮しの庭】#83 🌸4年目の春🌸ストーリー完結後の村でスローライフを満喫したい朝活【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
+    "date": "2026-12-05T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/5rmiZ9-xtwU/mqdefault.jpg?v=6b142af4",
+    "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=5rmiZ9-xtwU"
   },
   {
     "videoId": "Vlz7teyH4Ms",

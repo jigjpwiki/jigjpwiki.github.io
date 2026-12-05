@@ -661,18 +661,6 @@
     "url": "https://www.youtube.com/watch?v=JO4t9Zda_Ao"
   },
   {
-    "videoId": "i6ETxY_x9Ko",
-    "name": "緋雨柚",
-    "youtubeid": "UCrB-SfrqB5ChY8aAT99grXw",
-    "title": "【#雑談  】おねんね前に少しだけ【パレデミア学園/緋雨柚】",
-    "date": "2026-12-02T18:14:27.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/i6ETxY_x9Ko/mqdefault.jpg?v=6b106003",
-    "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=i6ETxY_x9Ko"
-  },
-  {
     "videoId": "wVCCWkOmGlQ",
     "name": "桜庭羽奈",
     "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
@@ -1483,7 +1471,7 @@
     "date": "2026-12-04T11:17:57.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/SM3r_4DKGhQ/mqdefault.jpg?v=6b12a107",
+    "thumbnail": "https://i.ytimg.com/vi/SM3r_4DKGhQ/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/hl89JE2NAP5BVl-HV8uv5_W8GUXgnmJdhxXZv6En8GqzHMsdWHWRbxLsti6amESp6V-Uu0oZBmc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=SM3r_4DKGhQ"
   },
@@ -1699,7 +1687,7 @@
     "date": "2026-12-04T14:55:24.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/3mKleMpBgBw/mqdefault.jpg?v=6b12d439",
+    "thumbnail": "https://i.ytimg.com/vi/3mKleMpBgBw/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=3mKleMpBgBw"
   },
@@ -1942,6 +1930,18 @@
     "thumbnail": "https://i.ytimg.com/vi/xIQQJ97lHSw/mqdefault.jpg?v=6b1352c5",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=xIQQJ97lHSw"
+  },
+  {
+    "videoId": "i6ETxY_x9Ko",
+    "name": "緋雨柚",
+    "youtubeid": "UCrB-SfrqB5ChY8aAT99grXw",
+    "title": "【#雑談  】たくさん飲んだ次の日【パレデミア学園/緋雨柚】",
+    "date": "2026-12-05T03:30:35.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/i6ETxY_x9Ko/mqdefault.jpg?v=6b106003",
+    "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=i6ETxY_x9Ko"
   },
   {
     "videoId": "S31DkpdqV8M",

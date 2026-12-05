@@ -1819,7 +1819,7 @@
     "date": "2026-12-04T22:00:23.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/OU0TYUiCKdw/mqdefault.jpg?v=6b128e62",
+    "thumbnail": "https://i.ytimg.com/vi/OU0TYUiCKdw/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=OU0TYUiCKdw"
   },
@@ -2002,6 +2002,18 @@
     "thumbnail": "https://i.ytimg.com/vi/KEiWHV3WeiI/mqdefault.jpg?v=6b139abd",
     "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=KEiWHV3WeiI"
+  },
+  {
+    "videoId": "1RGGM97AdJ8",
+    "name": "夕凪万夜",
+    "youtubeid": "UCJLYktDEOak1rSOGRVRKlLQ",
+    "title": "【ブルアカ 】第５回メインストーリー読み！アビドス２章終＆ゲーム研究部開始。【パレデミア学園/夕凪万夜】",
+    "date": "2026-12-05T06:15:14.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/1RGGM97AdJ8/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=1RGGM97AdJ8"
   },
   {
     "videoId": "hQUMotCP0_o",

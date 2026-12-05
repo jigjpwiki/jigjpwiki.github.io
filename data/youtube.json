@@ -1867,7 +1867,7 @@
     "date": "2026-12-04T23:22:42.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/6ATdFsXGEUM/mqdefault.jpg?v=6b1333ef",
+    "thumbnail": "https://i.ytimg.com/vi/6ATdFsXGEUM/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/-4sLuWCih-DlfhpwpDQEuB6eupCB6kTImkIPmKnh54vu5I0F49RkveNQGiqy0p8t0GDU6eiegGE=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=6ATdFsXGEUM"
   },
@@ -2047,7 +2047,7 @@
     "date": "2026-12-05T10:25:25.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/6g3RUxYoJvs/mqdefault.jpg?v=6b13e665",
+    "thumbnail": "https://i.ytimg.com/vi/6g3RUxYoJvs/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=6g3RUxYoJvs"
   },
@@ -2057,7 +2057,7 @@
     "youtubeid": "UChccV6U0Tkx9de4YjXbEelw",
     "title": "好きな歌🎤そしてしゃべる💕#新人vtuber #雑談",
     "date": "2026-12-05T10:48:45.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/OLwTy4IatQQ/mqdefault.jpg?v=6b13eb82",
     "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
@@ -2081,7 +2081,7 @@
     "youtubeid": "UCbNEgJIF_ADD9e8-q7SoxCg",
     "title": "恋愛ソング縛り歌枠♡【パレプロ/常磐カナメ】",
     "date": "2026-12-05T11:00:36.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/SVcQ600sFBw/mqdefault.jpg?v=6b13c12b",
     "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
@@ -2136,6 +2136,18 @@
     "url": "https://www.youtube.com/watch?v=k5HiGiMAPOw"
   },
   {
+    "videoId": "imNG_Di-Fpc",
+    "name": "犬丸なでこ",
+    "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
+    "title": "【＃歌枠雑談】まーーーーったり(*^_^*)【パレデミア学園/犬丸なでこ】",
+    "date": "2026-12-05T12:18:14.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/imNG_Di-Fpc/mqdefault.jpg?v=6b140017",
+    "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=imNG_Di-Fpc"
+  },
+  {
     "videoId": "QaoPGCCdXN4",
     "name": "小澄くろまる",
     "youtubeid": "UC1Eq7ExEH0XO380it8cZYZg",
@@ -2146,6 +2158,18 @@
     "thumbnail": "https://i.ytimg.com/vi/QaoPGCCdXN4/mqdefault.jpg?v=6b0cf07b",
     "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QaoPGCCdXN4"
+  },
+  {
+    "videoId": "BzsUrAeJymM",
+    "name": "愛乃宮ゆめ",
+    "youtubeid": "UCttSjPiwPYpiPuCrgxK7c1g",
+    "title": "【ほの暮らしの庭】#07 掟をちょこっと変えていく！！【愛乃宮ゆめ/パレデミア学園】",
+    "date": "2026-12-05T12:33:13.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/BzsUrAeJymM/mqdefault.jpg?v=6b14045a",
+    "channelIcon": "https://yt3.ggpht.com/Gwr7KJNWnI6CEgmIfEeMZahF5pbGNKlRhQXBEkuMWE0D66--IJE77z-5Zu2i5LFBc_CA6ZkqY4Y=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=BzsUrAeJymM"
   },
   {
     "videoId": "Qvs-kS6QtSI",
@@ -2176,12 +2200,36 @@
     "name": "雪紫誉",
     "youtubeid": "UCdbYinKlpkB_uMt_wPmYcsw",
     "title": "【#雑談#耐久】初見さん10人と会いたい！#初見さん大歓迎 ◎【#パレデミア学園/#ゆきむらじお】】＃新人VTuber＃雑談#耐久",
-    "date": "2026-12-05T13:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-05T13:01:12.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/NZnzySMyVKs/mqdefault.jpg?v=6b13ef05",
     "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=NZnzySMyVKs"
+  },
+  {
+    "videoId": "9X70d6C8oEg",
+    "name": "灯野ぺけ。",
+    "youtubeid": "UCldoz5HLh6BMW29HGnRpC0Q",
+    "title": "【 #飲酒配信 】スナックぺけOPEN🍻一見さん/ROMさん大歓迎☆≪パレデミア学園 / 灯野ぺけ。≫ #vtuber #歌枠",
+    "date": "2026-12-05T13:01:13.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/9X70d6C8oEg/mqdefault.jpg?v=6b14004e",
+    "channelIcon": "https://yt3.ggpht.com/sYbvo_2nSCW162VEArIwu7v1B3bl159gmEnGgGei8I8drc4l7huPP7q6aWZ4AfXi5wTMACmGow=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=9X70d6C8oEg"
+  },
+  {
+    "videoId": "sMn_ZYVN4Ew",
+    "name": "水凪るぅ",
+    "youtubeid": "UCxAVEiT5nj07iqZo4Ymka0Q",
+    "title": "【歌枠】冬だ～歌ってぽかぽか",
+    "date": "2026-12-05T13:17:33.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/sMn_ZYVN4Ew/mqdefault.jpg?v=1",
+    "channelIcon": "https://yt3.ggpht.com/YuJRsXSyHIynSK5aH1253OBr92rKWvJFTLtED75w2KOY8dyS2DczAFECSGdeC4XV4D_Y_MYh=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=sMn_ZYVN4Ew"
   },
   {
     "videoId": "3hmXhNS6MXM",

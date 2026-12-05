@@ -1520,7 +1520,7 @@
     "youtubeid": "UCIaZylf5L9MsCMOJX3BdTEg",
     "title": "#6 【LOST JUDGMENT:裁かれざる記憶】完全初見！またしてもジャッジさせて頂きます！※ネタバレ注意【七海ロナ／パレプロ】",
     "date": "2026-12-05T11:31:28.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/0slwY-scRdA/mqdefault.jpg?v=6b12ec08",
     "channelIcon": "https://yt3.ggpht.com/86cM_4q1A56pIYgdKxh776hM0nropjiZIlmXbfroWHXQ-MjdGGsjLcL5hMDOFL-T2EJHmybT=s240-c-k-c0x00ffffff-no-rj",
@@ -1628,9 +1628,9 @@
     "youtubeid": "UCldoz5HLh6BMW29HGnRpC0Q",
     "title": "【 #飲酒配信 】スナックぺけOPEN🍻一見さん/ROMさん大歓迎☆≪パレデミア学園 / 灯野ぺけ。≫ #vtuber #歌枠",
     "date": "2026-12-05T13:01:13.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/9X70d6C8oEg/mqdefault.jpg?v=6b14004e",
+    "thumbnail": "https://i.ytimg.com/vi/9X70d6C8oEg/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/sYbvo_2nSCW162VEArIwu7v1B3bl159gmEnGgGei8I8drc4l7huPP7q6aWZ4AfXi5wTMACmGow=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=9X70d6C8oEg"
   },
@@ -1676,11 +1676,47 @@
     "youtubeid": "UCv2IYO-4waCpHvn50SWWY2A",
     "title": "【#雑談配信】体調良いのか悪いのかわからない日の雑談。【七音うら】",
     "date": "2026-12-05T15:01:32.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/DIcTlZNNWPY/mqdefault.jpg?v=6b12e0e8",
     "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=DIcTlZNNWPY"
+  },
+  {
+    "videoId": "krWF3UhCrEE",
+    "name": "香桜あんにん",
+    "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
+    "title": "【催眠歌枠】 クリスマスのお歌を教えて！#あんにんたいむ #199【パレデミア学園/香桜あんにん/＃新人VTuber】",
+    "date": "2026-12-05T15:01:59.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/krWF3UhCrEE/mqdefault.jpg?v=6b142767",
+    "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=krWF3UhCrEE"
+  },
+  {
+    "videoId": "Uzfn8G36MvU",
+    "name": "露草なぎ",
+    "youtubeid": "UC9nhm1B-XhPaUO8W8oc4thQ",
+    "title": "【minecraft】ネザー渡り【露草なぎ/パレデミア学園】#初見さん大歓迎",
+    "date": "2026-12-05T15:26:11.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/Uzfn8G36MvU/mqdefault.jpg?v=6b142bb9",
+    "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=Uzfn8G36MvU"
+  },
+  {
+    "videoId": "dDGZuAK1tbk",
+    "name": "夕凪万夜",
+    "youtubeid": "UCJLYktDEOak1rSOGRVRKlLQ",
+    "title": "【チャンネル登録1310人・高評価20目標】初見さんも夜更かしさんもおいでませ。【パレデミア学園/夕凪万夜】",
+    "date": "2026-12-05T15:30:43.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/dDGZuAK1tbk/mqdefault.jpg?v=6b142b27",
+    "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=dDGZuAK1tbk"
   },
   {
     "videoId": "uzzgGOPHthU",
@@ -1717,6 +1753,18 @@
     "thumbnail": "https://i.ytimg.com/vi/By-TmQuYjmY/mqdefault.jpg?v=6b141dcd",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=By-TmQuYjmY"
+  },
+  {
+    "videoId": "ljKIrmn6bNs",
+    "name": "花晴りら",
+    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
+    "title": "【 都道府県耐久/朝活 】3周目標！あなたの出身地を教えてください🗾✨1番多いところの特産品買う！【 花晴りら / パレデミア学園 】#れりライブ #新人vtuber",
+    "date": "2026-12-05T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/ljKIrmn6bNs/mqdefault.jpg?v=6b142d41",
+    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=ljKIrmn6bNs"
   },
   {
     "videoId": "Vlz7teyH4Ms",

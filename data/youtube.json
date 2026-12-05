@@ -1399,7 +1399,7 @@
     "date": "2026-12-04T10:26:32.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/NcwvR1OOoKs/mqdefault.jpg?v=6b1291a8",
+    "thumbnail": "https://i.ytimg.com/vi/NcwvR1OOoKs/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/-4sLuWCih-DlfhpwpDQEuB6eupCB6kTImkIPmKnh54vu5I0F49RkveNQGiqy0p8t0GDU6eiegGE=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=NcwvR1OOoKs"
   },
@@ -1411,7 +1411,7 @@
     "date": "2026-12-04T10:45:42.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/36f5ppR_loc/mqdefault.jpg?v=6b12999d",
+    "thumbnail": "https://i.ytimg.com/vi/36f5ppR_loc/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=36f5ppR_loc"
   },
@@ -1913,11 +1913,35 @@
     "youtubeid": "UCUd4wJjvPQflbLnsk_YHleA",
     "title": "【 #朝活 】DokiDoki☆ASAKATSU Club!【新巻るろな／パレデミア学園】#VTuber #雑談",
     "date": "2026-12-04T23:22:42.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/6ATdFsXGEUM/mqdefault.jpg?v=6b1333ef",
     "channelIcon": "https://yt3.ggpht.com/-4sLuWCih-DlfhpwpDQEuB6eupCB6kTImkIPmKnh54vu5I0F49RkveNQGiqy0p8t0GDU6eiegGE=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=6ATdFsXGEUM"
+  },
+  {
+    "videoId": "4awsJIGyZQc",
+    "name": "水凪るぅ",
+    "youtubeid": "UCxAVEiT5nj07iqZo4Ymka0Q",
+    "title": "【おはよう朝活】初めての同時配信",
+    "date": "2026-12-05T00:22:42.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/4awsJIGyZQc/mqdefault.jpg?v=6b131f8e",
+    "channelIcon": "https://yt3.ggpht.com/YuJRsXSyHIynSK5aH1253OBr92rKWvJFTLtED75w2KOY8dyS2DczAFECSGdeC4XV4D_Y_MYh=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=4awsJIGyZQc"
+  },
+  {
+    "videoId": "xIQQJ97lHSw",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "【#低音女子】コーヒー飲みながらちる雑談《#パレデミア学園》#雑談#新人VTuber#vtuber#縦型Live#初見さん大歓迎",
+    "date": "2026-12-05T03:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/xIQQJ97lHSw/mqdefault.jpg?v=6b1352c5",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=xIQQJ97lHSw"
   },
   {
     "videoId": "S31DkpdqV8M",

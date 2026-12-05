@@ -1819,7 +1819,7 @@
     "date": "2026-12-04T22:11:12.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/mPboQ5gbkYk/mqdefault.jpg?v=6b13395c",
+    "thumbnail": "https://i.ytimg.com/vi/mPboQ5gbkYk/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=mPboQ5gbkYk"
   },
@@ -2071,7 +2071,7 @@
     "date": "2026-12-05T11:00:11.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/AaXDT1x_zzQ/mqdefault.jpg?v=6b13ecbf",
+    "thumbnail": "https://i.ytimg.com/vi/AaXDT1x_zzQ/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=AaXDT1x_zzQ"
   },
@@ -2141,7 +2141,7 @@
     "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
     "title": "【＃歌枠雑談】まーーーーったり(*^_^*)【パレデミア学園/犬丸なでこ】",
     "date": "2026-12-05T12:18:14.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/imNG_Di-Fpc/mqdefault.jpg?v=6b140017",
     "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
@@ -2201,7 +2201,7 @@
     "youtubeid": "UCdbYinKlpkB_uMt_wPmYcsw",
     "title": "【#雑談#耐久】初見さん10人と会いたい！#初見さん大歓迎 ◎【#パレデミア学園/#ゆきむらじお】】＃新人VTuber＃雑談#耐久",
     "date": "2026-12-05T13:01:12.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/NZnzySMyVKs/mqdefault.jpg?v=6b13ef05",
     "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
@@ -2227,7 +2227,7 @@
     "date": "2026-12-05T13:17:33.000Z",
     "status": "live",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/sMn_ZYVN4Ew/mqdefault.jpg?v=b",
+    "thumbnail": "https://i.ytimg.com/vi/sMn_ZYVN4Ew/mqdefault.jpg?v=14",
     "channelIcon": "https://yt3.ggpht.com/YuJRsXSyHIynSK5aH1253OBr92rKWvJFTLtED75w2KOY8dyS2DczAFECSGdeC4XV4D_Y_MYh=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=sMn_ZYVN4Ew"
   },
@@ -2244,6 +2244,54 @@
     "url": "https://www.youtube.com/watch?v=3hmXhNS6MXM"
   },
   {
+    "videoId": "ch1CP_jepLI",
+    "name": "雛菊のん",
+    "youtubeid": "UChccV6U0Tkx9de4YjXbEelw",
+    "title": "ギャルによる推しとメロいキャラの違い#shorts #vtuber #新人vtuber #おしゃべり #おすすめにのりたい #バズれ",
+    "date": "2026-12-05T14:30:35.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/ch1CP_jepLI/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=ch1CP_jepLI"
+  },
+  {
+    "videoId": "uzzgGOPHthU",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "【おはよう100目標！】！日曜日だけどみんなのおはよう待ってます！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
+    "date": "2026-12-05T21:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/uzzgGOPHthU/mqdefault.jpg?v=6b141a50",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=uzzgGOPHthU"
+  },
+  {
+    "videoId": "LzD5q9GXmiQ",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "【#低音女子】12/6 朝ごはん作りたい朝枠《#パレデミア学園》#雑談#新人VTuber#朝活#朝食#初見さん大歓迎",
+    "date": "2026-12-05T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/LzD5q9GXmiQ/mqdefault.jpg?v=6b141e05",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=LzD5q9GXmiQ"
+  },
+  {
+    "videoId": "By-TmQuYjmY",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "【#低音女子】12/6  朝ごはん作りたい朝枠《#パレデミア学園》#雑談#新人VTuber#朝活#朝食#初見さん大歓迎",
+    "date": "2026-12-05T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/By-TmQuYjmY/mqdefault.jpg?v=6b141dcd",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=By-TmQuYjmY"
+  },
+  {
     "videoId": "Vlz7teyH4Ms",
     "name": "江波キョウカ",
     "youtubeid": "UChpkyQ3O21OnkcMcgCoNHCg",
@@ -2254,6 +2302,18 @@
     "thumbnail": "https://i.ytimg.com/vi/Vlz7teyH4Ms/mqdefault.jpg?v=6b129a2e",
     "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Vlz7teyH4Ms"
+  },
+  {
+    "videoId": "xCcqtUzSNnU",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "【#低音女子】コーヒー飲みながら話そうよ《#パレデミア学園》#雑談#新人VTuber#vtuber#縦型Live#初見さん大歓迎",
+    "date": "2026-12-06T03:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/xCcqtUzSNnU/mqdefault.jpg?v=6b141e41",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=xCcqtUzSNnU"
   },
   {
     "videoId": "k8mw_AJKKdY",

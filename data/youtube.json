@@ -1731,18 +1731,6 @@
     "url": "https://www.youtube.com/watch?v=uzzgGOPHthU"
   },
   {
-    "videoId": "molZIynYsA4",
-    "name": "堂下さとり",
-    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
-    "title": "【雑談】〇ぬか生きるか替え歌選手権？【堂下さとり/パレデミア学園】",
-    "date": "2026-12-05T22:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/molZIynYsA4/mqdefault.jpg?v=6b1476ac",
-    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=molZIynYsA4"
-  },
-  {
     "videoId": "5rmiZ9-xtwU",
     "name": "猫乃間うと",
     "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
@@ -1846,7 +1834,7 @@
     "date": "2026-12-06T03:00:38.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/8p59-sh6VMk/mqdefault.jpg?v=6b14b50d",
+    "thumbnail": "https://i.ytimg.com/vi/8p59-sh6VMk/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=8p59-sh6VMk"
   },
@@ -1868,7 +1856,7 @@
     "youtubeid": "UCrB-SfrqB5ChY8aAT99grXw",
     "title": "【グラコロ食べ比べ】グラコロの季節ですよ！！！！【パレデミア学園/緋雨柚】",
     "date": "2026-12-06T04:00:38.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/k7rnXHgnDPo/mqdefault.jpg?v=6b14d80b",
     "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
@@ -1897,6 +1885,18 @@
     "thumbnail": "https://i.ytimg.com/vi/rCCpTx9ZvOc/mqdefault.jpg?v=6b14dc90",
     "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=rCCpTx9ZvOc"
+  },
+  {
+    "videoId": "molZIynYsA4",
+    "name": "堂下さとり",
+    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
+    "title": "【雑談】〇ぬか生きるか替え歌選手権？【堂下さとり/パレデミア学園】",
+    "date": "2026-12-06T05:36:54.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/molZIynYsA4/mqdefault.jpg?v=6b1476ac",
+    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=molZIynYsA4"
   },
   {
     "videoId": "E7Cxbto5qt4",

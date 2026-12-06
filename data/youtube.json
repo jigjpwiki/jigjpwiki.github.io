@@ -1398,7 +1398,7 @@
     "videoId": "1RGGM97AdJ8",
     "name": "夕凪万夜",
     "youtubeid": "UCJLYktDEOak1rSOGRVRKlLQ",
-    "title": "【ブルアカ 】第５回メインストーリー読み！アビドス２章終＆ゲーム研究部開始。【パレデミア学園/夕凪万夜】",
+    "title": "【ブルアカ 】第５回メインストーリー読み！アビドス２章終＆ゲーム開発部開始。【パレデミア学園/夕凪万夜】",
     "date": "2026-12-05T06:15:14.000Z",
     "status": "archive",
     "type": "video",
@@ -1762,7 +1762,7 @@
     "date": "2026-12-05T22:09:05.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/LzD5q9GXmiQ/mqdefault.jpg?v=6b141e05",
+    "thumbnail": "https://i.ytimg.com/vi/LzD5q9GXmiQ/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=LzD5q9GXmiQ"
   },
@@ -1810,7 +1810,7 @@
     "date": "2026-12-06T02:00:34.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/QDTcYEmn6-E/mqdefault.jpg?v=6b14bcdd",
+    "thumbnail": "https://i.ytimg.com/vi/QDTcYEmn6-E/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QDTcYEmn6-E"
   },
@@ -1976,7 +1976,7 @@
     "youtubeid": "UC9nhm1B-XhPaUO8W8oc4thQ",
     "title": "【雑談】日曜日ですね【露草なぎ/パレデミア学園】#初見さん大歓迎",
     "date": "2026-12-06T09:59:21.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/t-iN_OQniRY/mqdefault.jpg?v=6b152d00",
     "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
@@ -2043,6 +2043,30 @@
     "url": "https://www.youtube.com/watch?v=bMETHpMXBbE"
   },
   {
+    "videoId": "ITRa5rruwHg",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "配信者からの圧 #vtuber #配信切り抜き #雑談 #きりぬき #新人vtuber #shorts",
+    "date": "2026-12-06T11:30:38.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/ITRa5rruwHg/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=ITRa5rruwHg"
+  },
+  {
+    "videoId": "8DRFbSiT5vE",
+    "name": "夕凪万夜",
+    "youtubeid": "UCJLYktDEOak1rSOGRVRKlLQ",
+    "title": "【ブルーアーカイブ】完全初見！時計じかけの花のパヴァーヌ編 1章【パレデミア学園/夕凪万夜】",
+    "date": "2026-12-06T11:44:57.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/8DRFbSiT5vE/mqdefault.jpg?v=6b15496f",
+    "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=8DRFbSiT5vE"
+  },
+  {
     "videoId": "E_dnp_HDv5I",
     "name": "無月いお",
     "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
@@ -2053,6 +2077,18 @@
     "thumbnail": "https://i.ytimg.com/vi/E_dnp_HDv5I/mqdefault.jpg?v=6b1523f1",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=E_dnp_HDv5I"
+  },
+  {
+    "videoId": "n6HWawp9JTY",
+    "name": "相栖るじゅ",
+    "youtubeid": "UCrpdBoGpa6g2WEtRWsIlhDQ",
+    "title": "【お絵描き】何が描かれているか当ててね～！【相栖るじゅ/パレデミア学園】",
+    "date": "2026-12-06T13:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/n6HWawp9JTY/mqdefault.jpg?v=6b154dc5",
+    "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=n6HWawp9JTY"
   },
   {
     "videoId": "1gVSSKuAzVY",

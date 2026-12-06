@@ -75,5 +75,17 @@
     "url": "https://www.twitch.tv/minato_yu_",
     "channelIcon": "https://static-cdn.jtvnw.net/jtv_user_pictures/fc4f961e-29c3-4f2e-9880-161fbf3b98eb-profile_image-300x300.png",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_minato_yu_-320x180.jpg"
+  },
+  {
+    "name": "火乃晴るい",
+    "twitchid": "hinoha_rui",
+    "streamId": "316809830129",
+    "title": "【 卒業します🌸 】まったり卒業雑談枠🌸",
+    "date": "2026-12-06T12:00:54.000Z",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.twitch.tv/hinoha_rui",
+    "channelIcon": "https://static-cdn.jtvnw.net/jtv_user_pictures/9e02effe-cf25-4ba0-9fe7-da457d4e8c87-profile_image-300x300.png",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hinoha_rui-320x180.jpg"
   }
 ]

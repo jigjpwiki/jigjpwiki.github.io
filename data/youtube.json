@@ -1571,7 +1571,7 @@
     "date": "2026-12-06T11:44:57.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/8DRFbSiT5vE/mqdefault.jpg?v=6b15496f",
+    "thumbnail": "https://i.ytimg.com/vi/8DRFbSiT5vE/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=8DRFbSiT5vE"
   },
@@ -1754,6 +1754,18 @@
     "thumbnail": "https://i.ytimg.com/vi/pxZn8jqsN_s/mqdefault.jpg?v=6b15837e",
     "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=pxZn8jqsN_s"
+  },
+  {
+    "videoId": "3jinIovrP_M",
+    "name": "堂下さとり",
+    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
+    "title": "【雑談】眠気吹き飛ばす方法全部やる！熱盛！【堂下さとり/パレデミア学園】",
+    "date": "2026-12-06T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/3jinIovrP_M/mqdefault.jpg?v=6b15bab7",
+    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=3jinIovrP_M"
   },
   {
     "videoId": "1gVSSKuAzVY",

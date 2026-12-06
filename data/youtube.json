@@ -1498,7 +1498,7 @@
     "date": "2026-12-05T11:00:36.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/SVcQ600sFBw/mqdefault.jpg?v=6b13c12b",
+    "thumbnail": "https://i.ytimg.com/vi/SVcQ600sFBw/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=SVcQ600sFBw"
   },
@@ -1808,7 +1808,7 @@
     "youtubeid": "UChpkyQ3O21OnkcMcgCoNHCg",
     "title": "꒰ঌ コラボ歌枠┆おはぴよなるる～🌞なるちゃんとコラボ朝活後編！【 #江波キョウカ / #天湊なる 】",
     "date": "2026-12-06T00:02:31.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/Vlz7teyH4Ms/mqdefault.jpg?v=6b129a2e",
     "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
@@ -1837,6 +1837,18 @@
     "thumbnail": "https://i.ytimg.com/vi/PFOVLLK8Dow/mqdefault.jpg?v=6b1477db",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=PFOVLLK8Dow"
+  },
+  {
+    "videoId": "8p59-sh6VMk",
+    "name": "鬼多見アユム",
+    "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
+    "title": "【#歌枠  】日曜はアユムとカラオケ行くって約束だよね✨【鬼多見アユム】",
+    "date": "2026-12-06T03:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/8p59-sh6VMk/mqdefault.jpg?v=6b14b50d",
+    "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=8p59-sh6VMk"
   },
   {
     "videoId": "k8mw_AJKKdY",

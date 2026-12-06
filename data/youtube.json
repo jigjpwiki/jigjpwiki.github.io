@@ -1594,7 +1594,7 @@
     "date": "2026-12-05T12:34:39.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/Qvs-kS6QtSI/mqdefault.jpg?v=6b0d89cd",
+    "thumbnail": "https://i.ytimg.com/vi/Qvs-kS6QtSI/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Qvs-kS6QtSI"
   },
@@ -1798,7 +1798,7 @@
     "date": "2026-12-05T22:32:34.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/BOD4U_MG8XI/mqdefault.jpg?v=6b144e5d",
+    "thumbnail": "https://i.ytimg.com/vi/BOD4U_MG8XI/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/6QXGvenKC_ssgHLjSjbxboEcVDgYLRoG529bCe5qbXnBc0Va-2qWJ2xvg3A7hOSQlOG0r5F9=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=BOD4U_MG8XI"
   },
@@ -1827,24 +1827,12 @@
     "url": "https://www.youtube.com/watch?v=QDTcYEmn6-E"
   },
   {
-    "videoId": "xCcqtUzSNnU",
-    "name": "無月いお",
-    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
-    "title": "【#低音女子】コーヒー飲みながら話そうよ《#パレデミア学園》#雑談#新人VTuber#vtuber#縦型Live#初見さん大歓迎",
-    "date": "2026-12-06T03:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/xCcqtUzSNnU/mqdefault.jpg?v=6b141e41",
-    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=xCcqtUzSNnU"
-  },
-  {
     "videoId": "PFOVLLK8Dow",
     "name": "瀬奈りるか",
     "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
     "title": "【♯20アイコン描き】アイコン描き！🌟スケジュール決めてからアイコン描く！🎶✨【＃パレデミア学園】＃せなりるライブ #vtuber",
-    "date": "2026-12-06T03:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-06T03:00:10.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/PFOVLLK8Dow/mqdefault.jpg?v=6b1477db",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
@@ -1855,12 +1843,24 @@
     "name": "鬼多見アユム",
     "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
     "title": "【#歌枠  】日曜はアユムとカラオケ行くって約束だよね✨【鬼多見アユム】",
-    "date": "2026-12-06T03:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-06T03:00:38.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/8p59-sh6VMk/mqdefault.jpg?v=6b14b50d",
     "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=8p59-sh6VMk"
+  },
+  {
+    "videoId": "xCcqtUzSNnU",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "【#低音女子】マクド食らいながら雑談《#パレデミア学園》#雑談#新人VTuber#vtuber#縦型Live#初見さん大歓迎#マクドナルド",
+    "date": "2026-12-06T03:04:33.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/xCcqtUzSNnU/mqdefault.jpg?v=6b14ce80",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=xCcqtUzSNnU"
   },
   {
     "videoId": "k8mw_AJKKdY",

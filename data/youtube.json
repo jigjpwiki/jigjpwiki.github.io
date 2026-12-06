@@ -1671,18 +1671,6 @@
     "url": "https://www.youtube.com/watch?v=DIcTlZNNWPY"
   },
   {
-    "videoId": "krWF3UhCrEE",
-    "name": "香桜あんにん",
-    "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
-    "title": "【催眠歌枠】 クリスマスのお歌を教えて！#あんにんたいむ #199【パレデミア学園/香桜あんにん/＃新人VTuber】",
-    "date": "2026-12-05T15:01:59.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/krWF3UhCrEE/mqdefault.jpg?v=6b142767",
-    "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=krWF3UhCrEE"
-  },
-  {
     "videoId": "Uzfn8G36MvU",
     "name": "露草なぎ",
     "youtubeid": "UC9nhm1B-XhPaUO8W8oc4thQ",
@@ -1750,7 +1738,7 @@
     "date": "2026-12-05T22:07:06.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/By-TmQuYjmY/mqdefault.jpg?v=6b141dcd",
+    "thumbnail": "https://i.ytimg.com/vi/By-TmQuYjmY/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=By-TmQuYjmY"
   },
@@ -1978,7 +1966,7 @@
     "date": "2026-12-06T09:59:21.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/t-iN_OQniRY/mqdefault.jpg?v=6b152d00",
+    "thumbnail": "https://i.ytimg.com/vi/t-iN_OQniRY/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=t-iN_OQniRY"
   },
@@ -2000,7 +1988,7 @@
     "youtubeid": "UChccV6U0Tkx9de4YjXbEelw",
     "title": "ロマンチックと四十肩？#新人vtuber #雑談",
     "date": "2026-12-06T10:30:28.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/3GHstzuYF-c/mqdefault.jpg?v=6b15386b",
     "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
@@ -2071,12 +2059,24 @@
     "name": "無月いお",
     "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
     "title": "【#低音女子】余生でカフェ勤務する為の練習《#パレデミア学園》#雑談#ゲーム配信 #新人VTuber#cafebusinessmanager#cafegame",
-    "date": "2026-12-06T12:30:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-06T12:32:40.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/E_dnp_HDv5I/mqdefault.jpg?v=6b1523f1",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=E_dnp_HDv5I"
+  },
+  {
+    "videoId": "krWF3UhCrEE",
+    "name": "香桜あんにん",
+    "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
+    "title": "【漢字でGO！】漢字読めないVTuberが初チャレンジ！ #あんにんたいむ #200【パレデミア学園/香桜あんにん/＃新人VTuber】",
+    "date": "2026-12-06T12:54:45.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/krWF3UhCrEE/mqdefault.jpg?v=6b15587a",
+    "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=krWF3UhCrEE"
   },
   {
     "videoId": "n6HWawp9JTY",

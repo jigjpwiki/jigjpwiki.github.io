@@ -1451,7 +1451,7 @@
     "date": "2026-12-06T08:04:02.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/EGfbE1g2LJY/mqdefault.jpg?v=6b151670",
+    "thumbnail": "https://i.ytimg.com/vi/EGfbE1g2LJY/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=EGfbE1g2LJY"
   },
@@ -1699,9 +1699,9 @@
     "videoId": "Jxs34UCnt8A",
     "name": "瀬奈りるか",
     "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
-    "title": "【ブルアカ総力戦】イベストを読んでいますホドルナ３凸した！✨🌟人のTLを参考にホドルナクリアを目指す作業配信🪄ROM・並走・寝落ち大歓迎✨【ブルーアーカイブ】 ＃せなりるライブ",
+    "title": "【ブルアカ総力戦】ホドルナ３凸したい！初めてのホドルナティッククリアを目指す！✨🌟人のTLを参考にホドルナクリアを目指す作業配信🪄ROM・並走・寝落ち大歓迎✨【ブルーアーカイブ】 ＃せなりるライブ",
     "date": "2026-12-06T16:11:38.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/Jxs34UCnt8A/mqdefault.jpg?v=6b1587ae",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
@@ -1718,18 +1718,6 @@
     "thumbnail": "https://i.ytimg.com/vi/345OvSu5bAA/mqdefault.jpg?v=6b15cdcf",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=345OvSu5bAA"
-  },
-  {
-    "videoId": "ysyuPGqkHss",
-    "name": "桜庭羽奈",
-    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
-    "title": "【おはよう100目標！】週の初めも元気に頑張りましょう！今日もおはよう待ってます！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
-    "date": "2026-12-06T21:30:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/ysyuPGqkHss/mqdefault.jpg?v=6b157ca8",
-    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=ysyuPGqkHss"
   },
   {
     "videoId": "5qfbiEKLIyg",
@@ -1790,6 +1778,18 @@
     "thumbnail": "https://i.ytimg.com/vi/434RPxJpHS8/mqdefault.jpg?v=6b157251",
     "channelIcon": "https://yt3.ggpht.com/-4sLuWCih-DlfhpwpDQEuB6eupCB6kTImkIPmKnh54vu5I0F49RkveNQGiqy0p8t0GDU6eiegGE=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=434RPxJpHS8"
+  },
+  {
+    "videoId": "ysyuPGqkHss",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "【おはよう100目標！】週の初めも元気に頑張りましょう！今日もおはよう待ってます！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
+    "date": "2026-12-06T22:21:43.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/ysyuPGqkHss/mqdefault.jpg?v=6b157ca8",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=ysyuPGqkHss"
   },
   {
     "videoId": "1gVSSKuAzVY",

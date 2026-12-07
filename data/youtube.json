@@ -1192,18 +1192,6 @@
     "url": "https://www.youtube.com/watch?v=dDGZuAK1tbk"
   },
   {
-    "videoId": "Z3bBeX7r1To",
-    "name": "飛渡ココ",
-    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
-    "title": "【マイクラ】集めてぇもんがいっぱいありすぎんのよ。",
-    "date": "2026-12-05T16:27:01.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/Z3bBeX7r1To/mqdefault.jpg?v=6b143b55",
-    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=Z3bBeX7r1To"
-  },
-  {
     "videoId": "uzzgGOPHthU",
     "name": "桜庭羽奈",
     "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
@@ -1811,7 +1799,7 @@
     "date": "2026-12-07T06:45:02.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/b2uihBRtJEo/mqdefault.jpg?v=6b1652d4",
+    "thumbnail": "https://i.ytimg.com/vi/b2uihBRtJEo/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=b2uihBRtJEo"
   },
@@ -1838,6 +1826,18 @@
     "thumbnail": "https://i.ytimg.com/vi/n1VZIPtyPoA/mqdefault.jpg?v=6b166ac4",
     "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=n1VZIPtyPoA"
+  },
+  {
+    "videoId": "Z3bBeX7r1To",
+    "name": "飛渡ココ",
+    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
+    "title": "【マイクラ】ちょっと話そうよ。ついでに採掘する",
+    "date": "2026-12-07T09:30:11.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/Z3bBeX7r1To/mqdefault.jpg?v=6b167c8f",
+    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=Z3bBeX7r1To"
   },
   {
     "videoId": "1gVSSKuAzVY",

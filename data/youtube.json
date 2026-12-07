@@ -1691,7 +1691,7 @@
     "date": "2026-12-06T21:59:22.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/5qfbiEKLIyg/mqdefault.jpg?v=6b15d8b6",
+    "thumbnail": "https://i.ytimg.com/vi/5qfbiEKLIyg/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=5qfbiEKLIyg"
   },
@@ -1845,11 +1845,23 @@
     "youtubeid": "UC9nhm1B-XhPaUO8W8oc4thQ",
     "title": "【雑談】今日寝坊した【露草なぎ/パレデミア学園】#初見さん大歓迎",
     "date": "2026-12-07T10:30:54.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/a6K0bDfpVSU/mqdefault.jpg?v=6b168a9a",
     "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=a6K0bDfpVSU"
+  },
+  {
+    "videoId": "sUfaMUCiFrY",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "貴方は何期生？",
+    "date": "2026-12-07T10:52:53.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/sUfaMUCiFrY/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=sUfaMUCiFrY"
   },
   {
     "videoId": "LspL0ewzvLU",
@@ -1888,6 +1900,30 @@
     "url": "https://www.youtube.com/watch?v=8C7dGTFDZhU"
   },
   {
+    "videoId": "a_eYj_ZMGvc",
+    "name": "犬丸なでこ",
+    "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
+    "title": "【＃歌枠雑談】お話しよう(*^_^*)【パレデミア学園/犬丸なでこ】",
+    "date": "2026-12-07T11:05:43.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/a_eYj_ZMGvc/mqdefault.jpg?v=6b1691d5",
+    "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=a_eYj_ZMGvc"
+  },
+  {
+    "videoId": "BLTsxbwII2Y",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "【初見さん20人目指す！】みんなの好きなシチュエーションを知りたい！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
+    "date": "2026-12-07T11:29:40.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/BLTsxbwII2Y/mqdefault.jpg?v=6b169523",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=BLTsxbwII2Y"
+  },
+  {
     "videoId": "cLnw8oSXfWI",
     "name": "冬星れんこん",
     "youtubeid": "UCy4tS4QJSyI-VOr9ImBEveg",
@@ -1898,6 +1934,42 @@
     "thumbnail": "https://i.ytimg.com/vi/cLnw8oSXfWI/mqdefault.jpg?v=6b167462",
     "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=cLnw8oSXfWI"
+  },
+  {
+    "videoId": "olF8niEICgE",
+    "name": "常磐カナメ",
+    "youtubeid": "UCbNEgJIF_ADD9e8-q7SoxCg",
+    "title": "【とりまよわよわクリニック】さばみぞれママ二作目！ごきげんを取りながら治療をしてもらうゲーム…？【パレプロ/常磐カナメ】",
+    "date": "2026-12-07T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/olF8niEICgE/mqdefault.jpg?v=6b169208",
+    "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=olF8niEICgE"
+  },
+  {
+    "videoId": "8U2r-mjfanw",
+    "name": "牡丹雪",
+    "youtubeid": "UCl-qrfygvCjyA_lMR5lJzig",
+    "title": "【 #dressmaker 】なんと神アプデが入ったらしい！溢れるアイデア！全て形にしたい！【 牡丹雪/#パレデミア学園 】#牡丹の雪宿り",
+    "date": "2026-12-07T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/8U2r-mjfanw/mqdefault.jpg?v=6b1691fd",
+    "channelIcon": "https://yt3.ggpht.com/K9NG8yMDYt1GGoQjhc9c-XEBm1PxGVkEhIQxos6ODhB_pk5HpUvETjUOe5LLkzzJ3biot_nWwQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=8U2r-mjfanw"
+  },
+  {
+    "videoId": "w6ca4jqIe3w",
+    "name": "水透ユウ",
+    "youtubeid": "UCOah55SQYynzPgQQ4wxuzkA",
+    "title": "【#valorant 】Pleasant Academy交流カスタム【こちら初心者🔰】【水透ユウ】",
+    "date": "2026-12-07T12:15:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/w6ca4jqIe3w/mqdefault.jpg?v=6b1698f1",
+    "channelIcon": "https://yt3.ggpht.com/eVD8Ygm7KVyh3dvWnyebfYlbYpD13ZYQ-Bos8WdR5LDE61A3svHVHCLEY-rM3IQgw9O4uvdd=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=w6ca4jqIe3w"
   },
   {
     "videoId": "Q31F5QEW9uU",
@@ -1970,6 +2042,18 @@
     "thumbnail": "https://i.ytimg.com/vi/8i2DwZsSh_8/mqdefault.jpg?v=6b12ed27",
     "channelIcon": "https://yt3.ggpht.com/86cM_4q1A56pIYgdKxh776hM0nropjiZIlmXbfroWHXQ-MjdGGsjLcL5hMDOFL-T2EJHmybT=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=8i2DwZsSh_8"
+  },
+  {
+    "videoId": "GsCyPXP0BG0",
+    "name": "橙葉ぽん",
+    "youtubeid": "UC0aNUh8VfQwgqj0taB8MDpg",
+    "title": "【 ポケモンHGSS 】完全初見！！！人生初めてのポケモン...！ハートゴールドします！#10 イブキ強かった...レベル上げから🧡【橙葉ぽん/ぷろのゔぁ 】",
+    "date": "2026-12-08T11:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/GsCyPXP0BG0/mqdefault.jpg?v=6b168d59",
+    "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=GsCyPXP0BG0"
   },
   {
     "videoId": "LdH--1Hpvdo",
@@ -2203,11 +2287,11 @@
     "videoId": "kZXj0Zgu1Rg",
     "name": "牡丹雪",
     "youtubeid": "UCl-qrfygvCjyA_lMR5lJzig",
-    "title": "🧋11/30～12/6 配信スケジュール❄️",
+    "title": "🧋12/7～13 配信スケジュール❄️",
     "date": "2027-01-01T03:00:00.000Z",
     "status": "upcoming",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/kZXj0Zgu1Rg/mqdefault.jpg?v=6b0ffa44",
+    "thumbnail": "https://i.ytimg.com/vi/kZXj0Zgu1Rg/mqdefault.jpg?v=6b169d20",
     "channelIcon": "https://yt3.ggpht.com/K9NG8yMDYt1GGoQjhc9c-XEBm1PxGVkEhIQxos6ODhB_pk5HpUvETjUOe5LLkzzJ3biot_nWwQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=kZXj0Zgu1Rg"
   },

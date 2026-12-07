@@ -1175,7 +1175,7 @@
     "date": "2026-12-07T03:28:22.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/3a_b8wWmj5k/mqdefault.jpg?v=6b139630",
+    "thumbnail": "https://i.ytimg.com/vi/3a_b8wWmj5k/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=3a_b8wWmj5k"
   },
@@ -1391,7 +1391,7 @@
     "date": "2026-12-07T12:01:00.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/cLnw8oSXfWI/mqdefault.jpg?v=6b167462",
+    "thumbnail": "https://i.ytimg.com/vi/cLnw8oSXfWI/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=cLnw8oSXfWI"
   },
@@ -1451,7 +1451,7 @@
     "date": "2026-12-07T13:01:08.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/KslD8PvbByw/mqdefault.jpg?v=6b16ac85",
+    "thumbnail": "https://i.ytimg.com/vi/KslD8PvbByw/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/sYbvo_2nSCW162VEArIwu7v1B3bl159gmEnGgGei8I8drc4l7huPP7q6aWZ4AfXi5wTMACmGow=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=KslD8PvbByw"
   },
@@ -1509,7 +1509,7 @@
     "youtubeid": "UCrpdBoGpa6g2WEtRWsIlhDQ",
     "title": "【酔い注意】回転する歌枠【相栖るじゅ/パレデミア学園】",
     "date": "2026-12-07T13:38:38.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/21cYtWkx-Ls/mqdefault.jpg?v=6b16a5eb",
     "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
@@ -1658,6 +1658,18 @@
     "thumbnail": "https://i.ytimg.com/vi/l2ON3B6B5-U/mqdefault.jpg?v=6b13d943",
     "channelIcon": "https://yt3.ggpht.com/iktv-39nC7NDASD1WeXms-DEuHuVqB5RhwTtdDe26w-BCvqf6yq3r_8zBiv2i2CfNXCK0uE8=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=l2ON3B6B5-U"
+  },
+  {
+    "videoId": "uoL2D0y-7rE",
+    "name": "藤宮コトハ",
+    "youtubeid": "UCGndc74kfWb_A-8hZBG534Q",
+    "title": "【#パレプロルミナスリレー】わぁーーーーい!!🍀💖【藤宮コトハ／パレプロ】",
+    "date": "2026-12-08T10:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/uoL2D0y-7rE/mqdefault.jpg?v=6b16ddf2",
+    "channelIcon": "https://yt3.ggpht.com/rthBXvqjNFcVwEp-AWpiZDXnNjBodSXlsDTa-sjW6uR6Ssv3wuOw2dMXDZLlYaf_c4YiKfItHXU=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=uoL2D0y-7rE"
   },
   {
     "videoId": "8i2DwZsSh_8",

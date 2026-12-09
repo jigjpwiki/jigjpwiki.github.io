@@ -1516,18 +1516,6 @@
     "url": "https://www.youtube.com/watch?v=xpKEnsyGDVg"
   },
   {
-    "videoId": "uUAE1kU9BvE",
-    "name": "飛渡ココ",
-    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
-    "title": "【マイクラ】何度全ロスしたって何度でも復活するから。",
-    "date": "2026-12-08T15:32:45.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/uUAE1kU9BvE/mqdefault.jpg?v=6b18231d",
-    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=uUAE1kU9BvE"
-  },
-  {
     "videoId": "bsj6Oxh_HDw",
     "name": "七音うら",
     "youtubeid": "UCv2IYO-4waCpHvn50SWWY2A",
@@ -1778,6 +1766,18 @@
     "thumbnail": "https://i.ytimg.com/vi/0-I61Xh3UG4/mqdefault.jpg?v=6b1918e9",
     "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=0-I61Xh3UG4"
+  },
+  {
+    "videoId": "uUAE1kU9BvE",
+    "name": "飛渡ココ",
+    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
+    "title": "【財産没収】金持ちピグリンを探し出して金庫襲撃します【マイクラ耐久・ＲＯＭ専大歓迎・コメント勢大感謝】",
+    "date": "2026-12-09T09:30:29.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/uUAE1kU9BvE/mqdefault.jpg?v=6b191e32",
+    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=uUAE1kU9BvE"
   },
   {
     "videoId": "EcctMwhFKnk",

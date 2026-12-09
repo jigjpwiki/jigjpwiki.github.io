@@ -112,6 +112,7 @@ export class Scheduler {
         witness ? github(env, `runs/${witness.id}/jobs?per_page=100`) : null,
       ]);
       if (queuedJobs.total_count === 0 && Array.isArray(queuedJobs.jobs) && queuedJobs.jobs.length === 0) {
+        if (!Number.isFinite(record.first_observed_at)) record.first_observed_at = now;
         if (witness && witnessJobs?.jobs?.some(j => j.name === env.SUCCESS_JOB && j.conclusion === 'success')) {
           record.witness_run_id = witness.id;
         }
@@ -128,7 +129,7 @@ export class Scheduler {
       } else {
         // Any job, or an ambiguous response, is not an orphan. Preserve the
         // attempted-probe guard, but require a fresh observation and witness.
-        record.first_observed_at = now;
+        record.first_observed_at = null;
         record.witness_run_id = null;
         await this.state.storage.put('stalled_queue', record);
         report.stalled_queue = record;

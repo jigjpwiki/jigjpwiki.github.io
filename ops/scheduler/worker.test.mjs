@@ -7,7 +7,13 @@ function setup(runs = [], jobs = []) {
   const state = { storage: { get: async k => data.get(k), put: async (k, v) => data.set(k, v) }, blockConcurrencyWhile: fn => fn() };
   globalThis.fetch = async (url, opts) => {
     calls.push({ url, ...opts });
-    return opts.method === 'POST' ? new Response(null, { status: 204 }) : Response.json(url.includes('/jobs?') ? { jobs } : { workflow_runs: runs });
+    if (opts.method === 'POST') return new Response(null, { status: 204 });
+    if (url.includes('/jobs?')) {
+      const id = Number(url.match(/runs\/(\d+)\/jobs/)[1]);
+      const selected = Array.isArray(jobs) ? jobs : jobs.get(id) ?? [];
+      return Response.json({ jobs: selected, total_count: selected.length });
+    }
+    return Response.json({ workflow_runs: runs });
   };
   return { scheduler: new Scheduler(state, env), calls, data };
 }
@@ -69,4 +75,111 @@ test('next-slot jitter does not halve the intended frequency', async () => {
   data.set('dispatch', { slot: Math.floor(now / interval) - 1, at: now - interval + 10000 });
   await tick(scheduler);
   assert.equal(calls.filter(c => c.method === 'POST').length, 1);
+});
+
+const oldQueue = (overrides = {}) => {
+  const time = new Date(Date.now() - 3 * 3600000).toISOString();
+  return { id: 99, status: 'queued', run_attempt: 1, event: 'workflow_dispatch',
+    created_at: time, updated_at: time, ...overrides };
+};
+const newerWriter = (overrides = {}) => ({
+  id: 100, status: 'completed', conclusion: 'success', event: 'workflow_dispatch',
+  display_title: '[interactive] Update', created_at: new Date(Date.now() - 30 * 60000).toISOString(),
+  ...overrides,
+});
+const countPosts = calls => calls.filter(c => c.method === 'POST').length;
+function nextObservation(data) {
+  const record = data.get('stalled_queue');
+  data.set('stalled_queue', { ...record, first_observed_at: Date.now() - 900000 });
+  const dispatch = data.get('dispatch');
+  if (dispatch) data.set('dispatch', { ...dispatch, slot: Math.floor(Date.now() / 900000) - 2, at: Date.now() - 900000 });
+}
+test('old queued run with no jobs and a newer successful collector does not block recovery', async () => {
+  const { scheduler, calls, data } = setup([oldQueue(), newerWriter()], new Map([[100, [{ name: 'sync', conclusion: 'success' }]]]));
+  assert.equal((await tick(scheduler)).status, 200);
+  assert.equal(countPosts(calls), 1);
+  assert.equal(data.get('stalled_queue').witness_run_id, 100);
+  assert.equal(data.get('stalled_queue').probe_attempted, false);
+  nextObservation(data);
+  await tick(scheduler);
+  assert.equal(countPosts(calls), 2);
+});
+test('unknown jobless old queue permits just one probe after two separated observations', async () => {
+  const runs = [oldQueue()];
+  const jobs = new Map();
+  const { scheduler, calls, data } = setup(runs, jobs);
+  await tick(scheduler);
+  await tick(scheduler);
+  assert.equal(countPosts(calls), 0);
+  nextObservation(data);
+  await tick(scheduler);
+  assert.equal(countPosts(calls), 1);
+  assert.equal(data.get('stalled_queue').probe_attempted, true);
+  nextObservation(data);
+  await tick(scheduler);
+  assert.equal(countPosts(calls), 1);
+  runs.unshift(newerWriter());
+  jobs.set(100, [{ name: 'sync', conclusion: 'success' }]);
+  await tick(scheduler);
+  assert.equal(countPosts(calls), 2);
+  assert.equal(data.get('stalled_queue').witness_run_id, 100);
+});
+test('running, recent, malformed, multiple active or queued records with jobs are never bypassed', async () => {
+  for (const [runs, jobs] of [
+    [[oldQueue({ status: 'in_progress' }), newerWriter()], []],
+    [[oldQueue({ status: 'waiting' }), newerWriter()], []],
+    [[oldQueue({ updated_at: new Date().toISOString() }), newerWriter()], []],
+    [[oldQueue({ run_attempt: undefined }), newerWriter()], []],
+    [[oldQueue(), oldQueue({ id: 98 }), newerWriter()], []],
+    [[oldQueue(), newerWriter()], new Map([[99, [{ name: 'sync', status: 'queued' }]], [100, [{ name: 'sync', conclusion: 'success' }]]])],
+  ]) {
+    const { scheduler, calls } = setup(runs, jobs);
+    await tick(scheduler);
+    assert.equal(countPosts(calls), 0);
+  }
+});
+test('skipped newer collector is not evidence and queue changes restart observation', async () => {
+  const runs = [oldQueue(), newerWriter()];
+  const { scheduler, calls, data } = setup(runs, new Map([[100, [{ name: 'sync', conclusion: 'skipped' }]]]));
+  await tick(scheduler);
+  assert.equal(countPosts(calls), 0);
+  assert.equal(data.get('stalled_queue').witness_run_id, null);
+  nextObservation(data);
+  runs[0] = oldQueue({ run_attempt: 2 });
+  await tick(scheduler);
+  assert.equal(countPosts(calls), 0);
+  assert.equal(data.get('stalled_queue').run_attempt, 2);
+});
+test('job-list API failure or missing count fails closed', async () => {
+  for (const response of [new Response('', { status: 503 }), Response.json({ jobs: [] })]) {
+    const { scheduler, calls } = setup([oldQueue(), newerWriter()]);
+    const original = globalThis.fetch;
+    globalThis.fetch = async (url, opts) => url.includes('/runs/99/jobs?') ? response : original(url, opts);
+    await tick(scheduler);
+    assert.equal(countPosts(calls), 0);
+  }
+});
+test('recovery probe is not retried after an ambiguous dispatch response', async () => {
+  const { scheduler, calls, data } = setup([oldQueue()]);
+  await tick(scheduler);
+  nextObservation(data);
+  const original = globalThis.fetch;
+  globalThis.fetch = async (url, opts) => { if (opts.method === 'POST') throw new Error('timeout'); return original(url, opts); };
+  assert.equal((await tick(scheduler)).status, 503);
+  assert.equal(data.get('stalled_queue').probe_attempted, true);
+  globalThis.fetch = original;
+  nextObservation(data);
+  await tick(scheduler);
+  assert.equal(countPosts(calls), 0);
+});
+test('newly started job on a previously witnessed queue blocks the next dispatch', async () => {
+  const jobs = new Map([[100, [{ name: 'sync', conclusion: 'success' }]]]);
+  const { scheduler, calls, data } = setup([oldQueue(), newerWriter()], jobs);
+  await tick(scheduler);
+  assert.equal(countPosts(calls), 1);
+  nextObservation(data);
+  jobs.set(99, [{ name: 'sync', status: 'in_progress' }]);
+  await tick(scheduler);
+  assert.equal(countPosts(calls), 1);
+  assert.equal(data.get('stalled_queue').witness_run_id, null);
 });

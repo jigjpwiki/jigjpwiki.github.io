@@ -1092,18 +1092,6 @@
     "url": "https://www.youtube.com/watch?v=uiDuFgicoPE"
   },
   {
-    "videoId": "3jinIovrP_M",
-    "name": "堂下さとり",
-    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
-    "title": "【雑談】眠気吹き飛ばす方法全部やる！熱盛！【堂下さとり/パレデミア学園】",
-    "date": "2026-12-08T22:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/3jinIovrP_M/mqdefault.jpg?v=6b15bab7",
-    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=3jinIovrP_M"
-  },
-  {
     "videoId": "BwL2UiJP2kc",
     "name": "冬星れんこん",
     "youtubeid": "UCy4tS4QJSyI-VOr9ImBEveg",
@@ -1159,7 +1147,7 @@
     "date": "2026-12-09T03:02:17.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/q25XGeYB6IY/mqdefault.jpg?v=6b1811c7",
+    "thumbnail": "https://i.ytimg.com/vi/q25XGeYB6IY/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=q25XGeYB6IY"
   },
@@ -1337,7 +1325,7 @@
     "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
     "title": "【コラボ】マイクラ１期生サーバーでコラボ【堂下さとり/パレデミア学園】",
     "date": "2026-12-09T12:13:00.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/ny4Fi1bpSAo/mqdefault.jpg?v=6b1942d0",
     "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
@@ -1453,7 +1441,7 @@
     "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
     "title": "【♯21アイコン描き】アイコン描き！🌟パレ学の3期生オーディションが明日までらしいからオーディションの話したりする🎶✨【＃パレデミア学園】＃せなりるライブ #vtuber",
     "date": "2026-12-09T14:02:50.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/yFxnGg5Wkl4/mqdefault.jpg?v=6b195dc3",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
@@ -1491,7 +1479,7 @@
     "date": "2026-12-09T14:31:24.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/PlBX2OXcWH8/mqdefault.jpg?v=6b196592",
+    "thumbnail": "https://i.ytimg.com/vi/PlBX2OXcWH8/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=PlBX2OXcWH8"
   },
@@ -1674,6 +1662,18 @@
     "thumbnail": "https://i.ytimg.com/vi/lF4BN2NiH7Q/mqdefault.jpg?v=6b196478",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=lF4BN2NiH7Q"
+  },
+  {
+    "videoId": "3jinIovrP_M",
+    "name": "堂下さとり",
+    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
+    "title": "【雑談】眠気吹き飛ばす方法全部やる！熱盛！【堂下さとり/パレデミア学園】",
+    "date": "2026-12-10T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/3jinIovrP_M/mqdefault.jpg?v=6b15bab7",
+    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=3jinIovrP_M"
   },
   {
     "videoId": "ZTDZVZQ1iU8",

@@ -1171,7 +1171,7 @@
     "date": "2026-12-09T03:32:36.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/EWLviIB6ac4/mqdefault.jpg?v=6b1634a8",
+    "thumbnail": "https://i.ytimg.com/vi/EWLviIB6ac4/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=EWLviIB6ac4"
   },
@@ -1355,7 +1355,7 @@
     "date": "2026-12-09T12:33:04.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/QaoPGCCdXN4/mqdefault.jpg?v=6b0cf07b",
+    "thumbnail": "https://i.ytimg.com/vi/QaoPGCCdXN4/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QaoPGCCdXN4"
   },
@@ -1415,7 +1415,7 @@
     "date": "2026-12-09T13:01:43.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/NgSGHtSvzDE/mqdefault.jpg?v=6b194dfc",
+    "thumbnail": "https://i.ytimg.com/vi/NgSGHtSvzDE/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/sYbvo_2nSCW162VEArIwu7v1B3bl159gmEnGgGei8I8drc4l7huPP7q6aWZ4AfXi5wTMACmGow=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=NgSGHtSvzDE"
   },
@@ -1472,12 +1472,24 @@
     "url": "https://www.youtube.com/watch?v=On2xjDB5X-Q"
   },
   {
+    "videoId": "7WwE8DbuQ-k",
+    "name": "露草なぎ",
+    "youtubeid": "UC9nhm1B-XhPaUO8W8oc4thQ",
+    "title": "【雑談】起きてる？【露草なぎ/パレデミア学園】#初見さん大歓迎",
+    "date": "2026-12-09T14:29:35.000Z",
+    "status": "archive",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/7WwE8DbuQ-k/mqdefault.jpg?v=6b1964bb",
+    "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=7WwE8DbuQ-k"
+  },
+  {
     "videoId": "PlBX2OXcWH8",
     "name": "香鳴ハノン",
     "youtubeid": "UCay6Y3oEoiC6ZEE2G0UZu_A",
     "title": "【スーパーマリオワールド】コソ練！どこでもセーブ使わないでやってみる【#パレプロ #香鳴ハノン】",
     "date": "2026-12-09T14:31:24.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/PlBX2OXcWH8/mqdefault.jpg?v=6b196592",
     "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
@@ -1592,6 +1604,30 @@
     "url": "https://www.youtube.com/watch?v=hGeNz3__7BE"
   },
   {
+    "videoId": "V6YZzM73dW4",
+    "name": "冬星れんこん",
+    "youtubeid": "UCy4tS4QJSyI-VOr9ImBEveg",
+    "title": "【朝活】おはよう！いってらっしゃい！！　冬星れんこん/パレデミア学園　#新人vtuber",
+    "date": "2026-12-09T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/V6YZzM73dW4/mqdefault.jpg?v=6b1989d5",
+    "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=V6YZzM73dW4"
+  },
+  {
+    "videoId": "TiFWdG_sfkw",
+    "name": "猫乃間うと",
+    "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
+    "title": "【ほの暮しの庭】#86 🌸4年目の春🌸ストーリー完結後の村でスローライフを満喫したい朝活【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
+    "date": "2026-12-09T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/TiFWdG_sfkw/mqdefault.jpg?v=6b19864a",
+    "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=TiFWdG_sfkw"
+  },
+  {
     "videoId": "XB3uKIESkPo",
     "name": "無月いお",
     "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
@@ -1602,6 +1638,18 @@
     "thumbnail": "https://i.ytimg.com/vi/XB3uKIESkPo/mqdefault.jpg?v=6b1960ad",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=XB3uKIESkPo"
+  },
+  {
+    "videoId": "fPdlHEPXqy4",
+    "name": "水透ユウ",
+    "youtubeid": "UCOah55SQYynzPgQQ4wxuzkA",
+    "title": "【#Aniimo 】新シーズン開幕！新マップ探索してアニモゲットだぜっ！！【水透ユウ】",
+    "date": "2026-12-10T07:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/fPdlHEPXqy4/mqdefault.jpg?v=6b198d3a",
+    "channelIcon": "https://yt3.ggpht.com/eVD8Ygm7KVyh3dvWnyebfYlbYpD13ZYQ-Bos8WdR5LDE61A3svHVHCLEY-rM3IQgw9O4uvdd=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=fPdlHEPXqy4"
   },
   {
     "videoId": "cMHvchU39So",
@@ -1638,6 +1686,18 @@
     "thumbnail": "https://i.ytimg.com/vi/ZTDZVZQ1iU8/mqdefault.jpg?v=6b197804",
     "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=ZTDZVZQ1iU8"
+  },
+  {
+    "videoId": "Fjg8pwMawGE",
+    "name": "橙葉ぽん",
+    "youtubeid": "UC0aNUh8VfQwgqj0taB8MDpg",
+    "title": "【 ポケモンHGSS 】完全初見！！！人生初めてのポケモン...！ハートゴールドします！#11 大きなポケモンの影が...！？スズの塔に...！🧡【橙葉ぽん/ぷろのゔぁ 】",
+    "date": "2026-12-12T11:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/Fjg8pwMawGE/mqdefault.jpg?v=6b19900d",
+    "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=Fjg8pwMawGE"
   },
   {
     "videoId": "pJwjLkSQeTI",

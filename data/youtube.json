@@ -1219,7 +1219,7 @@
     "date": "2026-12-09T09:06:23.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/0-I61Xh3UG4/mqdefault.jpg?v=6b1918e9",
+    "thumbnail": "https://i.ytimg.com/vi/0-I61Xh3UG4/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=0-I61Xh3UG4"
   },
@@ -1573,7 +1573,7 @@
     "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
     "title": "【おはよう100目標！】朝早く起きてて偉い！今日もおはよう待ってます！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
     "date": "2026-12-09T21:30:15.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/LcbYbbaYRLk/mqdefault.jpg?v=6b195c81",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
@@ -1590,18 +1590,6 @@
     "thumbnail": "https://i.ytimg.com/vi/hGeNz3__7BE/mqdefault.jpg?v=6b158f53",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=hGeNz3__7BE"
-  },
-  {
-    "videoId": "V6YZzM73dW4",
-    "name": "冬星れんこん",
-    "youtubeid": "UCy4tS4QJSyI-VOr9ImBEveg",
-    "title": "【朝活】おはよう！いってらっしゃい！！　冬星れんこん/パレデミア学園　#新人vtuber",
-    "date": "2026-12-09T22:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/V6YZzM73dW4/mqdefault.jpg?v=6b1989d5",
-    "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=V6YZzM73dW4"
   },
   {
     "videoId": "TiFWdG_sfkw",
@@ -1638,6 +1626,30 @@
     "thumbnail": "https://i.ytimg.com/vi/J4lINk0DXSQ/mqdefault.jpg?v=6b18117c",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=J4lINk0DXSQ"
+  },
+  {
+    "videoId": "V6YZzM73dW4",
+    "name": "冬星れんこん",
+    "youtubeid": "UCy4tS4QJSyI-VOr9ImBEveg",
+    "title": "【朝活】おはよう！いってらっしゃい！！　冬星れんこん/パレデミア学園　#新人vtuber",
+    "date": "2026-12-09T22:31:53.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/V6YZzM73dW4/mqdefault.jpg?v=6b1989d5",
+    "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=V6YZzM73dW4"
+  },
+  {
+    "videoId": "_6_9HJUY1wU",
+    "name": "天堂ライラ",
+    "youtubeid": "UCpdWNjSU-onhmcARqgHIfpg",
+    "title": "【#朝活 】70人とおはようしたい！ところでみんなはふるさと納税した？12/10(木) #天堂観測【パレデミア学園/天堂ライラ】",
+    "date": "2026-12-09T22:55:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/_6_9HJUY1wU/mqdefault.jpg?v=6b19db43",
+    "channelIcon": "https://yt3.ggpht.com/6QXGvenKC_ssgHLjSjbxboEcVDgYLRoG529bCe5qbXnBc0Va-2qWJ2xvg3A7hOSQlOG0r5F9=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=_6_9HJUY1wU"
   },
   {
     "videoId": "XB3uKIESkPo",

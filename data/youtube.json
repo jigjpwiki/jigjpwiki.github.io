@@ -1179,7 +1179,7 @@
     "date": "2026-12-10T03:00:29.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/QI1NcXWxMT4/mqdefault.jpg?v=6b19fe12",
+    "thumbnail": "https://i.ytimg.com/vi/QI1NcXWxMT4/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QI1NcXWxMT4"
   },
@@ -1434,7 +1434,7 @@
     "date": "2026-12-10T11:58:57.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/QLCJOfx9PN4/mqdefault.jpg?v=6b1a6e3c",
+    "thumbnail": "https://i.ytimg.com/vi/QLCJOfx9PN4/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QLCJOfx9PN4"
   },
@@ -1533,7 +1533,7 @@
     "date": "2026-12-10T13:27:51.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/ecZezNLAUDI/mqdefault.jpg?v=6b1aa62a",
+    "thumbnail": "https://i.ytimg.com/vi/ecZezNLAUDI/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=ecZezNLAUDI"
   },
@@ -1545,7 +1545,7 @@
     "date": "2026-12-10T13:32:31.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/5XHobA8Pqks/mqdefault.jpg?v=6b1aa174",
+    "thumbnail": "https://i.ytimg.com/vi/5XHobA8Pqks/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=5XHobA8Pqks"
   },
@@ -1555,7 +1555,7 @@
     "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
     "title": "【#Minecraft】 はじめてのマイクラ 初心者がさまよう #あんにんたいむ #204【パレデミア学園/香桜あんにん/＃新人VTuber】",
     "date": "2026-12-10T13:40:30.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/pAEiUQJqNCM/mqdefault.jpg?v=6b1aaaa7",
     "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
@@ -1627,7 +1627,7 @@
     "youtubeid": "UCCCm2ueQtW3mYUMB7Excq8g",
     "title": "【#雑談 】12月最初の雑談てことにしよう【汐月永遠/パレデミア学園】#永遠との時間",
     "date": "2026-12-10T16:00:52.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/0TwUznzyrSQ/mqdefault.jpg?v=6b1aca63",
     "channelIcon": "https://yt3.ggpht.com/68oh3mZjSYRleiuocaxnF9VcHdbaxLQzjCq4QgdPlHe3083eTdmNkfXZ6YV81vTUA51qoNXH_g=s240-c-k-c0x00ffffff-no-rj",
@@ -1673,6 +1673,30 @@
     "url": "https://www.youtube.com/watch?v=6W64HqCcCME"
   },
   {
+    "videoId": "Ukbk03zzXUo",
+    "name": "香桜あんにん",
+    "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
+    "title": "【#Minecraft】 はじめてのマイクラ 初心者がさまよう #あんにんたいむ #204【パレデミア学園/香桜あんにん/＃新人VTuber】",
+    "date": "2026-12-10T17:58:01.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/Ukbk03zzXUo/mqdefault.jpg?v=6b1ae829",
+    "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=Ukbk03zzXUo"
+  },
+  {
+    "videoId": "-S13cEO9nRQ",
+    "name": "汐月永遠",
+    "youtubeid": "UCCCm2ueQtW3mYUMB7Excq8g",
+    "title": "【#雑談 】12月最初の雑談てことにしよう【汐月永遠/パレデミア学園】#永遠との時間",
+    "date": "2026-12-10T18:02:14.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/-S13cEO9nRQ/mqdefault.jpg?v=6b1ae926",
+    "channelIcon": "https://yt3.ggpht.com/68oh3mZjSYRleiuocaxnF9VcHdbaxLQzjCq4QgdPlHe3083eTdmNkfXZ6YV81vTUA51qoNXH_g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=-S13cEO9nRQ"
+  },
+  {
     "videoId": "S31DkpdqV8M",
     "name": "水透ユウ",
     "youtubeid": "UCOah55SQYynzPgQQ4wxuzkA",
@@ -1695,18 +1719,6 @@
     "thumbnail": "https://i.ytimg.com/vi/wdP9cNdiYS4/mqdefault.jpg?v=6b1ab90c",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=wdP9cNdiYS4"
-  },
-  {
-    "videoId": "3jinIovrP_M",
-    "name": "堂下さとり",
-    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
-    "title": "【雑談】眠気吹き飛ばす方法全部やる！熱盛！【堂下さとり/パレデミア学園】",
-    "date": "2026-12-10T22:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/3jinIovrP_M/mqdefault.jpg?v=6b15bab7",
-    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=3jinIovrP_M"
   },
   {
     "videoId": "QSc463ufKqQ",
@@ -1755,6 +1767,30 @@
     "thumbnail": "https://i.ytimg.com/vi/a7WnDrclqPk/mqdefault.jpg?v=6b1ac3f5",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=a7WnDrclqPk"
+  },
+  {
+    "videoId": "BFfp-M1q7pQ",
+    "name": "猫乃間うと",
+    "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
+    "title": "【ほの暮しの庭】#87 🌸4年目の春🌸ストーリー完結後の村でスローライフを満喫したい朝活【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
+    "date": "2026-12-10T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/BFfp-M1q7pQ/mqdefault.jpg?v=6b1ae80a",
+    "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=BFfp-M1q7pQ"
+  },
+  {
+    "videoId": "3jinIovrP_M",
+    "name": "堂下さとり",
+    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
+    "title": "【雑談】眠気吹き飛ばす方法全部やる！熱盛！【堂下さとり/パレデミア学園】",
+    "date": "2026-12-10T22:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/3jinIovrP_M/mqdefault.jpg?v=6b15bab7",
+    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=3jinIovrP_M"
   },
   {
     "videoId": "161H4eBxR4Q",

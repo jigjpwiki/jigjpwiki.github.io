@@ -1367,7 +1367,7 @@
     "date": "2026-12-09T13:00:46.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/I7qQyVxxnZg/mqdefault.jpg?v=6b19384e",
+    "thumbnail": "https://i.ytimg.com/vi/I7qQyVxxnZg/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=I7qQyVxxnZg"
   },
@@ -1652,28 +1652,28 @@
     "url": "https://www.youtube.com/watch?v=6C4f6CxENgk"
   },
   {
-    "videoId": "XB3uKIESkPo",
-    "name": "無月いお",
-    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
-    "title": "【#低音女子】コーヒー飲みながらちる雑談《#パレデミア学園》#雑談#新人VTuber#vtuber#縦型Live#初見さん大歓迎",
-    "date": "2026-12-10T03:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/XB3uKIESkPo/mqdefault.jpg?v=6b1960ad",
-    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=XB3uKIESkPo"
-  },
-  {
     "videoId": "QI1NcXWxMT4",
     "name": "花晴りら",
     "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
     "title": "【 #雑談 / #昼活 】初見さん大歓迎！お昼もみんなで話そう🎶✨【花晴りら/パレデミア学園 】#れりライブ #新人vtuber",
-    "date": "2026-12-10T03:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-10T03:00:29.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/QI1NcXWxMT4/mqdefault.jpg?v=6b19fe12",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QI1NcXWxMT4"
+  },
+  {
+    "videoId": "XB3uKIESkPo",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "配信時間を迷っている雑談《#パレデミア学園》#雑談#新人VTuber#vtuber#縦型Live#初見さん大歓迎#低音女子",
+    "date": "2026-12-10T03:05:05.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/XB3uKIESkPo/mqdefault.jpg?v=6b1960ad",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=XB3uKIESkPo"
   },
   {
     "videoId": "fPdlHEPXqy4",

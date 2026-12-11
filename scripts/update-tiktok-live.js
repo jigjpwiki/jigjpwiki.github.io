@@ -1,0 +1,43 @@
+'use strict';
+const fs=require('node:fs/promises');
+const path=require('node:path');
+const {spawnSync}=require('node:child_process');
+const {targets}=require('../lib/stream-targets');
+const {transition,recentFeed}=require('../lib/tiktok-history');
+const {readJson,writeJson,saveResult}=require('../lib/collection');
+const root=path.resolve(__dirname,'..');
+
+async function main(env=process.env) {
+  if(env.TIKTOK_LIVE_ENABLED!=='true' || env.TIKTOK_LIVE_PERMISSION_CONFIRMED!=='true' ||
+     env.TIKTOK_HISTORY_PUBLIC_REPO_APPROVED!=='true') throw Error('TikTok collection is disabled pending permission and public history review');
+  const directory=path.join(root,'data');
+  const master=await readJson(path.join(directory,'talents.json'),null);
+  const roster=targets(master,'tiktok');
+  if(roster.length>100) throw Error('TikTok target limit exceeded');
+  const people=new Map(master.talents.map(t=>[t.id,t]));
+  for(const r of roster) {
+    const p=people.get(r.talentId);
+    // Prefer an existing local profile asset; no additional remote image fetch.
+    const icon=p?.profileImage?.url;
+    if(typeof icon==='string' && /^\/assets\/[a-zA-Z0-9_./-]+$/.test(icon) && !icon.includes('..')) r.channelIcon=icon;
+  }
+  const file=path.join(directory,'tiktok_history.json');
+  const old=await readJson(file,null);
+  if(!Array.isArray(old)) throw Error('Missing TikTok history');
+  const run=spawnSync('python3',[path.join(root,'scripts','tiktok-live-observe.py')],{
+    input:JSON.stringify(roster.map(r=>r.tiktokUserLogin)),encoding:'utf8',
+    env,timeout:480000,maxBuffer:1024*1024
+  });
+  if(run.error || run.status!==0) throw Error('TikTok observation failed; no changes applied');
+  let observations;
+  try{observations=JSON.parse(run.stdout);}catch{throw Error('Invalid TikTok observation output');}
+  if(!Array.isArray(observations)||observations.length!==roster.length) throw Error('Incomplete TikTok observation batch');
+  const history=transition(old,roster,observations);
+  const now=new Date();
+  const feed=recentFeed(history,roster,now);
+  await writeJson(file,history);
+  await saveResult(directory,'tiktok',feed,now);
+  console.log('TikTok: '+roster.length+' checked; '+feed.length+' recent; '+history.length+' retained');
+}
+if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1;});
+module.exports={main};

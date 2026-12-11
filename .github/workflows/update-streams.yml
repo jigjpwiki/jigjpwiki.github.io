@@ -20,6 +20,8 @@ on:
     paths-ignore:
       - 'data/youtube.json'
       - 'data/twitch.json'
+      - 'data/tiktok.json'
+      - 'data/tiktok_history.json'
       - 'data/youtube_cache.json'
       - 'data/last_updated.json'
   pull_request:
@@ -104,11 +106,33 @@ jobs:
         env:
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+      - name: Prepare optional TikTok collector
+        id: tiktok_setup
+        if: ${{ vars.TIKTOK_LIVE_ENABLED == 'true' && vars.TIKTOK_LIVE_PERMISSION_CONFIRMED == 'true' && vars.TIKTOK_HISTORY_PUBLIC_REPO_APPROVED == 'true' }}
+        continue-on-error: true
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install TikTokLive
+        id: tiktok_install
+        if: steps.tiktok_setup.outcome == 'success'
+        continue-on-error: true
+        run: python -m pip install --disable-pip-version-check TikTokLive==7.0.1
+      - name: Collect TikTok LIVE
+        id: tiktok
+        if: steps.tiktok_install.outcome == 'success'
+        continue-on-error: true
+        run: node scripts/update-tiktok-live.js
+        env:
+          TIKTOK_LIVE_ENABLED: ${{ vars.TIKTOK_LIVE_ENABLED }}
+          TIKTOK_LIVE_PERMISSION_CONFIRMED: ${{ vars.TIKTOK_LIVE_PERMISSION_CONFIRMED }}
+          TIKTOK_HISTORY_PUBLIC_REPO_APPROVED: ${{ vars.TIKTOK_HISTORY_PUBLIC_REPO_APPROVED }}
       - name: Commit successful collections
         id: changes
         env:
           YOUTUBE_RESULT: ${{ steps.youtube.outcome }}
           TWITCH_RESULT: ${{ steps.twitch.outcome }}
+          TIKTOK_RESULT: ${{ steps.tiktok.outcome }}
         run: |
           set -euo pipefail
           # Failed media keep the last known good snapshot, including partial writes.
@@ -121,6 +145,11 @@ jobs:
             git add data/twitch.json
           else
             git restore -- data/twitch.json
+          fi
+          if [ "$TIKTOK_RESULT" = success ]; then
+            git add data/tiktok.json data/tiktok_history.json
+          else
+            git restore -- data/tiktok.json data/tiktok_history.json
           fi
           if ! git diff --cached --quiet; then
             git add data/last_updated.json
@@ -151,7 +180,7 @@ jobs:
         if: steps.publication.outputs.publish == 'true'
         run: echo 'ready=true' >> "$GITHUB_OUTPUT"
       - name: Report collection failures
-        if: steps.youtube.outcome == 'failure' || steps.twitch.outcome == 'failure'
+        if: steps.youtube.outcome == 'failure' || steps.twitch.outcome == 'failure' || steps.tiktok_setup.outcome == 'failure' || steps.tiktok_install.outcome == 'failure' || steps.tiktok.outcome == 'failure'
         run: |
           echo 'One or more collectors failed. The site retains their last successful data.' >> "$GITHUB_STEP_SUMMARY"
           exit 1

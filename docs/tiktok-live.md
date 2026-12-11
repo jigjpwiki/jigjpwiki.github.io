@@ -1,0 +1,32 @@
+# TikTok LIVE再開の準備（#110）
+
+## 状況・許諾の条件
+
+2026-12-11の単発試験（[配信検出](https://github.com/jigjpwiki/jigjpwiki.github.io/actions/runs/48717305775)、[時刻確認](https://github.com/jigjpwiki/jigjpwiki.github.io/actions/runs/48717526064)）では TikTokLive 7.0.1 で公開LIVE状態・Room ID・タイトル有無・create_time が取得できた。start_time=0、finish_timeは配信中にも値があり、正確な開始/終了とみなさない。61件の実巡回、終了後の挙動、サムネイル取得は未検証。
+
+[TikTokサービス規約（その他の地域・第5条）](https://www.tiktok.com/legal/page/row/terms-of-service/ja) は自動スクリプトによる情報収集を禁止している。ライブラリが無料でも利用許諾を意味しない。取得、継続監視、保存、再公開の許諾を確認しない限り、本番の自動取得も追加の実アクセス試験も実施しない。アクセス制限の回避、Cookieやプロキシの追加、署名サーバー・WebSocket接続は行わない。
+
+## 収集と履歴
+
+- 既存 update-streams.yml の15分間隔・main専用writer・Cloudflare起動の切替を維持。別のcronなし。
+- 既存タレントマスターの適格なTikTokアカウントだけを順次確認（最大100件、並列なし、各アカウント間2秒）。通信失敗時は再試行せず全バッチを失敗とし、旧データを保持。他媒体の成功結果は独立して公開。
+- liveのみRoom ID・公開タイトル・時刻候補を取得。IDは文字列。配信映像・音声、視聴者、コメント、ギフト、API応答全文は保存しない。既存ローカルプロフィール画像を使用できる場合だけ使用し、サムネイルは既存フォールバック。追加画像取得は未実装。
+- start_timeの有効値を優先、なければcreate_time、なければ初回観測。timeBasisで区別し、推定時刻は「頃」と表示。
+- 明示的なofflineを2回観測して終了とする（未知・例外は終了にしない）。別Room IDへの切替も終了判定の根拠とする。終了範囲は最後のlive観測から最初のoffline観測（または別Room観測）まで。正確な終了時刻とは表示しない。
+- data/tiktok.json は既存JST表示期間（当日＋直近3日、未来5日）の配信用フィード。data/tiktok_history.json は日数で削除しない履歴。履歴ファイルはPages生成allowlistから除外し、_config.ymlでも除外。**ただしリポジトリ自体は公開であり、Git履歴や第三者のコピーを完全に消せない。履歴の公開を許諾・レビューできない場合はこの保存方式を採用せず、削除可能な非公開ストレージへの変更を先に実施する。** 非公開ストレージはこのPRでは実装していない。
+- 終了済み配信のリンクはプロフィールへ。録画へのリンクではない。現段階で過去履歴の検索画面、月次統計、個別タレントページの動的TikTok一覧は未実装。
+- 訂正・削除の窓口は既存Wiki X。削除依頼や許諾撤回時は収集を停止し、該当の収集対象と公開・保存データの削除を別途実施。公開Gitの履歴削除には管理者による追加処置が必要。
+
+## 本番導入の前提（このPRでは設定しない）
+
+取得・長期保存・公開の許諾を文書化し、公開Git履歴についてもレビューしてから、権限のある管理者が以下3つのGitHub Actions repository variablesを設定する。すべてが true の場合だけ既存main workflowに追加の収集が実行される。APIキーやログインは使用しない。
+
+- TIKTOK_LIVE_ENABLED
+- TIKTOK_LIVE_PERMISSION_CONFIRMED
+- TIKTOK_HISTORY_PUBLIC_REPO_APPROVED
+
+許諾確認後も、いきなり61件の定期運転を開始しない。まず少数の許諾済みアカウントでlive/offline/unknown、時刻、終了確認、負荷、API仕様の変動を検証。61件を許諾されたリクエスト頻度で処理できることを確認し、プライバシーポリシー・利用規約の条件付き文言を実態に合わせ確定後、定期運転へ。現行の処理は最大100件、一括失敗時に停止する初期案であり、許諾条件がより厳しい場合は対象・頻度を変更する。
+
+## テスト
+
+node --test tests/tiktok-history.test.js で状態遷移・時刻・ID・保持・不正応答を確認。通常CIでは既存の npm run check / npm test / npm run build / npm run test:browser を行い、外部TikTokへアクセスしない。PRではPython構文検査も実施。本番を無効化した状態での準備であり、実API連続収集の成功を保証しない。

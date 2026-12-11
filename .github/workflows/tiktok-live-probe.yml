@@ -19,6 +19,7 @@ jobs:
           python - <<'PY'
           import asyncio, json
           from datetime import datetime, timezone
+          from zoneinfo import ZoneInfo
           from TikTokLive import TikTokLiveClient
           async def main():
               client = TikTokLiveClient(unique_id="@62ki_10")
@@ -32,7 +33,20 @@ jobs:
                       print(json.dumps(result, ensure_ascii=False), flush=True)
                       info = await asyncio.wait_for(client.web.fetch_room_info(room_id=room_id), timeout=20)
                       result["title_available"] = isinstance(info.get("title"), str) and bool(info["title"])
-                      result["start_time_available"] = bool(info.get("create_time") or info.get("start_time"))
+                      result["timestamps"] = {}
+                      for key in ("create_time", "start_time", "finish_time"):
+                          raw = info.get(key)
+                          entry = {"raw": raw}
+                          try:
+                              stamp = int(raw)
+                              if stamp > 1000000000000:
+                                  stamp /= 1000
+                              if stamp > 0:
+                                  entry["jst"] = datetime.fromtimestamp(stamp, ZoneInfo("Asia/Tokyo")).isoformat()
+                                  entry["elapsed_seconds"] = round(datetime.now(timezone.utc).timestamp() - stamp)
+                          except (ValueError, TypeError, OverflowError, OSError):
+                              pass
+                          result["timestamps"][key] = entry
                       print(json.dumps(result, ensure_ascii=False), flush=True)
               except Exception as exc:
                   result["error_type"] = type(exc).__name__

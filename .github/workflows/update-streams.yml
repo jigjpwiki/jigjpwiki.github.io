@@ -46,6 +46,7 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci
+      - run: python3 -m py_compile scripts/tiktok-live-observe.py
       - run: npm run check
       - run: npm test
       - run: node --test ops/scheduler/worker.test.mjs

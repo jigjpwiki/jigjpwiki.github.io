@@ -51,7 +51,7 @@
     let thumbnail = item.thumbnail;
     let icon = item.channelIcon;
     if (platform === 'tiktok') {
-      url = `https://www.tiktok.com/@${encodeURIComponent(item.tiktokid || '')}/live`;
+      url = `https://www.tiktok.com/@${encodeURIComponent(item.tiktokid || '')}${item.status === 'archive' ? '' : '/live'}`;
       if (/^[a-zA-Z0-9_-]+$/.test(item.schoolid || '')) {
         thumbnail = `assets/thumbnail/${item.schoolid}.png`;
         icon = `assets/face/${item.schoolid}.png`;
@@ -75,11 +75,15 @@
     if (item.url) {
       const destination = element('a', 'stream-destination');
       destination.href = item.url; destination.target = '_blank'; destination.rel = 'noopener noreferrer';
-      destination.setAttribute('aria-label', `${item.name || ''}：${item.title || ''}（配信先を開く）`);
+      destination.setAttribute('aria-label', `${item.name || ''}：${item.title || ''}（${item.platform === 'tiktok' && item.status === 'archive' ? 'プロフィールを開く・録画リンクなし' : '配信先を開く'}）`);
       block.append(destination);
     }
     const time = element('div', 'formatted-time');
-    time.append(element('p', '', Schedule.time(item.date)));
+    const timeText = Schedule.time(item.date);
+    const estimated = item.platform === 'tiktok' && ['room_created','first_seen'].includes(item.timeBasis);
+    const timeLabel = element('p', '', timeText + (estimated ? '頃' : ''));
+    if (estimated) timeLabel.title = item.timeBasis === 'room_created' ? '配信ルーム作成時刻（実際の開始時刻とは異なる場合があります）' : '最初に配信を確認した時刻';
+    time.append(timeLabel);
     block.append(time);
     if (live) { const badge = element('div', 'on-air-badge'); badge.append(element('p', '', 'ON AIR')); block.append(badge); }
     const badge = element('div', `live-badge ${item.platform}`);

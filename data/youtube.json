@@ -1629,7 +1629,7 @@
     "date": "2026-12-10T16:00:52.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/0TwUznzyrSQ/mqdefault.jpg?v=6b1aca63",
+    "thumbnail": "https://i.ytimg.com/vi/0TwUznzyrSQ/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/68oh3mZjSYRleiuocaxnF9VcHdbaxLQzjCq4QgdPlHe3083eTdmNkfXZ6YV81vTUA51qoNXH_g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=0TwUznzyrSQ"
   },
@@ -1858,7 +1858,7 @@
     "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
     "title": "【#2 マイクラ実績埋め】メン限サーバーで実績埋めのつづき！🌟まったり実績を埋めていく🎶【＃パレデミア学園】＃せなりるライブ",
     "date": "2026-12-11T03:00:20.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/GPSMWA7Bv7I/mqdefault.jpg?v=6b1b6423",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
@@ -1872,9 +1872,33 @@
     "date": "2026-12-11T03:01:11.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/161H4eBxR4Q/mqdefault.jpg?v=6b1ab497",
+    "thumbnail": "https://i.ytimg.com/vi/161H4eBxR4Q/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=161H4eBxR4Q"
+  },
+  {
+    "videoId": "xXRUKSV0_Y0",
+    "name": "相栖るじゅ",
+    "youtubeid": "UCrpdBoGpa6g2WEtRWsIlhDQ",
+    "title": "【昼活/雑談】お昼を一緒に過ごそう～☕【相栖るじゅ/パレデミア学園】",
+    "date": "2026-12-11T05:03:01.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/xXRUKSV0_Y0/mqdefault.jpg?v=6b1b7fde",
+    "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=xXRUKSV0_Y0"
+  },
+  {
+    "videoId": "fSQ7HFv43Ag",
+    "name": "橙葉ぽん",
+    "youtubeid": "UC0aNUh8VfQwgqj0taB8MDpg",
+    "title": "【 ポケモンHGSS 】完全初見！！！人生初めてのポケモン...！ハートゴールドします！昼間のレベル上げ🧡【橙葉ぽん/ぷろのゔぁ 】",
+    "date": "2026-12-11T08:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/fSQ7HFv43Ag/mqdefault.jpg?v=6b198a9d",
+    "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=fSQ7HFv43Ag"
   },
   {
     "videoId": "Yi_afAWTAj8",

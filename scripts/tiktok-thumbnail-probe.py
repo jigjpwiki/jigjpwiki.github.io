@@ -6,9 +6,9 @@ Authorized one-off probe: python3 scripts/tiktok-thumbnail-probe.py --live HANDL
 import argparse
 import asyncio
 import json
-import os
 import re
 import unittest
+from tiktok_live_config import load_config
 from urllib.parse import urlsplit
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 
@@ -132,7 +132,7 @@ def main():
     if args.self_test:
         result = unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromTestCase(Fixtures))
         raise SystemExit(0 if result.wasSuccessful() else 1)
-    if os.environ.get("TIKTOK_LIVE_PERMISSION_CONFIRMED") != "true":
+    if not load_config()["permissionConfirmed"]:
         raise SystemExit("Live thumbnail probe requires documented permission")
     if not re.fullmatch(r"[a-zA-Z0-9_.]{1,30}", args.live):
         raise SystemExit("Invalid handle")

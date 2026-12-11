@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "batchId": "Jt3rKnaU2qecTpmy_BgKnSyX3HgkgWf9rHD5p9Er8Tg",
+  "actor": "900122208316251340881522085640042137117242",
+  "createdAt": "2026-12-11T15:21:27.125Z",
+  "baseCommit": "676c7ed561884c9233def7cc95078fa46e610992",
+  "reason": null,
+  "submissionId": "Jt3rKnaU2qecTpmy_BgKnSyX3HgkgWf9rHD5p9Er8Tg",
+  "branch": "admin/change-Jt3rKnaU2qecTpmy_BgKnSyX3HgkgWf9rHD5p9Er8Tg",
+  "operations": [
+    {
+      "operationId": "cms-musicvideo-7aa03e1defd248b9a21bc780",
+      "entity": "musicVideo",
+      "recordId": "mv-000080",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000008",
+          "tal-000007",
+          "tal-000011"
+        ],
+        "visibility": "public",
+        "youtubeId": "u2IzBxYPXEk",
+        "type": "collaboration",
+        "songId": "song-000133",
+        "registeredAt": "2026-12-11T15:21:09.396Z",
+        "rawSongTitle": "僕のモットー",
+        "id": "mv-000080"
+      }
+    },
+    {
+      "operationId": "cms-media-7aa03e1defd248b9a21bc780",
+      "entity": "video",
+      "recordId": "u2IzBxYPXEk",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "u2IzBxYPXEk",
+        "channelId": "UCJj26bQ8jdD-9LL80f3_1XA",
+        "title": "【full MV】fono feat.Sputrip /僕のモットー",
+        "publishedAt": "2025-06-20T03:34:29.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-7aa03e1defd248b9a21bc780",
+      "entity": "song",
+      "recordId": "song-000133",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "僕のモットー",
+        "originalArtists": [
+          "Sputrip（暁月クララ、常磐カナメ、香鳴ハノン）"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=u2IzBxYPXEk",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000133"
+      }
+    }
+  ]
+}

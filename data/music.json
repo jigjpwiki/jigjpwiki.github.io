@@ -1621,6 +1621,17 @@
       "readings": [],
       "visibility": "public",
       "id": "song-000132"
+    },
+    {
+      "title": "僕のモットー",
+      "originalArtists": [
+        "Sputrip（暁月クララ、常磐カナメ、香鳴ハノン）"
+      ],
+      "identityUrl": "https://www.youtube.com/watch?v=u2IzBxYPXEk",
+      "aliases": [],
+      "readings": [],
+      "visibility": "public",
+      "id": "song-000133"
     }
   ],
   "musicVideos": [
@@ -2666,6 +2677,20 @@
       "registeredAt": "2026-12-04T01:21:25.772Z",
       "rawSongTitle": "voice",
       "id": "mv-000079"
+    },
+    {
+      "talentIds": [
+        "tal-000008",
+        "tal-000007",
+        "tal-000011"
+      ],
+      "visibility": "public",
+      "youtubeId": "u2IzBxYPXEk",
+      "type": "collaboration",
+      "songId": "song-000133",
+      "registeredAt": "2026-12-11T15:21:09.396Z",
+      "rawSongTitle": "僕のモットー",
+      "id": "mv-000080"
     }
   ]
 }

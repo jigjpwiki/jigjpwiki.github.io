@@ -30,3 +30,9 @@
 ## テスト
 
 node --test tests/tiktok-history.test.js で状態遷移・時刻・ID・保持・不正応答を確認。通常CIでは既存の npm run check / npm test / npm run build / npm run test:browser を行い、外部TikTokへアクセスしない。PRではPython構文検査も実施。本番を無効化した状態での準備であり、実API連続収集の成功を保証しない。
+
+## サムネイルの単発検証
+
+`python3 scripts/tiktok-thumbnail-probe.py --self-test` は模擬レスポンスの cover.url_list と owner.avatar_thumb / avatar_medium / avatar_large を区別し、HTTPS CDNホスト、URLの検証、画像シグネチャをネットワークなしでテストする。実際のフィールドの存在や配信画像の表示を証明するものではない。
+
+自動取得と画像の取得に必要な許諾を文書で確認後、TikTokLive 7.0.1 をインストールした環境で、許諾済みの配信中アカウント1件について `python3 scripts/tiktok-thumbnail-probe.py --live HANDLE` を実行する。既存の許諾確認フラグが必要。追加の認証情報・署名・回避は使わない。出力は候補フィールドの有無、寸法、許可ホストURLの件数、画像HTTP応答・形式のみ。URLや画像本体を保存しない。画像の再公開・長期保存は別途許諾が必要であり、この検証は配信フィードへの画像導入を意味しない。期限付きURLの長期保存・配信終了後の有効性は未検証。

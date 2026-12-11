@@ -2,10 +2,10 @@
 import asyncio
 import json
 import logging
-import os
 import re
 import sys
 from datetime import datetime, timezone
+from tiktok_live_config import load_config, can_collect
 
 async def collect(logins):
     from TikTokLive import TikTokLiveClient
@@ -40,7 +40,7 @@ async def collect(logins):
     return rows
 
 def main():
-    if os.environ.get("TIKTOK_LIVE_PERMISSION_CONFIRMED") != "true":
+    if not can_collect(load_config()):
         raise SystemExit("TikTok automated access not authorized")
     logging.disable(logging.CRITICAL)
     logins = json.load(sys.stdin)

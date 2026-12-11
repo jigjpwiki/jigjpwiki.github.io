@@ -19,11 +19,13 @@
 
 ## 本番導入の前提（このPRでは設定しない）
 
-取得・長期保存・公開の許諾を文書化し、公開Git履歴についてもレビューしてから、権限のある管理者が以下3つのGitHub Actions repository variablesを設定する。すべてが true の場合だけ既存main workflowに追加の収集が実行される。APIキーやログインは使用しない。
+GitHub Actionsのrepository variablesは不要。コード側の `scripts/tiktok-live-config.json` を管理者が編集し、レビュー・マージする。設定は厳密なbooleanで、すべてが true の場合だけ既存main workflowに追加の収集が実行される。APIキーやログインは使用しない。
 
-- TIKTOK_LIVE_ENABLED
-- TIKTOK_LIVE_PERMISSION_CONFIRMED
-- TIKTOK_HISTORY_PUBLIC_REPO_APPROVED
+- `enabled`: 運営側の収集スイッチ。停止時は false に変更。
+- `permissionConfirmed`: 取得・継続監視・長期保存・再公開の許諾を文書化して確認した場合のみ true。
+- `publicHistoryApproved`: 公開Git履歴の削除リスクを含め、保存方式が承認された場合のみ true。
+
+初期設定では運営側のスイッチのみ true とし、未確認の2条件は false のままとする。不正・欠落した設定では収集せず、他媒体の処理を継続する。
 
 許諾確認後も、いきなり61件の定期運転を開始しない。まず少数の許諾済みアカウントでlive/offline/unknown、時刻、終了確認、負荷、API仕様の変動を検証。61件を許諾されたリクエスト頻度で処理できることを確認し、プライバシーポリシー・利用規約の条件付き文言を実態に合わせ確定後、定期運転へ。現行の処理は最大100件、一括失敗時に停止する初期案であり、許諾条件がより厳しい場合は対象・頻度を変更する。
 
@@ -35,4 +37,4 @@ node --test tests/tiktok-history.test.js で状態遷移・時刻・ID・保持�
 
 `python3 scripts/tiktok-thumbnail-probe.py --self-test` は模擬レスポンスの cover.url_list と owner.avatar_thumb / avatar_medium / avatar_large を区別し、HTTPS CDNホスト、URLの検証、画像シグネチャをネットワークなしでテストする。実際のフィールドの存在や配信画像の表示を証明するものではない。
 
-自動取得と画像の取得に必要な許諾を文書で確認後、TikTokLive 7.0.1 をインストールした環境で、許諾済みの配信中アカウント1件について `python3 scripts/tiktok-thumbnail-probe.py --live HANDLE` を実行する。既存の許諾確認フラグが必要。追加の認証情報・署名・回避は使わない。出力は候補フィールドの有無、寸法、許可ホストURLの件数、画像HTTP応答・形式のみ。URLや画像本体を保存しない。画像の再公開・長期保存は別途許諾が必要であり、この検証は配信フィードへの画像導入を意味しない。期限付きURLの長期保存・配信終了後の有効性は未検証。
+自動取得と画像の取得に必要な許諾を文書で確認後、TikTokLive 7.0.1 をインストールした環境で、許諾済みの配信中アカウント1件について `python3 scripts/tiktok-thumbnail-probe.py --live HANDLE` を実行する。コード側の permissionConfirmed が true の場合のみ実行できる。追加の認証情報・署名・回避は使わない。出力は候補フィールドの有無、寸法、許可ホストURLの件数、画像HTTP応答・形式のみ。URLや画像本体を保存しない。画像の再公開・長期保存は別途許諾が必要であり、この検証は配信フィードへの画像導入を意味しない。期限付きURLの長期保存・配信終了後の有効性は未検証。

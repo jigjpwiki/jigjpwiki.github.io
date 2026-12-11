@@ -1,15 +1,14 @@
 'use strict';
-const fs=require('node:fs/promises');
 const path=require('node:path');
 const {spawnSync}=require('node:child_process');
 const {targets}=require('../lib/stream-targets');
 const {transition,recentFeed}=require('../lib/tiktok-history');
 const {readJson,writeJson,saveResult}=require('../lib/collection');
 const root=path.resolve(__dirname,'..');
+const {loadConfig,canCollect}=require('../lib/tiktok-config');
 
 async function main(env=process.env) {
-  if(env.TIKTOK_LIVE_ENABLED!=='true' || env.TIKTOK_LIVE_PERMISSION_CONFIRMED!=='true' ||
-     env.TIKTOK_HISTORY_PUBLIC_REPO_APPROVED!=='true') throw Error('TikTok collection is disabled pending permission and public history review');
+  if(!canCollect(loadConfig())) throw Error('TikTok collection is disabled pending permission and public history review');
   const directory=path.join(root,'data');
   const master=await readJson(path.join(directory,'talents.json'),null);
   const roster=targets(master,'tiktok');
@@ -39,5 +38,10 @@ async function main(env=process.env) {
   await saveResult(directory,'tiktok',feed,now);
   console.log('TikTok: '+roster.length+' checked; '+feed.length+' recent; '+history.length+' retained');
 }
-if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1;});
+if(require.main===module){
+  if(process.argv[2]==='--status') {
+    try { console.log('enabled='+canCollect(loadConfig())); }
+    catch(e){console.error(e.message);process.exitCode=1;}
+  } else main().catch(e=>{console.error(e.message);process.exitCode=1;});
+}
 module.exports={main};

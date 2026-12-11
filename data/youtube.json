@@ -1402,7 +1402,7 @@
     "youtubeid": "UC0aNUh8VfQwgqj0taB8MDpg",
     "title": "【 ポケモンHGSS 】完全初見！！！人生初めてのポケモン...！ハートゴールドします！昼間のレベル上げ🧡【橙葉ぽん/ぷろのゔぁ 】",
     "date": "2026-12-11T08:03:52.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/fSQ7HFv43Ag/mqdefault.jpg?v=6b198a9d",
     "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
@@ -1666,7 +1666,7 @@
     "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
     "title": "【寝落ちにどうぞ】 チル雑談おっとり癒しボイスとお話 #あんにんたいむ #205【パレデミア学園/香桜あんにん/＃新人VTuber】",
     "date": "2026-12-11T13:36:14.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/Ukbk03zzXUo/mqdefault.jpg?v=6b1bfb45",
     "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
@@ -1685,6 +1685,30 @@
     "url": "https://www.youtube.com/watch?v=gI6SvDFoRNs"
   },
   {
+    "videoId": "jCM2pl2GS-w",
+    "name": "鬼多見アユム",
+    "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
+    "title": "【#雑談 】今夜は一緒に夜更かししてくれなきゃやーだ【鬼多見アユム🍊👹】",
+    "date": "2026-12-11T14:35:22.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/jCM2pl2GS-w/mqdefault.jpg?v=6b1c07ee",
+    "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=jCM2pl2GS-w"
+  },
+  {
+    "videoId": "uNRMI23hV-Y",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "『初恋サイダー』 (cover)【パレデミア学園／桜庭羽奈／猫乃間うと／灯野ぺけ。／犬丸なでこ】",
+    "date": "2026-12-11T15:00:09.000Z",
+    "status": "archive",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/uNRMI23hV-Y/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=uNRMI23hV-Y"
+  },
+  {
     "videoId": "CvgmbKe42rw",
     "name": "七音うら",
     "youtubeid": "UCv2IYO-4waCpHvn50SWWY2A",
@@ -1695,6 +1719,30 @@
     "thumbnail": "https://i.ytimg.com/vi/CvgmbKe42rw/mqdefault.jpg?v=6b1ad26c",
     "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=CvgmbKe42rw"
+  },
+  {
+    "videoId": "FHklQrCDvjA",
+    "name": "香桜あんにん",
+    "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
+    "title": "【寝落ちにどうぞ】 チル雑談おっとり癒しボイスとお話 #あんにんたいむ #205【パレデミア学園/香桜あんにん/＃新人VTuber】",
+    "date": "2026-12-11T15:26:28.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/FHklQrCDvjA/mqdefault.jpg?v=6b1c1624",
+    "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=FHklQrCDvjA"
+  },
+  {
+    "videoId": "ze62NNpGUlw",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "【おはよう100目標！】土曜日も元気に朝活！おはよう待ってます！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
+    "date": "2026-12-11T21:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/ze62NNpGUlw/mqdefault.jpg?v=6b1c172d",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=ze62NNpGUlw"
   },
   {
     "videoId": "QthQxU9hAn4",

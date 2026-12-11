@@ -54,3 +54,16 @@ test('removed roster entries are not exposed in recent feed but retained in hist
  assert.equal(recentFeed(rows,[],new Date(now)).length,0);
  assert.equal(transition(rows,[],[]).length,1);
 });
+
+test('61 synthetic accounts, two cycles, no loss of old records',()=>{
+ const targets=Array.from({length:61},(_,i)=>({name:'Fixture '+i,talentId:'fixture-'+i,tiktokUserLogin:'fixture'+i}));
+ const observations=targets.map((r,i)=>i%3===0?{login:r.tiktokUserLogin,status:'live',checkedAt:now,roomId:String(1000000000000000000n+BigInt(i)),title:'Fixture',createTime:1796958017}:{login:r.tiktokUserLogin,status:'offline',checkedAt:now});
+ const rows=transition([],targets,observations);
+ assert.equal(rows.length,21);
+ const next=transition(rows,targets,targets.map(r=>({login:r.tiktokUserLogin,status:'offline',checkedAt:'2026-12-11T05:15:00.000Z'})));
+ assert.equal(next.filter(r=>r.status==='live').length,21);
+ const ended=transition(next,targets,targets.map(r=>({login:r.tiktokUserLogin,status:'offline',checkedAt:'2026-12-11T05:30:00.000Z'})));
+ assert.equal(ended.filter(r=>r.status==='archive').length,21);
+ assert.equal(recentFeed(ended,targets,new Date('2027-01-01')).length,0);
+ assert.equal(transition(ended,targets,[]).length,21);
+});

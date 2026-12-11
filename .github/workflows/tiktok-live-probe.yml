@@ -1,0 +1,44 @@
+name: One-off TikTok LIVE probe
+on:
+  push:
+    branches: [test/tiktok-live-20261211]
+    paths: ['.github/workflows/tiktok-live-probe.yml']
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned library
+        run: python -m pip install --disable-pip-version-check TikTokLive==7.0.1
+      - name: Check one public account without signing or WebSocket
+        run: |
+          python - <<'PY'
+          import asyncio, json
+          from datetime import datetime, timezone
+          from TikTokLive import TikTokLiveClient
+          async def main():
+              client = TikTokLiveClient(unique_id="@62ki_10")
+              result = {"account": "62ki_10", "checked_at": datetime.now(timezone.utc).isoformat()}
+              try:
+                  result["live"] = await asyncio.wait_for(client.is_live(), timeout=20)
+                  print(json.dumps(result, ensure_ascii=False), flush=True)
+                  if result["live"] is True:
+                      room_id = await asyncio.wait_for(client.web.fetch_room_id_from_api("62ki_10"), timeout=20)
+                      result["room_id"] = str(room_id)
+                      print(json.dumps(result, ensure_ascii=False), flush=True)
+                      info = await asyncio.wait_for(client.web.fetch_room_info(room_id=room_id), timeout=20)
+                      result["title_available"] = isinstance(info.get("title"), str) and bool(info["title"])
+                      result["start_time_available"] = bool(info.get("create_time") or info.get("start_time"))
+                      print(json.dumps(result, ensure_ascii=False), flush=True)
+              except Exception as exc:
+                  result["error_type"] = type(exc).__name__
+                  print(json.dumps(result, ensure_ascii=False), flush=True)
+                  raise SystemExit(1)
+              finally:
+                  await client.web.close()
+          asyncio.run(main())
+          PY

@@ -1617,7 +1617,7 @@
     "date": "2026-12-10T15:17:32.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/ENx4b-8rpUw/mqdefault.jpg?v=6b1abb2e",
+    "thumbnail": "https://i.ytimg.com/vi/ENx4b-8rpUw/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=ENx4b-8rpUw"
   },
@@ -1877,22 +1877,10 @@
     "url": "https://www.youtube.com/watch?v=161H4eBxR4Q"
   },
   {
-    "videoId": "ZTDZVZQ1iU8",
-    "name": "橙葉ぽん",
-    "youtubeid": "UC0aNUh8VfQwgqj0taB8MDpg",
-    "title": "【 BIOHAZARD REVELATIONS 2 】完全初見！！バイオリベ２いくぞ！🧡#2【 橙葉ぽん/ぷろのゔぁ 】",
-    "date": "2026-12-11T11:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/ZTDZVZQ1iU8/mqdefault.jpg?v=6b197804",
-    "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=ZTDZVZQ1iU8"
-  },
-  {
     "videoId": "Yi_afAWTAj8",
     "name": "小澄くろまる",
     "youtubeid": "UC1Eq7ExEH0XO380it8cZYZg",
-    "title": "【DARK SOULS REMASTERED】#03 完全初見ダークソウル！本日フロムゲーデビュー！！人生の楽しみ取り返してまいります！！！！！！！【#小澄くろまる /ぷろのゔぁ】",
+    "title": "【DARK SOULS REMASTERED】#03 完全初見ダークソウル！人生の楽しみ取り返してまいります！！！！！※スパチャNG【#小澄くろまる /ぷろのゔぁ】",
     "date": "2026-12-11T12:30:00.000Z",
     "status": "upcoming",
     "type": "stream",
@@ -1935,6 +1923,18 @@
     "thumbnail": "https://i.ytimg.com/vi/HMgIYeuPi98/mqdefault.jpg?v=6b15bab8",
     "channelIcon": "https://yt3.ggpht.com/sYbvo_2nSCW162VEArIwu7v1B3bl159gmEnGgGei8I8drc4l7huPP7q6aWZ4AfXi5wTMACmGow=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=HMgIYeuPi98"
+  },
+  {
+    "videoId": "ZTDZVZQ1iU8",
+    "name": "橙葉ぽん",
+    "youtubeid": "UC0aNUh8VfQwgqj0taB8MDpg",
+    "title": "【 BIOHAZARD REVELATIONS 2 】完全初見！！バイオリベ２いくぞ！🧡#2【 橙葉ぽん/ぷろのゔぁ 】",
+    "date": "2026-12-13T11:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/ZTDZVZQ1iU8/mqdefault.jpg?v=6b197804",
+    "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=ZTDZVZQ1iU8"
   },
   {
     "videoId": "vwm3o_4F37o",
@@ -2004,7 +2004,7 @@
     "date": "2026-12-31T15:00:00.000Z",
     "status": "upcoming",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/wvO4pBQRIpg/mqdefault.jpg?v=6b168b8b",
+    "thumbnail": "https://i.ytimg.com/vi/wvO4pBQRIpg/mqdefault.jpg?v=6b1b8b06",
     "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=wvO4pBQRIpg"
   },

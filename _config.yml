@@ -14,3 +14,4 @@ exclude:
   - data/twitch_streamers.json
   - data/cfg_a.json
   - data/cfg_b.json
+  - data/tiktok_history.json

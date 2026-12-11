@@ -46,7 +46,7 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci
-      - run: python3 -m py_compile scripts/tiktok-live-observe.py scripts/tiktok-thumbnail-probe.py
+      - run: python3 -m py_compile scripts/tiktok-live-observe.py scripts/tiktok-thumbnail-probe.py scripts/tiktok_live_config.py
       - run: python3 scripts/tiktok-thumbnail-probe.py --self-test
       - run: npm run check
       - run: npm test
@@ -108,9 +108,13 @@ jobs:
         env:
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+      - name: Read TikTok collection configuration
+        id: tiktok_due
+        continue-on-error: true
+        run: node scripts/update-tiktok-live.js --status >> "$GITHUB_OUTPUT"
       - name: Prepare optional TikTok collector
         id: tiktok_setup
-        if: ${{ vars.TIKTOK_LIVE_ENABLED == 'true' && vars.TIKTOK_LIVE_PERMISSION_CONFIRMED == 'true' && vars.TIKTOK_HISTORY_PUBLIC_REPO_APPROVED == 'true' }}
+        if: steps.tiktok_due.outputs.enabled == 'true'
         continue-on-error: true
         uses: actions/setup-python@v5
         with:
@@ -125,10 +129,6 @@ jobs:
         if: steps.tiktok_install.outcome == 'success'
         continue-on-error: true
         run: node scripts/update-tiktok-live.js
-        env:
-          TIKTOK_LIVE_ENABLED: ${{ vars.TIKTOK_LIVE_ENABLED }}
-          TIKTOK_LIVE_PERMISSION_CONFIRMED: ${{ vars.TIKTOK_LIVE_PERMISSION_CONFIRMED }}
-          TIKTOK_HISTORY_PUBLIC_REPO_APPROVED: ${{ vars.TIKTOK_HISTORY_PUBLIC_REPO_APPROVED }}
       - name: Commit successful collections
         id: changes
         env:
@@ -182,7 +182,7 @@ jobs:
         if: steps.publication.outputs.publish == 'true'
         run: echo 'ready=true' >> "$GITHUB_OUTPUT"
       - name: Report collection failures
-        if: steps.youtube.outcome == 'failure' || steps.twitch.outcome == 'failure' || steps.tiktok_setup.outcome == 'failure' || steps.tiktok_install.outcome == 'failure' || steps.tiktok.outcome == 'failure'
+        if: steps.youtube.outcome == 'failure' || steps.twitch.outcome == 'failure' || steps.tiktok_due.outcome == 'failure' || steps.tiktok_setup.outcome == 'failure' || steps.tiktok_install.outcome == 'failure' || steps.tiktok.outcome == 'failure'
         run: |
           echo 'One or more collectors failed. The site retains their last successful data.' >> "$GITHUB_STEP_SUMMARY"
           exit 1

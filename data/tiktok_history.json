@@ -104,11 +104,12 @@
     "firstSeenAt": "2026-12-12T13:56:43.837Z",
     "date": "2026-12-12T13:01:19.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "灯野ぺけ。",
     "title": "スナックぺけ！",
     "lastLiveAt": "2026-12-12T16:55:25.883Z",
-    "firstOfflineAt": "2026-12-12T17:10:52.586Z"
+    "endedNotBefore": "2026-12-12T16:55:25.883Z",
+    "endedNotAfter": "2026-12-12T17:10:52.586Z"
   },
   {
     "roomId": "7718401886227483400",
@@ -131,11 +132,12 @@
     "firstSeenAt": "2026-12-12T13:56:12.005Z",
     "date": "2026-12-12T13:26:40.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "新巻るろな",
     "title": "よる",
     "lastLiveAt": "2026-12-12T16:54:52.539Z",
-    "firstOfflineAt": "2026-12-12T17:10:23.193Z"
+    "endedNotBefore": "2026-12-12T16:54:52.539Z",
+    "endedNotAfter": "2026-12-12T17:10:23.193Z"
   },
   {
     "roomId": "7718413520471132934",
@@ -161,7 +163,7 @@
     "status": "live",
     "name": "露草なぎ",
     "title": "露天掘り",
-    "lastLiveAt": "2026-12-12T17:11:46.748Z"
+    "lastLiveAt": "2026-12-12T17:26:08.867Z"
   },
   {
     "roomId": "7718416989946923796",
@@ -173,7 +175,7 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "サーカスイベントちゅう！",
-    "lastLiveAt": "2026-12-12T17:11:12.554Z"
+    "lastLiveAt": "2026-12-12T17:25:36.862Z"
   },
   {
     "roomId": "7718419063675833140",
@@ -213,7 +215,8 @@
     "status": "live",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
-    "lastLiveAt": "2026-12-12T17:10:00.084Z"
+    "lastLiveAt": "2026-12-12T17:10:00.084Z",
+    "firstOfflineAt": "2026-12-12T17:24:22.756Z"
   },
   {
     "roomId": "7718437201184312071",
@@ -225,7 +228,8 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "限定",
-    "lastLiveAt": "2026-12-12T17:10:36.824Z"
+    "lastLiveAt": "2026-12-12T17:10:36.824Z",
+    "firstOfflineAt": "2026-12-12T17:24:59.842Z"
   },
   {
     "roomId": "7718440258954496820",
@@ -248,10 +252,11 @@
     "firstSeenAt": "2026-12-12T16:40:12.529Z",
     "date": "2026-12-12T15:59:55.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "氷雨セイ",
     "title": "遅刻、堂々の登場",
     "lastLiveAt": "2026-12-12T16:55:13.412Z",
-    "firstOfflineAt": "2026-12-12T17:10:41.797Z"
+    "endedNotBefore": "2026-12-12T16:55:13.412Z",
+    "endedNotAfter": "2026-12-12T17:10:41.797Z"
   }
 ]

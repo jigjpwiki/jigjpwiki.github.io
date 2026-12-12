@@ -19,13 +19,21 @@ const memberRanks=memberOrder.ranks(displayTalents.talents);
 const { talentPage: renderTalentPage } = require('../lib/talent-details');
 const collaboration = require('../lib/collaboration');
 const collabIndex = collaboration.index(fullTalents.talents,{organizations:fullTalents.organizations,youtubeStreamers:JSON.parse(fs.readFileSync(path.join(root,'data','youtube_streamers.json'),'utf8'))});
-const readFeed = name => publicFeed(require('../lib/stream-targets').filterFeed(JSON.parse(fs.readFileSync(path.join(root,'data',name+'.json'),'utf8')),fullTalents,name),fullTalents).map(row=>{
+const streamTargets=require('../lib/stream-targets');
+const rosterFields={youtube:'youtubeChannelId',twitch:'twitchUserLogin',tiktok:'tiktokUserLogin'};
+const rosterIds={youtube:'youtubeid',twitch:'twitchid',tiktok:'tiktokid'};
+const readFeed = name => {
+  const roster=new Map(streamTargets.targets(fullTalents,name).map(t=>[t[rosterFields[name]],t.talentId]));
+  return publicFeed(streamTargets.filterFeed(JSON.parse(fs.readFileSync(path.join(root,'data',name+'.json'),'utf8')),fullTalents,name),fullTalents).map(row=>{
   const projected=collaboration.project(row,name,collabIndex,memberRanks),owner=collabIndex.byId.get(collaboration.owner(row,name,collabIndex));
   // The validated account roster is authoritative; never associate by display name.
-  const person=fullTalents.talents.find(t=>t.id===row.talentId);
+  const account=row[rosterIds[name]];
+  const id=typeof account==='string'?roster.get(name==='youtube'?account:account.toLowerCase()):null;
+  const person=talents.talents.find(t=>t.id===id && !t.profileHidden);
   const result=person ? {...projected,talentId:person.id,...(name==='tiktok'&&person.profileImage?.url?{channelIcon:person.profileImage.url}:{})} : projected;
   return owner&&memberOrder.graduated(owner)?{...result,graduate:true}:result;
 });
+};
 const { goodsPage, relatedGoods, productPage, campaignPage, isStandalone } = require('../lib/goods-pages');
 const feeds = { youtube: readFeed('youtube'), twitch: readFeed('twitch'), tiktok: readFeed('tiktok') };
 const { loadEvents, projectEvents } = require('../lib/feature-data');

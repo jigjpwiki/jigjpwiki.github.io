@@ -38,3 +38,8 @@ test('simulcast does not join across JST midnight or different visibility',()=>{
  assert.equal(simulcasts([y,stream('tiktok',0,{date:'2026-12-12T15:02:00Z'})]).length,2);
  assert.equal(simulcasts([y,stream('tiktok',0,{date:y.date,graduate:true})]).length,2);
 });
+
+test('simulcast retains YouTube thumbnail even when unavailable',()=>{
+ const y=stream('youtube',5),t=stream('tiktok',0,{thumbnail:'other'});
+ assert.equal(simulcasts([y,t])[0].thumbnail,undefined);
+});

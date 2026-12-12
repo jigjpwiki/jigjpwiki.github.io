@@ -289,7 +289,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "朝活adofaiのもり😉✨",
-    "lastLiveAt": "2026-12-12T20:55:46.754Z"
+    "lastLiveAt": "2026-12-12T21:11:23.793Z"
   },
   {
     "roomId": "7718506069525416725",
@@ -301,7 +301,8 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-12T20:54:06.779Z"
+    "lastLiveAt": "2026-12-12T20:54:06.779Z",
+    "firstOfflineAt": "2026-12-12T21:09:39.210Z"
   },
   {
     "roomId": "7718514734969932545",
@@ -313,6 +314,18 @@
     "status": "live",
     "name": "新巻るろな",
     "title": "あさ",
-    "lastLiveAt": "2026-12-12T20:54:45.057Z"
+    "lastLiveAt": "2026-12-12T21:10:18.782Z"
+  },
+  {
+    "roomId": "7718525053957376769",
+    "tiktokid": "aisu._.ruju",
+    "talentId": "tal-000065",
+    "firstSeenAt": "2026-12-12T21:11:08.428Z",
+    "date": "2026-12-12T21:00:13.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "相栖るじゅ",
+    "title": "ラストラン！",
+    "lastLiveAt": "2026-12-12T21:11:08.428Z"
   }
 ]

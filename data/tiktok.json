@@ -337,5 +337,18 @@
     "url": "https://www.tiktok.com/@aramaki_rurona/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "相栖るじゅ",
+    "tiktokid": "aisu._.ruju",
+    "roomId": "7718525053957376769",
+    "title": "ラストラン！",
+    "date": "2026-12-12T21:00:13.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@aisu._.ruju/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -1968,7 +1968,7 @@
     "date": "2026-12-12T07:01:56.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/O_IgWzXWv-8/mqdefault.jpg?v=6b1ceaf4",
+    "thumbnail": "https://i.ytimg.com/vi/O_IgWzXWv-8/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=O_IgWzXWv-8"
   },
@@ -2081,18 +2081,6 @@
     "url": "https://www.youtube.com/watch?v=5k5fzU1vBic"
   },
   {
-    "videoId": "LJer466sx_k",
-    "name": "藤森ちとせ",
-    "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
-    "title": "【#adofai 】リズム感の無いふじのもりでもできるかﾄﾞｷﾄﾞｷのもり【#新人vtuber 】#ちとせらいぶ",
-    "date": "2026-12-12T13:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/LJer466sx_k/mqdefault.jpg?v=6b1d1992",
-    "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=LJer466sx_k"
-  },
-  {
     "videoId": "pJwjLkSQeTI",
     "name": "夏渚まはろ",
     "youtubeid": "UC_a00ml_EVDXSrtY8ZuyqGQ",
@@ -2115,6 +2103,18 @@
     "thumbnail": "https://i.ytimg.com/vi/CttTEn2m-lo/mqdefault.jpg?v=6b1cd975",
     "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=CttTEn2m-lo"
+  },
+  {
+    "videoId": "LJer466sx_k",
+    "name": "藤森ちとせ",
+    "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
+    "title": "【#adofai 】リズム感の無いふじのもりでもできるかﾄﾞｷﾄﾞｷのもり【#新人vtuber 】#ちとせらいぶ",
+    "date": "2026-12-12T19:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/LJer466sx_k/mqdefault.jpg?v=6b1d1992",
+    "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=LJer466sx_k"
   },
   {
     "videoId": "HMgIYeuPi98",

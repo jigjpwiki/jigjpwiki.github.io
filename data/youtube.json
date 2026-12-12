@@ -681,18 +681,6 @@
     ]
   },
   {
-    "videoId": "6W64HqCcCME",
-    "name": "鈴木沙透",
-    "youtubeid": "UCj5nRzNFXZn9GRhITRkKElA",
-    "title": "【#雑談 】ガチャ引くから見守ってて【鈴木沙透/パレデミア学園】",
-    "date": "2026-12-10T16:35:44.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/6W64HqCcCME/mqdefault.jpg?v=6b1ad4e0",
-    "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=6W64HqCcCME"
-  },
-  {
     "videoId": "-S13cEO9nRQ",
     "name": "汐月永遠",
     "youtubeid": "UCCCm2ueQtW3mYUMB7Excq8g",
@@ -1228,7 +1216,7 @@
     "date": "2026-12-11T21:29:54.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/ze62NNpGUlw/mqdefault.jpg?v=6b1c172d",
+    "thumbnail": "https://i.ytimg.com/vi/ze62NNpGUlw/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=ze62NNpGUlw"
   },
@@ -1449,6 +1437,18 @@
     "url": "https://www.youtube.com/watch?v=A7KH9Lhg-9M"
   },
   {
+    "videoId": "gW57Qg_HFLk",
+    "name": "愛上オハナ",
+    "youtubeid": "UCwxQdxFJW67WGv-s5_z030w",
+    "title": "【1/8192雑談】人生で一番SSRだった瞬間おしえて【パレデミア学園】",
+    "date": "2026-12-12T09:22:14.000Z",
+    "status": "archive",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/gW57Qg_HFLk/mqdefault.jpg?v=6b1d0fe4",
+    "channelIcon": "https://yt3.ggpht.com/neZ2Mw2PcuimtH172AaHAlm5eKk_O17aEJ8aMGhme708zPqxyZB6QhS89qzSt30uXnGLLbgdliw=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=gW57Qg_HFLk"
+  },
+  {
     "videoId": "PEEDFRQUF6A",
     "name": "花晴りら",
     "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
@@ -1504,7 +1504,7 @@
     "date": "2026-12-12T11:01:30.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/kRKSirX1czU/mqdefault.jpg?v=6b1d1dac",
+    "thumbnail": "https://i.ytimg.com/vi/kRKSirX1czU/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=kRKSirX1czU"
   },
@@ -1526,7 +1526,7 @@
     "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
     "title": "【開店するぞい！】らーめんシミュレーター【犬丸なでこ/パレデミア学園】",
     "date": "2026-12-12T11:10:45.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/ENutamsIhr8/mqdefault.jpg?v=6b1d1ced",
     "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
@@ -1540,9 +1540,21 @@
     "date": "2026-12-12T11:24:59.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/0KsFDNn2mgM/mqdefault.jpg?v=6b1d2e89",
+    "thumbnail": "https://i.ytimg.com/vi/0KsFDNn2mgM/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=0KsFDNn2mgM"
+  },
+  {
+    "videoId": "LAFJRMI-b5c",
+    "name": "愛上オハナ",
+    "youtubeid": "UCwxQdxFJW67WGv-s5_z030w",
+    "title": "【1/8192雑談】人生で一番SSRだった瞬間おしえて【パレデミア学園】",
+    "date": "2026-12-12T11:26:29.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/LAFJRMI-b5c/mqdefault.jpg?v=6b1d2f65",
+    "channelIcon": "https://yt3.ggpht.com/neZ2Mw2PcuimtH172AaHAlm5eKk_O17aEJ8aMGhme708zPqxyZB6QhS89qzSt30uXnGLLbgdliw=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=LAFJRMI-b5c"
   },
   {
     "videoId": "5k5fzU1vBic",
@@ -1610,7 +1622,7 @@
     "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
     "title": "【参加型】12月12日大喜利茶屋 【堂下さとり/パレデミア学園】",
     "date": "2026-12-12T12:51:20.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/vGPKPOxryns/mqdefault.jpg?v=6b1d42e0",
     "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
@@ -1634,9 +1646,9 @@
     "youtubeid": "UCxAVEiT5nj07iqZo4Ymka0Q",
     "title": "【歌枠】チャンネル登録500人目指してます！！",
     "date": "2026-12-12T13:01:23.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/eZDDlnJWNaI/mqdefault.jpg?v=6b1d414d",
+    "thumbnail": "https://i.ytimg.com/vi/eZDDlnJWNaI/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/YuJRsXSyHIynSK5aH1253OBr92rKWvJFTLtED75w2KOY8dyS2DczAFECSGdeC4XV4D_Y_MYh=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=eZDDlnJWNaI"
   },
@@ -1728,6 +1740,30 @@
     "url": "https://www.youtube.com/watch?v=SoDmRhTY0Eg"
   },
   {
+    "videoId": "xBv4TG36pyA",
+    "name": "新巻るろな",
+    "youtubeid": "UCUd4wJjvPQflbLnsk_YHleA",
+    "title": "めし食う【新巻るろな／パレデミア学園】",
+    "date": "2026-12-12T14:15:04.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/xBv4TG36pyA/mqdefault.jpg?v=6b1d54ac",
+    "channelIcon": "https://yt3.ggpht.com/-4sLuWCih-DlfhpwpDQEuB6eupCB6kTImkIPmKnh54vu5I0F49RkveNQGiqy0p8t0GDU6eiegGE=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=xBv4TG36pyA"
+  },
+  {
+    "videoId": "SEZ2QodS3kw",
+    "name": "雛菊のん",
+    "youtubeid": "UChccV6U0Tkx9de4YjXbEelw",
+    "title": "緊急クエストをこなすギャル#shorts #vtuber #おしゃべり #新人vtuber #おすすめにのりたい #バズれ",
+    "date": "2026-12-12T14:35:13.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/SEZ2QodS3kw/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=SEZ2QodS3kw"
+  },
+  {
     "videoId": "CttTEn2m-lo",
     "name": "七音うら",
     "youtubeid": "UCv2IYO-4waCpHvn50SWWY2A",
@@ -1738,6 +1774,42 @@
     "thumbnail": "https://i.ytimg.com/vi/CttTEn2m-lo/mqdefault.jpg?v=6b1cd975",
     "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=CttTEn2m-lo"
+  },
+  {
+    "videoId": "uv7e0kZ-wO0",
+    "name": "犬丸なでこ",
+    "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
+    "title": "タンポポは耐える。【犬丸なでこ/パレデミア学園】",
+    "date": "2026-12-12T15:18:39.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/uv7e0kZ-wO0/mqdefault.jpg?v=6b1d61f0",
+    "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=uv7e0kZ-wO0"
+  },
+  {
+    "videoId": "6W64HqCcCME",
+    "name": "鈴木沙透",
+    "youtubeid": "UCj5nRzNFXZn9GRhITRkKElA",
+    "title": "【#歌枠 】週末は歌だって【鈴木沙透/パレデミア学園】",
+    "date": "2026-12-12T15:30:30.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/6W64HqCcCME/mqdefault.jpg?v=6b1d677e",
+    "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=6W64HqCcCME"
+  },
+  {
+    "videoId": "vS9BvY23OMQ",
+    "name": "暁月クララ",
+    "youtubeid": "UCn4XvlTXjGSvDynpxpOYZPQ",
+    "title": "ガシャ結果が芳しくない時。【#切り抜き 】#学マス #学園アイドルマスター",
+    "date": "2026-12-12T15:30:57.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/vS9BvY23OMQ/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/8tcStp-WzdZPtf6bPq1DtUnFSd2Eq5AppSd3_CEQ7hNNpnRND8InaWdPCz6T1wIWWkGJuFrbT94=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=vS9BvY23OMQ"
   },
   {
     "videoId": "LJer466sx_k",
@@ -1752,6 +1824,54 @@
     "url": "https://www.youtube.com/watch?v=LJer466sx_k"
   },
   {
+    "videoId": "SvJcQVvI558",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "【おはよう100目標！】今年最後のダイヤイベラスラン！もしサーカスに入るなら？！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
+    "date": "2026-12-12T21:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/SvJcQVvI558/mqdefault.jpg?v=6b1d5790",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=SvJcQVvI558"
+  },
+  {
+    "videoId": "CQS9McTnyLI",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "【寝起き３秒】12/13  朝マック一緒に食おう朝枠《#パレデミア学園》#雑談#新人VTuber#朝活#朝食#初見さん大歓迎#低音女子",
+    "date": "2026-12-12T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/CQS9McTnyLI/mqdefault.jpg?v=6b1d578b",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=CQS9McTnyLI"
+  },
+  {
+    "videoId": "hJt_0i6OIeI",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "【寝起き３秒】12/13  朝マック一緒に食おう朝枠《#パレデミア学園》#雑談#新人VTuber#朝活#朝食#初見さん大歓迎#低音女子",
+    "date": "2026-12-12T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/hJt_0i6OIeI/mqdefault.jpg?v=6b1d5765",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=hJt_0i6OIeI"
+  },
+  {
+    "videoId": "05uk07tYTuY",
+    "name": "花晴りら",
+    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
+    "title": "【 毎日朝活/初見歓迎 】日曜日も元気に早起き🎶✨300人におはよう目標🌷【 花晴りら / パレデミア学園 】#れりライブ #新人vtuber",
+    "date": "2026-12-12T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/05uk07tYTuY/mqdefault.jpg?v=6b1d670c",
+    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=05uk07tYTuY"
+  },
+  {
     "videoId": "HMgIYeuPi98",
     "name": "灯野ぺけ。",
     "youtubeid": "UCldoz5HLh6BMW29HGnRpC0Q",
@@ -1762,6 +1882,18 @@
     "thumbnail": "https://i.ytimg.com/vi/HMgIYeuPi98/mqdefault.jpg?v=6b15bab8",
     "channelIcon": "https://yt3.ggpht.com/sYbvo_2nSCW162VEArIwu7v1B3bl159gmEnGgGei8I8drc4l7huPP7q6aWZ4AfXi5wTMACmGow=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=HMgIYeuPi98"
+  },
+  {
+    "videoId": "RBSQI4AgOeo",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "コーヒー飲みながらちる雑談《#パレデミア学園》#雑談#新人VTuber#vtuber#縦型Live#初見さん大歓迎#低音女子",
+    "date": "2026-12-13T03:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/RBSQI4AgOeo/mqdefault.jpg?v=6b1c0441",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=RBSQI4AgOeo"
   },
   {
     "videoId": "ZTDZVZQ1iU8",

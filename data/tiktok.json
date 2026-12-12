@@ -79,11 +79,13 @@
     "title": "事務所サーカスイベ中！",
     "date": "2026-12-12T12:50:15.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "url": "https://www.tiktok.com/@satoridoushita",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T14:54:14.723Z",
+    "endedNotAfter": "2026-12-12T15:24:11.637Z"
   },
   {
     "name": "夏凪はつみ",
@@ -229,6 +231,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "鈴木沙透",
+    "tiktokid": "seabass_sugar",
+    "roomId": "7718440258954496820",
+    "title": "歌",
+    "date": "2026-12-12T15:30:26.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@seabass_sugar/live",
     "channelIcon": "",
     "thumbnail": ""
   }

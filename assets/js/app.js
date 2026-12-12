@@ -110,7 +110,7 @@
     const tiktok=item.simulcast?.find(s=>s.platform==='tiktok');
     if(partners || tiktok){
       const byline=element('div','stream-collab-byline');
-      const extras=element('div','stream-byline-extras');
+      const extras=tiktok?element('div','stream-byline-extras'):byline;
       byline.append(name);
       if(partners){
         extras.append(partners);
@@ -127,7 +127,8 @@
         a.title=action+' / '+tiktok.title;
         extras.append(a);
       }
-      byline.append(extras);description.append(byline,title);
+      if(tiktok)byline.append(extras);
+      description.append(byline,title);
     }else description.append(name, title);
     inner.append(face, description);
     const thumbnail = element('div', 'thumbnail-wrapper');

@@ -322,5 +322,18 @@
     "url": "https://www.tiktok.com/@natsunagi823/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "新巻るろな",
+    "tiktokid": "aramaki_rurona",
+    "roomId": "7718514734969932545",
+    "title": "よる",
+    "date": "2026-12-12T20:19:31.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@aramaki_rurona/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -275,7 +275,8 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-12T20:09:07.546Z"
+    "lastLiveAt": "2026-12-12T20:09:07.546Z",
+    "firstOfflineAt": "2026-12-12T20:24:13.312Z"
   },
   {
     "roomId": "7718501162652322566",
@@ -287,7 +288,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "朝活adofaiのもり😉✨",
-    "lastLiveAt": "2026-12-12T20:11:04.857Z"
+    "lastLiveAt": "2026-12-12T20:25:58.615Z"
   },
   {
     "roomId": "7718506069525416725",
@@ -299,6 +300,18 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-12T20:09:16.808Z"
+    "lastLiveAt": "2026-12-12T20:24:21.576Z"
+  },
+  {
+    "roomId": "7718514734969932545",
+    "tiktokid": "aramaki_rurona",
+    "talentId": "tal-000046",
+    "firstSeenAt": "2026-12-12T20:24:58.877Z",
+    "date": "2026-12-12T20:19:31.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "新巻るろな",
+    "title": "よる",
+    "lastLiveAt": "2026-12-12T20:24:58.877Z"
   }
 ]

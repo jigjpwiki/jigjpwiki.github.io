@@ -74,10 +74,11 @@
     if (item.platform === 'youtube') { wrapper.dataset.videoId = item.videoId || ''; wrapper.dataset.youtubeid = item.youtubeid || ''; }
     const live = item.status === 'live';
     const block = element('div', `live-block${live ? ' is-live' : ''}${item.simulcast ? ' is-simulcast' : ''}`);
-    if (item.url) {
+    const primary=item.simulcast?.find(s=>s.status==='live') || item.simulcast?.[0] || item;
+    if (primary.url) {
       const destination = element('a', 'stream-destination');
-      destination.href = item.url; destination.target = '_blank'; destination.rel = 'noopener noreferrer';
-      destination.setAttribute('aria-label', `${item.name || ''}：${item.title || ''}（${item.platform === 'tiktok' && item.status === 'archive' ? 'プロフィールを開く・録画リンクなし' : '配信先を開く'}）`);
+      destination.href = primary.url; destination.target = '_blank'; destination.rel = 'noopener noreferrer';
+      destination.setAttribute('aria-label', `${item.name || ''}：${primary.title || ''}（${primary.platform === 'tiktok' && primary.status === 'archive' ? 'プロフィールを開く・録画リンクなし' : '配信先を開く'}）`);
       block.append(destination);
     }
     const time = element('div', 'formatted-time');
@@ -118,7 +119,7 @@
         const label=stream.platform==='youtube'?'YouTube':'TikTok';
         const ended=stream.platform==='tiktok'&&stream.status==='archive';
         const action=ended?'プロフィール（録画なし）':stream.status==='live'?'配信中':'アーカイブ';
-        const a=element('a','simulcast-link service-'+stream.platform,label);
+        const a=element('a','simulcast-link service-'+stream.platform,ended?'TikTokプロフィール':label);
         a.href=stream.url;a.target='_blank';a.rel='noopener noreferrer';
         a.dataset.status=stream.status;
         a.setAttribute('aria-label',label+'：'+action+'：'+stream.title);

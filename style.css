@@ -736,3 +736,29 @@ footer { flex-shrink: 0; }
   .stream-collab-byline .liver-name { max-width:100%; }
   .stream-collab-byline .avatar-stack { --avatar-size:22px; --avatar-overlap:7px; }
 }
+
+/* TikTok follows the existing Twitch live outline, using its own brand colors. */
+.is-live:has(.live-badge.tiktok) .live-badge {
+  border:2px solid transparent;
+  background:linear-gradient(#fff,#fff) padding-box,linear-gradient(to right,#00cfc9,#fe2c55) border-box;
+}
+/* A single schedule card, with a visible independent link to each destination. */
+.simulcast-badge { background:linear-gradient(180deg,#ff0000 0%,#ff0000 45%,#00f2ea 55%,#fe2c55 100%); }
+.is-live:has(.live-badge.simulcast) .live-badge {
+  border:2px solid transparent;
+  background:linear-gradient(#fff,#fff) padding-box,linear-gradient(to right,#00cfc9,#fe2c55,#e00) border-box;
+}
+.is-simulcast .description { padding-top:9px; width:100%; box-sizing:border-box; }
+.simulcast-links { display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:4px; }
+.simulcast-link { pointer-events:auto; position:relative; z-index:3; display:inline-flex; align-items:center; gap:4px; min-height:24px; padding:2px 7px; box-sizing:border-box; border:1px solid #ddd; border-radius:6px; color:#242424; background:#fff; font-size:11px; font-weight:700; text-decoration:none; line-height:1.2; }
+.simulcast-link::before { content:''; width:6px; height:6px; border-radius:50%; background:#888; flex:none; }
+.simulcast-link.service-youtube::before { background:#e00; }
+.simulcast-link.service-tiktok::before { background:#111; box-shadow:-1px 0 #00cfc9,1px 0 #fe2c55; }
+.simulcast-link[data-status="archive"]::before { opacity:.45; }
+.simulcast-link:hover { background:#f0f0f0; border-color:#888; }
+.simulcast-link:focus-visible { outline:2px solid #292929; outline-offset:1px; }
+@media(max-width:600px) {
+  .is-simulcast .description { padding:0 4px; }
+  .simulcast-links { justify-content:center; gap:3px; }
+  .simulcast-link { min-height:32px; padding:3px 5px; font-size:10px; }
+}

@@ -246,5 +246,18 @@
     "url": "https://www.tiktok.com/@seabass_sugar/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "氷雨セイ",
+    "tiktokid": "say_hisame",
+    "roomId": "7718447747602631445",
+    "title": "遅刻、堂々の登場",
+    "date": "2026-12-12T15:59:55.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@say_hisame/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

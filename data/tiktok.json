@@ -21,11 +21,13 @@
     "title": "らーめんつくる(*^_^*)",
     "date": "2026-12-12T11:26:26.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "url": "https://www.tiktok.com/@nadeko_inumaru",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T15:56:01.006Z",
+    "endedNotAfter": "2026-12-12T16:40:34.261Z"
   },
   {
     "name": "緋月・ローズ・ブレイド",
@@ -150,11 +152,13 @@
     "title": "許すまじ胃腸炎",
     "date": "2026-12-12T13:46:38.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kageyama_ageha3/live",
+    "url": "https://www.tiktok.com/@kageyama_ageha3",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T15:56:36.743Z",
+    "endedNotAfter": "2026-12-12T16:41:08.783Z"
   },
   {
     "name": "露草なぎ",
@@ -202,11 +206,13 @@
     "title": "歌う！イベントラスラン！",
     "date": "2026-12-12T14:52:01.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "url": "https://www.tiktok.com/@annin_kosakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T15:56:57.764Z",
+    "endedNotAfter": "2026-12-12T16:41:29.717Z"
   },
   {
     "name": "天辻ゆらぐ",

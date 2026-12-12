@@ -20,11 +20,12 @@
     "firstSeenAt": "2026-12-12T13:56:53.392Z",
     "date": "2026-12-12T11:26:26.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "犬丸なでこ",
     "title": "らーめんつくる(*^_^*)",
     "lastLiveAt": "2026-12-12T15:56:01.006Z",
-    "firstOfflineAt": "2026-12-12T16:40:34.261Z"
+    "endedNotBefore": "2026-12-12T15:56:01.006Z",
+    "endedNotAfter": "2026-12-12T16:40:34.261Z"
   },
   {
     "roomId": "7718394109216164628",
@@ -106,7 +107,7 @@
     "status": "live",
     "name": "灯野ぺけ。",
     "title": "スナックぺけ！",
-    "lastLiveAt": "2026-12-12T16:40:25.954Z"
+    "lastLiveAt": "2026-12-12T16:55:25.883Z"
   },
   {
     "roomId": "7718401886227483400",
@@ -132,7 +133,7 @@
     "status": "live",
     "name": "新巻るろな",
     "title": "よる",
-    "lastLiveAt": "2026-12-12T16:39:49.235Z"
+    "lastLiveAt": "2026-12-12T16:54:52.539Z"
   },
   {
     "roomId": "7718413520471132934",
@@ -141,11 +142,12 @@
     "firstSeenAt": "2026-12-12T13:57:31.332Z",
     "date": "2026-12-12T13:46:38.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "陰山アゲハ",
     "title": "許すまじ胃腸炎",
     "lastLiveAt": "2026-12-12T15:56:36.743Z",
-    "firstOfflineAt": "2026-12-12T16:41:08.783Z"
+    "endedNotBefore": "2026-12-12T15:56:36.743Z",
+    "endedNotAfter": "2026-12-12T16:41:08.783Z"
   },
   {
     "roomId": "7718416838371707649",
@@ -157,7 +159,7 @@
     "status": "live",
     "name": "露草なぎ",
     "title": "露天掘り",
-    "lastLiveAt": "2026-12-12T16:41:20.633Z"
+    "lastLiveAt": "2026-12-12T16:56:19.746Z"
   },
   {
     "roomId": "7718416989946923796",
@@ -169,7 +171,7 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "サーカスイベントちゅう！",
-    "lastLiveAt": "2026-12-12T16:40:46.297Z"
+    "lastLiveAt": "2026-12-12T16:55:46.366Z"
   },
   {
     "roomId": "7718419063675833140",
@@ -181,7 +183,8 @@
     "status": "live",
     "name": "火狐むい",
     "title": "ライラちゃんとコラボ！！",
-    "lastLiveAt": "2026-12-12T16:40:22.350Z"
+    "lastLiveAt": "2026-12-12T16:40:22.350Z",
+    "firstOfflineAt": "2026-12-12T16:55:21.497Z"
   },
   {
     "roomId": "7718430297926273800",
@@ -190,11 +193,12 @@
     "firstSeenAt": "2026-12-12T14:56:36.191Z",
     "date": "2026-12-12T14:52:01.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "香桜あんにん",
     "title": "歌う！イベントラスラン！",
     "lastLiveAt": "2026-12-12T15:56:57.764Z",
-    "firstOfflineAt": "2026-12-12T16:41:29.717Z"
+    "endedNotBefore": "2026-12-12T15:56:57.764Z",
+    "endedNotAfter": "2026-12-12T16:41:29.717Z"
   },
   {
     "roomId": "7718433840573827841",
@@ -206,7 +210,7 @@
     "status": "live",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
-    "lastLiveAt": "2026-12-12T16:39:23.871Z"
+    "lastLiveAt": "2026-12-12T16:54:27.115Z"
   },
   {
     "roomId": "7718437201184312071",
@@ -218,7 +222,7 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "限定",
-    "lastLiveAt": "2026-12-12T16:40:05.676Z"
+    "lastLiveAt": "2026-12-12T16:55:07.509Z"
   },
   {
     "roomId": "7718440258954496820",
@@ -230,7 +234,8 @@
     "status": "live",
     "name": "鈴木沙透",
     "title": "歌",
-    "lastLiveAt": "2026-12-12T16:41:03.683Z"
+    "lastLiveAt": "2026-12-12T16:41:03.683Z",
+    "firstOfflineAt": "2026-12-12T16:56:02.357Z"
   },
   {
     "roomId": "7718447747602631445",
@@ -242,6 +247,6 @@
     "status": "live",
     "name": "氷雨セイ",
     "title": "遅刻、堂々の登場",
-    "lastLiveAt": "2026-12-12T16:40:12.529Z"
+    "lastLiveAt": "2026-12-12T16:55:13.412Z"
   }
 ]

@@ -153,7 +153,7 @@ jobs:
           else
             git restore -- data/tiktok.json data/tiktok_history.json
           fi
-          if ! git diff --cached --quiet; then
+          if ! git diff --cached --quiet || { [ "$TIKTOK_RESULT" = success ] && ! git diff --quiet -- data/last_updated.json; }; then
             git add data/last_updated.json
             git config user.name github-actions[bot]
             git config user.email github-actions[bot]@users.noreply.github.com

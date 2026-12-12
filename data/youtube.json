@@ -1764,7 +1764,7 @@
     "date": "2026-12-11T16:09:15.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/txEczgTA7Ik/mqdefault.jpg?v=6b1c1f1a",
+    "thumbnail": "https://i.ytimg.com/vi/txEczgTA7Ik/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=txEczgTA7Ik"
   },
@@ -1954,11 +1954,35 @@
     "youtubeid": "UCXI0W_Os-BCIngpCb1YnOow",
     "title": "【縦型雑談】おやつの時間ですがおやつが無いので食べたいおやつの話をします🍩【天透あわ/パレデミア学園】",
     "date": "2026-12-12T05:00:53.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/QMy-D06MR7E/mqdefault.jpg?v=6b1cd325",
     "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QMy-D06MR7E"
+  },
+  {
+    "videoId": "v77enu6q0lc",
+    "name": "陰山アゲハ",
+    "youtubeid": "UCIw8aQVRBwi72yOrPLgkbRQ",
+    "title": "【#apex 】久々参加型やるど【陰山アゲハ/#パレデミア学園 】",
+    "date": "2026-12-12T05:06:01.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/v77enu6q0lc/mqdefault.jpg?v=6b1cc919",
+    "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=v77enu6q0lc"
+  },
+  {
+    "videoId": "O_IgWzXWv-8",
+    "name": "雪紫誉",
+    "youtubeid": "UCdbYinKlpkB_uMt_wPmYcsw",
+    "title": "【#雑談】今日何してるー？土曜日が一番好きです！！#初見さん大歓迎 ◎【#パレデミア学園/#ゆきむらじお】＃新人VTuber＃雑談#耐久",
+    "date": "2026-12-12T07:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/O_IgWzXWv-8/mqdefault.jpg?v=6b1ceaf4",
+    "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=O_IgWzXWv-8"
   },
   {
     "videoId": "Fjg8pwMawGE",

@@ -380,5 +380,18 @@
     "url": "https://www.tiktok.com/@nadeko_inumaru/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "夏凪はつみ",
+    "tiktokid": "natsunagi823",
+    "roomId": "7718544300883315477",
+    "title": "Lets Go LIVE!",
+    "date": "2026-12-12T22:15:20.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

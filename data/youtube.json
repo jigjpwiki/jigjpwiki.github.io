@@ -1769,18 +1769,6 @@
     "url": "https://www.youtube.com/watch?v=txEczgTA7Ik"
   },
   {
-    "videoId": "BHBjZFYJQaw",
-    "name": "飛渡ココ",
-    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
-    "title": "【夜3時まで】いっぱいしゃべります【マイクラ耐久・ＲＯＭ専大歓迎・コメント勢大感謝】",
-    "date": "2026-12-11T21:18:21.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/BHBjZFYJQaw/mqdefault.jpg?v=6b1d02a1",
-    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=BHBjZFYJQaw"
-  },
-  {
     "videoId": "ze62NNpGUlw",
     "name": "桜庭羽奈",
     "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
@@ -1906,7 +1894,7 @@
     "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
     "title": "【#minecraft 】すごく久しぶりですね～😊【統合版参加型ワールド】【#新人vtuber 】#ちとせらいぶ",
     "date": "2026-12-12T04:00:40.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/0vv3cq7OEwQ/mqdefault.jpg?v=6b1cc3da",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
@@ -1920,7 +1908,7 @@
     "date": "2026-12-12T04:24:33.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/5HbY1E7HAkU/mqdefault.jpg?v=6b1ccaa2",
+    "thumbnail": "https://i.ytimg.com/vi/5HbY1E7HAkU/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/hl89JE2NAP5BVl-HV8uv5_W8GUXgnmJdhxXZv6En8GqzHMsdWHWRbxLsti6amESp6V-Uu0oZBmc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=5HbY1E7HAkU"
   },
@@ -1983,6 +1971,18 @@
     "thumbnail": "https://i.ytimg.com/vi/O_IgWzXWv-8/mqdefault.jpg?v=6b1ceaf4",
     "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=O_IgWzXWv-8"
+  },
+  {
+    "videoId": "BHBjZFYJQaw",
+    "name": "飛渡ココ",
+    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
+    "title": "【夜3時まで】いっぱいしゃべります【マイクラ耐久・ＲＯＭ専大歓迎・コメント勢大感謝】",
+    "date": "2026-12-12T08:26:21.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/BHBjZFYJQaw/mqdefault.jpg?v=6b1d02a1",
+    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=BHBjZFYJQaw"
   },
   {
     "videoId": "Fjg8pwMawGE",

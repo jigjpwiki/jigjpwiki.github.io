@@ -289,7 +289,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "朝活adofaiのもり😉✨",
-    "lastLiveAt": "2026-12-12T21:56:00.700Z"
+    "lastLiveAt": "2026-12-12T22:10:51.506Z"
   },
   {
     "roomId": "7718506069525416725",
@@ -312,11 +312,12 @@
     "firstSeenAt": "2026-12-12T20:24:58.877Z",
     "date": "2026-12-12T20:19:31.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "新巻るろな",
     "title": "あさ",
     "lastLiveAt": "2026-12-12T21:40:00.294Z",
-    "firstOfflineAt": "2026-12-12T21:55:00.098Z"
+    "endedNotBefore": "2026-12-12T21:40:00.294Z",
+    "endedNotAfter": "2026-12-12T21:55:00.098Z"
   },
   {
     "roomId": "7718525053957376769",
@@ -328,7 +329,7 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "ラストラン！",
-    "lastLiveAt": "2026-12-12T21:55:47.120Z"
+    "lastLiveAt": "2026-12-12T22:10:37.855Z"
   },
   {
     "roomId": "7718533013302954770",
@@ -340,6 +341,18 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-12T21:55:08.215Z"
+    "lastLiveAt": "2026-12-12T22:09:55.998Z"
+  },
+  {
+    "roomId": "7718539532848794386",
+    "tiktokid": "nadeko_inumaru",
+    "talentId": "tal-000060",
+    "firstSeenAt": "2026-12-12T22:10:26.364Z",
+    "date": "2026-12-12T21:56:22.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "犬丸なでこ",
+    "title": "ラストラン(*^_^*)",
+    "lastLiveAt": "2026-12-12T22:10:26.364Z"
   }
 ]

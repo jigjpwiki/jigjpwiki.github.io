@@ -334,11 +334,13 @@
     "title": "あさ",
     "date": "2026-12-12T20:19:31.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@aramaki_rurona/live",
+    "url": "https://www.tiktok.com/@aramaki_rurona",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T21:40:00.294Z",
+    "endedNotAfter": "2026-12-12T21:55:00.098Z"
   },
   {
     "name": "相栖るじゅ",
@@ -363,6 +365,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@unaunasakura/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "犬丸なでこ",
+    "tiktokid": "nadeko_inumaru",
+    "roomId": "7718539532848794386",
+    "title": "ラストラン(*^_^*)",
+    "date": "2026-12-12T21:56:22.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
     "channelIcon": "",
     "thumbnail": ""
   }

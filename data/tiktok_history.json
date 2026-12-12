@@ -289,7 +289,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "朝活adofaiのもり😉✨",
-    "lastLiveAt": "2026-12-12T21:11:23.793Z"
+    "lastLiveAt": "2026-12-12T21:25:51.656Z"
   },
   {
     "roomId": "7718506069525416725",
@@ -298,11 +298,12 @@
     "firstSeenAt": "2026-12-12T19:54:57.461Z",
     "date": "2026-12-12T19:46:51.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
     "lastLiveAt": "2026-12-12T20:54:06.779Z",
-    "firstOfflineAt": "2026-12-12T21:09:39.210Z"
+    "endedNotBefore": "2026-12-12T20:54:06.779Z",
+    "endedNotAfter": "2026-12-12T21:09:39.210Z"
   },
   {
     "roomId": "7718514734969932545",
@@ -314,7 +315,7 @@
     "status": "live",
     "name": "新巻るろな",
     "title": "あさ",
-    "lastLiveAt": "2026-12-12T21:10:18.782Z"
+    "lastLiveAt": "2026-12-12T21:24:49.880Z"
   },
   {
     "roomId": "7718525053957376769",
@@ -326,6 +327,6 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "ラストラン！",
-    "lastLiveAt": "2026-12-12T21:11:08.428Z"
+    "lastLiveAt": "2026-12-12T21:25:38.354Z"
   }
 ]

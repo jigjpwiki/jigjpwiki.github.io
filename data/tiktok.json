@@ -319,11 +319,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-12T19:46:51.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "url": "https://www.tiktok.com/@natsunagi823",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T20:54:06.779Z",
+    "endedNotAfter": "2026-12-12T21:09:39.210Z"
   },
   {
     "name": "新巻るろな",

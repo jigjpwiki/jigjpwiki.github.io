@@ -105,7 +105,7 @@ YouTubeの新着動画は uploads プレイリストから取得します。活�
 
 ページを開いた際と表示中の定期チェックで、YouTube動画詳細APIから配信状態を補正します。公開JSONを5分ごと・タブ復帰時に再取得し、媒体別に前回成功したデータを保持します。更新遅延・媒体別の取得失敗は上部の警告や再試行ボタンとして表示せず、成功済みデータを保持して次の自動取得を待ちます。日時は端末設定によらずJSTです。
 
-TikTokの自動更新は許諾・履歴公開の確認が完了するまで停止中です。GitHub Actionsの追加変数は不要で、`scripts/tiktok-live-config.json` の設定で管理します。`data/tiktok.json` の表示機能は維持しています。TikTok LIVEの許諾確認後に既存の15分間隔の更新処理へ接続できる準備を行っています。取得・保存・公開の許諾と公開Git履歴の扱いを確認するまでは有効化しないでください。詳しくは [TikTok LIVE運用設計](docs/tiktok-live.md) を参照してください。
+TikTok LIVEは既存の15分間隔の更新処理に接続します。GitHub Actionsの追加変数は不要で、`scripts/tiktok-live-config.json` の設定で管理します。運営者の許諾確認・稼働指示に基づき有効化設定を行いました。`data/tiktok.json` は表示用、`data/tiktok_history.json` は公開Gitリポジトリに蓄積する長期履歴です。停止は `enabled: false` に変更します。許諾条件に変更があれば停止し、履歴の扱いを再確認してください。詳しくは [TikTok LIVE運用設計](docs/tiktok-live.md) を参照してください。
 
 ### 既存公開キーの移行
 

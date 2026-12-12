@@ -1,0 +1,19 @@
+name: One-off TikTok LIVE cover check
+on:
+  push:
+    branches: [test/tiktok-cover-20261213]
+    paths: ['.github/workflows/tiktok-cover-probe.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check TikTokLive==7.0.1
+      - name: Verify public cover of one recently observed live account
+        run: python3 scripts/tiktok-thumbnail-probe.py --live nagi_tsuyukusa

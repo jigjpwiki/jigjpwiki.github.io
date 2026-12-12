@@ -48,6 +48,7 @@ jobs:
       - run: npm ci
       - run: python3 -m py_compile scripts/tiktok-live-observe.py scripts/tiktok-thumbnail-probe.py scripts/tiktok_live_config.py
       - run: python3 scripts/tiktok-thumbnail-probe.py --self-test
+      - run: python3 tests/tiktok-observe.test.py
       - run: npm run check
       - run: npm test
       - run: node --test ops/scheduler/worker.test.mjs

@@ -275,6 +275,18 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-12T19:24:06.373Z"
+    "lastLiveAt": "2026-12-12T19:39:14.595Z"
+  },
+  {
+    "roomId": "7718501162652322566",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-12T19:41:02.114Z",
+    "date": "2026-12-12T19:26:50.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "朝活adofaiのもり😉✨",
+    "lastLiveAt": "2026-12-12T19:41:02.114Z"
   }
 ]

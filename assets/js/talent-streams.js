@@ -180,7 +180,7 @@
           people,
         );
         const registered = config.talent.accounts.some((a) =>
-          core.accountId(a.service, a.accountId),
+          ['youtube','twitch'].includes(a.service) && core.accountId(a.service, a.accountId),
         );
         if (!registered)
           output.append(node("p", "配信情報は未登録です。", "empty-state"));

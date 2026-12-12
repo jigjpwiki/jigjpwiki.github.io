@@ -414,11 +414,13 @@
     "title": "イベントラスラン！",
     "date": "2026-12-12T22:32:04.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "url": "https://www.tiktok.com/@annin_kosakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T22:56:35.124Z",
+    "endedNotAfter": "2026-12-12T23:11:29.207Z"
   },
   {
     "name": "花晴りら",

@@ -66,7 +66,7 @@
       return null;
     const id = accountId(
       service,
-      row[service === "youtube" ? "youtubeid" : "twitchid"],
+      row[{youtube:"youtubeid",twitch:"twitchid",tiktok:"tiktokid"}[service]],
     );
     if (!id) return null;
     let u;

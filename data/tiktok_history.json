@@ -289,7 +289,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "朝活adofaiのもり😉✨",
-    "lastLiveAt": "2026-12-12T22:26:07.217Z"
+    "lastLiveAt": "2026-12-12T22:40:54.931Z"
   },
   {
     "roomId": "7718506069525416725",
@@ -329,7 +329,7 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "ラストラン！",
-    "lastLiveAt": "2026-12-12T22:25:52.416Z"
+    "lastLiveAt": "2026-12-12T22:40:40.356Z"
   },
   {
     "roomId": "7718533013302954770",
@@ -341,7 +341,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-12T22:25:12.842Z"
+    "lastLiveAt": "2026-12-12T22:39:56.147Z"
   },
   {
     "roomId": "7718539532848794386",
@@ -353,7 +353,7 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "ラストラン(*^_^*)",
-    "lastLiveAt": "2026-12-12T22:25:41.613Z"
+    "lastLiveAt": "2026-12-12T22:40:28.182Z"
   },
   {
     "roomId": "7718544300883315477",
@@ -365,6 +365,30 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-12T22:24:27.250Z"
+    "lastLiveAt": "2026-12-12T22:39:08.626Z"
+  },
+  {
+    "roomId": "7718548043636804372",
+    "tiktokid": "nagi_tsuyukusa",
+    "talentId": "tal-000077",
+    "firstSeenAt": "2026-12-12T22:41:15.438Z",
+    "date": "2026-12-12T22:29:38.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "露草なぎ",
+    "title": "イベントラスラン",
+    "lastLiveAt": "2026-12-12T22:41:15.438Z"
+  },
+  {
+    "roomId": "7718548785135848200",
+    "tiktokid": "annin_kosakura",
+    "talentId": "tal-000080",
+    "firstSeenAt": "2026-12-12T22:41:24.373Z",
+    "date": "2026-12-12T22:32:04.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "香桜あんにん",
+    "title": "イベントラスラン！",
+    "lastLiveAt": "2026-12-12T22:41:24.373Z"
   }
 ]

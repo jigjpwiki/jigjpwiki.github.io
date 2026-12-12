@@ -309,5 +309,18 @@
     "url": "https://www.tiktok.com/@fujinomorichitose/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "夏凪はつみ",
+    "tiktokid": "natsunagi823",
+    "roomId": "7718506069525416725",
+    "title": "Lets Go LIVE!",
+    "date": "2026-12-12T19:46:51.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -62,11 +62,13 @@
     "title": "歌う！イベントラスラン！",
     "date": "2026-12-12T12:32:29.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "url": "https://www.tiktok.com/@annin_kosakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T14:33:14.914Z",
+    "endedNotAfter": "2026-12-12T14:56:36.191Z"
   },
   {
     "name": "堂下さとり",
@@ -184,6 +186,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@kako_mui/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "香桜あんにん",
+    "tiktokid": "annin_kosakura",
+    "roomId": "7718430297926273800",
+    "title": "歌う！イベントラスラン！",
+    "date": "2026-12-12T14:52:01.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@annin_kosakura/live",
     "channelIcon": "",
     "thumbnail": ""
   }

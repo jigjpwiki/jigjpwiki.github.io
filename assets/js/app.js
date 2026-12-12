@@ -68,26 +68,30 @@
     wrapper.dataset.contentType = item.type;
     wrapper.dataset.platform = item.platform;
     wrapper.dataset.graduate=String(item.graduate===true);
+    if(item.platform==='tiktok')wrapper.dataset.tiktokid=item.tiktokid||'';
+    if(item.simulcast)wrapper.dataset.simulcast='true';
     if(item.platform==='twitch')wrapper.dataset.twitchid=item.twitchid||'';
     if (item.platform === 'youtube') { wrapper.dataset.videoId = item.videoId || ''; wrapper.dataset.youtubeid = item.youtubeid || ''; }
     const live = item.status === 'live';
-    const block = element('div', `live-block${live ? ' is-live' : ''}`);
-    if (item.url) {
+    const block = element('div', `live-block${live ? ' is-live' : ''}${item.simulcast ? ' is-simulcast' : ''}`);
+    const primary=item.simulcast?.find(s=>s.status==='live') || item.simulcast?.[0] || item;
+    if (primary.url) {
       const destination = element('a', 'stream-destination');
-      destination.href = item.url; destination.target = '_blank'; destination.rel = 'noopener noreferrer';
-      destination.setAttribute('aria-label', `${item.name || ''}：${item.title || ''}（${item.platform === 'tiktok' && item.status === 'archive' ? 'プロフィールを開く・録画リンクなし' : '配信先を開く'}）`);
+      destination.href = primary.url; destination.target = '_blank'; destination.rel = 'noopener noreferrer';
+      destination.setAttribute('aria-label', `${item.name || ''}：${primary.title || ''}（${primary.platform === 'tiktok' && primary.status === 'archive' ? 'プロフィールを開く・録画リンクなし' : '配信先を開く'}）`);
       block.append(destination);
     }
     const time = element('div', 'formatted-time');
     const timeText = Schedule.time(item.date);
     const estimated = item.platform === 'tiktok' && ['room_created','first_seen'].includes(item.timeBasis);
-    const timeLabel = element('p', '', timeText + (estimated ? '頃' : ''));
+    const timeLabel = element('p', '', timeText);
     if (estimated) timeLabel.title = item.timeBasis === 'room_created' ? '配信ルーム作成時刻（実際の開始時刻とは異なる場合があります）' : '最初に配信を確認した時刻';
+    if(item.simulcast)timeLabel.title=item.simulcast.map(s=>`${s.platform==='youtube'?'YouTube':'TikTok'} ${Schedule.time(s.date)}${['room_created','first_seen'].includes(s.timeBasis)?'（推定時刻）':''}`).join(' / ');
     time.append(timeLabel);
     block.append(time);
     if (live) { const badge = element('div', 'on-air-badge'); badge.append(element('p', '', 'ON AIR')); block.append(badge); }
-    const badge = element('div', `live-badge ${item.platform}`);
-    badge.append(element('div', `${item.platform}-badge platform-border`));
+    const badge = element('div', `live-badge ${item.simulcast?'simulcast':item.platform}`);
+    badge.append(element('div', `${item.simulcast?'simulcast':item.platform}-badge platform-border`));
     const info = element('div', 'live-info');
     const inner = element('div', 'live-info-inner');
     const face = element('div', 'face-icon');
@@ -108,6 +112,22 @@
       const destination=block.querySelector('.stream-destination');
       if(destination)destination.setAttribute('aria-label',destination.getAttribute('aria-label')+'／'+partners.getAttribute('aria-label'));
     }else description.append(name, title);
+    if(item.simulcast){
+      const links=element('div','simulcast-links');
+      links.setAttribute('role','group'); links.setAttribute('aria-label','同時配信先（推定）');
+      for(const stream of item.simulcast){
+        const label=stream.platform==='youtube'?'YouTube':'TikTok';
+        const ended=stream.platform==='tiktok'&&stream.status==='archive';
+        const action=ended?'プロフィール（録画なし）':stream.status==='live'?'配信中':'アーカイブ';
+        const a=element('a','simulcast-link service-'+stream.platform,ended?'TikTokプロフィール':label);
+        a.href=stream.url;a.target='_blank';a.rel='noopener noreferrer';
+        a.dataset.status=stream.status;
+        a.setAttribute('aria-label',label+'：'+action+'：'+stream.title);
+        a.title=action+' / '+stream.title;
+        links.append(a);
+      }
+      description.append(links);
+    }
     inner.append(face, description);
     const thumbnail = element('div', 'thumbnail-wrapper');
     const poster = image(item.thumbnail, 'thumbnail', ''); poster.width = 320; poster.height = 180;
@@ -141,7 +161,7 @@
     const all = [...cached.entries()].flatMap(([platform, rows]) => rows.map(row => normalize(row, platform)))
       .sort((a, b) => Date.parse(a.date) - Date.parse(b.date));
     const grouped = new Map();
-    for (const row of all) {
+    for (const row of Schedule.simulcasts(all)) {
       const key = Schedule.dateKey(row.date);
       if (!grouped.has(key)) grouped.set(key, []);
       grouped.get(key).push(row);

@@ -142,6 +142,59 @@ const fixture = [
       await context.close();
       console.log(`Browser passed: ${width}px, ${timezoneId}, silent partial failure/recovery, refresh, two-column scrollbar layout, keyboard, safe text, legal pages`);
     }
+    // Simulcasts: real account IDs from the public master, fixture feeds only.
+    const master=JSON.parse(fs.readFileSync(path.join(root,'data/talents.json')));
+    const person=master.talents.find(t=>!t.profileHidden&&t.profileImage?.url&&t.accounts?.some(a=>a.service==='youtube')&&t.accounts?.some(a=>a.service==='tiktok'));
+    const yt=person.accounts.find(a=>a.service==='youtube').accountId;
+    const tt=person.accounts.find(a=>a.service==='tiktok').accountId;
+    const solo=master.talents.find(t=>t.id!==person.id&&!t.profileHidden&&t.accounts?.some(a=>a.service==='tiktok'));
+    const soloTt=solo.accounts.find(a=>a.service==='tiktok').accountId;
+    const yurl='https://www.youtube.com/watch?v=abcDEFG1234';
+    const turl='https://www.tiktok.com/@'+tt+'/live';
+    for(const width of [320,390,1440]){
+      const context=await browser.newContext({viewport:{width,height:900},timezoneId:'Asia/Tokyo'});
+      const page=await context.newPage();const errors=[];
+      page.on('pageerror',e=>errors.push(e.message));
+      await page.clock.install({time:now});
+      const y={name:person.displayName,talentId:person.id,youtubeid:yt,title:'YouTubeの配信タイトル',date:stamp,status:'live',type:'stream',url:yurl,thumbnail:'/assets/thumbnail/placeholder.svg'};
+      const t={name:person.displayName,talentId:person.id,tiktokid:tt,title:'TikTokの配信タイトル',date:'2026-11-08T10:56:00Z',status:'live',type:'stream',timeBasis:'room_created',channelIcon:'/assets/thumbnail/placeholder.svg'};
+      const soloRow={...t,name:solo.displayName,talentId:solo.id,tiktokid:soloTt,date:'2026-11-08T10:57:00Z'};
+      await context.route('**/*',r=>{
+        const u=new URL(r.request().url());
+        if(u.origin!==base)return r.abort();
+        if(u.pathname==='/data/youtube.json')return r.fulfill({json:[y,{...y,type:'video',status:'archive',title:'投稿動画',url:'https://www.youtube.com/watch?v=defDEFG1234'}]});
+        if(u.pathname==='/data/tiktok.json')return r.fulfill({json:[t,soloRow]});
+        if(u.pathname==='/data/twitch.json')return r.fulfill({json:[]});
+        if(u.pathname==='/data/last_updated.json')return r.fulfill({json:{youtube:stamp,tiktok:stamp}});
+        return r.continue();
+      });
+      await page.goto(base);
+      const merged=page.locator('.today-block .live-wrapper[data-simulcast="true"]');
+      await merged.waitFor();
+      assert.equal(await merged.count(),1);
+      assert.equal(await page.locator('.today-block .live-wrapper').count(),3);
+      assert.equal(await merged.locator('.formatted-time').innerText(),'20:00');
+      assert.equal(await merged.locator('.simulcast-link.service-youtube').getAttribute('href'),yurl);
+      assert.equal(await merged.locator('.simulcast-link.service-tiktok').getAttribute('href'),turl);
+      assert.equal(await merged.locator('.face-icon img').getAttribute('src'),base+'/assets/thumbnail/placeholder.svg');
+      assert.equal(await merged.locator('.stream-destination').getAttribute('href'),yurl);
+      const other=page.locator('.today-block .live-wrapper[data-platform="tiktok"]');
+      assert.equal(await other.locator('.formatted-time').innerText(),'19:57');
+      assert.match(await other.locator('.formatted-time p').getAttribute('title'),/配信ルーム作成時刻/);
+      assert.match(await other.locator('.live-badge').evaluate(e=>getComputedStyle(e).backgroundImage),/linear-gradient/);
+      await other.locator('.stream-profile-link').waitFor();
+      assert.equal(await other.locator('.stream-profile-link').getAttribute('href'),'/talents/'+solo.id+'/');
+      const link=merged.locator('.simulcast-link.service-tiktok');
+      await link.scrollIntoViewIfNeeded();
+      await link.hover();
+      assert(await link.evaluate(e=>{const r=e.getBoundingClientRect();return e.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));}),'TikTok link is independently clickable');
+      assert.equal(await page.locator('.live-block a a').count(),0);
+      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+      assert.deepEqual(errors,[]);
+      if(process.env.BROWSER_SCREENSHOT_DIR){fs.mkdirSync(process.env.BROWSER_SCREENSHOT_DIR,{recursive:true});await page.screenshot({path:path.join(process.env.BROWSER_SCREENSHOT_DIR,'simulcast-'+width+'.png')});}
+      await context.close();
+      console.log('Simulcast browser passed '+width);
+    }
     for (const file of ['data/cfg_a.json', 'data/cfg_b.json', 'fetch_youtube.js', 'data/youtube_cache.json', 'node_modules']) assert.equal(fs.existsSync(path.join(root, file)), false);
   } finally { await browser.close(); await new Promise(resolve => server.close(resolve)); }
 })().catch(error => { console.error(error); process.exitCode = 1; });

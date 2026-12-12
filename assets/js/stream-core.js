@@ -10,12 +10,12 @@
     archive: "アーカイブ・動画",
   };
   function accountId(service, value) {
-    if (!["youtube", "twitch"].includes(service)) return null;
+    if (!["youtube", "twitch", "tiktok"].includes(service)) return null;
     return typeof value === "string" &&
-      (service === "youtube" ? /^UC[\w-]{22}$/ : /^[a-z0-9_]{1,25}$/i).test(
+      (service === "youtube" ? /^UC[\w-]{22}$/ : service === "tiktok" ? /^[a-z0-9_.]{1,30}$/i : /^[a-z0-9_]{1,25}$/i).test(
         value,
       )
-      ? service === "twitch"
+      ? service !== "youtube"
         ? value.toLowerCase()
         : value
       : null;
@@ -26,7 +26,7 @@
       .map((p) => ({
         id: p.id,
         displayName: p.displayName,
-        accounts: p.accounts
+        accounts: (p.accounts || [])
           .filter((a) => accountId(a.service, a.accountId))
           .map((a) => ({
             service: a.service,
@@ -37,7 +37,7 @@
   function owner(row, service, people) {
     const id = accountId(
       service,
-      row?.[service === "youtube" ? "youtubeid" : "twitchid"],
+      row?.[{youtube:"youtubeid",twitch:"twitchid",tiktok:"tiktokid"}[service]],
     );
     if (!id) return null;
     if (!Array.isArray(people)) return null;
@@ -66,7 +66,7 @@
       return null;
     const id = accountId(
       service,
-      row[service === "youtube" ? "youtubeid" : "twitchid"],
+      row[{youtube:"youtubeid",twitch:"twitchid",tiktok:"tiktokid"}[service]],
     );
     if (!id) return null;
     let u;

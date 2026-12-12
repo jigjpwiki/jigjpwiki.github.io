@@ -445,5 +445,83 @@
     "url": "https://www.tiktok.com/@tendo_lyra/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "灯野ぺけ。",
+    "tiktokid": "pekemmobznd",
+    "roomId": "7718554931687148296",
+    "title": "イベラス！！",
+    "date": "2026-12-12T22:56:09.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@pekemmobznd/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7718555678152166151",
+    "title": "【朝活】イベントラスラン！！",
+    "date": "2026-12-12T22:58:54.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "無月いお",
+    "tiktokid": "62ki_10",
+    "roomId": "7718556183132424968",
+    "title": "イベラスラン＃寝落ち＃パレデミア学園#低音女子",
+    "date": "2026-12-12T23:00:55.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@62ki_10/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "雪紫誉",
+    "tiktokid": "parerapbcc1",
+    "roomId": "7718556250411010834",
+    "title": "【#雑談】#初見さん大歓迎 ◎",
+    "date": "2026-12-12T23:00:58.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "天辻ゆらぐ",
+    "tiktokid": "yuragu_amatsuji",
+    "roomId": "7718556376658283270",
+    "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
+    "date": "2026-12-12T23:01:08.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@yuragu_amatsuji/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "堂下さとり",
+    "tiktokid": "satoridoushita",
+    "roomId": "7718556422195317522",
+    "title": "事務所サーカスイベ中！",
+    "date": "2026-12-12T23:01:35.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

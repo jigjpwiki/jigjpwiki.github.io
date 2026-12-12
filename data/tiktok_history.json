@@ -289,7 +289,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "朝活adofaiのもり😉✨",
-    "lastLiveAt": "2026-12-12T22:56:03.425Z"
+    "lastLiveAt": "2026-12-12T23:11:01.285Z"
   },
   {
     "roomId": "7718506069525416725",
@@ -329,7 +329,7 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "ラストラン！",
-    "lastLiveAt": "2026-12-12T22:55:47.585Z"
+    "lastLiveAt": "2026-12-12T23:10:46.932Z"
   },
   {
     "roomId": "7718533013302954770",
@@ -341,7 +341,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-12T22:55:04.267Z"
+    "lastLiveAt": "2026-12-12T23:10:04.189Z"
   },
   {
     "roomId": "7718539532848794386",
@@ -353,7 +353,7 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "ラストラン(*^_^*)",
-    "lastLiveAt": "2026-12-12T22:55:35.621Z"
+    "lastLiveAt": "2026-12-12T23:10:35.933Z"
   },
   {
     "roomId": "7718544300883315477",
@@ -365,7 +365,7 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-12T22:54:14.025Z"
+    "lastLiveAt": "2026-12-12T23:09:16.676Z"
   },
   {
     "roomId": "7718548043636804372",
@@ -377,7 +377,7 @@
     "status": "live",
     "name": "露草なぎ",
     "title": "イベントラスラン",
-    "lastLiveAt": "2026-12-12T22:56:25.175Z"
+    "lastLiveAt": "2026-12-12T23:11:20.695Z"
   },
   {
     "roomId": "7718548785135848200",
@@ -389,7 +389,8 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "イベントラスラン！",
-    "lastLiveAt": "2026-12-12T22:56:35.124Z"
+    "lastLiveAt": "2026-12-12T22:56:35.124Z",
+    "firstOfflineAt": "2026-12-12T23:11:29.207Z"
   },
   {
     "roomId": "7718551964824488756",
@@ -401,7 +402,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "日曜日のおはよう【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-12T22:55:59.628Z"
+    "lastLiveAt": "2026-12-12T23:10:58.239Z"
   },
   {
     "roomId": "7718552105618803462",
@@ -413,6 +414,78 @@
     "status": "live",
     "name": "天堂ライラ",
     "title": "【#朝活】日曜日はお馬さんの事考えながらおはよう！",
-    "lastLiveAt": "2026-12-12T22:54:25.871Z"
+    "lastLiveAt": "2026-12-12T23:09:28.416Z"
+  },
+  {
+    "roomId": "7718554931687148296",
+    "tiktokid": "pekemmobznd",
+    "talentId": "tal-000057",
+    "firstSeenAt": "2026-12-12T23:10:27.105Z",
+    "date": "2026-12-12T22:56:09.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "灯野ぺけ。",
+    "title": "イベラス！！",
+    "lastLiveAt": "2026-12-12T23:10:27.105Z"
+  },
+  {
+    "roomId": "7718555678152166151",
+    "tiktokid": "minagi_ruu",
+    "talentId": "tal-000051",
+    "firstSeenAt": "2026-12-12T23:10:09.945Z",
+    "date": "2026-12-12T22:58:54.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "水凪るぅ",
+    "title": "【朝活】イベントラスラン！！",
+    "lastLiveAt": "2026-12-12T23:10:09.945Z"
+  },
+  {
+    "roomId": "7718556183132424968",
+    "tiktokid": "62ki_10",
+    "talentId": "tal-000058",
+    "firstSeenAt": "2026-12-12T23:10:30.276Z",
+    "date": "2026-12-12T23:00:55.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "無月いお",
+    "title": "イベラスラン＃寝落ち＃パレデミア学園#低音女子",
+    "lastLiveAt": "2026-12-12T23:10:30.276Z"
+  },
+  {
+    "roomId": "7718556250411010834",
+    "tiktokid": "parerapbcc1",
+    "talentId": "tal-000076",
+    "firstSeenAt": "2026-12-12T23:11:17.232Z",
+    "date": "2026-12-12T23:00:58.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雪紫誉",
+    "title": "【#雑談】#初見さん大歓迎 ◎",
+    "lastLiveAt": "2026-12-12T23:11:17.232Z"
+  },
+  {
+    "roomId": "7718556376658283270",
+    "tiktokid": "yuragu_amatsuji",
+    "talentId": "tal-000035",
+    "firstSeenAt": "2026-12-12T23:09:32.070Z",
+    "date": "2026-12-12T23:01:08.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "天辻ゆらぐ",
+    "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
+    "lastLiveAt": "2026-12-12T23:09:32.070Z"
+  },
+  {
+    "roomId": "7718556422195317522",
+    "tiktokid": "satoridoushita",
+    "talentId": "tal-000028",
+    "firstSeenAt": "2026-12-12T23:09:13.618Z",
+    "date": "2026-12-12T23:01:35.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "堂下さとり",
+    "title": "事務所サーカスイベ中！",
+    "lastLiveAt": "2026-12-12T23:09:13.618Z"
   }
 ]

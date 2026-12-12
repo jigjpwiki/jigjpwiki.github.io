@@ -2026,7 +2026,7 @@
     "youtubeid": "UCbNEgJIF_ADD9e8-q7SoxCg",
     "title": "バーチャルアイドルのワンマンライブってこんな感じ！【パレプロ/常磐カナメ】",
     "date": "2026-12-12T11:01:30.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/kRKSirX1czU/mqdefault.jpg?v=6b1d1dac",
     "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
@@ -2165,18 +2165,6 @@
     "url": "https://www.youtube.com/watch?v=eZDDlnJWNaI"
   },
   {
-    "videoId": "aJONTNtPr1k",
-    "name": "陰山アゲハ",
-    "youtubeid": "UCIw8aQVRBwi72yOrPLgkbRQ",
-    "title": "【#雑談 】許すまじ胃腸炎【陰山アゲハ/#パレデミア学園 】",
-    "date": "2026-12-12T13:30:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/aJONTNtPr1k/mqdefault.jpg?v=6b1d3833",
-    "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=aJONTNtPr1k"
-  },
-  {
     "videoId": "pJwjLkSQeTI",
     "name": "夏渚まはろ",
     "youtubeid": "UC_a00ml_EVDXSrtY8ZuyqGQ",
@@ -2189,6 +2177,30 @@
     "url": "https://www.youtube.com/watch?v=pJwjLkSQeTI"
   },
   {
+    "videoId": "e0J0uPTDF08",
+    "name": "相栖るじゅ",
+    "youtubeid": "UCrpdBoGpa6g2WEtRWsIlhDQ",
+    "title": "【積み上げ対決】トランプタワーとコメントタワー！！【相栖るじゅ/パレデミア学園】",
+    "date": "2026-12-12T13:45:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/e0J0uPTDF08/mqdefault.jpg?v=6b1d4972",
+    "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=e0J0uPTDF08"
+  },
+  {
+    "videoId": "aJONTNtPr1k",
+    "name": "陰山アゲハ",
+    "youtubeid": "UCIw8aQVRBwi72yOrPLgkbRQ",
+    "title": "【#雑談 】許すまじ胃腸炎【陰山アゲハ/#パレデミア学園 】",
+    "date": "2026-12-12T13:46:15.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/aJONTNtPr1k/mqdefault.jpg?v=6b1d3833",
+    "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=aJONTNtPr1k"
+  },
+  {
     "videoId": "gBBXfQQHOWY",
     "name": "露草なぎ",
     "youtubeid": "UC9nhm1B-XhPaUO8W8oc4thQ",
@@ -2199,6 +2211,33 @@
     "thumbnail": "https://i.ytimg.com/vi/gBBXfQQHOWY/mqdefault.jpg?v=6b1d4087",
     "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=gBBXfQQHOWY"
+  },
+  {
+    "videoId": "0zJh5VdcNgY",
+    "name": "天堂ライラ",
+    "youtubeid": "UCpdWNjSU-onhmcARqgHIfpg",
+    "title": "【#コラボ配信】初？同期他寮コラボ！何をコラボするか決めるコラボ #天堂観測【パレデミア学園/天堂ライラ】",
+    "date": "2026-12-12T14:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/0zJh5VdcNgY/mqdefault.jpg?v=6b1d5193",
+    "channelIcon": "https://yt3.ggpht.com/6QXGvenKC_ssgHLjSjbxboEcVDgYLRoG529bCe5qbXnBc0Va-2qWJ2xvg3A7hOSQlOG0r5F9=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=0zJh5VdcNgY",
+    "descriptionPartnerIds": [
+      "tal-000056"
+    ]
+  },
+  {
+    "videoId": "SoDmRhTY0Eg",
+    "name": "火狐むい",
+    "youtubeid": "UCaolaxqG55OJhU8qwRHHtQg",
+    "title": "【 #コラボ 】コラボなにする？【天堂ライラ】【火狐むい】【 #パレデミア学園 】",
+    "date": "2026-12-12T14:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/SoDmRhTY0Eg/mqdefault.jpg?v=6b1d487a",
+    "channelIcon": "https://yt3.ggpht.com/hl89JE2NAP5BVl-HV8uv5_W8GUXgnmJdhxXZv6En8GqzHMsdWHWRbxLsti6amESp6V-Uu0oZBmc=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=SoDmRhTY0Eg"
   },
   {
     "videoId": "CttTEn2m-lo",

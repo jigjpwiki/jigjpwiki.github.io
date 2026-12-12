@@ -1,1 +1,134 @@
-[]
+[
+  {
+    "roomId": "7718355219687820084",
+    "tiktokid": "unaunasakura",
+    "talentId": "tal-000049",
+    "firstSeenAt": "2026-12-12T13:56:20.358Z",
+    "date": "2026-12-12T10:00:35.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜庭羽奈",
+    "title": "雑談＆歌枠",
+    "lastLiveAt": "2026-12-12T13:56:20.358Z"
+  },
+  {
+    "roomId": "7718377330699176711",
+    "tiktokid": "nadeko_inumaru",
+    "talentId": "tal-000060",
+    "firstSeenAt": "2026-12-12T13:56:53.392Z",
+    "date": "2026-12-12T11:26:26.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "犬丸なでこ",
+    "title": "らーめんつくる(*^_^*)",
+    "lastLiveAt": "2026-12-12T13:56:53.392Z"
+  },
+  {
+    "roomId": "7718394109216164628",
+    "tiktokid": "hidukirosebraid",
+    "talentId": "tal-000066",
+    "firstSeenAt": "2026-12-12T13:57:07.311Z",
+    "date": "2026-12-12T12:31:57.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "緋月・ローズ・ブレイド",
+    "title": "TikTok LIVE",
+    "lastLiveAt": "2026-12-12T13:57:07.311Z"
+  },
+  {
+    "roomId": "7718394298420677383",
+    "tiktokid": "62ki_10",
+    "talentId": "tal-000058",
+    "firstSeenAt": "2026-12-12T13:56:47.380Z",
+    "date": "2026-12-12T12:32:15.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "無月いお",
+    "title": "焚火＃寝落ち＃パレデミア学園#低音女子",
+    "lastLiveAt": "2026-12-12T13:56:47.380Z"
+  },
+  {
+    "roomId": "7718394321548004104",
+    "tiktokid": "annin_kosakura",
+    "talentId": "tal-000080",
+    "firstSeenAt": "2026-12-12T13:57:50.909Z",
+    "date": "2026-12-12T12:32:29.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "香桜あんにん",
+    "title": "歌う！イベントラスラン！",
+    "lastLiveAt": "2026-12-12T13:57:50.909Z"
+  },
+  {
+    "roomId": "7718398850009287444",
+    "tiktokid": "satoridoushita",
+    "talentId": "tal-000028",
+    "firstSeenAt": "2026-12-12T13:55:28.912Z",
+    "date": "2026-12-12T12:50:15.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "堂下さとり",
+    "title": "事務所サーカスイベ中！",
+    "lastLiveAt": "2026-12-12T13:55:28.912Z"
+  },
+  {
+    "roomId": "7718400694487042836",
+    "tiktokid": "natsunagi823",
+    "talentId": "tal-000029",
+    "firstSeenAt": "2026-12-12T13:55:32.386Z",
+    "date": "2026-12-12T12:57:25.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "夏凪はつみ",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-12T13:55:32.386Z"
+  },
+  {
+    "roomId": "7718401785320327943",
+    "tiktokid": "pekemmobznd",
+    "talentId": "tal-000057",
+    "firstSeenAt": "2026-12-12T13:56:43.837Z",
+    "date": "2026-12-12T13:01:19.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "灯野ぺけ。",
+    "title": "スナックぺけ！",
+    "lastLiveAt": "2026-12-12T13:56:43.837Z"
+  },
+  {
+    "roomId": "7718401886227483400",
+    "tiktokid": "minagi_ruu",
+    "talentId": "tal-000051",
+    "firstSeenAt": "2026-12-12T13:56:27.236Z",
+    "date": "2026-12-12T13:01:37.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "水凪るぅ",
+    "title": "【歌枠】歌いたい欲。",
+    "lastLiveAt": "2026-12-12T13:56:27.236Z"
+  },
+  {
+    "roomId": "7718408378725698305",
+    "tiktokid": "aramaki_rurona",
+    "talentId": "tal-000046",
+    "firstSeenAt": "2026-12-12T13:56:12.005Z",
+    "date": "2026-12-12T13:26:40.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "新巻るろな",
+    "title": "よる",
+    "lastLiveAt": "2026-12-12T13:56:12.005Z"
+  },
+  {
+    "roomId": "7718413520471132934",
+    "tiktokid": "kageyama_ageha3",
+    "talentId": "tal-000073",
+    "firstSeenAt": "2026-12-12T13:57:31.332Z",
+    "date": "2026-12-12T13:46:38.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "陰山アゲハ",
+    "title": "許すまじ胃腸炎",
+    "lastLiveAt": "2026-12-12T13:57:31.332Z"
+  }
+]

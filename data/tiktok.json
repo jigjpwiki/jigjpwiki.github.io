@@ -171,11 +171,13 @@
     "title": "露天掘り",
     "date": "2026-12-12T13:59:50.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nagi_tsuyukusa/live",
+    "url": "https://www.tiktok.com/@nagi_tsuyukusa",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T17:26:08.867Z",
+    "endedNotAfter": "2026-12-12T17:41:12.497Z"
   },
   {
     "name": "相栖るじゅ",

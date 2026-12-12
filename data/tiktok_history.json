@@ -160,11 +160,12 @@
     "firstSeenAt": "2026-12-12T14:26:30.122Z",
     "date": "2026-12-12T13:59:50.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "露草なぎ",
     "title": "露天掘り",
     "lastLiveAt": "2026-12-12T17:26:08.867Z",
-    "firstOfflineAt": "2026-12-12T17:41:12.497Z"
+    "endedNotBefore": "2026-12-12T17:26:08.867Z",
+    "endedNotAfter": "2026-12-12T17:41:12.497Z"
   },
   {
     "roomId": "7718416989946923796",
@@ -176,7 +177,7 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "サーカスイベントちゅう！",
-    "lastLiveAt": "2026-12-12T17:40:40.584Z"
+    "lastLiveAt": "2026-12-12T17:47:51.219Z"
   },
   {
     "roomId": "7718419063675833140",

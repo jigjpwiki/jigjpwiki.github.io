@@ -1624,7 +1624,7 @@
     "date": "2026-12-12T12:51:20.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/vGPKPOxryns/mqdefault.jpg?v=6b1d42e0",
+    "thumbnail": "https://i.ytimg.com/vi/vGPKPOxryns/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=vGPKPOxryns"
   },
@@ -1682,7 +1682,7 @@
     "youtubeid": "UC9nhm1B-XhPaUO8W8oc4thQ",
     "title": "【minecraft】露天掘る【露草なぎ/パレデミア学園】#初見さん大歓迎",
     "date": "2026-12-12T13:59:45.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/gBBXfQQHOWY/mqdefault.jpg?v=6b1d4087",
     "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
@@ -1726,18 +1726,6 @@
     "descriptionPartnerIds": [
       "tal-000056"
     ]
-  },
-  {
-    "videoId": "xBv4TG36pyA",
-    "name": "新巻るろな",
-    "youtubeid": "UCUd4wJjvPQflbLnsk_YHleA",
-    "title": "めし食う【新巻るろな／パレデミア学園】",
-    "date": "2026-12-12T14:15:04.000Z",
-    "status": "live",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/xBv4TG36pyA/mqdefault.jpg?v=6b1d54ac",
-    "channelIcon": "https://yt3.ggpht.com/-4sLuWCih-DlfhpwpDQEuB6eupCB6kTImkIPmKnh54vu5I0F49RkveNQGiqy0p8t0GDU6eiegGE=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=xBv4TG36pyA"
   },
   {
     "videoId": "SEZ2QodS3kw",

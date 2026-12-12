@@ -174,11 +174,12 @@
     "firstSeenAt": "2026-12-12T14:25:56.465Z",
     "date": "2026-12-12T14:00:34.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "相栖るじゅ",
     "title": "サーカスイベントちゅう！",
     "lastLiveAt": "2026-12-12T17:47:51.219Z",
-    "firstOfflineAt": "2026-12-12T18:10:41.741Z"
+    "endedNotBefore": "2026-12-12T17:47:51.219Z",
+    "endedNotAfter": "2026-12-12T18:10:41.741Z"
   },
   {
     "roomId": "7718419063675833140",
@@ -274,6 +275,6 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-12T18:09:07.694Z"
+    "lastLiveAt": "2026-12-12T18:24:06.553Z"
   }
 ]

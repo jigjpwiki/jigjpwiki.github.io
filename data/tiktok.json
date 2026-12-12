@@ -186,11 +186,13 @@
     "title": "サーカスイベントちゅう！",
     "date": "2026-12-12T14:00:34.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@aisu._.ruju/live",
+    "url": "https://www.tiktok.com/@aisu._.ruju",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T17:47:51.219Z",
+    "endedNotAfter": "2026-12-12T18:10:41.741Z"
   },
   {
     "name": "火狐むい",

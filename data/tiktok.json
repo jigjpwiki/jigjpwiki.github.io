@@ -34,11 +34,13 @@
     "title": "TikTok LIVE",
     "date": "2026-12-12T12:31:57.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "url": "https://www.tiktok.com/@hidukirosebraid",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T14:32:32.816Z",
+    "endedNotAfter": "2026-12-12T14:55:56.088Z"
   },
   {
     "name": "無月いお",
@@ -118,11 +120,13 @@
     "title": "【歌枠】歌いたい欲。",
     "date": "2026-12-12T13:01:37.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T14:55:11.703Z",
+    "endedNotAfter": "2026-12-12T15:25:11.123Z"
   },
   {
     "name": "新巻るろな",
@@ -199,6 +203,32 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "天辻ゆらぐ",
+    "tiktokid": "yuragu_amatsuji",
+    "roomId": "7718433840573827841",
+    "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
+    "date": "2026-12-12T15:05:33.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@yuragu_amatsuji/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7718437201184312071",
+    "title": "限定",
+    "date": "2026-12-12T15:18:39.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
     "channelIcon": "",
     "thumbnail": ""
   }

@@ -156,7 +156,7 @@ const fixture = [
       const page=await context.newPage();const errors=[];
       page.on('pageerror',e=>errors.push(e.message));
       await page.clock.install({time:now});
-      const y={name:person.displayName,talentId:person.id,youtubeid:yt,title:'YouTubeの配信タイトル',date:stamp,status:'live',type:'stream',url:yurl,thumbnail:'/assets/thumbnail/placeholder.svg'};
+      const y={name:person.displayName,talentId:person.id,youtubeid:yt,title:'YouTubeの配信タイトル',date:stamp,status:'archive',type:'stream',url:yurl,thumbnail:'/assets/thumbnail/placeholder.svg',collaborators:partners.slice(0,2)};
       const t={name:person.displayName,talentId:person.id,tiktokid:tt,title:'TikTokの配信タイトル',date:'2026-11-08T10:56:00Z',status:'live',type:'stream',timeBasis:'room_created',channelIcon:'/assets/thumbnail/placeholder.svg'};
       const soloRow={...t,name:solo.displayName,talentId:solo.id,tiktokid:soloTt,date:'2026-11-08T10:57:00Z'};
       await context.route('**/*',r=>{
@@ -174,14 +174,22 @@ const fixture = [
       assert.equal(await merged.count(),1);
       assert.equal(await page.locator('.today-block .live-wrapper').count(),3);
       assert.equal(await merged.locator('.formatted-time').innerText(),'20:00');
-      assert.equal(await merged.locator('.simulcast-link.service-youtube').getAttribute('href'),yurl);
+      assert.equal(await merged.locator('.simulcast-link.service-youtube').count(),0);
+      assert.equal(await merged.locator('.live-badge.youtube').count(),1);
+      assert.equal(await merged.locator('.youtube-badge').evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(255, 0, 0)');
+      assert.equal(await merged.locator('.stream-collab-byline .simulcast-link.service-tiktok').count(),1);
       assert.equal(await merged.locator('.simulcast-link.service-tiktok').getAttribute('href'),turl);
       assert.equal(await merged.locator('.face-icon img').getAttribute('src'),base+'/assets/thumbnail/placeholder.svg');
       assert.equal(await merged.locator('.stream-destination').getAttribute('href'),yurl);
+      assert.equal(await merged.locator('.stream-byline-extras .avatar-stack').count(),1);
+      assert.equal(await merged.locator('.live-block.is-live').count(),1);
+      assert.equal(await merged.locator('.thumbnail').getAttribute('src'),base+'/assets/thumbnail/placeholder.svg');
       const other=page.locator('.today-block .live-wrapper[data-platform="tiktok"]');
       assert.equal(await other.locator('.formatted-time').innerText(),'19:57');
       assert.match(await other.locator('.formatted-time p').getAttribute('title'),/配信ルーム作成時刻/);
-      assert.match(await other.locator('.live-badge').evaluate(e=>getComputedStyle(e).backgroundImage),/linear-gradient/);
+      assert.match(await other.locator('.live-badge').evaluate(e=>getComputedStyle(e).backgroundImage),/rgb\(0, 207, 201\)/);
+      assert.equal(await other.locator('.tiktok-badge').evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(0, 207, 201)');
+      assert.equal(await other.locator('.thumbnail').getAttribute('src'),'/assets/thumbnail/tiktok-live.svg');
       await other.locator('.stream-profile-link').waitFor();
       assert.equal(await other.locator('.stream-profile-link').getAttribute('href'),'/talents/'+solo.id+'/');
       const link=merged.locator('.simulcast-link.service-tiktok');

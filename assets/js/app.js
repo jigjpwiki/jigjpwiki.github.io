@@ -37,13 +37,13 @@
       return url.protocol === 'https:' || url.origin === location.origin ? url.href : null;
     } catch { return null; }
   }
-  function image(value, className, alt) {
+  function image(value, className, alt, alternate = fallback) {
     const img = element('img', className);
-    img.src = imageUrl(value) || fallback;
+    img.src = imageUrl(value) || alternate;
     img.alt = alt;
     img.loading = 'lazy';
     img.decoding = 'async';
-    img.addEventListener('error', () => { img.src = fallback; }, { once: true });
+    img.addEventListener('error', () => { img.src = alternate; }, { once: true });
     return img;
   }
   function normalize(item, platform) {
@@ -74,7 +74,7 @@
     if (item.platform === 'youtube') { wrapper.dataset.videoId = item.videoId || ''; wrapper.dataset.youtubeid = item.youtubeid || ''; }
     const live = item.status === 'live';
     const block = element('div', `live-block${live ? ' is-live' : ''}${item.simulcast ? ' is-simulcast' : ''}`);
-    const primary=item.simulcast?.find(s=>s.status==='live') || item.simulcast?.[0] || item;
+    const primary=item.simulcast?.find(s=>s.platform==='youtube') || item;
     if (primary.url) {
       const destination = element('a', 'stream-destination');
       destination.href = primary.url; destination.target = '_blank'; destination.rel = 'noopener noreferrer';
@@ -90,8 +90,8 @@
     time.append(timeLabel);
     block.append(time);
     if (live) { const badge = element('div', 'on-air-badge'); badge.append(element('p', '', 'ON AIR')); block.append(badge); }
-    const badge = element('div', `live-badge ${item.simulcast?'simulcast':item.platform}`);
-    badge.append(element('div', `${item.simulcast?'simulcast':item.platform}-badge platform-border`));
+    const badge = element('div', `live-badge ${item.platform}`);
+    badge.append(element('div', `${item.platform}-badge platform-border`));
     const info = element('div', 'live-info');
     const inner = element('div', 'live-info-inner');
     const face = element('div', 'face-icon');
@@ -107,30 +107,32 @@
     const name = element('div', 'liver-name');
     name.append(element('p', '', item.name));
     const title = element('p', 'live-title', item.title); title.title = item.title;
-    if(partners){
-      const byline=element('div','stream-collab-byline');byline.append(name,partners);description.append(byline,title);
-      const destination=block.querySelector('.stream-destination');
-      if(destination)destination.setAttribute('aria-label',destination.getAttribute('aria-label')+'／'+partners.getAttribute('aria-label'));
-    }else description.append(name, title);
-    if(item.simulcast){
-      const links=element('div','simulcast-links');
-      links.setAttribute('role','group'); links.setAttribute('aria-label','同時配信先（推定）');
-      for(const stream of item.simulcast){
-        const label=stream.platform==='youtube'?'YouTube':'TikTok';
-        const ended=stream.platform==='tiktok'&&stream.status==='archive';
-        const action=ended?'プロフィール（録画なし）':stream.status==='live'?'配信中':'アーカイブ';
-        const a=element('a','simulcast-link service-'+stream.platform,ended?'TikTokプロフィール':label);
-        a.href=stream.url;a.target='_blank';a.rel='noopener noreferrer';
-        a.dataset.status=stream.status;
-        a.setAttribute('aria-label',label+'：'+action+'：'+stream.title);
-        a.title=action+' / '+stream.title;
-        links.append(a);
+    const tiktok=item.simulcast?.find(s=>s.platform==='tiktok');
+    if(partners || tiktok){
+      const byline=element('div','stream-collab-byline');
+      const extras=tiktok?element('div','stream-byline-extras'):byline;
+      byline.append(name);
+      if(partners){
+        extras.append(partners);
+        const destination=block.querySelector('.stream-destination');
+        if(destination)destination.setAttribute('aria-label',destination.getAttribute('aria-label')+'／'+partners.getAttribute('aria-label'));
       }
-      description.append(links);
-    }
+      if(tiktok){
+        const ended=tiktok.status==='archive';
+        const action=ended?'プロフィール（録画なし）':'配信中';
+        const a=element('a','simulcast-link service-tiktok','TikTok');
+        a.href=tiktok.url;a.target='_blank';a.rel='noopener noreferrer';
+        a.dataset.status=tiktok.status;
+        a.setAttribute('aria-label','TikTok：'+action+'：'+tiktok.title);
+        a.title=action+' / '+tiktok.title;
+        extras.append(a);
+      }
+      if(tiktok)byline.append(extras);
+      description.append(byline,title);
+    }else description.append(name, title);
     inner.append(face, description);
     const thumbnail = element('div', 'thumbnail-wrapper');
-    const poster = image(item.thumbnail, 'thumbnail', ''); poster.width = 320; poster.height = 180;
+    const poster = image(item.thumbnail, 'thumbnail', '', item.platform==='tiktok' ? '/assets/thumbnail/tiktok-live.svg' : fallback); poster.width = 320; poster.height = 180;
     thumbnail.append(poster);
     info.append(inner, thumbnail); badge.append(info); block.append(badge); wrapper.append(block);
     return wrapper;

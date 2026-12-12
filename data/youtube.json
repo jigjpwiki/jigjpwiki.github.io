@@ -1884,7 +1884,7 @@
     "date": "2026-12-12T04:00:03.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/UgPRv2FxcPc/mqdefault.jpg?v=6b1c5f97",
+    "thumbnail": "https://i.ytimg.com/vi/UgPRv2FxcPc/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=UgPRv2FxcPc"
   },
@@ -1896,7 +1896,7 @@
     "date": "2026-12-12T04:00:40.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/0vv3cq7OEwQ/mqdefault.jpg?v=6b1cc3da",
+    "thumbnail": "https://i.ytimg.com/vi/0vv3cq7OEwQ/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=0vv3cq7OEwQ"
   },
@@ -1985,6 +1985,54 @@
     "url": "https://www.youtube.com/watch?v=BHBjZFYJQaw"
   },
   {
+    "videoId": "A7KH9Lhg-9M",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "リスナーにバカにされる理由を自ら証明してしまうww #新人Vtuber #低音女子 #切り抜き #パレデミア学園 #無月いお #shorts",
+    "date": "2026-12-12T09:00:30.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/A7KH9Lhg-9M/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=A7KH9Lhg-9M"
+  },
+  {
+    "videoId": "PEEDFRQUF6A",
+    "name": "花晴りら",
+    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
+    "title": "花晴りらとインターネット【 花晴りら/パレデミア学園 】 #vtuber #新人vtuber",
+    "date": "2026-12-12T09:30:20.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/PEEDFRQUF6A/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=PEEDFRQUF6A"
+  },
+  {
+    "videoId": "wEjYKnkz250",
+    "name": "七海ロナ",
+    "youtubeid": "UCIaZylf5L9MsCMOJX3BdTEg",
+    "title": "パジャマパーティー꒰ ՞o̴̶̷̤ᾥo̴̶̷̤՞ ꒱🤍 #ちいかわ #踊ってみた #shorts #vtuber",
+    "date": "2026-12-12T10:00:30.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/wEjYKnkz250/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/86cM_4q1A56pIYgdKxh776hM0nropjiZIlmXbfroWHXQ-MjdGGsjLcL5hMDOFL-T2EJHmybT=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=wEjYKnkz250"
+  },
+  {
+    "videoId": "G7xzCec6CMc",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "【初見さん20人目指す！】人とうまくコミュニケーション取るのって難しくない？初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
+    "date": "2026-12-12T10:00:37.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/G7xzCec6CMc/mqdefault.jpg?v=6b1d1968",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=G7xzCec6CMc"
+  },
+  {
     "videoId": "Fjg8pwMawGE",
     "name": "橙葉ぽん",
     "youtubeid": "UC0aNUh8VfQwgqj0taB8MDpg",
@@ -1995,6 +2043,54 @@
     "thumbnail": "https://i.ytimg.com/vi/Fjg8pwMawGE/mqdefault.jpg?v=6b1c2662",
     "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Fjg8pwMawGE"
+  },
+  {
+    "videoId": "kRKSirX1czU",
+    "name": "常磐カナメ",
+    "youtubeid": "UCbNEgJIF_ADD9e8-q7SoxCg",
+    "title": "バーチャルアイドルのワンマンライブってこんな感じ！【パレプロ/常磐カナメ】",
+    "date": "2026-12-12T11:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/kRKSirX1czU/mqdefault.jpg?v=6b1d1dac",
+    "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=kRKSirX1czU"
+  },
+  {
+    "videoId": "ENutamsIhr8",
+    "name": "犬丸なでこ",
+    "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
+    "title": "【開店するぞい！】らーめんシミュレーター【犬丸なでこ/パレデミア学園】",
+    "date": "2026-12-12T11:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/ENutamsIhr8/mqdefault.jpg?v=6b1d1ced",
+    "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=ENutamsIhr8"
+  },
+  {
+    "videoId": "5k5fzU1vBic",
+    "name": "花晴りら",
+    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
+    "title": "【 飲酒雑談 】初見さん10人と出会いたいっ！週末一緒に乾杯🥂【花晴りら/パレデミア学園 】#れりライブ #新人vtuber",
+    "date": "2026-12-12T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/5k5fzU1vBic/mqdefault.jpg?v=6b1d1998",
+    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=5k5fzU1vBic"
+  },
+  {
+    "videoId": "LJer466sx_k",
+    "name": "藤森ちとせ",
+    "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
+    "title": "【#adofai 】リズム感の無いふじのもりでもできるかﾄﾞｷﾄﾞｷのもり【#新人vtuber 】#ちとせらいぶ",
+    "date": "2026-12-12T13:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/LJer466sx_k/mqdefault.jpg?v=6b1d1992",
+    "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=LJer466sx_k"
   },
   {
     "videoId": "pJwjLkSQeTI",

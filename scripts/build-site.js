@@ -21,7 +21,10 @@ const collaboration = require('../lib/collaboration');
 const collabIndex = collaboration.index(fullTalents.talents,{organizations:fullTalents.organizations,youtubeStreamers:JSON.parse(fs.readFileSync(path.join(root,'data','youtube_streamers.json'),'utf8'))});
 const readFeed = name => publicFeed(require('../lib/stream-targets').filterFeed(JSON.parse(fs.readFileSync(path.join(root,'data',name+'.json'),'utf8')),fullTalents,name),fullTalents).map(row=>{
   const projected=collaboration.project(row,name,collabIndex,memberRanks),owner=collabIndex.byId.get(collaboration.owner(row,name,collabIndex));
-  return owner&&memberOrder.graduated(owner)?{...projected,graduate:true}:projected;
+  // The validated account roster is authoritative; never associate by display name.
+  const person=fullTalents.talents.find(t=>t.id===row.talentId);
+  const result=person ? {...projected,talentId:person.id,...(name==='tiktok'&&person.profileImage?.url?{channelIcon:person.profileImage.url}:{})} : projected;
+  return owner&&memberOrder.graduated(owner)?{...result,graduate:true}:result;
 });
 const { goodsPage, relatedGoods, productPage, campaignPage, isStandalone } = require('../lib/goods-pages');
 const feeds = { youtube: readFeed('youtube'), twitch: readFeed('twitch'), tiktok: readFeed('tiktok') };

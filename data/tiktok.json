@@ -227,11 +227,13 @@
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
     "date": "2026-12-12T15:05:33.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@yuragu_amatsuji/live",
+    "url": "https://www.tiktok.com/@yuragu_amatsuji",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T17:10:00.084Z",
+    "endedNotAfter": "2026-12-12T17:24:22.756Z"
   },
   {
     "name": "水凪るぅ",
@@ -240,11 +242,13 @@
     "title": "限定",
     "date": "2026-12-12T15:18:39.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T17:10:36.824Z",
+    "endedNotAfter": "2026-12-12T17:24:59.842Z"
   },
   {
     "name": "鈴木沙透",

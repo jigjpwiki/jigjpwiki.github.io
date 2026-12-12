@@ -163,7 +163,8 @@
     "status": "live",
     "name": "露草なぎ",
     "title": "露天掘り",
-    "lastLiveAt": "2026-12-12T17:26:08.867Z"
+    "lastLiveAt": "2026-12-12T17:26:08.867Z",
+    "firstOfflineAt": "2026-12-12T17:41:12.497Z"
   },
   {
     "roomId": "7718416989946923796",
@@ -175,7 +176,7 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "サーカスイベントちゅう！",
-    "lastLiveAt": "2026-12-12T17:25:36.862Z"
+    "lastLiveAt": "2026-12-12T17:40:40.584Z"
   },
   {
     "roomId": "7718419063675833140",
@@ -212,11 +213,12 @@
     "firstSeenAt": "2026-12-12T15:24:29.469Z",
     "date": "2026-12-12T15:05:33.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
     "lastLiveAt": "2026-12-12T17:10:00.084Z",
-    "firstOfflineAt": "2026-12-12T17:24:22.756Z"
+    "endedNotBefore": "2026-12-12T17:10:00.084Z",
+    "endedNotAfter": "2026-12-12T17:24:22.756Z"
   },
   {
     "roomId": "7718437201184312071",
@@ -225,11 +227,12 @@
     "firstSeenAt": "2026-12-12T15:25:11.123Z",
     "date": "2026-12-12T15:18:39.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "水凪るぅ",
     "title": "限定",
     "lastLiveAt": "2026-12-12T17:10:36.824Z",
-    "firstOfflineAt": "2026-12-12T17:24:59.842Z"
+    "endedNotBefore": "2026-12-12T17:10:36.824Z",
+    "endedNotAfter": "2026-12-12T17:24:59.842Z"
   },
   {
     "roomId": "7718440258954496820",

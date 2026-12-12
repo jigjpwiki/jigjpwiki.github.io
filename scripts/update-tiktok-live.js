@@ -27,16 +27,37 @@ async function main(env=process.env) {
     input:JSON.stringify(roster.map(r=>r.tiktokUserLogin)),encoding:'utf8',
     env,timeout:480000,maxBuffer:1024*1024
   });
-  if(run.error || run.status!==0) throw Error('TikTok observation failed; no changes applied');
+  // Forward only our strictly shaped diagnostic records, not raw library stderr.
+  for(const line of (run.stderr||'').split('\n')) {
+    if(!line.startsWith('TIKTOK_DIAG ')) continue;
+    try {
+      const d=JSON.parse(line.slice(12));
+      if(!['unknown','abort','batch_failed'].includes(d.kind) ||
+         typeof d.error!=='string' || !/^[A-Za-z_][A-Za-z0-9_]{0,79}$/.test(d.error)) continue;
+      const record={kind:d.kind,error:d.error};
+      if(Number.isInteger(d.index)&&d.index>=1&&d.index<=roster.length) {
+        record.index=d.index; record.login=roster[d.index-1].tiktokUserLogin;
+      }
+      if(['client','is_live','room_id','room_info','close'].includes(d.stage)) record.stage=d.stage;
+      if(Number.isInteger(d.http)&&d.http>=100&&d.http<=599) record.http=d.http;
+      console.error('TikTok diagnostic: '+JSON.stringify(record));
+    } catch {}
+  }
+  if(run.error || run.status!==0) {
+    if(run.error) console.error('TikTok process: '+(run.error.code==='ETIMEDOUT'?'timeout':'spawn_error'));
+    throw Error('TikTok observation failed; no changes applied');
+  }
   let observations;
   try{observations=JSON.parse(run.stdout);}catch{throw Error('Invalid TikTok observation output');}
   if(!Array.isArray(observations)||observations.length!==roster.length) throw Error('Incomplete TikTok observation batch');
+  const unknown=observations.filter(o=>o.status==='unknown').length;
+  if(roster.length && unknown===roster.length) throw Error('No confirmed TikTok observations');
   const history=transition(old,roster,observations);
   const now=new Date();
   const feed=recentFeed(history,roster,now);
   await writeJson(file,history);
   await saveResult(directory,'tiktok',feed,now);
-  console.log('TikTok: '+roster.length+' checked; '+feed.length+' recent; '+history.length+' retained');
+  console.log('TikTok: '+roster.length+' attempted; '+unknown+' unknown; '+feed.length+' recent; '+history.length+' retained');
 }
 if(require.main===module){
   if(process.argv[2]==='--status') {

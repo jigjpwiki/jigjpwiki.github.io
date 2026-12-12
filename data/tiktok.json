@@ -193,11 +193,13 @@
     "title": "ライラちゃんとコラボ！！",
     "date": "2026-12-12T14:08:14.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kako_mui/live",
+    "url": "https://www.tiktok.com/@kako_mui",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T16:40:22.350Z",
+    "endedNotAfter": "2026-12-12T16:55:21.497Z"
   },
   {
     "name": "香桜あんにん",
@@ -247,11 +249,13 @@
     "title": "歌",
     "date": "2026-12-12T15:30:26.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@seabass_sugar/live",
+    "url": "https://www.tiktok.com/@seabass_sugar",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T16:41:03.683Z",
+    "endedNotAfter": "2026-12-12T16:56:02.357Z"
   },
   {
     "name": "氷雨セイ",

@@ -32,3 +32,9 @@ test('simulcast preserves each service status and uses live if either is live',(
  const y=stream('youtube',5,{status:'archive'}),t=stream('tiktok',0);
  const [row]=simulcasts([y,t]);assert.equal(row.status,'live');assert.equal(row.simulcast[0].status,'archive');
 });
+
+test('simulcast does not join across JST midnight or different visibility',()=>{
+ const y=stream('youtube',0,{date:'2026-12-12T14:58:00Z'});
+ assert.equal(simulcasts([y,stream('tiktok',0,{date:'2026-12-12T15:02:00Z'})]).length,2);
+ assert.equal(simulcasts([y,stream('tiktok',0,{date:y.date,graduate:true})]).length,2);
+});

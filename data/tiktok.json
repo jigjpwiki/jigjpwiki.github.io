@@ -291,11 +291,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-12T17:47:24.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T20:09:07.546Z",
+    "endedNotAfter": "2026-12-12T20:24:13.312Z"
   },
   {
     "name": "藤森ちとせ",
@@ -327,7 +329,7 @@
     "name": "新巻るろな",
     "tiktokid": "aramaki_rurona",
     "roomId": "7718514734969932545",
-    "title": "よる",
+    "title": "あさ",
     "date": "2026-12-12T20:19:31.000Z",
     "timeBasis": "room_created",
     "status": "live",

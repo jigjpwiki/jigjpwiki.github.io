@@ -42,7 +42,7 @@
       const t=paired.get(y);
       if (!t) return y;
       return {...y, status:y.status==='live'||t.status==='live'?'live':'archive',
-        faceIcon:t.faceIcon||y.faceIcon, thumbnail:y.thumbnail||t.thumbnail,
+        faceIcon:t.faceIcon||y.faceIcon, thumbnail:y.thumbnail,
         simulcast:[y,t]};
     }).sort((a,b)=>Date.parse(a.date)-Date.parse(b.date));
   }

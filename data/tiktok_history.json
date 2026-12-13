@@ -650,11 +650,12 @@
     "firstSeenAt": "2026-12-13T14:40:39.615Z",
     "date": "2026-12-13T14:31:22.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "無月いお",
     "title": "KVありがとうと今後について＃寝落ち＃パレデミア学園#低音女子",
     "lastLiveAt": "2026-12-13T19:25:27.598Z",
-    "firstOfflineAt": "2026-12-13T19:40:30.655Z"
+    "endedNotBefore": "2026-12-13T19:25:27.598Z",
+    "endedNotAfter": "2026-12-13T19:40:30.655Z"
   },
   {
     "roomId": "7718796965166402325",

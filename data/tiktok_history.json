@@ -698,5 +698,17 @@
     "lastLiveAt": "2026-12-13T15:11:01.468Z",
     "endedNotBefore": "2026-12-13T15:11:01.468Z",
     "endedNotAfter": "2026-12-13T15:25:18.202Z"
+  },
+  {
+    "roomId": "7718903970416823046",
+    "tiktokid": "unaunasakura",
+    "talentId": "tal-000049",
+    "firstSeenAt": "2026-12-13T21:40:08.921Z",
+    "date": "2026-12-13T21:30:06.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜庭羽奈",
+    "title": "雑談＆歌枠",
+    "lastLiveAt": "2026-12-13T21:40:08.921Z"
   }
 ]

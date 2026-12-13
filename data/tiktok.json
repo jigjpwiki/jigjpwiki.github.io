@@ -454,11 +454,13 @@
     "title": "【#朝活】日曜日はお馬さんの事考えながらおはよう！",
     "date": "2026-12-12T22:45:15.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "url": "https://www.tiktok.com/@tendo_lyra",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T01:09:33.322Z",
+    "endedNotAfter": "2026-12-13T01:24:29.057Z"
   },
   {
     "name": "灯野ぺけ。",
@@ -482,11 +484,13 @@
     "title": "【朝活】イベントラスラン！！",
     "date": "2026-12-12T22:58:54.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T01:10:16.770Z",
+    "endedNotAfter": "2026-12-13T01:25:06.814Z"
   },
   {
     "name": "無月いお",

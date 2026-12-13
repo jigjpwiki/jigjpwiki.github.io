@@ -1643,7 +1643,7 @@
     "youtubeid": "UCl-qrfygvCjyA_lMR5lJzig",
     "title": "【 #コラボ / #apex 】ギャル2人、デュオランクへ行く。【 牡丹雪 / 陰山アゲハ / #パレデミア学園 】#牡丹の雪宿り",
     "date": "2026-12-13T11:01:40.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/TUs3B88ff3o/mqdefault.jpg?v=6b1e195f",
     "channelIcon": "https://yt3.ggpht.com/K9NG8yMDYt1GGoQjhc9c-XEBm1PxGVkEhIQxos6ODhB_pk5HpUvETjUOe5LLkzzJ3biot_nWwQ=s240-c-k-c0x00ffffff-no-rj",
@@ -1658,7 +1658,7 @@
     "youtubeid": "UCIw8aQVRBwi72yOrPLgkbRQ",
     "title": "【#apex 】ギャルとゆくデュオラン【#パレデミア学園 】",
     "date": "2026-12-13T11:01:51.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/Amio4Ixgmnk/mqdefault.jpg?v=6b1e70ad",
     "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
@@ -1718,7 +1718,7 @@
     "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
     "title": "【モンスターハンターワイルズ：アセンダンス】#1 アセンダンスのオープンベータテストを触ってみたい！！！✨【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
     "date": "2026-12-13T12:04:21.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/fJlE_EDZvzc/mqdefault.jpg?v=6b1e67ea",
     "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
@@ -1850,11 +1850,35 @@
     "youtubeid": "UCv2IYO-4waCpHvn50SWWY2A",
     "title": "【#雑談配信】ヘッドホンの線多分壊れた日の雑談。と思ったら壊れてなかった。【七音うら】",
     "date": "2026-12-13T15:05:33.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/MjivzqMmn8Y/mqdefault.jpg?v=6b1c1e2b",
     "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=MjivzqMmn8Y"
+  },
+  {
+    "videoId": "jy9R5OivB_k",
+    "name": "火狐むい",
+    "youtubeid": "UCaolaxqG55OJhU8qwRHHtQg",
+    "title": "【 #雑談  】登録者1000人ありがとう！！【 #パレデミア学園 】#新人vtuber #初見さん歓迎",
+    "date": "2026-12-13T15:11:02.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/jy9R5OivB_k/mqdefault.jpg?v=6b1eb586",
+    "channelIcon": "https://yt3.ggpht.com/hl89JE2NAP5BVl-HV8uv5_W8GUXgnmJdhxXZv6En8GqzHMsdWHWRbxLsti6amESp6V-Uu0oZBmc=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=jy9R5OivB_k"
+  },
+  {
+    "videoId": "DaWSUQzd1VI",
+    "name": "七音うら",
+    "youtubeid": "UCv2IYO-4waCpHvn50SWWY2A",
+    "title": "【#雑談配信】ヘッドホンの線多分壊れた日の雑談。と思ったら壊れてなかった。【七音うら】",
+    "date": "2026-12-13T16:09:38.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/DaWSUQzd1VI/mqdefault.jpg?v=6b1ec342",
+    "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=DaWSUQzd1VI"
   },
   {
     "videoId": "7v3zJ7PrkPw",
@@ -1891,6 +1915,18 @@
     "thumbnail": "https://i.ytimg.com/vi/qedvrAAeYvk/mqdefault.jpg?v=6b1eaaca",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=qedvrAAeYvk"
+  },
+  {
+    "videoId": "SqnbcCQGSP0",
+    "name": "犬丸なでこ",
+    "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
+    "title": "【 #朝活】げつようびいいいいいい(*^_^*)【犬丸なでこ/パレデミア学園】",
+    "date": "2026-12-13T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/SqnbcCQGSP0/mqdefault.jpg?v=6b1ec0f4",
+    "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=SqnbcCQGSP0"
   },
   {
     "videoId": "25MNIvXQHd4",
@@ -2059,18 +2095,6 @@
     "thumbnail": "https://i.ytimg.com/vi/paxNCK9lT-0/mqdefault.jpg?v=6ab1b5da",
     "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=paxNCK9lT-0"
-  },
-  {
-    "videoId": "lc_2OqsGtCA",
-    "name": "犬丸なでこ",
-    "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
-    "title": "今週のスケジュール🎄12/7（月）～12/13（日）【犬丸なでこ/パレデミア学園】",
-    "date": "2027-10-19T15:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/lc_2OqsGtCA/mqdefault.jpg?v=6b16bfcf",
-    "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=lc_2OqsGtCA"
   },
   {
     "videoId": "sLfKVL47trA",

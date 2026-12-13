@@ -634,11 +634,13 @@
     "title": "雑談",
     "date": "2026-12-13T12:53:13.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@seabass_sugar/live",
+    "url": "https://www.tiktok.com/@seabass_sugar",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T13:41:22.767Z",
+    "endedNotAfter": "2026-12-13T13:56:24.440Z"
   },
   {
     "name": "火狐むい",
@@ -663,6 +665,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "相栖るじゅ",
+    "tiktokid": "aisu._.ruju",
+    "roomId": "7718787641017797397",
+    "title": "ありがとうございました！",
+    "date": "2026-12-13T13:58:57.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@aisu._.ruju/live",
     "channelIcon": "",
     "thumbnail": ""
   }

@@ -583,7 +583,8 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所サーカスイベ中！",
-    "lastLiveAt": "2026-12-13T13:54:39.801Z"
+    "lastLiveAt": "2026-12-13T13:54:39.801Z",
+    "firstOfflineAt": "2026-12-13T14:24:13.936Z"
   },
   {
     "roomId": "7718770810881690374",
@@ -592,11 +593,12 @@
     "firstSeenAt": "2026-12-13T12:56:02.498Z",
     "date": "2026-12-13T12:53:13.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "鈴木沙透",
     "title": "雑談",
     "lastLiveAt": "2026-12-13T13:41:22.767Z",
-    "firstOfflineAt": "2026-12-13T13:56:24.440Z"
+    "endedNotBefore": "2026-12-13T13:41:22.767Z",
+    "endedNotAfter": "2026-12-13T13:56:24.440Z"
   },
   {
     "roomId": "7718774712909712134",
@@ -608,7 +610,7 @@
     "status": "live",
     "name": "火狐むい",
     "title": "つべ1000人ありがとう！！",
-    "lastLiveAt": "2026-12-13T13:55:47.668Z"
+    "lastLiveAt": "2026-12-13T14:25:25.879Z"
   },
   {
     "roomId": "7718776474668370706",
@@ -620,6 +622,18 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-13T13:56:38.746Z"
+    "lastLiveAt": "2026-12-13T14:26:20.692Z"
+  },
+  {
+    "roomId": "7718787641017797397",
+    "tiktokid": "aisu._.ruju",
+    "talentId": "tal-000065",
+    "firstSeenAt": "2026-12-13T14:25:49.028Z",
+    "date": "2026-12-13T13:58:57.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "相栖るじゅ",
+    "title": "ありがとうございました！",
+    "lastLiveAt": "2026-12-13T14:25:49.028Z"
   }
 ]

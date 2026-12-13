@@ -708,5 +708,18 @@
     "url": "https://www.tiktok.com/@nagi_tsuyukusa/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "香桜あんにん",
+    "tiktokid": "annin_kosakura",
+    "roomId": "7718802155571022600",
+    "title": "イベント応援ありがとう！！",
+    "date": "2026-12-13T14:54:57.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

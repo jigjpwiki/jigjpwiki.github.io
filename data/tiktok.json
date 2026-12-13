@@ -306,11 +306,13 @@
     "title": "朝活adofaiのもり😉✨",
     "date": "2026-12-12T19:26:50.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T02:11:31.124Z",
+    "endedNotAfter": "2026-12-13T02:25:52.262Z"
   },
   {
     "name": "夏凪はつみ",

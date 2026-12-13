@@ -286,11 +286,12 @@
     "firstSeenAt": "2026-12-12T19:41:02.114Z",
     "date": "2026-12-12T19:26:50.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "朝活adofaiのもり😉✨",
     "lastLiveAt": "2026-12-13T02:11:31.124Z",
-    "firstOfflineAt": "2026-12-13T02:25:52.262Z"
+    "endedNotBefore": "2026-12-13T02:11:31.124Z",
+    "endedNotAfter": "2026-12-13T02:25:52.262Z"
   },
   {
     "roomId": "7718506069525416725",
@@ -498,7 +499,8 @@
     "status": "live",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
-    "lastLiveAt": "2026-12-13T02:24:26.663Z"
+    "lastLiveAt": "2026-12-13T02:24:26.663Z",
+    "firstOfflineAt": "2026-12-13T02:39:23.510Z"
   },
   {
     "roomId": "7718556422195317522",

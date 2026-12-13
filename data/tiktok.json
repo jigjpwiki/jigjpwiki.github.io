@@ -609,5 +609,31 @@
     "url": "https://www.tiktok.com/@parerapbcc1/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "堂下さとり",
+    "tiktokid": "satoridoushita",
+    "roomId": "7718770132968803093",
+    "title": "事務所サーカスイベ中！",
+    "date": "2026-12-13T12:51:01.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "鈴木沙透",
+    "tiktokid": "seabass_sugar",
+    "roomId": "7718770810881690374",
+    "title": "雑談",
+    "date": "2026-12-13T12:53:13.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@seabass_sugar/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -721,5 +721,18 @@
     "url": "https://www.tiktok.com/@annin_kosakura/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "灯野ぺけ。",
+    "tiktokid": "pekemmobznd",
+    "roomId": "7718803054317620020",
+    "title": "1位ありがとう！！",
+    "date": "2026-12-13T14:58:17.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@pekemmobznd/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

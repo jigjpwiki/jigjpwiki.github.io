@@ -1537,7 +1537,7 @@
     "date": "2026-12-13T07:05:26.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/daaAJojeR3U/mqdefault.jpg?v=6b1e425a",
+    "thumbnail": "https://i.ytimg.com/vi/daaAJojeR3U/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=daaAJojeR3U"
   },
@@ -1609,7 +1609,7 @@
     "date": "2026-12-13T10:22:39.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/RmuHxrT8K3A/mqdefault.jpg?v=6b1e702c",
+    "thumbnail": "https://i.ytimg.com/vi/RmuHxrT8K3A/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=RmuHxrT8K3A"
   },
@@ -1869,12 +1869,24 @@
     "url": "https://www.youtube.com/watch?v=DaWSUQzd1VI"
   },
   {
+    "videoId": "C51vFTT-_1w",
+    "name": "飛渡ココ",
+    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
+    "title": "【朝5時まで】この世の全ての木に感謝を【マイクラ耐久・ＲＯＭ専大歓迎・コメント勢大感謝】",
+    "date": "2026-12-13T21:03:21.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/C51vFTT-_1w/mqdefault.jpg?v=6b1f0819",
+    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=C51vFTT-_1w"
+  },
+  {
     "videoId": "7v3zJ7PrkPw",
     "name": "桜庭羽奈",
     "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
     "title": "【おはよう100目標！】月曜から早起き偉い！！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
-    "date": "2026-12-13T21:30:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-13T21:30:36.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/7v3zJ7PrkPw/mqdefault.jpg?v=6b1ea85e",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
@@ -1951,6 +1963,18 @@
     "thumbnail": "https://i.ytimg.com/vi/xJjjdVi7rBY/mqdefault.jpg?v=6affc2c3",
     "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=xJjjdVi7rBY"
+  },
+  {
+    "videoId": "eEUmrNfwsLU",
+    "name": "瀬奈りるか",
+    "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
+    "title": "【PUKEY GODDESS SHOT TRICK】ヤンデレ悪魔ちゃんとお酒の飲み比べ？🍾✨実際にお酒を飲みながら完全初見プレイ！🎶※ネタバレあり【パレデミア学園】 ＃せなりるライブ",
+    "date": "2026-12-14T13:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/eEUmrNfwsLU/mqdefault.jpg?v=6b1f0a1b",
+    "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=eEUmrNfwsLU"
   },
   {
     "videoId": "ZFcRSLh2Z9c",

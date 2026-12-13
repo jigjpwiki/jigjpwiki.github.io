@@ -636,11 +636,12 @@
     "firstSeenAt": "2026-12-13T14:25:49.028Z",
     "date": "2026-12-13T13:58:57.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "相栖るじゅ",
     "title": "ありがとうございました！",
     "lastLiveAt": "2026-12-13T16:26:06.179Z",
-    "firstOfflineAt": "2026-12-13T16:40:39.727Z"
+    "endedNotBefore": "2026-12-13T16:26:06.179Z",
+    "endedNotAfter": "2026-12-13T16:40:39.727Z"
   },
   {
     "roomId": "7718796028829633298",
@@ -652,7 +653,7 @@
     "status": "live",
     "name": "無月いお",
     "title": "KVありがとうと今後について＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-13T16:40:23.135Z"
+    "lastLiveAt": "2026-12-13T16:55:24.189Z"
   },
   {
     "roomId": "7718796965166402325",

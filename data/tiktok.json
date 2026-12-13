@@ -666,11 +666,13 @@
     "title": "【#雑談】#初見さん大歓迎 ◎",
     "date": "2026-12-13T13:15:12.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@parerapbcc1",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T15:26:13.515Z",
+    "endedNotAfter": "2026-12-13T15:41:22.003Z"
   },
   {
     "name": "相栖るじゅ",

@@ -465,11 +465,13 @@
     "title": "イベラス！！",
     "date": "2026-12-12T22:56:09.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@pekemmobznd/live",
+    "url": "https://www.tiktok.com/@pekemmobznd",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T00:25:27.478Z",
+    "endedNotAfter": "2026-12-13T00:40:21.928Z"
   },
   {
     "name": "水凪るぅ",

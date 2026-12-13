@@ -1903,7 +1903,7 @@
     "date": "2026-12-12T21:00:21.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/Gq-5V8X6_9o/mqdefault.jpg?v=6b1d91a8",
+    "thumbnail": "https://i.ytimg.com/vi/Gq-5V8X6_9o/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Gq-5V8X6_9o"
   },
@@ -1913,9 +1913,9 @@
     "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
     "title": "【おはよう100目標！】今年最後のダイヤイベラスラン！もしサーカスに入るなら？！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
     "date": "2026-12-12T21:30:41.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/SvJcQVvI558/mqdefault.jpg?v=6b1dbc21",
+    "thumbnail": "https://i.ytimg.com/vi/SvJcQVvI558/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=SvJcQVvI558"
   },
@@ -1925,7 +1925,7 @@
     "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
     "title": "イベントラストラン(*^_^*)【パレデミア学園/犬丸なでこ】",
     "date": "2026-12-12T21:58:09.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/F01Bvxl9hMU/mqdefault.jpg?v=6b1d84ab",
     "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
@@ -1951,7 +1951,7 @@
     "date": "2026-12-12T22:03:52.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/jgBeWHy_bUY/mqdefault.jpg?v=6b1c3124",
+    "thumbnail": "https://i.ytimg.com/vi/jgBeWHy_bUY/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=jgBeWHy_bUY"
   },
@@ -2052,6 +2052,18 @@
     "url": "https://www.youtube.com/watch?v=RBSQI4AgOeo"
   },
   {
+    "videoId": "mXxsjjvPc0Q",
+    "name": "鬼多見アユム",
+    "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
+    "title": "【#雑談 】日曜日お昼からあゆむにメロメロだよね？？【鬼多見アユム🍊👹】",
+    "date": "2026-12-13T03:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/mXxsjjvPc0Q/mqdefault.jpg?v=6b1de95a",
+    "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=mXxsjjvPc0Q"
+  },
+  {
     "videoId": "ZTDZVZQ1iU8",
     "name": "橙葉ぽん",
     "youtubeid": "UC0aNUh8VfQwgqj0taB8MDpg",
@@ -2062,6 +2074,18 @@
     "thumbnail": "https://i.ytimg.com/vi/ZTDZVZQ1iU8/mqdefault.jpg?v=6b197804",
     "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=ZTDZVZQ1iU8"
+  },
+  {
+    "videoId": "KpCL1hmgmQc",
+    "name": "犬丸なでこ",
+    "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
+    "title": "【 メン限ぽしゃけ】イベントありがとうございました！【犬丸なでこ/パレデミア学園】",
+    "date": "2026-12-13T11:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/KpCL1hmgmQc/mqdefault.jpg?v=6b1deb99",
+    "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=KpCL1hmgmQc"
   },
   {
     "videoId": "vwm3o_4F37o",
@@ -2230,18 +2254,6 @@
     "thumbnail": "https://i.ytimg.com/vi/lc_2OqsGtCA/mqdefault.jpg?v=6b16bfcf",
     "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=lc_2OqsGtCA"
-  },
-  {
-    "videoId": "UeZjSGl9PIk",
-    "name": "犬丸なでこ",
-    "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
-    "title": "１２月🎪サーカス団グッズ化イベント開催中！🍫",
-    "date": "2027-10-19T15:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/UeZjSGl9PIk/mqdefault.jpg?v=6ad6b079",
-    "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=UeZjSGl9PIk"
   },
   {
     "videoId": "sLfKVL47trA",

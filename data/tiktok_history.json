@@ -580,11 +580,12 @@
     "firstSeenAt": "2026-12-13T12:54:18.500Z",
     "date": "2026-12-13T12:51:01.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "堂下さとり",
     "title": "事務所サーカスイベ中！",
     "lastLiveAt": "2026-12-13T13:54:39.801Z",
-    "firstOfflineAt": "2026-12-13T14:24:13.936Z"
+    "endedNotBefore": "2026-12-13T13:54:39.801Z",
+    "endedNotAfter": "2026-12-13T14:24:13.936Z"
   },
   {
     "roomId": "7718770810881690374",
@@ -610,7 +611,7 @@
     "status": "live",
     "name": "火狐むい",
     "title": "つべ1000人ありがとう！！",
-    "lastLiveAt": "2026-12-13T14:25:25.879Z"
+    "lastLiveAt": "2026-12-13T14:40:33.329Z"
   },
   {
     "roomId": "7718776474668370706",
@@ -622,7 +623,7 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-13T14:26:20.692Z"
+    "lastLiveAt": "2026-12-13T14:41:28.410Z"
   },
   {
     "roomId": "7718787641017797397",
@@ -634,6 +635,30 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "ありがとうございました！",
-    "lastLiveAt": "2026-12-13T14:25:49.028Z"
+    "lastLiveAt": "2026-12-13T14:40:57.379Z"
+  },
+  {
+    "roomId": "7718796028829633298",
+    "tiktokid": "62ki_10",
+    "talentId": "tal-000058",
+    "firstSeenAt": "2026-12-13T14:40:39.615Z",
+    "date": "2026-12-13T14:31:22.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "無月いお",
+    "title": "KVありがとうと今後について＃寝落ち＃パレデミア学園#低音女子",
+    "lastLiveAt": "2026-12-13T14:40:39.615Z"
+  },
+  {
+    "roomId": "7718796965166402325",
+    "tiktokid": "nagi_tsuyukusa",
+    "talentId": "tal-000077",
+    "firstSeenAt": "2026-12-13T14:41:31.974Z",
+    "date": "2026-12-13T14:35:26.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "露草なぎ",
+    "title": "イベントお疲れさまでした",
+    "lastLiveAt": "2026-12-13T14:41:31.974Z"
   }
 ]

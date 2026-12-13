@@ -621,11 +621,13 @@
     "title": "事務所サーカスイベ中！",
     "date": "2026-12-13T12:51:01.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "url": "https://www.tiktok.com/@satoridoushita",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T13:54:39.801Z",
+    "endedNotAfter": "2026-12-13T14:24:13.936Z"
   },
   {
     "name": "鈴木沙透",
@@ -678,6 +680,32 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@aisu._.ruju/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "無月いお",
+    "tiktokid": "62ki_10",
+    "roomId": "7718796028829633298",
+    "title": "KVありがとうと今後について＃寝落ち＃パレデミア学園#低音女子",
+    "date": "2026-12-13T14:31:22.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@62ki_10/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "露草なぎ",
+    "tiktokid": "nagi_tsuyukusa",
+    "roomId": "7718796965166402325",
+    "title": "イベントお疲れさまでした",
+    "date": "2026-12-13T14:35:26.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nagi_tsuyukusa/live",
     "channelIcon": "",
     "thumbnail": ""
   }

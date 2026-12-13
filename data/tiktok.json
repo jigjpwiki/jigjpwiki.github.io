@@ -349,11 +349,13 @@
     "title": "ラストラン！",
     "date": "2026-12-12T21:00:13.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@aisu._.ruju/live",
+    "url": "https://www.tiktok.com/@aisu._.ruju",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T00:10:44.766Z",
+    "endedNotAfter": "2026-12-13T00:25:48.738Z"
   },
   {
     "name": "桜庭羽奈",
@@ -362,11 +364,13 @@
     "title": "雑談＆歌枠",
     "date": "2026-12-12T21:30:32.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T00:10:00.884Z",
+    "endedNotAfter": "2026-12-13T00:25:03.301Z"
   },
   {
     "name": "犬丸なでこ",
@@ -388,11 +392,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-12T22:15:20.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "url": "https://www.tiktok.com/@natsunagi823",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T00:09:15.269Z",
+    "endedNotAfter": "2026-12-13T00:24:14.332Z"
   },
   {
     "name": "露草なぎ",
@@ -431,11 +437,13 @@
     "title": "日曜日のおはよう【パレデミア学園】#雑談 #新人Vtuber",
     "date": "2026-12-12T22:44:07.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "url": "https://www.tiktok.com/@hanaharelila",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T00:10:57.226Z",
+    "endedNotAfter": "2026-12-13T00:26:00.317Z"
   },
   {
     "name": "天堂ライラ",

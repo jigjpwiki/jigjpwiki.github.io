@@ -608,11 +608,12 @@
     "firstSeenAt": "2026-12-13T13:10:21.430Z",
     "date": "2026-12-13T13:08:27.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "火狐むい",
     "title": "つべ1000人ありがとう！！",
     "lastLiveAt": "2026-12-13T15:10:57.090Z",
-    "firstOfflineAt": "2026-12-13T15:25:15.608Z"
+    "endedNotBefore": "2026-12-13T15:10:57.090Z",
+    "endedNotAfter": "2026-12-13T15:25:15.608Z"
   },
   {
     "roomId": "7718776474668370706",
@@ -624,7 +625,8 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-13T15:26:13.515Z"
+    "lastLiveAt": "2026-12-13T15:26:13.515Z",
+    "firstOfflineAt": "2026-12-13T15:41:22.003Z"
   },
   {
     "roomId": "7718787641017797397",
@@ -636,7 +638,7 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "ありがとうございました！",
-    "lastLiveAt": "2026-12-13T15:25:40.628Z"
+    "lastLiveAt": "2026-12-13T15:40:52.944Z"
   },
   {
     "roomId": "7718796028829633298",
@@ -648,7 +650,7 @@
     "status": "live",
     "name": "無月いお",
     "title": "KVありがとうと今後について＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-13T15:25:22.387Z"
+    "lastLiveAt": "2026-12-13T15:40:35.051Z"
   },
   {
     "roomId": "7718796965166402325",
@@ -674,7 +676,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "イベント応援ありがとう！！",
-    "lastLiveAt": "2026-12-13T15:26:25.640Z"
+    "lastLiveAt": "2026-12-13T15:41:33.984Z"
   },
   {
     "roomId": "7718803054317620020",
@@ -683,10 +685,11 @@
     "firstSeenAt": "2026-12-13T15:11:01.468Z",
     "date": "2026-12-13T14:58:17.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "灯野ぺけ。",
     "title": "1位ありがとう！！",
     "lastLiveAt": "2026-12-13T15:11:01.468Z",
-    "firstOfflineAt": "2026-12-13T15:25:18.202Z"
+    "endedNotBefore": "2026-12-13T15:11:01.468Z",
+    "endedNotAfter": "2026-12-13T15:25:18.202Z"
   }
 ]

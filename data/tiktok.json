@@ -553,5 +553,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-12T23:54:32.233Z",
     "endedNotAfter": "2026-12-13T00:09:11.478Z"
+  },
+  {
+    "name": "無月いお",
+    "tiktokid": "62ki_10",
+    "roomId": "7718618104770726674",
+    "title": "まったり雑談＃寝落ち＃パレデミア学園#低音女子",
+    "date": "2026-12-13T03:01:08.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@62ki_10/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

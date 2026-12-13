@@ -516,5 +516,17 @@
     "lastLiveAt": "2026-12-12T23:54:32.233Z",
     "endedNotBefore": "2026-12-12T23:54:32.233Z",
     "endedNotAfter": "2026-12-13T00:09:11.478Z"
+  },
+  {
+    "roomId": "7718618104770726674",
+    "tiktokid": "62ki_10",
+    "talentId": "tal-000058",
+    "firstSeenAt": "2026-12-13T03:10:31.168Z",
+    "date": "2026-12-13T03:01:08.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "無月いお",
+    "title": "まったり雑談＃寝落ち＃パレデミア学園#低音女子",
+    "lastLiveAt": "2026-12-13T03:10:31.168Z"
   }
 ]

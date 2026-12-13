@@ -401,11 +401,13 @@
     "title": "イベントラスラン",
     "date": "2026-12-12T22:29:38.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nagi_tsuyukusa/live",
+    "url": "https://www.tiktok.com/@nagi_tsuyukusa",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T23:56:42.217Z",
+    "endedNotAfter": "2026-12-13T00:11:19.276Z"
   },
   {
     "name": "香桜あんにん",
@@ -494,11 +496,13 @@
     "title": "【#雑談】#初見さん大歓迎 ◎",
     "date": "2026-12-12T23:00:58.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@parerapbcc1",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T23:56:38.844Z",
+    "endedNotAfter": "2026-12-13T00:11:16.342Z"
   },
   {
     "name": "天辻ゆらぐ",
@@ -520,10 +524,12 @@
     "title": "事務所サーカスイベ中！",
     "date": "2026-12-12T23:01:35.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "url": "https://www.tiktok.com/@satoridoushita",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-12T23:54:32.233Z",
+    "endedNotAfter": "2026-12-13T00:09:11.478Z"
   }
 ]

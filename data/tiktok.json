@@ -495,11 +495,13 @@
     "title": "イベラスラン＃寝落ち＃パレデミア学園#低音女子",
     "date": "2026-12-12T23:00:55.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@62ki_10/live",
+    "url": "https://www.tiktok.com/@62ki_10",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T00:55:50.411Z",
+    "endedNotAfter": "2026-12-13T01:10:37.174Z"
   },
   {
     "name": "雪紫誉",

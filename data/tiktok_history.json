@@ -706,11 +706,12 @@
     "firstSeenAt": "2026-12-13T21:40:08.921Z",
     "date": "2026-12-13T21:30:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2026-12-13T22:25:06.845Z",
-    "firstOfflineAt": "2026-12-13T22:39:56.434Z"
+    "endedNotBefore": "2026-12-13T22:25:06.845Z",
+    "endedNotAfter": "2026-12-13T22:39:56.434Z"
   },
   {
     "roomId": "7718912189171649281",
@@ -722,6 +723,6 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-13T22:39:03.095Z"
+    "lastLiveAt": "2026-12-13T22:54:28.243Z"
   }
 ]

@@ -722,11 +722,13 @@
     "title": "イベント応援ありがとう！！",
     "date": "2026-12-13T14:54:57.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "url": "https://www.tiktok.com/@annin_kosakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T15:41:33.984Z",
+    "endedNotAfter": "2026-12-13T15:56:27.605Z"
   },
   {
     "name": "灯野ぺけ。",

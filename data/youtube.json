@@ -1747,7 +1747,7 @@
     "date": "2026-12-12T15:03:41.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/CttTEn2m-lo/mqdefault.jpg?v=6b1cd975",
+    "thumbnail": "https://i.ytimg.com/vi/CttTEn2m-lo/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=CttTEn2m-lo"
   },
@@ -2076,6 +2076,18 @@
     "url": "https://www.youtube.com/watch?v=h5CtP71Hm38"
   },
   {
+    "videoId": "-ObWhplmemw",
+    "name": "夕凪万夜",
+    "youtubeid": "UCJLYktDEOak1rSOGRVRKlLQ",
+    "title": "【#ブルアカ 】キヴォトスクオリティ【夕凪万夜/パレデミア学園】#shorts",
+    "date": "2026-12-13T03:45:28.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/-ObWhplmemw/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=-ObWhplmemw"
+  },
+  {
     "videoId": "szHan-GKBxE",
     "name": "花晴りら",
     "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
@@ -2110,6 +2122,21 @@
     "thumbnail": "https://i.ytimg.com/vi/KpCL1hmgmQc/mqdefault.jpg?v=6b1deb99",
     "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=KpCL1hmgmQc"
+  },
+  {
+    "videoId": "TUs3B88ff3o",
+    "name": "牡丹雪",
+    "youtubeid": "UCl-qrfygvCjyA_lMR5lJzig",
+    "title": "【 #コラボ / #apex 】ギャル2人、デュオランクへ行く。【 牡丹雪 / 陰山アゲハ / #パレデミア学園 】#牡丹の雪宿り",
+    "date": "2026-12-13T11:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/TUs3B88ff3o/mqdefault.jpg?v=6b1e195f",
+    "channelIcon": "https://yt3.ggpht.com/K9NG8yMDYt1GGoQjhc9c-XEBm1PxGVkEhIQxos6ODhB_pk5HpUvETjUOe5LLkzzJ3biot_nWwQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=TUs3B88ff3o",
+    "descriptionPartnerIds": [
+      "tal-000073"
+    ]
   },
   {
     "videoId": "vwm3o_4F37o",

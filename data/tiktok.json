@@ -561,10 +561,12 @@
     "title": "まったり雑談＃寝落ち＃パレデミア学園#低音女子",
     "date": "2026-12-13T03:01:08.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@62ki_10/live",
+    "url": "https://www.tiktok.com/@62ki_10",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T04:10:21.610Z",
+    "endedNotAfter": "2026-12-13T04:25:23.838Z"
   }
 ]

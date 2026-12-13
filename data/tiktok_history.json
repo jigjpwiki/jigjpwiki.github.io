@@ -524,10 +524,11 @@
     "firstSeenAt": "2026-12-13T03:10:31.168Z",
     "date": "2026-12-13T03:01:08.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "無月いお",
     "title": "まったり雑談＃寝落ち＃パレデミア学園#低音女子",
     "lastLiveAt": "2026-12-13T04:10:21.610Z",
-    "firstOfflineAt": "2026-12-13T04:25:23.838Z"
+    "endedNotBefore": "2026-12-13T04:10:21.610Z",
+    "endedNotAfter": "2026-12-13T04:25:23.838Z"
   }
 ]

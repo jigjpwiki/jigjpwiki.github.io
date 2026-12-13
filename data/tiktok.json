@@ -379,11 +379,13 @@
     "title": "ラストラン(*^_^*)",
     "date": "2026-12-12T21:56:22.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "url": "https://www.tiktok.com/@nadeko_inumaru",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T00:40:31.294Z",
+    "endedNotAfter": "2026-12-13T00:55:56.029Z"
   },
   {
     "name": "夏凪はつみ",

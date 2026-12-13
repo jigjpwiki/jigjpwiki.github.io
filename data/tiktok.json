@@ -576,11 +576,13 @@
     "title": "雑談＆歌枠",
     "date": "2026-12-13T09:30:41.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T10:40:00.211Z",
+    "endedNotAfter": "2026-12-13T10:54:54.906Z"
   },
   {
     "name": "雛菊のん",
@@ -592,6 +594,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "雪紫誉",
+    "tiktokid": "parerapbcc1",
+    "roomId": "7718741818099354420",
+    "title": "【#雑談】#初見さん大歓迎 ◎",
+    "date": "2026-12-13T11:00:54.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@parerapbcc1/live",
     "channelIcon": "",
     "thumbnail": ""
   }

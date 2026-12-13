@@ -538,11 +538,12 @@
     "firstSeenAt": "2026-12-13T09:40:03.706Z",
     "date": "2026-12-13T09:30:41.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2026-12-13T10:40:00.211Z",
-    "firstOfflineAt": "2026-12-13T10:54:54.906Z"
+    "endedNotBefore": "2026-12-13T10:40:00.211Z",
+    "endedNotAfter": "2026-12-13T10:54:54.906Z"
   },
   {
     "roomId": "7718733806831815431",
@@ -554,6 +555,18 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-13T10:56:00.963Z"
+    "lastLiveAt": "2026-12-13T11:26:30.006Z"
+  },
+  {
+    "roomId": "7718741818099354420",
+    "tiktokid": "parerapbcc1",
+    "talentId": "tal-000076",
+    "firstSeenAt": "2026-12-13T11:26:35.924Z",
+    "date": "2026-12-13T11:00:54.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雪紫誉",
+    "title": "【#雑談】#初見さん大歓迎 ◎",
+    "lastLiveAt": "2026-12-13T11:26:35.924Z"
   }
 ]

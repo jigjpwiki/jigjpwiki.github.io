@@ -568,5 +568,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-13T04:10:21.610Z",
     "endedNotAfter": "2026-12-13T04:25:23.838Z"
+  },
+  {
+    "name": "桜庭羽奈",
+    "tiktokid": "unaunasakura",
+    "roomId": "7718718598218418945",
+    "title": "雑談＆歌枠",
+    "date": "2026-12-13T09:30:41.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

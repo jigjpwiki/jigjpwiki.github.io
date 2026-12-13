@@ -723,6 +723,7 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-13T23:09:02.066Z"
+    "lastLiveAt": "2026-12-13T23:09:02.066Z",
+    "firstOfflineAt": "2026-12-13T23:24:01.868Z"
   }
 ]

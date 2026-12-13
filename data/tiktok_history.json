@@ -552,11 +552,12 @@
     "firstSeenAt": "2026-12-13T10:41:04.612Z",
     "date": "2026-12-13T10:30:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
     "lastLiveAt": "2026-12-13T12:56:10.715Z",
-    "firstOfflineAt": "2026-12-13T13:11:06.277Z"
+    "endedNotBefore": "2026-12-13T12:56:10.715Z",
+    "endedNotAfter": "2026-12-13T13:11:06.277Z"
   },
   {
     "roomId": "7718741818099354420",
@@ -565,11 +566,12 @@
     "firstSeenAt": "2026-12-13T11:26:35.924Z",
     "date": "2026-12-13T11:00:54.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雪紫誉",
     "title": "【#雑談】#初見さん大歓迎 ◎",
     "lastLiveAt": "2026-12-13T12:56:17.656Z",
-    "firstOfflineAt": "2026-12-13T13:11:11.392Z"
+    "endedNotBefore": "2026-12-13T12:56:17.656Z",
+    "endedNotAfter": "2026-12-13T13:26:15.977Z"
   },
   {
     "roomId": "7718770132968803093",
@@ -581,7 +583,7 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所サーカスイベ中！",
-    "lastLiveAt": "2026-12-13T13:09:13.627Z"
+    "lastLiveAt": "2026-12-13T13:24:10.034Z"
   },
   {
     "roomId": "7718770810881690374",
@@ -593,7 +595,7 @@
     "status": "live",
     "name": "鈴木沙透",
     "title": "雑談",
-    "lastLiveAt": "2026-12-13T13:10:58.644Z"
+    "lastLiveAt": "2026-12-13T13:26:01.411Z"
   },
   {
     "roomId": "7718774712909712134",
@@ -605,6 +607,18 @@
     "status": "live",
     "name": "火狐むい",
     "title": "つべ1000人ありがとう！！",
-    "lastLiveAt": "2026-12-13T13:10:21.430Z"
+    "lastLiveAt": "2026-12-13T13:25:20.862Z"
+  },
+  {
+    "roomId": "7718776474668370706",
+    "tiktokid": "parerapbcc1",
+    "talentId": "tal-000076",
+    "firstSeenAt": "2026-12-13T13:26:15.977Z",
+    "date": "2026-12-13T13:15:12.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雪紫誉",
+    "title": "【#雑談】#初見さん大歓迎 ◎",
+    "lastLiveAt": "2026-12-13T13:26:15.977Z"
   }
 ]

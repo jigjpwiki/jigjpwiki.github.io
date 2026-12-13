@@ -591,11 +591,13 @@
     "title": "ぎゃるのすすめ💕",
     "date": "2026-12-13T10:30:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "url": "https://www.tiktok.com/@hinagiku_non",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T12:56:10.715Z",
+    "endedNotAfter": "2026-12-13T13:11:06.277Z"
   },
   {
     "name": "雪紫誉",
@@ -604,11 +606,13 @@
     "title": "【#雑談】#初見さん大歓迎 ◎",
     "date": "2026-12-13T11:00:54.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@parerapbcc1",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-13T12:56:17.656Z",
+    "endedNotAfter": "2026-12-13T13:26:15.977Z"
   },
   {
     "name": "堂下さとり",
@@ -646,6 +650,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@kako_mui/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "雪紫誉",
+    "tiktokid": "parerapbcc1",
+    "roomId": "7718776474668370706",
+    "title": "【#雑談】#初見さん大歓迎 ◎",
+    "date": "2026-12-13T13:15:12.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@parerapbcc1/live",
     "channelIcon": "",
     "thumbnail": ""
   }

@@ -555,7 +555,8 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-13T12:56:10.715Z"
+    "lastLiveAt": "2026-12-13T12:56:10.715Z",
+    "firstOfflineAt": "2026-12-13T13:11:06.277Z"
   },
   {
     "roomId": "7718741818099354420",
@@ -567,7 +568,8 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-13T12:56:17.656Z"
+    "lastLiveAt": "2026-12-13T12:56:17.656Z",
+    "firstOfflineAt": "2026-12-13T13:11:11.392Z"
   },
   {
     "roomId": "7718770132968803093",
@@ -579,7 +581,7 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所サーカスイベ中！",
-    "lastLiveAt": "2026-12-13T12:54:18.500Z"
+    "lastLiveAt": "2026-12-13T13:09:13.627Z"
   },
   {
     "roomId": "7718770810881690374",
@@ -591,6 +593,18 @@
     "status": "live",
     "name": "鈴木沙透",
     "title": "雑談",
-    "lastLiveAt": "2026-12-13T12:56:02.498Z"
+    "lastLiveAt": "2026-12-13T13:10:58.644Z"
+  },
+  {
+    "roomId": "7718774712909712134",
+    "tiktokid": "kako_mui",
+    "talentId": "tal-000056",
+    "firstSeenAt": "2026-12-13T13:10:21.430Z",
+    "date": "2026-12-13T13:08:27.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "火狐むい",
+    "title": "つべ1000人ありがとう！！",
+    "lastLiveAt": "2026-12-13T13:10:21.430Z"
   }
 ]

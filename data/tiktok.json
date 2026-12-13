@@ -635,5 +635,18 @@
     "url": "https://www.tiktok.com/@seabass_sugar/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "火狐むい",
+    "tiktokid": "kako_mui",
+    "roomId": "7718774712909712134",
+    "title": "つべ1000人ありがとう！！",
+    "date": "2026-12-13T13:08:27.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@kako_mui/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

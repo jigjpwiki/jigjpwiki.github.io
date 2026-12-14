@@ -902,11 +902,12 @@
     "firstSeenAt": "2026-12-14T17:09:57.999Z",
     "date": "2026-12-14T17:06:07.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
     "lastLiveAt": "2026-12-14T18:24:26.614Z",
-    "firstOfflineAt": "2026-12-14T18:39:25.694Z"
+    "endedNotBefore": "2026-12-14T18:24:26.614Z",
+    "endedNotAfter": "2026-12-14T18:39:25.694Z"
   },
   {
     "roomId": "7719226001759587090",
@@ -918,6 +919,6 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-14T18:39:03.587Z"
+    "lastLiveAt": "2026-12-14T18:54:24.888Z"
   }
 ]

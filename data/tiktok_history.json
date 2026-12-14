@@ -846,11 +846,12 @@
     "firstSeenAt": "2026-12-14T13:56:39.444Z",
     "date": "2026-12-14T13:37:53.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "香桜あんにん",
     "title": "イベント応援ありがとう！！",
     "lastLiveAt": "2026-12-14T16:56:19.360Z",
-    "firstOfflineAt": "2026-12-14T17:11:53.766Z"
+    "endedNotBefore": "2026-12-14T16:56:19.360Z",
+    "endedNotAfter": "2026-12-14T17:11:53.766Z"
   },
   {
     "roomId": "7719159161799363349",
@@ -904,6 +905,6 @@
     "status": "live",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
-    "lastLiveAt": "2026-12-14T17:09:57.999Z"
+    "lastLiveAt": "2026-12-14T17:24:37.410Z"
   }
 ]

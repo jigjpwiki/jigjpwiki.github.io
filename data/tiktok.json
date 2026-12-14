@@ -906,11 +906,13 @@
     "title": "イベント応援ありがとう！！",
     "date": "2026-12-14T13:37:53.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "url": "https://www.tiktok.com/@annin_kosakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-14T16:56:19.360Z",
+    "endedNotAfter": "2026-12-14T17:11:53.766Z"
   },
   {
     "name": "露草なぎ",

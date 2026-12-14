@@ -778,5 +778,31 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-13T23:09:02.066Z",
     "endedNotAfter": "2026-12-13T23:24:01.868Z"
+  },
+  {
+    "name": "夕凪万夜",
+    "tiktokid": "mayo_yunagi",
+    "roomId": "7719004101434231559",
+    "title": "ざつだーん",
+    "date": "2026-12-14T03:58:48.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@mayo_yunagi/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7719004965323131700",
+    "title": "メサを平らにしちゃいましょうね～😊",
+    "date": "2026-12-14T04:01:56.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

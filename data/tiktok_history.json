@@ -726,5 +726,29 @@
     "lastLiveAt": "2026-12-13T23:09:02.066Z",
     "endedNotBefore": "2026-12-13T23:09:02.066Z",
     "endedNotAfter": "2026-12-13T23:24:01.868Z"
+  },
+  {
+    "roomId": "7719004101434231559",
+    "tiktokid": "mayo_yunagi",
+    "talentId": "tal-000030",
+    "firstSeenAt": "2026-12-14T04:09:43.597Z",
+    "date": "2026-12-14T03:58:48.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "夕凪万夜",
+    "title": "ざつだーん",
+    "lastLiveAt": "2026-12-14T04:09:43.597Z"
+  },
+  {
+    "roomId": "7719004965323131700",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-14T04:11:20.219Z",
+    "date": "2026-12-14T04:01:56.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "メサを平らにしちゃいましょうね～😊",
+    "lastLiveAt": "2026-12-14T04:11:20.219Z"
   }
 ]

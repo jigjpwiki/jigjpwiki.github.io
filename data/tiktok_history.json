@@ -765,7 +765,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "メサを平らにしちゃいましょうね～😊",
-    "lastLiveAt": "2026-12-14T09:55:47.774Z"
+    "lastLiveAt": "2026-12-14T10:26:17.869Z"
   },
   {
     "roomId": "7719082136040508212",
@@ -777,6 +777,7 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-14T09:54:00.924Z"
+    "lastLiveAt": "2026-12-14T09:54:00.924Z",
+    "firstOfflineAt": "2026-12-14T10:24:30.257Z"
   }
 ]

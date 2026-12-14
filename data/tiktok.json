@@ -892,5 +892,18 @@
     "url": "https://www.tiktok.com/@minagi_ruu/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "香桜あんにん",
+    "tiktokid": "annin_kosakura",
+    "roomId": "7719153361950362386",
+    "title": "イベント応援ありがとう！！",
+    "date": "2026-12-14T13:37:53.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

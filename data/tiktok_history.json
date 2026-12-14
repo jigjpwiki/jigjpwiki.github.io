@@ -807,7 +807,7 @@
     "status": "live",
     "name": "天透あわ",
     "title": "雑談",
-    "lastLiveAt": "2026-12-14T13:24:39.977Z"
+    "lastLiveAt": "2026-12-14T13:54:35.115Z"
   },
   {
     "roomId": "7719143917367462663",
@@ -819,7 +819,7 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-14T13:26:26.236Z"
+    "lastLiveAt": "2026-12-14T13:56:26.837Z"
   },
   {
     "roomId": "7719145415479790343",
@@ -831,6 +831,18 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "イベント応援ありがとう！",
-    "lastLiveAt": "2026-12-14T13:25:18.663Z"
+    "lastLiveAt": "2026-12-14T13:55:15.486Z"
+  },
+  {
+    "roomId": "7719153361950362386",
+    "tiktokid": "annin_kosakura",
+    "talentId": "tal-000080",
+    "firstSeenAt": "2026-12-14T13:56:39.444Z",
+    "date": "2026-12-14T13:37:53.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "香桜あんにん",
+    "title": "イベント応援ありがとう！！",
+    "lastLiveAt": "2026-12-14T13:56:39.444Z"
   }
 ]

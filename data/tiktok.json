@@ -844,10 +844,12 @@
     "title": "ぎゃるのすすめ💕",
     "date": "2026-12-14T10:31:00.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "url": "https://www.tiktok.com/@hinagiku_non",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-14T11:56:26.955Z",
+    "endedNotAfter": "2026-12-14T12:41:08.771Z"
   }
 ]

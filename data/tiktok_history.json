@@ -765,7 +765,8 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "メサを平らにしちゃいましょうね～😊",
-    "lastLiveAt": "2026-12-14T12:40:56.833Z"
+    "lastLiveAt": "2026-12-14T12:40:56.833Z",
+    "firstOfflineAt": "2026-12-14T12:56:06.562Z"
   },
   {
     "roomId": "7719082136040508212",
@@ -788,10 +789,11 @@
     "firstSeenAt": "2026-12-14T10:41:11.664Z",
     "date": "2026-12-14T10:31:00.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
     "lastLiveAt": "2026-12-14T11:56:26.955Z",
-    "firstOfflineAt": "2026-12-14T12:41:08.771Z"
+    "endedNotBefore": "2026-12-14T11:56:26.955Z",
+    "endedNotAfter": "2026-12-14T12:41:08.771Z"
   }
 ]

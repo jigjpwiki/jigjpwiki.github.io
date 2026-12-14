@@ -808,5 +808,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-14T05:55:57.271Z",
     "endedNotAfter": "2026-12-14T06:10:59.384Z"
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7719072873154874164",
+    "title": "メサを平らにしちゃいましょうね～😊",
+    "date": "2026-12-14T08:25:26.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

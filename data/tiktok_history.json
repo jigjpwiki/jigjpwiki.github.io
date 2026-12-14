@@ -754,5 +754,17 @@
     "lastLiveAt": "2026-12-14T05:55:57.271Z",
     "endedNotBefore": "2026-12-14T05:55:57.271Z",
     "endedNotAfter": "2026-12-14T06:10:59.384Z"
+  },
+  {
+    "roomId": "7719072873154874164",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-14T08:25:53.430Z",
+    "date": "2026-12-14T08:25:26.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "メサを平らにしちゃいましょうね～😊",
+    "lastLiveAt": "2026-12-14T08:25:53.430Z"
   }
 ]

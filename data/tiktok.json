@@ -905,5 +905,18 @@
     "url": "https://www.tiktok.com/@annin_kosakura/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "露草なぎ",
+    "tiktokid": "nagi_tsuyukusa",
+    "roomId": "7719159161799363349",
+    "title": "投票イベントきた！",
+    "date": "2026-12-14T14:00:35.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nagi_tsuyukusa/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

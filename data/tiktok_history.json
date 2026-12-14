@@ -807,7 +807,8 @@
     "status": "live",
     "name": "天透あわ",
     "title": "雑談",
-    "lastLiveAt": "2026-12-14T13:54:35.115Z"
+    "lastLiveAt": "2026-12-14T13:54:35.115Z",
+    "firstOfflineAt": "2026-12-14T14:09:41.949Z"
   },
   {
     "roomId": "7719143917367462663",
@@ -819,7 +820,7 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-14T13:56:26.837Z"
+    "lastLiveAt": "2026-12-14T14:11:26.558Z"
   },
   {
     "roomId": "7719145415479790343",
@@ -831,7 +832,7 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "イベント応援ありがとう！",
-    "lastLiveAt": "2026-12-14T13:55:15.486Z"
+    "lastLiveAt": "2026-12-14T14:10:17.207Z"
   },
   {
     "roomId": "7719153361950362386",
@@ -843,6 +844,18 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "イベント応援ありがとう！！",
-    "lastLiveAt": "2026-12-14T13:56:39.444Z"
+    "lastLiveAt": "2026-12-14T14:11:38.537Z"
+  },
+  {
+    "roomId": "7719159161799363349",
+    "tiktokid": "nagi_tsuyukusa",
+    "talentId": "tal-000077",
+    "firstSeenAt": "2026-12-14T14:11:29.662Z",
+    "date": "2026-12-14T14:00:35.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "露草なぎ",
+    "title": "投票イベントきた！",
+    "lastLiveAt": "2026-12-14T14:11:29.662Z"
   }
 ]

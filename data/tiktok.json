@@ -829,9 +829,24 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-14T09:01:20.000Z",
     "timeBasis": "room_created",
+    "status": "archive",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon",
+    "channelIcon": "",
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-14T09:54:00.924Z",
+    "endedNotAfter": "2026-12-14T10:24:30.257Z"
+  },
+  {
+    "name": "雛菊のん",
+    "tiktokid": "hinagiku_non",
+    "roomId": "7719105150049028872",
+    "title": "ぎゃるのすすめ💕",
+    "date": "2026-12-14T10:31:00.000Z",
+    "timeBasis": "room_created",
     "status": "live",
     "type": "stream",
-    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "url": "https://www.tiktok.com/@hinagiku_non/live",
     "channelIcon": "",
     "thumbnail": ""
   }

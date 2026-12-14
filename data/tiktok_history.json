@@ -765,7 +765,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "メサを平らにしちゃいましょうね～😊",
-    "lastLiveAt": "2026-12-14T10:26:17.869Z"
+    "lastLiveAt": "2026-12-14T10:41:00.920Z"
   },
   {
     "roomId": "7719082136040508212",
@@ -774,10 +774,23 @@
     "firstSeenAt": "2026-12-14T09:09:06.048Z",
     "date": "2026-12-14T09:01:20.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
     "lastLiveAt": "2026-12-14T09:54:00.924Z",
-    "firstOfflineAt": "2026-12-14T10:24:30.257Z"
+    "endedNotBefore": "2026-12-14T09:54:00.924Z",
+    "endedNotAfter": "2026-12-14T10:24:30.257Z"
+  },
+  {
+    "roomId": "7719105150049028872",
+    "tiktokid": "hinagiku_non",
+    "talentId": "tal-000074",
+    "firstSeenAt": "2026-12-14T10:41:11.664Z",
+    "date": "2026-12-14T10:31:00.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雛菊のん",
+    "title": "ぎゃるのすすめ💕",
+    "lastLiveAt": "2026-12-14T10:41:11.664Z"
   }
 ]

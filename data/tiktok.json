@@ -919,11 +919,13 @@
     "title": "投票イベントきた！",
     "date": "2026-12-14T14:00:35.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nagi_tsuyukusa/live",
+    "url": "https://www.tiktok.com/@nagi_tsuyukusa",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-14T14:41:27.087Z",
+    "endedNotAfter": "2026-12-14T15:11:28.688Z"
   },
   {
     "name": "火狐むい",
@@ -932,11 +934,13 @@
     "title": "30分だけ",
     "date": "2026-12-14T14:27:45.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kako_mui/live",
+    "url": "https://www.tiktok.com/@kako_mui",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-14T14:40:31.921Z",
+    "endedNotAfter": "2026-12-14T15:10:34.584Z"
   },
   {
     "name": "水凪るぅ",

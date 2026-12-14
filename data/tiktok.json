@@ -1014,5 +1014,18 @@
     "url": "https://www.tiktok.com/@nadeko_inumaru/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "花晴りら",
+    "tiktokid": "hanaharelila",
+    "roomId": "7719282938122652424",
+    "title": "火曜日のおはよう【パレデミア学園】#雑談 #新人Vtuber",
+    "date": "2026-12-14T22:00:36.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

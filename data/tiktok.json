@@ -1011,11 +1011,13 @@
     "title": "あさかつ(*^_^*)",
     "date": "2026-12-14T21:54:59.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "url": "https://www.tiktok.com/@nadeko_inumaru",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-14T22:55:33.603Z",
+    "endedNotAfter": "2026-12-14T23:10:35.610Z"
   },
   {
     "name": "花晴りら",

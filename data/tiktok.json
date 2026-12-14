@@ -876,11 +876,13 @@
     "title": "【#雑談】#初見さん大歓迎 ◎",
     "date": "2026-12-14T13:01:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@parerapbcc1",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-14T14:11:26.558Z",
+    "endedNotAfter": "2026-12-14T14:26:55.242Z"
   },
   {
     "name": "水凪るぅ",
@@ -918,6 +920,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@nagi_tsuyukusa/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "火狐むい",
+    "tiktokid": "kako_mui",
+    "roomId": "7719166266707806982",
+    "title": "30分だけ",
+    "date": "2026-12-14T14:27:45.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@kako_mui/live",
     "channelIcon": "",
     "thumbnail": ""
   }

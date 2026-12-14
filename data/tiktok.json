@@ -949,10 +949,12 @@
     "title": "謝罪会見",
     "date": "2026-12-14T15:04:32.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-14T15:25:08.108Z",
+    "endedNotAfter": "2026-12-14T15:40:31.496Z"
   }
 ]

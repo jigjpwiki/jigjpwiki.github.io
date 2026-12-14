@@ -861,11 +861,13 @@
     "title": "雑談",
     "date": "2026-12-14T12:59:49.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@amatoawa/live",
+    "url": "https://www.tiktok.com/@amatoawa",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-14T13:54:35.115Z",
+    "endedNotAfter": "2026-12-14T14:09:41.949Z"
   },
   {
     "name": "雪紫誉",

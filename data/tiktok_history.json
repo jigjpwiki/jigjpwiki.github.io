@@ -804,11 +804,12 @@
     "firstSeenAt": "2026-12-14T13:09:53.894Z",
     "date": "2026-12-14T12:59:49.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "天透あわ",
     "title": "雑談",
     "lastLiveAt": "2026-12-14T13:54:35.115Z",
-    "firstOfflineAt": "2026-12-14T14:09:41.949Z"
+    "endedNotBefore": "2026-12-14T13:54:35.115Z",
+    "endedNotAfter": "2026-12-14T14:09:41.949Z"
   },
   {
     "roomId": "7719143917367462663",
@@ -820,7 +821,8 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-14T14:11:26.558Z"
+    "lastLiveAt": "2026-12-14T14:11:26.558Z",
+    "firstOfflineAt": "2026-12-14T14:26:55.242Z"
   },
   {
     "roomId": "7719145415479790343",
@@ -832,7 +834,7 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "イベント応援ありがとう！",
-    "lastLiveAt": "2026-12-14T14:10:17.207Z"
+    "lastLiveAt": "2026-12-14T14:25:44.207Z"
   },
   {
     "roomId": "7719153361950362386",
@@ -844,7 +846,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "イベント応援ありがとう！！",
-    "lastLiveAt": "2026-12-14T14:11:38.537Z"
+    "lastLiveAt": "2026-12-14T14:27:07.887Z"
   },
   {
     "roomId": "7719159161799363349",
@@ -856,6 +858,6 @@
     "status": "live",
     "name": "露草なぎ",
     "title": "投票イベントきた！",
-    "lastLiveAt": "2026-12-14T14:11:29.662Z"
+    "lastLiveAt": "2026-12-14T14:26:59.196Z"
   }
 ]

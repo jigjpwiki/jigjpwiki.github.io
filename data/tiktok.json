@@ -891,11 +891,13 @@
     "title": "イベント応援ありがとう！",
     "date": "2026-12-14T13:07:09.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-14T14:40:17.833Z",
+    "endedNotAfter": "2026-12-14T15:10:20.188Z"
   },
   {
     "name": "香桜あんにん",
@@ -933,6 +935,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@kako_mui/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7719175683389377332",
+    "title": "謝罪会見",
+    "date": "2026-12-14T15:04:32.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
     "channelIcon": "",
     "thumbnail": ""
   }

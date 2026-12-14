@@ -832,10 +832,12 @@
     "firstSeenAt": "2026-12-14T13:10:30.902Z",
     "date": "2026-12-14T13:07:09.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "水凪るぅ",
     "title": "イベント応援ありがとう！",
-    "lastLiveAt": "2026-12-14T14:40:17.833Z"
+    "lastLiveAt": "2026-12-14T14:40:17.833Z",
+    "endedNotBefore": "2026-12-14T14:40:17.833Z",
+    "endedNotAfter": "2026-12-14T15:10:20.188Z"
   },
   {
     "roomId": "7719153361950362386",
@@ -847,7 +849,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "イベント応援ありがとう！！",
-    "lastLiveAt": "2026-12-14T14:41:35.520Z"
+    "lastLiveAt": "2026-12-14T15:11:37.907Z"
   },
   {
     "roomId": "7719159161799363349",
@@ -859,7 +861,8 @@
     "status": "live",
     "name": "露草なぎ",
     "title": "投票イベントきた！",
-    "lastLiveAt": "2026-12-14T14:41:27.087Z"
+    "lastLiveAt": "2026-12-14T14:41:27.087Z",
+    "firstOfflineAt": "2026-12-14T15:11:28.688Z"
   },
   {
     "roomId": "7719166266707806982",
@@ -871,6 +874,19 @@
     "status": "live",
     "name": "火狐むい",
     "title": "30分だけ",
-    "lastLiveAt": "2026-12-14T14:40:31.921Z"
+    "lastLiveAt": "2026-12-14T14:40:31.921Z",
+    "firstOfflineAt": "2026-12-14T15:10:34.584Z"
+  },
+  {
+    "roomId": "7719175683389377332",
+    "tiktokid": "minagi_ruu",
+    "talentId": "tal-000051",
+    "firstSeenAt": "2026-12-14T15:10:20.188Z",
+    "date": "2026-12-14T15:04:32.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "水凪るぅ",
+    "title": "謝罪会見",
+    "lastLiveAt": "2026-12-14T15:10:20.188Z"
   }
 ]

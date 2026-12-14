@@ -734,11 +734,12 @@
     "firstSeenAt": "2026-12-14T04:09:43.597Z",
     "date": "2026-12-14T03:58:48.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "夕凪万夜",
     "title": "ざつだーん",
     "lastLiveAt": "2026-12-14T05:09:23.342Z",
-    "firstOfflineAt": "2026-12-14T05:24:27.654Z"
+    "endedNotBefore": "2026-12-14T05:09:23.342Z",
+    "endedNotAfter": "2026-12-14T05:24:27.654Z"
   },
   {
     "roomId": "7719004965323131700",
@@ -750,6 +751,6 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "メサを平らにしちゃいましょうね～😊",
-    "lastLiveAt": "2026-12-14T05:26:08.799Z"
+    "lastLiveAt": "2026-12-14T05:40:53.760Z"
   }
 ]

@@ -786,11 +786,13 @@
     "title": "ざつだーん",
     "date": "2026-12-14T03:58:48.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@mayo_yunagi/live",
+    "url": "https://www.tiktok.com/@mayo_yunagi",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-14T05:09:23.342Z",
+    "endedNotAfter": "2026-12-14T05:24:27.654Z"
   },
   {
     "name": "藤森ちとせ",

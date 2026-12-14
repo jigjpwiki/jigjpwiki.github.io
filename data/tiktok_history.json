@@ -762,11 +762,12 @@
     "firstSeenAt": "2026-12-14T08:25:53.430Z",
     "date": "2026-12-14T08:25:26.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "メサを平らにしちゃいましょうね～😊",
     "lastLiveAt": "2026-12-14T12:40:56.833Z",
-    "firstOfflineAt": "2026-12-14T12:56:06.562Z"
+    "endedNotBefore": "2026-12-14T12:40:56.833Z",
+    "endedNotAfter": "2026-12-14T12:56:06.562Z"
   },
   {
     "roomId": "7719082136040508212",
@@ -795,5 +796,41 @@
     "lastLiveAt": "2026-12-14T11:56:26.955Z",
     "endedNotBefore": "2026-12-14T11:56:26.955Z",
     "endedNotAfter": "2026-12-14T12:41:08.771Z"
+  },
+  {
+    "roomId": "7719143623484246785",
+    "tiktokid": "amatoawa",
+    "talentId": "tal-000036",
+    "firstSeenAt": "2026-12-14T13:09:53.894Z",
+    "date": "2026-12-14T12:59:49.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "天透あわ",
+    "title": "雑談",
+    "lastLiveAt": "2026-12-14T13:09:53.894Z"
+  },
+  {
+    "roomId": "7719143917367462663",
+    "tiktokid": "parerapbcc1",
+    "talentId": "tal-000076",
+    "firstSeenAt": "2026-12-14T13:11:41.358Z",
+    "date": "2026-12-14T13:01:06.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雪紫誉",
+    "title": "【#雑談】#初見さん大歓迎 ◎",
+    "lastLiveAt": "2026-12-14T13:11:41.358Z"
+  },
+  {
+    "roomId": "7719145415479790343",
+    "tiktokid": "minagi_ruu",
+    "talentId": "tal-000051",
+    "firstSeenAt": "2026-12-14T13:10:30.902Z",
+    "date": "2026-12-14T13:07:09.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "水凪るぅ",
+    "title": "イベント応援ありがとう！",
+    "lastLiveAt": "2026-12-14T13:10:30.902Z"
   }
 ]

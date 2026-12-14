@@ -816,11 +816,13 @@
     "title": "メサを平らにしちゃいましょうね～😊",
     "date": "2026-12-14T08:25:26.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-14T12:40:56.833Z",
+    "endedNotAfter": "2026-12-14T12:56:06.562Z"
   },
   {
     "name": "冬星れんこん",
@@ -851,5 +853,44 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-14T11:56:26.955Z",
     "endedNotAfter": "2026-12-14T12:41:08.771Z"
+  },
+  {
+    "name": "天透あわ",
+    "tiktokid": "amatoawa",
+    "roomId": "7719143623484246785",
+    "title": "雑談",
+    "date": "2026-12-14T12:59:49.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@amatoawa/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "雪紫誉",
+    "tiktokid": "parerapbcc1",
+    "roomId": "7719143917367462663",
+    "title": "【#雑談】#初見さん大歓迎 ◎",
+    "date": "2026-12-14T13:01:06.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7719145415479790343",
+    "title": "イベント応援ありがとう！",
+    "date": "2026-12-14T13:07:09.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

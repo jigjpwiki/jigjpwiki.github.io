@@ -1241,7 +1241,8 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-15T17:11:06.328Z"
+    "lastLiveAt": "2026-12-15T17:11:06.328Z",
+    "firstOfflineAt": "2026-12-15T17:26:09.291Z"
   },
   {
     "roomId": "7719572919575120658",
@@ -1253,6 +1254,7 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-15T17:09:04.723Z"
+    "lastLiveAt": "2026-12-15T17:09:04.723Z",
+    "firstOfflineAt": "2026-12-15T17:24:10.850Z"
   }
 ]

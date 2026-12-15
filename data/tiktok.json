@@ -1206,11 +1206,13 @@
     "title": "【雑談】ゆるふわかわいいグッズがでたぞ～！",
     "date": "2026-12-15T12:02:21.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@enomiya_yume/live",
+    "url": "https://www.tiktok.com/@enomiya_yume",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T14:09:55.665Z",
+    "endedNotAfter": "2026-12-15T14:24:54.433Z"
   },
   {
     "name": "猫乃間うと",

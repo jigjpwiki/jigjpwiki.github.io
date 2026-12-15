@@ -972,11 +972,12 @@
     "firstSeenAt": "2026-12-14T23:09:33.315Z",
     "date": "2026-12-14T22:55:45.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "天堂ライラ",
     "title": "【#朝活】今日も元気におはよう！",
     "lastLiveAt": "2026-12-15T02:54:24.264Z",
-    "firstOfflineAt": "2026-12-15T03:09:23.035Z"
+    "endedNotBefore": "2026-12-15T02:54:24.264Z",
+    "endedNotAfter": "2026-12-15T03:09:23.035Z"
   },
   {
     "roomId": "7719360289904397062",
@@ -988,6 +989,18 @@
     "status": "live",
     "name": "無月いお",
     "title": "新スケジュール１日目＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-15T03:10:27.584Z"
+    "lastLiveAt": "2026-12-15T03:25:31.212Z"
+  },
+  {
+    "roomId": "7719362455113796370",
+    "tiktokid": "satoridoushita",
+    "talentId": "tal-000028",
+    "firstSeenAt": "2026-12-15T03:24:15.364Z",
+    "date": "2026-12-15T03:09:38.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "堂下さとり",
+    "title": "事務所投票イベント！",
+    "lastLiveAt": "2026-12-15T03:24:15.364Z"
   }
 ]

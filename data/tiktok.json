@@ -1041,11 +1041,13 @@
     "title": "【#朝活】今日も元気におはよう！",
     "date": "2026-12-14T22:55:45.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "url": "https://www.tiktok.com/@tendo_lyra",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T02:54:24.264Z",
+    "endedNotAfter": "2026-12-15T03:09:23.035Z"
   },
   {
     "name": "無月いお",
@@ -1057,6 +1059,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@62ki_10/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "堂下さとり",
+    "tiktokid": "satoridoushita",
+    "roomId": "7719362455113796370",
+    "title": "事務所投票イベント！",
+    "date": "2026-12-15T03:09:38.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@satoridoushita/live",
     "channelIcon": "",
     "thumbnail": ""
   }

@@ -1031,7 +1031,7 @@
     "status": "live",
     "name": "夕凪万夜",
     "title": "ざっつだぁぁぁあん",
-    "lastLiveAt": "2026-12-15T09:54:29.746Z"
+    "lastLiveAt": "2026-12-15T10:09:14.003Z"
   },
   {
     "roomId": "7719437879734618881",
@@ -1046,5 +1046,17 @@
     "lastLiveAt": "2026-12-15T08:55:54.964Z",
     "endedNotBefore": "2026-12-15T08:55:54.964Z",
     "endedNotAfter": "2026-12-15T09:11:10.905Z"
+  },
+  {
+    "roomId": "7719468250945948417",
+    "tiktokid": "amatoawa",
+    "talentId": "tal-000036",
+    "firstSeenAt": "2026-12-15T10:09:27.707Z",
+    "date": "2026-12-15T09:59:33.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "天透あわ",
+    "title": "雑談",
+    "lastLiveAt": "2026-12-15T10:09:27.707Z"
   }
 ]

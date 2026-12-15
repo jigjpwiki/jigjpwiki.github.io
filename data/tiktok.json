@@ -1266,12 +1266,25 @@
     "name": "緋月・ローズ・ブレイド",
     "tiktokid": "hidukirosebraid",
     "roomId": "7719516238413712149",
-    "title": "メンヘラって言われました",
+    "title": "TikTok LIVE",
     "date": "2026-12-15T13:06:28.000Z",
     "timeBasis": "room_created",
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "香桜あんにん",
+    "tiktokid": "annin_kosakura",
+    "roomId": "7719524507643415303",
+    "title": "投票イベント始まりました！",
+    "date": "2026-12-15T13:38:07.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@annin_kosakura/live",
     "channelIcon": "",
     "thumbnail": ""
   }

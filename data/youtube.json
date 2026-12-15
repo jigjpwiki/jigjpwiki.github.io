@@ -675,18 +675,6 @@
     "url": "https://www.youtube.com/watch?v=vS9BvY23OMQ"
   },
   {
-    "videoId": "0YRHfX1r4z0",
-    "name": "緋雨柚",
-    "youtubeid": "UCrB-SfrqB5ChY8aAT99grXw",
-    "title": "【#雑談  】何も決めていない雑談【パレデミア学園/緋雨柚】",
-    "date": "2026-12-12T15:57:23.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/0YRHfX1r4z0/mqdefault.jpg?v=6b1d6ee3",
-    "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=0YRHfX1r4z0"
-  },
-  {
     "videoId": "hZ_PiVujXPk",
     "name": "氷雨セイ",
     "youtubeid": "UCL66HaXfxrR23G8sCU5-cnA",
@@ -1705,7 +1693,7 @@
     "date": "2026-12-14T14:00:39.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/MkxvCx6RPS0/mqdefault.jpg?v=6b1ff3b0",
+    "thumbnail": "https://i.ytimg.com/vi/MkxvCx6RPS0/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=MkxvCx6RPS0"
   },
@@ -1966,12 +1954,24 @@
     "name": "夕凪万夜",
     "youtubeid": "UCJLYktDEOak1rSOGRVRKlLQ",
     "title": "【#白銀の城  ＃2】完全初見２日目！ストーリー進めたり探索したい！ってかめっちゃおもろいこのゲーム【パレデミア学園/夕凪万夜】",
-    "date": "2026-12-15T04:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-15T03:58:16.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/MjUoplJ-L4k/mqdefault.jpg?v=6b20b0c0",
     "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=MjUoplJ-L4k"
+  },
+  {
+    "videoId": "0YRHfX1r4z0",
+    "name": "緋雨柚",
+    "youtubeid": "UCrB-SfrqB5ChY8aAT99grXw",
+    "title": "【#雑談】おすすめのお酒とおつまみを教えてください【パレデミア学園/緋雨柚】",
+    "date": "2026-12-15T03:59:25.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/0YRHfX1r4z0/mqdefault.jpg?v=6b20b9b7",
+    "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=0YRHfX1r4z0"
   },
   {
     "videoId": "eyLifSILzuY",

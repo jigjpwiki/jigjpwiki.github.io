@@ -1026,11 +1026,13 @@
     "title": "新グッズ",
     "date": "2026-12-15T13:04:28.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T14:55:09.793Z",
+    "endedNotAfter": "2026-12-15T15:10:02.958Z"
   },
   {
     "name": "愛上オハナ",
@@ -1067,11 +1069,13 @@
     "title": "投票イベント始まりました！",
     "date": "2026-12-15T13:38:07.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "url": "https://www.tiktok.com/@annin_kosakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T14:56:31.004Z",
+    "endedNotAfter": "2026-12-15T15:11:24.239Z"
   },
   {
     "name": "銀河キララ",

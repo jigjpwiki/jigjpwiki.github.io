@@ -1168,11 +1168,12 @@
     "firstSeenAt": "2026-12-15T13:10:48.874Z",
     "date": "2026-12-15T13:04:28.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "水凪るぅ",
     "title": "新グッズ",
     "lastLiveAt": "2026-12-15T14:55:09.793Z",
-    "firstOfflineAt": "2026-12-15T15:10:02.958Z"
+    "endedNotBefore": "2026-12-15T14:55:09.793Z",
+    "endedNotAfter": "2026-12-15T15:10:02.958Z"
   },
   {
     "roomId": "7719516282773015303",
@@ -1198,7 +1199,7 @@
     "status": "live",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
-    "lastLiveAt": "2026-12-15T15:10:44.075Z"
+    "lastLiveAt": "2026-12-15T15:25:53.189Z"
   },
   {
     "roomId": "7719524507643415303",
@@ -1207,11 +1208,12 @@
     "firstSeenAt": "2026-12-15T13:41:28.405Z",
     "date": "2026-12-15T13:38:07.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "香桜あんにん",
     "title": "投票イベント始まりました！",
     "lastLiveAt": "2026-12-15T14:56:31.004Z",
-    "firstOfflineAt": "2026-12-15T15:11:24.239Z"
+    "endedNotBefore": "2026-12-15T14:56:31.004Z",
+    "endedNotAfter": "2026-12-15T15:11:24.239Z"
   },
   {
     "roomId": "7719546506612607762",
@@ -1223,7 +1225,7 @@
     "status": "live",
     "name": "銀河キララ",
     "title": "CASE 25:夜のおやつっていつもより美味しく感じるよね！？",
-    "lastLiveAt": "2026-12-15T15:11:01.060Z"
+    "lastLiveAt": "2026-12-15T15:26:09.356Z"
   },
   {
     "roomId": "7719547100123482887",
@@ -1235,6 +1237,6 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-15T15:11:07.143Z"
+    "lastLiveAt": "2026-12-15T15:26:15.302Z"
   }
 ]

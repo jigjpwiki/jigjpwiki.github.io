@@ -1188,5 +1188,31 @@
     "url": "https://www.tiktok.com/@unaunasakura/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "愛乃宮ゆめ",
+    "tiktokid": "enomiya_yume",
+    "roomId": "7719499759022623509",
+    "title": "【雑談】ゆるふわかわいいグッズがでたぞ～！",
+    "date": "2026-12-15T12:02:21.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@enomiya_yume/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "猫乃間うと",
+    "tiktokid": "nekonoma_uto",
+    "roomId": "7719500596156599047",
+    "title": "投票イベント",
+    "date": "2026-12-15T12:05:31.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nekonoma_uto/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

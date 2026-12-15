@@ -1059,7 +1059,8 @@
     "status": "live",
     "name": "天透あわ",
     "title": "雑談",
-    "lastLiveAt": "2026-12-15T11:39:58.731Z"
+    "lastLiveAt": "2026-12-15T11:39:58.731Z",
+    "firstOfflineAt": "2026-12-15T12:09:28.698Z"
   },
   {
     "roomId": "7719483598457473844",
@@ -1071,7 +1072,7 @@
     "status": "live",
     "name": "露草なぎ",
     "title": "投票イベントはじまりました！",
-    "lastLiveAt": "2026-12-15T11:41:39.506Z"
+    "lastLiveAt": "2026-12-15T12:11:17.883Z"
   },
   {
     "roomId": "7719486582033632021",
@@ -1083,7 +1084,8 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-15T11:39:42.931Z"
+    "lastLiveAt": "2026-12-15T11:39:42.931Z",
+    "firstOfflineAt": "2026-12-15T12:09:12.055Z"
   },
   {
     "roomId": "7719487291718273810",
@@ -1095,7 +1097,7 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "すたさん(*^_^*)",
-    "lastLiveAt": "2026-12-15T11:40:58.672Z"
+    "lastLiveAt": "2026-12-15T12:10:30.893Z"
   },
   {
     "roomId": "7719492667000883969",
@@ -1107,6 +1109,30 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-15T11:40:29.194Z"
+    "lastLiveAt": "2026-12-15T12:10:00.942Z"
+  },
+  {
+    "roomId": "7719499759022623509",
+    "tiktokid": "enomiya_yume",
+    "talentId": "tal-000044",
+    "firstSeenAt": "2026-12-15T12:09:46.248Z",
+    "date": "2026-12-15T12:02:21.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "愛乃宮ゆめ",
+    "title": "【雑談】ゆるふわかわいいグッズがでたぞ～！",
+    "lastLiveAt": "2026-12-15T12:09:46.248Z"
+  },
+  {
+    "roomId": "7719500596156599047",
+    "tiktokid": "nekonoma_uto",
+    "talentId": "tal-000062",
+    "firstSeenAt": "2026-12-15T12:10:37.238Z",
+    "date": "2026-12-15T12:05:31.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "猫乃間うと",
+    "title": "投票イベント",
+    "lastLiveAt": "2026-12-15T12:10:37.238Z"
   }
 ]

@@ -1056,11 +1056,13 @@
     "title": "TikTok LIVE",
     "date": "2026-12-15T13:06:28.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "url": "https://www.tiktok.com/@hidukirosebraid",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T15:55:47.728Z",
+    "endedNotAfter": "2026-12-15T16:11:19.805Z"
   },
   {
     "name": "香桜あんにん",
@@ -1084,11 +1086,13 @@
     "title": "CASE 25:夜のおやつっていつもより美味しく感じるよね！？",
     "date": "2026-12-15T15:03:27.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kirara_ginga/live",
+    "url": "https://www.tiktok.com/@kirara_ginga",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T15:56:03.910Z",
+    "endedNotAfter": "2026-12-15T16:11:37.518Z"
   },
   {
     "name": "雛菊のん",

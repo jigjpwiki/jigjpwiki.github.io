@@ -1196,11 +1196,12 @@
     "firstSeenAt": "2026-12-15T13:11:30.409Z",
     "date": "2026-12-15T13:06:28.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
     "lastLiveAt": "2026-12-15T15:55:47.728Z",
-    "firstOfflineAt": "2026-12-15T16:11:19.805Z"
+    "endedNotBefore": "2026-12-15T15:55:47.728Z",
+    "endedNotAfter": "2026-12-15T16:11:19.805Z"
   },
   {
     "roomId": "7719524507643415303",
@@ -1223,11 +1224,12 @@
     "firstSeenAt": "2026-12-15T15:11:01.060Z",
     "date": "2026-12-15T15:03:27.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "銀河キララ",
     "title": "CASE 25:夜のおやつっていつもより美味しく感じるよね！？",
     "lastLiveAt": "2026-12-15T15:56:03.910Z",
-    "firstOfflineAt": "2026-12-15T16:11:37.518Z"
+    "endedNotBefore": "2026-12-15T15:56:03.910Z",
+    "endedNotAfter": "2026-12-15T16:11:37.518Z"
   },
   {
     "roomId": "7719547100123482887",
@@ -1239,6 +1241,6 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-15T16:11:44.739Z"
+    "lastLiveAt": "2026-12-15T16:26:16.427Z"
   }
 ]

@@ -1131,11 +1131,13 @@
     "title": "雑談＆歌枠",
     "date": "2026-12-15T21:30:52.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T22:25:09.819Z",
+    "endedNotAfter": "2026-12-15T22:40:31.066Z"
   },
   {
     "name": "犬丸なでこ",
@@ -1173,6 +1175,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "天堂ライラ",
+    "tiktokid": "tendo_lyra",
+    "roomId": "7719668314054413077",
+    "title": "【#朝活】今日も元気におはよう！",
+    "date": "2026-12-15T22:57:15.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@tendo_lyra/live",
     "channelIcon": "",
     "thumbnail": ""
   }

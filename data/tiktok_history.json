@@ -975,6 +975,19 @@
     "status": "live",
     "name": "天堂ライラ",
     "title": "【#朝活】今日も元気におはよう！",
-    "lastLiveAt": "2026-12-15T02:54:24.264Z"
+    "lastLiveAt": "2026-12-15T02:54:24.264Z",
+    "firstOfflineAt": "2026-12-15T03:09:23.035Z"
+  },
+  {
+    "roomId": "7719360289904397062",
+    "tiktokid": "62ki_10",
+    "talentId": "tal-000058",
+    "firstSeenAt": "2026-12-15T03:10:27.584Z",
+    "date": "2026-12-15T03:00:56.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "無月いお",
+    "title": "新スケジュール１日目＃寝落ち＃パレデミア学園#低音女子",
+    "lastLiveAt": "2026-12-15T03:10:27.584Z"
   }
 ]

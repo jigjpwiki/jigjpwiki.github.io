@@ -1101,11 +1101,13 @@
     "title": "ぎゃるのすすめ💕",
     "date": "2026-12-15T15:05:45.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "url": "https://www.tiktok.com/@hinagiku_non",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T17:11:06.328Z",
+    "endedNotAfter": "2026-12-15T17:26:09.291Z"
   },
   {
     "name": "冬星れんこん",
@@ -1114,10 +1116,12 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-15T16:46:10.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T17:09:04.723Z",
+    "endedNotAfter": "2026-12-15T17:24:10.850Z"
   }
 ]

@@ -1146,11 +1146,13 @@
     "title": "投票イベントはじまりました！",
     "date": "2026-12-15T10:59:56.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nagi_tsuyukusa/live",
+    "url": "https://www.tiktok.com/@nagi_tsuyukusa",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T12:11:17.883Z",
+    "endedNotAfter": "2026-12-15T12:41:24.645Z"
   },
   {
     "name": "夏凪はつみ",
@@ -1174,11 +1176,13 @@
     "title": "すたさん(*^_^*)",
     "date": "2026-12-15T11:14:02.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "url": "https://www.tiktok.com/@nadeko_inumaru",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T12:10:30.893Z",
+    "endedNotAfter": "2026-12-15T12:40:42.689Z"
   },
   {
     "name": "桜庭羽奈",

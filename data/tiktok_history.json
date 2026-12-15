@@ -1070,11 +1070,12 @@
     "firstSeenAt": "2026-12-15T11:11:17.740Z",
     "date": "2026-12-15T10:59:56.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "露草なぎ",
     "title": "投票イベントはじまりました！",
     "lastLiveAt": "2026-12-15T12:11:17.883Z",
-    "firstOfflineAt": "2026-12-15T12:41:24.645Z"
+    "endedNotBefore": "2026-12-15T12:11:17.883Z",
+    "endedNotAfter": "2026-12-15T12:41:24.645Z"
   },
   {
     "roomId": "7719486582033632021",
@@ -1097,11 +1098,12 @@
     "firstSeenAt": "2026-12-15T11:25:27.827Z",
     "date": "2026-12-15T11:14:02.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "犬丸なでこ",
     "title": "すたさん(*^_^*)",
     "lastLiveAt": "2026-12-15T12:10:30.893Z",
-    "firstOfflineAt": "2026-12-15T12:40:42.689Z"
+    "endedNotBefore": "2026-12-15T12:10:30.893Z",
+    "endedNotAfter": "2026-12-15T12:40:42.689Z"
   },
   {
     "roomId": "7719492667000883969",
@@ -1113,7 +1115,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-15T12:40:10.821Z"
+    "lastLiveAt": "2026-12-15T12:55:00.629Z"
   },
   {
     "roomId": "7719499759022623509",
@@ -1125,7 +1127,7 @@
     "status": "live",
     "name": "愛乃宮ゆめ",
     "title": "【雑談】ゆるふわかわいいグッズがでたぞ～！",
-    "lastLiveAt": "2026-12-15T12:39:57.110Z"
+    "lastLiveAt": "2026-12-15T12:54:44.218Z"
   },
   {
     "roomId": "7719500596156599047",
@@ -1137,7 +1139,7 @@
     "status": "live",
     "name": "猫乃間うと",
     "title": "投票イベント",
-    "lastLiveAt": "2026-12-15T12:40:48.804Z"
+    "lastLiveAt": "2026-12-15T12:55:41.687Z"
   },
   {
     "roomId": "7719507788259003144",
@@ -1149,6 +1151,6 @@
     "status": "live",
     "name": "無月いお",
     "title": "段位戦＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-15T12:40:37.310Z"
+    "lastLiveAt": "2026-12-15T12:55:28.859Z"
   }
 ]

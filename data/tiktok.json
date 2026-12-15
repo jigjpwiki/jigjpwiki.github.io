@@ -1101,11 +1101,13 @@
     "title": "ざっつだぁぁぁあん",
     "date": "2026-12-15T07:50:24.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@mayo_yunagi/live",
+    "url": "https://www.tiktok.com/@mayo_yunagi",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T10:09:14.003Z",
+    "endedNotAfter": "2026-12-15T10:24:44.271Z"
   },
   {
     "name": "鈴木沙透",

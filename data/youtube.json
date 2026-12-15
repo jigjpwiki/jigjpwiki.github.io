@@ -1645,7 +1645,7 @@
     "date": "2026-12-14T13:01:22.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/wSrUasEj5Vc/mqdefault.jpg?v=6b1fdbad",
+    "thumbnail": "https://i.ytimg.com/vi/wSrUasEj5Vc/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=wSrUasEj5Vc"
   },
@@ -1669,7 +1669,7 @@
     "date": "2026-12-14T13:07:07.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/uu03bTxDTLY/mqdefault.jpg?v=6b1fe7ca",
+    "thumbnail": "https://i.ytimg.com/vi/uu03bTxDTLY/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/YuJRsXSyHIynSK5aH1253OBr92rKWvJFTLtED75w2KOY8dyS2DczAFECSGdeC4XV4D_Y_MYh=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=uu03bTxDTLY"
   },
@@ -1960,6 +1960,18 @@
     "thumbnail": "https://i.ytimg.com/vi/wA_d8QhXzUY/mqdefault.jpg?v=6b200fcf",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=wA_d8QhXzUY"
+  },
+  {
+    "videoId": "MjUoplJ-L4k",
+    "name": "夕凪万夜",
+    "youtubeid": "UCJLYktDEOak1rSOGRVRKlLQ",
+    "title": "【#白銀の城  ＃2】完全初見２日目！ストーリー進めたり探索したい！ってかめっちゃおもろいこのゲーム【パレデミア学園/夕凪万夜】",
+    "date": "2026-12-15T04:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/MjUoplJ-L4k/mqdefault.jpg?v=6b20b0c0",
+    "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=MjUoplJ-L4k"
   },
   {
     "videoId": "eyLifSILzuY",

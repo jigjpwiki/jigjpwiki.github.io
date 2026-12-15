@@ -1149,5 +1149,31 @@
     "url": "https://www.tiktok.com/@nagi_tsuyukusa/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "夏凪はつみ",
+    "tiktokid": "natsunagi823",
+    "roomId": "7719486582033632021",
+    "title": "Lets Go LIVE!",
+    "date": "2026-12-15T11:11:38.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "犬丸なでこ",
+    "tiktokid": "nadeko_inumaru",
+    "roomId": "7719487291718273810",
+    "title": "すたさん(*^_^*)",
+    "date": "2026-12-15T11:14:02.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

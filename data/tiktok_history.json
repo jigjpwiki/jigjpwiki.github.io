@@ -1059,7 +1059,7 @@
     "status": "live",
     "name": "天透あわ",
     "title": "雑談",
-    "lastLiveAt": "2026-12-15T11:09:31.224Z"
+    "lastLiveAt": "2026-12-15T11:24:28.664Z"
   },
   {
     "roomId": "7719483598457473844",
@@ -1071,6 +1071,30 @@
     "status": "live",
     "name": "露草なぎ",
     "title": "投票イベントはじまりました！",
-    "lastLiveAt": "2026-12-15T11:11:17.740Z"
+    "lastLiveAt": "2026-12-15T11:26:13.076Z"
+  },
+  {
+    "roomId": "7719486582033632021",
+    "tiktokid": "natsunagi823",
+    "talentId": "tal-000029",
+    "firstSeenAt": "2026-12-15T11:24:12.422Z",
+    "date": "2026-12-15T11:11:38.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "夏凪はつみ",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-15T11:24:12.422Z"
+  },
+  {
+    "roomId": "7719487291718273810",
+    "tiktokid": "nadeko_inumaru",
+    "talentId": "tal-000060",
+    "firstSeenAt": "2026-12-15T11:25:27.827Z",
+    "date": "2026-12-15T11:14:02.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "犬丸なでこ",
+    "title": "すたさん(*^_^*)",
+    "lastLiveAt": "2026-12-15T11:25:27.827Z"
   }
 ]

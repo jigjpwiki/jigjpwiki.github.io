@@ -989,7 +989,7 @@
     "status": "live",
     "name": "無月いお",
     "title": "新スケジュール１日目＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-15T04:55:39.318Z"
+    "lastLiveAt": "2026-12-15T05:10:25.682Z"
   },
   {
     "roomId": "7719362455113796370",
@@ -1004,5 +1004,17 @@
     "lastLiveAt": "2026-12-15T03:39:31.885Z",
     "endedNotBefore": "2026-12-15T03:39:31.885Z",
     "endedNotAfter": "2026-12-15T03:54:05.247Z"
+  },
+  {
+    "roomId": "7719392753762716423",
+    "tiktokid": "satoridoushita",
+    "talentId": "tal-000028",
+    "firstSeenAt": "2026-12-15T05:09:12.285Z",
+    "date": "2026-12-15T05:07:06.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "堂下さとり",
+    "title": "事務所投票イベント！",
+    "lastLiveAt": "2026-12-15T05:09:12.285Z"
   }
 ]

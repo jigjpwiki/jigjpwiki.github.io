@@ -1059,6 +1059,18 @@
     "status": "live",
     "name": "天透あわ",
     "title": "雑談",
-    "lastLiveAt": "2026-12-15T10:54:27.608Z"
+    "lastLiveAt": "2026-12-15T11:09:31.224Z"
+  },
+  {
+    "roomId": "7719483598457473844",
+    "tiktokid": "nagi_tsuyukusa",
+    "talentId": "tal-000077",
+    "firstSeenAt": "2026-12-15T11:11:17.740Z",
+    "date": "2026-12-15T10:59:56.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "露草なぎ",
+    "title": "投票イベントはじまりました！",
+    "lastLiveAt": "2026-12-15T11:11:17.740Z"
   }
 ]

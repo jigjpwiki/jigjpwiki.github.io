@@ -1136,5 +1136,18 @@
     "url": "https://www.tiktok.com/@amatoawa/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "露草なぎ",
+    "tiktokid": "nagi_tsuyukusa",
+    "roomId": "7719483598457473844",
+    "title": "投票イベントはじまりました！",
+    "date": "2026-12-15T10:59:56.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nagi_tsuyukusa/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

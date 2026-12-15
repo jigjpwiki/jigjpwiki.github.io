@@ -1280,11 +1280,12 @@
     "firstSeenAt": "2026-12-15T22:10:28.845Z",
     "date": "2026-12-15T21:59:42.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "犬丸なでこ",
     "title": "おはよう(*^_^*)",
     "lastLiveAt": "2026-12-15T22:40:59.374Z",
-    "firstOfflineAt": "2026-12-15T23:10:24.436Z"
+    "endedNotBefore": "2026-12-15T22:40:59.374Z",
+    "endedNotAfter": "2026-12-15T23:10:24.436Z"
   },
   {
     "roomId": "7719653962835626804",
@@ -1296,7 +1297,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "水曜日のおはよう【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-15T23:10:45.176Z"
+    "lastLiveAt": "2026-12-15T23:25:51.733Z"
   },
   {
     "roomId": "7719654187100949256",
@@ -1305,11 +1306,12 @@
     "firstSeenAt": "2026-12-15T22:09:03.256Z",
     "date": "2026-12-15T22:01:19.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
     "lastLiveAt": "2026-12-15T22:39:41.002Z",
-    "firstOfflineAt": "2026-12-15T23:09:04.751Z"
+    "endedNotBefore": "2026-12-15T22:39:41.002Z",
+    "endedNotAfter": "2026-12-15T23:09:04.751Z"
   },
   {
     "roomId": "7719668314054413077",
@@ -1321,6 +1323,18 @@
     "status": "live",
     "name": "天堂ライラ",
     "title": "【#朝活】今日も元気におはよう！",
-    "lastLiveAt": "2026-12-15T23:09:24.676Z"
+    "lastLiveAt": "2026-12-15T23:24:30.032Z"
+  },
+  {
+    "roomId": "7719671030788279046",
+    "tiktokid": "natsunagi823",
+    "talentId": "tal-000029",
+    "firstSeenAt": "2026-12-15T23:24:19.322Z",
+    "date": "2026-12-15T23:08:20.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "夏凪はつみ",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-15T23:24:19.322Z"
   }
 ]

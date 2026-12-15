@@ -1146,11 +1146,13 @@
     "title": "おはよう(*^_^*)",
     "date": "2026-12-15T21:59:42.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "url": "https://www.tiktok.com/@nadeko_inumaru",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T22:40:59.374Z",
+    "endedNotAfter": "2026-12-15T23:10:24.436Z"
   },
   {
     "name": "花晴りら",
@@ -1172,11 +1174,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-15T22:01:19.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T22:39:41.002Z",
+    "endedNotAfter": "2026-12-15T23:09:04.751Z"
   },
   {
     "name": "天堂ライラ",
@@ -1188,6 +1192,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "夏凪はつみ",
+    "tiktokid": "natsunagi823",
+    "roomId": "7719671030788279046",
+    "title": "Lets Go LIVE!",
+    "date": "2026-12-15T23:08:20.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@natsunagi823/live",
     "channelIcon": "",
     "thumbnail": ""
   }

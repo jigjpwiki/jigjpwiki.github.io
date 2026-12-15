@@ -1136,5 +1136,44 @@
     "url": "https://www.tiktok.com/@unaunasakura/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "犬丸なでこ",
+    "tiktokid": "nadeko_inumaru",
+    "roomId": "7719653603942337298",
+    "title": "おはよう(*^_^*)",
+    "date": "2026-12-15T21:59:42.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "花晴りら",
+    "tiktokid": "hanaharelila",
+    "roomId": "7719653962835626804",
+    "title": "水曜日のおはよう【パレデミア学園】#雑談 #新人Vtuber",
+    "date": "2026-12-15T22:00:19.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "冬星れんこん",
+    "tiktokid": "huyuboshi.renkon",
+    "roomId": "7719654187100949256",
+    "title": "Lets Go LIVE!",
+    "date": "2026-12-15T22:01:19.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

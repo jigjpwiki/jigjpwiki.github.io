@@ -1114,10 +1114,12 @@
     "title": "雑談",
     "date": "2026-12-15T08:01:49.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@seabass_sugar/live",
+    "url": "https://www.tiktok.com/@seabass_sugar",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T08:55:54.964Z",
+    "endedNotAfter": "2026-12-15T09:11:10.905Z"
   }
 ]

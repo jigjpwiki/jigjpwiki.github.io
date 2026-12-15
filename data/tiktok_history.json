@@ -1031,7 +1031,7 @@
     "status": "live",
     "name": "夕凪万夜",
     "title": "ざっつだぁぁぁあん",
-    "lastLiveAt": "2026-12-15T09:09:36.152Z"
+    "lastLiveAt": "2026-12-15T09:24:28.892Z"
   },
   {
     "roomId": "7719437879734618881",
@@ -1040,10 +1040,11 @@
     "firstSeenAt": "2026-12-15T08:10:51.693Z",
     "date": "2026-12-15T08:01:49.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "鈴木沙透",
     "title": "雑談",
     "lastLiveAt": "2026-12-15T08:55:54.964Z",
-    "firstOfflineAt": "2026-12-15T09:11:10.905Z"
+    "endedNotBefore": "2026-12-15T08:55:54.964Z",
+    "endedNotAfter": "2026-12-15T09:11:10.905Z"
   }
 ]

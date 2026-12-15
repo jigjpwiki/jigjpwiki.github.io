@@ -958,11 +958,12 @@
     "firstSeenAt": "2026-12-14T22:11:13.658Z",
     "date": "2026-12-14T22:00:36.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "花晴りら",
     "title": "火曜日のおはよう【パレデミア学園】#雑談 #新人Vtuber",
     "lastLiveAt": "2026-12-14T23:55:51.304Z",
-    "firstOfflineAt": "2026-12-15T00:11:00.016Z"
+    "endedNotBefore": "2026-12-14T23:55:51.304Z",
+    "endedNotAfter": "2026-12-15T00:11:00.016Z"
   },
   {
     "roomId": "7719297003092052742",
@@ -974,6 +975,6 @@
     "status": "live",
     "name": "天堂ライラ",
     "title": "【#朝活】今日も元気におはよう！",
-    "lastLiveAt": "2026-12-15T00:09:37.776Z"
+    "lastLiveAt": "2026-12-15T00:24:40.929Z"
   }
 ]

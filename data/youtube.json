@@ -1734,18 +1734,6 @@
     "url": "https://www.youtube.com/watch?v=-S13cEO9nRQ"
   },
   {
-    "videoId": "kxIvrLq2ljs",
-    "name": "香桜あんにん",
-    "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
-    "title": "【寝落ちにどうぞ】 おっとり癒しボイスのスローライフ ほの暮しの庭 #あんにんたいむ #208【パレデミア学園/香桜あんにん/＃新人VTuber】",
-    "date": "2026-12-14T17:12:07.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/kxIvrLq2ljs/mqdefault.jpg?v=6b202367",
-    "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=kxIvrLq2ljs"
-  },
-  {
     "videoId": "MQSqVVxttco",
     "name": "汐月永遠",
     "youtubeid": "UCCCm2ueQtW3mYUMB7Excq8g",
@@ -2099,7 +2087,7 @@
     "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
     "title": "【チャンネル登録者5700人目指す】本当に必要なのは才能か、努力か。みんなの意見を教えて！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
     "date": "2026-12-15T11:34:31.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/E_CK8PHJb2c/mqdefault.jpg?v=6b212506",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
@@ -2111,7 +2099,7 @@
     "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
     "title": "【雑談】目指せ1位✨今日から始まる投票イベントについてお話しする！！【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
     "date": "2026-12-15T12:01:58.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/aIptV5hgre8/mqdefault.jpg?v=6b210bf7",
     "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
@@ -2230,12 +2218,24 @@
     "name": "牡丹雪",
     "youtubeid": "UCl-qrfygvCjyA_lMR5lJzig",
     "title": "【 #雑談 】学内イベが始まりました！投票イベント決起会だっ！！ 【 牡丹雪 / #パレデミア学園 】#牡丹の雪宿り",
-    "date": "2026-12-15T13:30:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-15T13:30:21.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/GThTbpM64UU/mqdefault.jpg?v=6b2136a2",
     "channelIcon": "https://yt3.ggpht.com/K9NG8yMDYt1GGoQjhc9c-XEBm1PxGVkEhIQxos6ODhB_pk5HpUvETjUOe5LLkzzJ3biot_nWwQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=GThTbpM64UU"
+  },
+  {
+    "videoId": "kxIvrLq2ljs",
+    "name": "香桜あんにん",
+    "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
+    "title": "【純度100％雑談】 あんにんに清き一票を！投票イベント始まりました！ #あんにんたいむ #209【パレデミア学園/香桜あんにん/＃新人VTuber】",
+    "date": "2026-12-15T13:38:48.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/kxIvrLq2ljs/mqdefault.jpg?v=6b2140b2",
+    "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=kxIvrLq2ljs"
   },
   {
     "videoId": "Cue2TL6XQfA",

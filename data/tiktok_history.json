@@ -1115,7 +1115,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-15T12:55:00.629Z"
+    "lastLiveAt": "2026-12-15T13:10:42.821Z"
   },
   {
     "roomId": "7719499759022623509",
@@ -1127,7 +1127,7 @@
     "status": "live",
     "name": "愛乃宮ゆめ",
     "title": "【雑談】ゆるふわかわいいグッズがでたぞ～！",
-    "lastLiveAt": "2026-12-15T12:54:44.218Z"
+    "lastLiveAt": "2026-12-15T13:10:27.742Z"
   },
   {
     "roomId": "7719500596156599047",
@@ -1139,7 +1139,7 @@
     "status": "live",
     "name": "猫乃間うと",
     "title": "投票イベント",
-    "lastLiveAt": "2026-12-15T12:55:41.687Z"
+    "lastLiveAt": "2026-12-15T13:11:21.650Z"
   },
   {
     "roomId": "7719507788259003144",
@@ -1151,6 +1151,42 @@
     "status": "live",
     "name": "無月いお",
     "title": "段位戦＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-15T12:55:28.859Z"
+    "lastLiveAt": "2026-12-15T13:11:09.418Z"
+  },
+  {
+    "roomId": "7719515842476165896",
+    "tiktokid": "minagi_ruu",
+    "talentId": "tal-000051",
+    "firstSeenAt": "2026-12-15T13:10:48.874Z",
+    "date": "2026-12-15T13:04:28.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "水凪るぅ",
+    "title": "新グッズ",
+    "lastLiveAt": "2026-12-15T13:10:48.874Z"
+  },
+  {
+    "roomId": "7719516282773015303",
+    "tiktokid": "aiue_ohana",
+    "talentId": "tal-000043",
+    "firstSeenAt": "2026-12-15T13:10:24.399Z",
+    "date": "2026-12-15T13:06:17.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "愛上オハナ",
+    "title": "【雑談】グッズが出ましたのだ！？！？！？【パレデミア学園】",
+    "lastLiveAt": "2026-12-15T13:10:24.399Z"
+  },
+  {
+    "roomId": "7719516238413712149",
+    "tiktokid": "hidukirosebraid",
+    "talentId": "tal-000066",
+    "firstSeenAt": "2026-12-15T13:11:30.409Z",
+    "date": "2026-12-15T13:06:28.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "緋月・ローズ・ブレイド",
+    "title": "メンヘラって言われました",
+    "lastLiveAt": "2026-12-15T13:11:30.409Z"
   }
 ]

@@ -1235,5 +1235,44 @@
     "url": "https://www.tiktok.com/@62ki_10/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7719515842476165896",
+    "title": "新グッズ",
+    "date": "2026-12-15T13:04:28.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "愛上オハナ",
+    "tiktokid": "aiue_ohana",
+    "roomId": "7719516282773015303",
+    "title": "【雑談】グッズが出ましたのだ！？！？！？【パレデミア学園】",
+    "date": "2026-12-15T13:06:17.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@aiue_ohana/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "緋月・ローズ・ブレイド",
+    "tiktokid": "hidukirosebraid",
+    "roomId": "7719516238413712149",
+    "title": "メンヘラって言われました",
+    "date": "2026-12-15T13:06:28.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

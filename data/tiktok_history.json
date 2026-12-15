@@ -1056,11 +1056,12 @@
     "firstSeenAt": "2026-12-15T10:09:27.707Z",
     "date": "2026-12-15T09:59:33.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "天透あわ",
     "title": "雑談",
     "lastLiveAt": "2026-12-15T11:39:58.731Z",
-    "firstOfflineAt": "2026-12-15T12:09:28.698Z"
+    "endedNotBefore": "2026-12-15T11:39:58.731Z",
+    "endedNotAfter": "2026-12-15T12:09:28.698Z"
   },
   {
     "roomId": "7719483598457473844",
@@ -1072,7 +1073,8 @@
     "status": "live",
     "name": "露草なぎ",
     "title": "投票イベントはじまりました！",
-    "lastLiveAt": "2026-12-15T12:11:17.883Z"
+    "lastLiveAt": "2026-12-15T12:11:17.883Z",
+    "firstOfflineAt": "2026-12-15T12:41:24.645Z"
   },
   {
     "roomId": "7719486582033632021",
@@ -1081,11 +1083,12 @@
     "firstSeenAt": "2026-12-15T11:24:12.422Z",
     "date": "2026-12-15T11:11:38.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
     "lastLiveAt": "2026-12-15T11:39:42.931Z",
-    "firstOfflineAt": "2026-12-15T12:09:12.055Z"
+    "endedNotBefore": "2026-12-15T11:39:42.931Z",
+    "endedNotAfter": "2026-12-15T12:09:12.055Z"
   },
   {
     "roomId": "7719487291718273810",
@@ -1097,7 +1100,8 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "すたさん(*^_^*)",
-    "lastLiveAt": "2026-12-15T12:10:30.893Z"
+    "lastLiveAt": "2026-12-15T12:10:30.893Z",
+    "firstOfflineAt": "2026-12-15T12:40:42.689Z"
   },
   {
     "roomId": "7719492667000883969",
@@ -1109,7 +1113,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-15T12:10:00.942Z"
+    "lastLiveAt": "2026-12-15T12:40:10.821Z"
   },
   {
     "roomId": "7719499759022623509",
@@ -1121,7 +1125,7 @@
     "status": "live",
     "name": "愛乃宮ゆめ",
     "title": "【雑談】ゆるふわかわいいグッズがでたぞ～！",
-    "lastLiveAt": "2026-12-15T12:09:46.248Z"
+    "lastLiveAt": "2026-12-15T12:39:57.110Z"
   },
   {
     "roomId": "7719500596156599047",
@@ -1133,6 +1137,18 @@
     "status": "live",
     "name": "猫乃間うと",
     "title": "投票イベント",
-    "lastLiveAt": "2026-12-15T12:10:37.238Z"
+    "lastLiveAt": "2026-12-15T12:40:48.804Z"
+  },
+  {
+    "roomId": "7719507788259003144",
+    "tiktokid": "62ki_10",
+    "talentId": "tal-000058",
+    "firstSeenAt": "2026-12-15T12:40:37.310Z",
+    "date": "2026-12-15T12:33:04.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "無月いお",
+    "title": "段位戦＃寝落ち＃パレデミア学園#低音女子",
+    "lastLiveAt": "2026-12-15T12:40:37.310Z"
   }
 ]

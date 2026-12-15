@@ -1131,11 +1131,13 @@
     "title": "雑談",
     "date": "2026-12-15T09:59:33.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@amatoawa/live",
+    "url": "https://www.tiktok.com/@amatoawa",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T11:39:58.731Z",
+    "endedNotAfter": "2026-12-15T12:09:28.698Z"
   },
   {
     "name": "露草なぎ",
@@ -1157,11 +1159,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-15T11:11:38.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "url": "https://www.tiktok.com/@natsunagi823",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-15T11:39:42.931Z",
+    "endedNotAfter": "2026-12-15T12:09:12.055Z"
   },
   {
     "name": "犬丸なでこ",
@@ -1212,6 +1216,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@nekonoma_uto/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "無月いお",
+    "tiktokid": "62ki_10",
+    "roomId": "7719507788259003144",
+    "title": "段位戦＃寝落ち＃パレデミア学園#低音女子",
+    "date": "2026-12-15T12:33:04.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@62ki_10/live",
     "channelIcon": "",
     "thumbnail": ""
   }

@@ -1279,7 +1279,7 @@
     "date": "2026-12-16T02:59:31.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/c_t_LdoblTI/mqdefault.jpg?v=6b21fd18",
+    "thumbnail": "https://i.ytimg.com/vi/c_t_LdoblTI/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=c_t_LdoblTI"
   },
@@ -1599,7 +1599,7 @@
     "date": "2026-12-16T13:02:22.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/MNjWR6_blNU/mqdefault.jpg?v=6b228391",
+    "thumbnail": "https://i.ytimg.com/vi/MNjWR6_blNU/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=MNjWR6_blNU",
     "descriptionPartnerIds": [
@@ -1769,6 +1769,18 @@
     "thumbnail": "https://i.ytimg.com/vi/CYOGf7QVv1k/mqdefault.jpg?v=6b22aeca",
     "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=CYOGf7QVv1k"
+  },
+  {
+    "videoId": "wx13B0e391E",
+    "name": "天辻ゆらぐ",
+    "youtubeid": "UCeOFQCn_QZJMTszlRYRg3rQ",
+    "title": "【 #雑談 #歌枠】初見さん◎クリスマスグッズ販売開始＆投票イベント開始！【天辻ゆらぐ/パレデミア学園】 #新人Vtuber #ゆらぐっどたいむ",
+    "date": "2026-12-16T16:49:54.000Z",
+    "status": "archive",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/wx13B0e391E/mqdefault.jpg?v=6b22bbb8",
+    "channelIcon": "https://yt3.ggpht.com/Am7YiPKV2mx_EEJ8AGa3NXbU8sHgrB6sX4AnL75tKxTJq2MtA18t3NVK3S9-h6d3UKZHy7Bh=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=wx13B0e391E"
   },
   {
     "videoId": "ywxa-g7LXUM",

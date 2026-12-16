@@ -1952,7 +1952,7 @@
     "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
     "title": "コーヒー飲みながら話さない？《#パレデミア学園》#雑談#新人VTuber#vtuber#縦型Live#初見さん大歓迎#低音女子",
     "date": "2026-12-16T03:02:19.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/NQ7i7n3tZS0/mqdefault.jpg?v=6b214baf",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
@@ -1966,7 +1966,7 @@
     "date": "2026-12-16T03:05:26.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/1Ym4m0x5-1M/mqdefault.jpg?v=6b21fc70",
+    "thumbnail": "https://i.ytimg.com/vi/1Ym4m0x5-1M/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=1Ym4m0x5-1M"
   },
@@ -2047,6 +2047,21 @@
     ]
   },
   {
+    "videoId": "3GNX7BLB4H8",
+    "name": "瀬奈りるか",
+    "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
+    "title": "【Japanese Ramen Simulator】２度目のラーメン屋さんは後輩と🎶初めての先輩後輩コラボ！かっこいい姿を見せたい！🍜✨【パレデミア学園】 ＃せなりるライブ",
+    "date": "2026-12-16T13:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/3GNX7BLB4H8/mqdefault.jpg?v=6b2227a2",
+    "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=3GNX7BLB4H8",
+    "descriptionPartnerIds": [
+      "tal-000060"
+    ]
+  },
+  {
     "videoId": "TiwNIxIYWpY",
     "name": "愛上オハナ",
     "youtubeid": "UCwxQdxFJW67WGv-s5_z030w",
@@ -2105,6 +2120,18 @@
     "thumbnail": "https://i.ytimg.com/vi/yaV-BkEkjtM/mqdefault.jpg?v=6b1eb3f3",
     "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=yaV-BkEkjtM"
+  },
+  {
+    "videoId": "JcznRqEdklM",
+    "name": "銘兎目あう",
+    "youtubeid": "UCpr-9ssUUgSb0EpDA8bRuTA",
+    "title": "【NowLoadingが終わらない】ゲームを始めるには、まずゲームデータをローディング...！？🎮🐰【#銘兎目あう/#ぷろのゔぁ】 #VTuber",
+    "date": "2026-12-20T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/JcznRqEdklM/mqdefault.jpg?v=6b221036",
+    "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=JcznRqEdklM"
   },
   {
     "videoId": "rlz-U-bYt4M",

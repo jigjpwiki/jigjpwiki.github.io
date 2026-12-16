@@ -1191,11 +1191,13 @@
     "title": "【#朝活】今日も元気におはよう！",
     "date": "2026-12-15T22:57:15.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "url": "https://www.tiktok.com/@tendo_lyra",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T00:39:34.625Z",
+    "endedNotAfter": "2026-12-16T00:54:18.423Z"
   },
   {
     "name": "夏凪はつみ",

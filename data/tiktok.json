@@ -1334,5 +1334,31 @@
     "url": "https://www.tiktok.com/@nadeko_inumaru/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "天透あわ",
+    "tiktokid": "amatoawa",
+    "roomId": "7719901517499878150",
+    "title": "ねおちほのぐらし",
+    "date": "2026-12-16T14:00:48.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@amatoawa/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "桜雲ほわり",
+    "tiktokid": "ouun_howari",
+    "roomId": "7719903626805758740",
+    "title": "【もぐもぐ雑談】マック新作グラコロ！味見雑談🍔",
+    "date": "2026-12-16T14:09:37.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@ouun_howari/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

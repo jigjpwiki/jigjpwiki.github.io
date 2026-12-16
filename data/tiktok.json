@@ -838,11 +838,13 @@
     "title": "【ゆる雑談】冬だ！新グッズだ！雑談🌸",
     "date": "2026-12-16T14:09:37.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@ouun_howari/live",
+    "url": "https://www.tiktok.com/@ouun_howari",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T15:25:09.601Z",
+    "endedNotAfter": "2026-12-16T15:40:08.743Z"
   },
   {
     "name": "夕凪万夜",

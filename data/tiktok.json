@@ -857,11 +857,13 @@
     "title": "ざっつだぁぁぁあん",
     "date": "2026-12-16T14:32:44.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@mayo_yunagi/live",
+    "url": "https://www.tiktok.com/@mayo_yunagi",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T17:09:50.480Z",
+    "endedNotAfter": "2026-12-16T17:24:25.099Z"
   },
   {
     "name": "香桜あんにん",

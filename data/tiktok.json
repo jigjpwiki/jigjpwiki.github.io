@@ -782,11 +782,13 @@
     "title": "【#歌枠】昭和の名曲",
     "date": "2026-12-16T13:06:29.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T14:55:19.882Z",
+    "endedNotAfter": "2026-12-16T15:10:06.582Z"
   },
   {
     "name": "堂下さとり",
@@ -874,7 +876,7 @@
     "name": "銀河キララ",
     "tiktokid": "kirara_ginga",
     "roomId": "7719918814540565255",
-    "title": "CASE 25:夜のおやつっていつもより美味しく感じるよね！？",
+    "title": "CASE 26;好きな食べ物って毎日食べたいよね",
     "date": "2026-12-16T15:08:17.000Z",
     "timeBasis": "room_created",
     "status": "live",

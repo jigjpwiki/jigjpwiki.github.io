@@ -1290,11 +1290,13 @@
     "title": "【#雑談】#初見さん大歓迎 ◎",
     "date": "2026-12-16T13:01:59.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@parerapbcc1",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T13:41:41.314Z",
+    "endedNotAfter": "2026-12-16T14:11:19.179Z"
   },
   {
     "name": "水凪るぅ",
@@ -1352,12 +1354,38 @@
     "name": "桜雲ほわり",
     "tiktokid": "ouun_howari",
     "roomId": "7719903626805758740",
-    "title": "【もぐもぐ雑談】マック新作グラコロ！味見雑談🍔",
+    "title": "【ゆる雑談】冬だ！新グッズだ！雑談🌸",
     "date": "2026-12-16T14:09:37.000Z",
     "timeBasis": "room_created",
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@ouun_howari/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "夕凪万夜",
+    "tiktokid": "mayo_yunagi",
+    "roomId": "7719909676041292552",
+    "title": "ざっつだぁぁぁあん",
+    "date": "2026-12-16T14:32:44.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@mayo_yunagi/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "香桜あんにん",
+    "tiktokid": "annin_kosakura",
+    "roomId": "7719909749433240327",
+    "title": "ゆる雑",
+    "date": "2026-12-16T14:33:08.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@annin_kosakura/live",
     "channelIcon": "",
     "thumbnail": ""
   }

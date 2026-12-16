@@ -1381,7 +1381,8 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-16T14:10:02.991Z"
+    "lastLiveAt": "2026-12-16T14:10:02.991Z",
+    "firstOfflineAt": "2026-12-16T14:40:32.648Z"
   },
   {
     "roomId": "7719869950854187782",
@@ -1393,7 +1394,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "森の洋館殲滅～✨朝までマイクラ配信",
-    "lastLiveAt": "2026-12-16T14:11:02.943Z"
+    "lastLiveAt": "2026-12-16T14:41:32.363Z"
   },
   {
     "roomId": "7719885878588803892",
@@ -1405,7 +1406,7 @@
     "status": "live",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
-    "lastLiveAt": "2026-12-16T14:10:51.091Z"
+    "lastLiveAt": "2026-12-16T14:41:21.028Z"
   },
   {
     "roomId": "7719886298978192135",
@@ -1414,11 +1415,12 @@
     "firstSeenAt": "2026-12-16T13:11:51.607Z",
     "date": "2026-12-16T13:01:59.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雪紫誉",
     "title": "【#雑談】#初見さん大歓迎 ◎",
     "lastLiveAt": "2026-12-16T13:41:41.314Z",
-    "firstOfflineAt": "2026-12-16T14:11:19.179Z"
+    "endedNotBefore": "2026-12-16T13:41:41.314Z",
+    "endedNotAfter": "2026-12-16T14:11:19.179Z"
   },
   {
     "roomId": "7719887412511509266",
@@ -1430,7 +1432,7 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "【#歌枠】昭和の名曲",
-    "lastLiveAt": "2026-12-16T14:10:10.245Z"
+    "lastLiveAt": "2026-12-16T14:40:39.598Z"
   },
   {
     "roomId": "7719888497322003220",
@@ -1442,7 +1444,7 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
-    "lastLiveAt": "2026-12-16T14:09:11.267Z"
+    "lastLiveAt": "2026-12-16T14:39:41.653Z"
   },
   {
     "roomId": "7719888957143517959",
@@ -1454,7 +1456,8 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "らーめんコラボ(*^_^*)",
-    "lastLiveAt": "2026-12-16T14:10:35.329Z"
+    "lastLiveAt": "2026-12-16T14:10:35.329Z",
+    "firstOfflineAt": "2026-12-16T14:41:07.470Z"
   },
   {
     "roomId": "7719901517499878150",
@@ -1466,7 +1469,7 @@
     "status": "live",
     "name": "天透あわ",
     "title": "ねおちほのぐらし",
-    "lastLiveAt": "2026-12-16T14:09:30.895Z"
+    "lastLiveAt": "2026-12-16T14:40:03.383Z"
   },
   {
     "roomId": "7719903626805758740",
@@ -1477,7 +1480,31 @@
     "timeBasis": "room_created",
     "status": "live",
     "name": "桜雲ほわり",
-    "title": "【もぐもぐ雑談】マック新作グラコロ！味見雑談🍔",
-    "lastLiveAt": "2026-12-16T14:10:06.737Z"
+    "title": "【ゆる雑談】冬だ！新グッズだ！雑談🌸",
+    "lastLiveAt": "2026-12-16T14:40:36.226Z"
+  },
+  {
+    "roomId": "7719909676041292552",
+    "tiktokid": "mayo_yunagi",
+    "talentId": "tal-000030",
+    "firstSeenAt": "2026-12-16T14:39:48.688Z",
+    "date": "2026-12-16T14:32:44.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "夕凪万夜",
+    "title": "ざっつだぁぁぁあん",
+    "lastLiveAt": "2026-12-16T14:39:48.688Z"
+  },
+  {
+    "roomId": "7719909749433240327",
+    "tiktokid": "annin_kosakura",
+    "talentId": "tal-000080",
+    "firstSeenAt": "2026-12-16T14:42:02.240Z",
+    "date": "2026-12-16T14:33:08.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "香桜あんにん",
+    "title": "ゆる雑",
+    "lastLiveAt": "2026-12-16T14:42:02.240Z"
   }
 ]

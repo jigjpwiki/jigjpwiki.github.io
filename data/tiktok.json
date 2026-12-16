@@ -919,10 +919,12 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-16T18:47:15.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T19:09:03.989Z",
+    "endedNotAfter": "2026-12-16T19:24:09.748Z"
   }
 ]

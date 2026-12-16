@@ -1243,5 +1243,31 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-16T10:09:04.582Z",
     "endedNotAfter": "2026-12-16T10:24:01.171Z"
+  },
+  {
+    "name": "桜庭羽奈",
+    "tiktokid": "unaunasakura",
+    "roomId": "7719862916215819060",
+    "title": "雑談＆歌枠",
+    "date": "2026-12-16T11:31:03.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7719869950854187782",
+    "title": "森の洋館殲滅～✨朝までマイクラ配信",
+    "date": "2026-12-16T11:58:27.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -1370,5 +1370,29 @@
     "lastLiveAt": "2026-12-16T10:09:04.582Z",
     "endedNotBefore": "2026-12-16T10:09:04.582Z",
     "endedNotAfter": "2026-12-16T10:24:01.171Z"
+  },
+  {
+    "roomId": "7719862916215819060",
+    "tiktokid": "unaunasakura",
+    "talentId": "tal-000049",
+    "firstSeenAt": "2026-12-16T12:10:17.281Z",
+    "date": "2026-12-16T11:31:03.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜庭羽奈",
+    "title": "雑談＆歌枠",
+    "lastLiveAt": "2026-12-16T12:10:17.281Z"
+  },
+  {
+    "roomId": "7719869950854187782",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-16T12:11:14.780Z",
+    "date": "2026-12-16T11:58:27.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "森の洋館殲滅～✨朝までマイクラ配信",
+    "lastLiveAt": "2026-12-16T12:11:14.780Z"
   }
 ]

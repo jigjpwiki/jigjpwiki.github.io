@@ -1577,7 +1577,8 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-16T22:10:38.147Z"
+    "lastLiveAt": "2026-12-16T22:10:38.147Z",
+    "firstOfflineAt": "2026-12-16T22:40:04.285Z"
   },
   {
     "roomId": "7720025275258751796",
@@ -1589,7 +1590,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "木曜日のおはよう【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-16T22:11:27.016Z"
+    "lastLiveAt": "2026-12-16T22:40:56.946Z"
   },
   {
     "roomId": "7720025298348575496",
@@ -1601,6 +1602,18 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "おはなで(*^_^*)",
-    "lastLiveAt": "2026-12-16T22:11:06.641Z"
+    "lastLiveAt": "2026-12-16T22:40:34.478Z"
+  },
+  {
+    "roomId": "7720029017383209746",
+    "tiktokid": "huyuboshi.renkon",
+    "talentId": "tal-000026",
+    "firstSeenAt": "2026-12-16T22:39:04.255Z",
+    "date": "2026-12-16T22:15:46.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "冬星れんこん",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-16T22:39:04.255Z"
   }
 ]

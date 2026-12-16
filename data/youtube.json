@@ -2019,18 +2019,6 @@
     "url": "https://www.youtube.com/watch?v=lLt9p1ZMkTg"
   },
   {
-    "videoId": "AGNvFE9upGI",
-    "name": "鬼多見アユム",
-    "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
-    "title": "【VCR STORY】ヘリでみんなの生活を支えます✨✨✨【鬼多見アユム🍊👹】",
-    "date": "2026-12-16T10:30:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/AGNvFE9upGI/mqdefault.jpg?v=6b219868",
-    "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=AGNvFE9upGI"
-  },
-  {
     "videoId": "rN0XTE3WhBQ",
     "name": "猫乃間うと",
     "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
@@ -2047,12 +2035,24 @@
     "name": "常磐カナメ",
     "youtubeid": "UCbNEgJIF_ADD9e8-q7SoxCg",
     "title": "【雑談】ひとりたびしてきたよ～！【パレプロ/常磐カナメ】",
-    "date": "2026-12-16T11:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-16T11:00:31.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/-kt-bZkb5UY/mqdefault.jpg?v=6b225bbd",
     "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=-kt-bZkb5UY"
+  },
+  {
+    "videoId": "AGNvFE9upGI",
+    "name": "鬼多見アユム",
+    "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
+    "title": "【VCR STORY】ヘリでみんなの生活を支えます✨✨✨【鬼多見アユム🍊👹】",
+    "date": "2026-12-16T11:05:47.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/AGNvFE9upGI/mqdefault.jpg?v=6b219868",
+    "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=AGNvFE9upGI"
   },
   {
     "videoId": "y6l6TCTScVk",

@@ -1690,7 +1690,7 @@
     "date": "2026-12-15T14:15:32.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/ur13nETIjRo/mqdefault.jpg?v=6b21474c",
+    "thumbnail": "https://i.ytimg.com/vi/ur13nETIjRo/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/eVD8Ygm7KVyh3dvWnyebfYlbYpD13ZYQ-Bos8WdR5LDE61A3svHVHCLEY-rM3IQgw9O4uvdd=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=ur13nETIjRo"
   },
@@ -1978,7 +1978,7 @@
     "date": "2026-12-16T03:59:17.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/P4Ezk5xTFGw/mqdefault.jpg?v=6b2207c6",
+    "thumbnail": "https://i.ytimg.com/vi/P4Ezk5xTFGw/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=P4Ezk5xTFGw"
   },
@@ -2000,11 +2000,23 @@
     "youtubeid": "UCy4tS4QJSyI-VOr9ImBEveg",
     "title": "【雑談♡】おはなししよう　冬星れんこん/パレデミア学園　#新人vtuber",
     "date": "2026-12-16T09:00:39.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/Xt6qJeQPdDY/mqdefault.jpg?v=6b224ab6",
     "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Xt6qJeQPdDY"
+  },
+  {
+    "videoId": "lLt9p1ZMkTg",
+    "name": "花晴りら",
+    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
+    "title": "【夜間警備】ホラゲ脱線アルバイト体験談：清掃員ピンクレディーさん【 花晴りら/パレデミア学園 】 #vtuber #新人vtuber #切り抜き",
+    "date": "2026-12-16T09:30:10.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/lLt9p1ZMkTg/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=lLt9p1ZMkTg"
   },
   {
     "videoId": "AGNvFE9upGI",
@@ -2017,6 +2029,30 @@
     "thumbnail": "https://i.ytimg.com/vi/AGNvFE9upGI/mqdefault.jpg?v=6b219868",
     "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=AGNvFE9upGI"
+  },
+  {
+    "videoId": "rN0XTE3WhBQ",
+    "name": "猫乃間うと",
+    "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
+    "title": "低身長が旅行に行くとこうなる #新人vtuber #低身長 #shorts",
+    "date": "2026-12-16T10:33:40.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/rN0XTE3WhBQ/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=rN0XTE3WhBQ"
+  },
+  {
+    "videoId": "-kt-bZkb5UY",
+    "name": "常磐カナメ",
+    "youtubeid": "UCbNEgJIF_ADD9e8-q7SoxCg",
+    "title": "【雑談】ひとりたびしてきたよ～！【パレプロ/常磐カナメ】",
+    "date": "2026-12-16T11:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/-kt-bZkb5UY/mqdefault.jpg?v=6b225bbd",
+    "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=-kt-bZkb5UY"
   },
   {
     "videoId": "y6l6TCTScVk",
@@ -2065,6 +2101,18 @@
     "thumbnail": "https://i.ytimg.com/vi/VXWPyh_FceE/mqdefault.jpg?v=6b2255dd",
     "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=VXWPyh_FceE"
+  },
+  {
+    "videoId": "-6VwecU8jv0",
+    "name": "花晴りら",
+    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
+    "title": "【 ソロPhasmophobia 】ぼっちで幽霊調査：お化けがいるなんて嘘ですよね？！【 花晴りら/パレデミア学園 】#れりライブ #新人vtuber",
+    "date": "2026-12-16T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/-6VwecU8jv0/mqdefault.jpg?v=6b225d20",
+    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=-6VwecU8jv0"
   },
   {
     "videoId": "mk4q34cLEwg",
@@ -2122,6 +2170,18 @@
     "url": "https://www.youtube.com/watch?v=bC52zgjcv3k"
   },
   {
+    "videoId": "O_WwxL-v6TM",
+    "name": "天透あわ",
+    "youtubeid": "UCXI0W_Os-BCIngpCb1YnOow",
+    "title": "【新グッズ】あわてんぼうサンタがクリスマスプレゼント紹介してくよ🎄🎁【天透あわ/パレデミア学園】",
+    "date": "2026-12-17T03:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/O_WwxL-v6TM/mqdefault.jpg?v=6b224522",
+    "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=O_WwxL-v6TM"
+  },
+  {
     "videoId": "TiwNIxIYWpY",
     "name": "愛上オハナ",
     "youtubeid": "UCwxQdxFJW67WGv-s5_z030w",
@@ -2132,6 +2192,18 @@
     "thumbnail": "https://i.ytimg.com/vi/TiwNIxIYWpY/mqdefault.jpg?v=6b215a8e",
     "channelIcon": "https://yt3.ggpht.com/neZ2Mw2PcuimtH172AaHAlm5eKk_O17aEJ8aMGhme708zPqxyZB6QhS89qzSt30uXnGLLbgdliw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=TiwNIxIYWpY"
+  },
+  {
+    "videoId": "rwK764BS9eU",
+    "name": "常磐カナメ",
+    "youtubeid": "UCbNEgJIF_ADD9e8-q7SoxCg",
+    "title": "ワンマンライブもうすぐ？！パレプロでティア表！【#パレプロ】",
+    "date": "2026-12-17T13:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/rwK764BS9eU/mqdefault.jpg?v=6b1f2ad1",
+    "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=rwK764BS9eU"
   },
   {
     "videoId": "ZFcRSLh2Z9c",

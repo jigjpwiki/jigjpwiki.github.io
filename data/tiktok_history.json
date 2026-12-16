@@ -1395,7 +1395,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "森の洋館殲滅～✨朝までマイクラ配信",
-    "lastLiveAt": "2026-12-16T18:40:53.703Z"
+    "lastLiveAt": "2026-12-16T18:55:55.916Z"
   },
   {
     "roomId": "7719885878588803892",
@@ -1449,7 +1449,7 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
-    "lastLiveAt": "2026-12-16T18:39:16.783Z"
+    "lastLiveAt": "2026-12-16T18:54:11.279Z"
   },
   {
     "roomId": "7719888957143517959",
@@ -1545,6 +1545,18 @@
     "status": "live",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
-    "lastLiveAt": "2026-12-16T18:39:32.445Z"
+    "lastLiveAt": "2026-12-16T18:54:27.380Z"
+  },
+  {
+    "roomId": "7719975185515825927",
+    "tiktokid": "huyuboshi.renkon",
+    "talentId": "tal-000026",
+    "firstSeenAt": "2026-12-16T18:54:05.236Z",
+    "date": "2026-12-16T18:47:15.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "冬星れんこん",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-16T18:54:05.236Z"
   }
 ]

@@ -827,11 +827,13 @@
     "title": "ねおちほのぐらし",
     "date": "2026-12-16T14:00:48.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@amatoawa/live",
+    "url": "https://www.tiktok.com/@amatoawa",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T16:10:11.403Z",
+    "endedNotAfter": "2026-12-16T16:24:43.425Z"
   },
   {
     "name": "桜雲ほわり",

@@ -1350,10 +1350,11 @@
     "firstSeenAt": "2026-12-16T04:11:02.483Z",
     "date": "2026-12-16T04:04:58.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "メサを平らにしちゃいましょうね～😊",
     "lastLiveAt": "2026-12-16T07:56:20.484Z",
-    "firstOfflineAt": "2026-12-16T08:10:57.146Z"
+    "endedNotBefore": "2026-12-16T07:56:20.484Z",
+    "endedNotAfter": "2026-12-16T08:10:57.146Z"
   }
 ]

@@ -1221,10 +1221,12 @@
     "title": "メサを平らにしちゃいましょうね～😊",
     "date": "2026-12-16T04:04:58.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T07:56:20.484Z",
+    "endedNotAfter": "2026-12-16T08:10:57.146Z"
   }
 ]

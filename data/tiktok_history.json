@@ -1381,7 +1381,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-16T13:10:37.337Z"
+    "lastLiveAt": "2026-12-16T13:25:19.638Z"
   },
   {
     "roomId": "7719869950854187782",
@@ -1393,7 +1393,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "森の洋館殲滅～✨朝までマイクラ配信",
-    "lastLiveAt": "2026-12-16T13:11:33.937Z"
+    "lastLiveAt": "2026-12-16T13:26:16.318Z"
   },
   {
     "roomId": "7719885878588803892",
@@ -1405,7 +1405,7 @@
     "status": "live",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
-    "lastLiveAt": "2026-12-16T13:11:21.823Z"
+    "lastLiveAt": "2026-12-16T13:26:05.242Z"
   },
   {
     "roomId": "7719886298978192135",
@@ -1417,7 +1417,7 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-16T13:11:51.607Z"
+    "lastLiveAt": "2026-12-16T13:26:32.492Z"
   },
   {
     "roomId": "7719887412511509266",
@@ -1429,6 +1429,30 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "【#歌枠】昭和の名曲",
-    "lastLiveAt": "2026-12-16T13:10:43.207Z"
+    "lastLiveAt": "2026-12-16T13:25:25.448Z"
+  },
+  {
+    "roomId": "7719888497322003220",
+    "tiktokid": "satoridoushita",
+    "talentId": "tal-000028",
+    "firstSeenAt": "2026-12-16T13:24:30.599Z",
+    "date": "2026-12-16T13:10:48.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "堂下さとり",
+    "title": "事務所投票イベント！",
+    "lastLiveAt": "2026-12-16T13:24:30.599Z"
+  },
+  {
+    "roomId": "7719888957143517959",
+    "tiktokid": "nadeko_inumaru",
+    "talentId": "tal-000060",
+    "firstSeenAt": "2026-12-16T13:25:50.837Z",
+    "date": "2026-12-16T13:12:17.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "犬丸なでこ",
+    "title": "らーめんコラボ(*^_^*)",
+    "lastLiveAt": "2026-12-16T13:25:50.837Z"
   }
 ]

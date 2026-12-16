@@ -1308,5 +1308,31 @@
     "url": "https://www.tiktok.com/@minagi_ruu/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "堂下さとり",
+    "tiktokid": "satoridoushita",
+    "roomId": "7719888497322003220",
+    "title": "事務所投票イベント！",
+    "date": "2026-12-16T13:10:48.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "犬丸なでこ",
+    "tiktokid": "nadeko_inumaru",
+    "roomId": "7719888957143517959",
+    "title": "らーめんコラボ(*^_^*)",
+    "date": "2026-12-16T13:12:17.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -1336,10 +1336,11 @@
     "firstSeenAt": "2026-12-15T23:24:19.322Z",
     "date": "2026-12-15T23:08:20.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
     "lastLiveAt": "2026-12-16T01:39:17.506Z",
-    "firstOfflineAt": "2026-12-16T01:54:32.180Z"
+    "endedNotBefore": "2026-12-16T01:39:17.506Z",
+    "endedNotAfter": "2026-12-16T01:54:32.180Z"
   }
 ]

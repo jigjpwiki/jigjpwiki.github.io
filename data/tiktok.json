@@ -1206,10 +1206,12 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-15T23:08:20.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "url": "https://www.tiktok.com/@natsunagi823",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T01:39:17.506Z",
+    "endedNotAfter": "2026-12-16T01:54:32.180Z"
   }
 ]

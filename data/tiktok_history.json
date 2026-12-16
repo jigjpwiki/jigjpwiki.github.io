@@ -1325,7 +1325,8 @@
     "status": "live",
     "name": "天堂ライラ",
     "title": "【#朝活】今日も元気におはよう！",
-    "lastLiveAt": "2026-12-16T00:39:34.625Z"
+    "lastLiveAt": "2026-12-16T00:39:34.625Z",
+    "firstOfflineAt": "2026-12-16T00:54:18.423Z"
   },
   {
     "roomId": "7719671030788279046",
@@ -1337,6 +1338,6 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-16T00:39:23.011Z"
+    "lastLiveAt": "2026-12-16T00:54:07.737Z"
   }
 ]

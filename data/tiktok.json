@@ -964,11 +964,13 @@
     "title": "おはなで(*^_^*)",
     "date": "2026-12-16T22:01:47.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "url": "https://www.tiktok.com/@nadeko_inumaru",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T22:55:20.057Z",
+    "endedNotAfter": "2026-12-16T23:10:40.201Z"
   },
   {
     "name": "冬星れんこん",
@@ -977,11 +979,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-16T22:15:46.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T22:53:57.444Z",
+    "endedNotAfter": "2026-12-16T23:09:19.570Z"
   },
   {
     "name": "天堂ライラ",

@@ -1824,7 +1824,7 @@
     "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
     "title": "【 #朝活】もくもく木曜日ぃぃ(*^_^*)【犬丸なでこ/パレデミア学園】",
     "date": "2026-12-16T22:00:06.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/Dzbw1-_6pBE/mqdefault.jpg?v=6b22ae8c",
     "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
@@ -1860,11 +1860,23 @@
     "youtubeid": "UCy4tS4QJSyI-VOr9ImBEveg",
     "title": "【朝活】おはよう！いってらっしゃい！！　冬星れんこん/パレデミア学園　#新人vtuber",
     "date": "2026-12-16T22:26:56.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/sxYr7jfylOA/mqdefault.jpg?v=6b230a78",
     "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=sxYr7jfylOA"
+  },
+  {
+    "videoId": "qhzzJTfp-Nc",
+    "name": "天堂ライラ",
+    "youtubeid": "UCpdWNjSU-onhmcARqgHIfpg",
+    "title": "【#朝活】70人とおはようしたい！マイクラのメン限鯖そろそろ開設したい！12/17(木) #minecraft  #天堂観測【パレデミア学園/天堂ライラ】",
+    "date": "2026-12-16T22:43:49.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/qhzzJTfp-Nc/mqdefault.jpg?v=6b23102a",
+    "channelIcon": "https://yt3.ggpht.com/6QXGvenKC_ssgHLjSjbxboEcVDgYLRoG529bCe5qbXnBc0Va-2qWJ2xvg3A7hOSQlOG0r5F9=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=qhzzJTfp-Nc"
   },
   {
     "videoId": "O_WwxL-v6TM",

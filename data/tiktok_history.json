@@ -1356,5 +1356,17 @@
     "lastLiveAt": "2026-12-16T07:56:20.484Z",
     "endedNotBefore": "2026-12-16T07:56:20.484Z",
     "endedNotAfter": "2026-12-16T08:10:57.146Z"
+  },
+  {
+    "roomId": "7719824184121477889",
+    "tiktokid": "huyuboshi.renkon",
+    "talentId": "tal-000026",
+    "firstSeenAt": "2026-12-16T09:09:05.039Z",
+    "date": "2026-12-16T09:00:49.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "冬星れんこん",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-16T09:09:05.039Z"
   }
 ]

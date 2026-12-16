@@ -1228,5 +1228,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-16T07:56:20.484Z",
     "endedNotAfter": "2026-12-16T08:10:57.146Z"
+  },
+  {
+    "name": "冬星れんこん",
+    "tiktokid": "huyuboshi.renkon",
+    "roomId": "7719824184121477889",
+    "title": "Lets Go LIVE!",
+    "date": "2026-12-16T09:00:49.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

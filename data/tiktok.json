@@ -741,11 +741,13 @@
     "title": "森の洋館殲滅～✨朝までマイクラ配信",
     "date": "2026-12-16T11:58:27.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T18:55:55.916Z",
+    "endedNotAfter": "2026-12-16T19:10:54.440Z"
   },
   {
     "name": "緋月・ローズ・ブレイド",
@@ -799,11 +801,13 @@
     "title": "事務所投票イベント！",
     "date": "2026-12-16T13:10:48.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "url": "https://www.tiktok.com/@satoridoushita",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T18:54:11.279Z",
+    "endedNotAfter": "2026-12-16T19:09:09.688Z"
   },
   {
     "name": "犬丸なでこ",

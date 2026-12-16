@@ -754,11 +754,13 @@
     "title": "TikTok LIVE",
     "date": "2026-12-16T13:00:28.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "url": "https://www.tiktok.com/@hidukirosebraid",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T15:40:50.336Z",
+    "endedNotAfter": "2026-12-16T15:55:42.841Z"
   },
   {
     "name": "雪紫誉",
@@ -881,10 +883,12 @@
     "title": "CASE 26;好きな食べ物って毎日食べたいよね",
     "date": "2026-12-16T15:08:17.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kirara_ginga/live",
+    "url": "https://www.tiktok.com/@kirara_ginga",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-16T15:41:08.384Z",
+    "endedNotAfter": "2026-12-16T15:56:00.205Z"
   }
 ]

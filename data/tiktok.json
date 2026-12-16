@@ -1269,5 +1269,44 @@
     "url": "https://www.tiktok.com/@fujinomorichitose/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "緋月・ローズ・ブレイド",
+    "tiktokid": "hidukirosebraid",
+    "roomId": "7719885878588803892",
+    "title": "TikTok LIVE",
+    "date": "2026-12-16T13:00:28.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "雪紫誉",
+    "tiktokid": "parerapbcc1",
+    "roomId": "7719886298978192135",
+    "title": "【#雑談】#初見さん大歓迎 ◎",
+    "date": "2026-12-16T13:01:59.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7719887412511509266",
+    "title": "【#歌枠】昭和の名曲",
+    "date": "2026-12-16T13:06:29.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

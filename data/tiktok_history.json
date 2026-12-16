@@ -1546,11 +1546,12 @@
     "firstSeenAt": "2026-12-16T16:54:37.869Z",
     "date": "2026-12-16T16:50:04.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
     "lastLiveAt": "2026-12-16T20:39:24.169Z",
-    "firstOfflineAt": "2026-12-16T20:54:50.139Z"
+    "endedNotBefore": "2026-12-16T20:39:24.169Z",
+    "endedNotAfter": "2026-12-16T20:54:50.139Z"
   },
   {
     "roomId": "7719975185515825927",

@@ -892,5 +892,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-16T15:41:08.384Z",
     "endedNotAfter": "2026-12-16T15:56:00.205Z"
+  },
+  {
+    "name": "天辻ゆらぐ",
+    "tiktokid": "yuragu_amatsuji",
+    "roomId": "7719945113312856884",
+    "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
+    "date": "2026-12-16T16:50:04.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@yuragu_amatsuji/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -1214,7 +1214,7 @@
     "date": "2026-12-16T14:09:15.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/CUnoneHpNlo/mqdefault.jpg?v=6b229a83",
+    "thumbnail": "https://i.ytimg.com/vi/CUnoneHpNlo/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=CUnoneHpNlo"
   },
@@ -1476,7 +1476,7 @@
     "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
     "title": "【VCR STORY】今日はどんな一日かなヘケッ【鬼多見アユム🍊👹】",
     "date": "2026-12-17T08:15:38.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/r7kQmOGdzhE/mqdefault.jpg?v=6b239002",
     "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
@@ -1767,7 +1767,7 @@
     "youtubeid": "UCCCm2ueQtW3mYUMB7Excq8g",
     "title": "【#雑談 】第4回投票イベント、1st期間中！【汐月永遠/パレデミア学園】#永遠との時間",
     "date": "2026-12-17T16:02:26.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/MQSqVVxttco/mqdefault.jpg?v=6b240633",
     "channelIcon": "https://yt3.ggpht.com/68oh3mZjSYRleiuocaxnF9VcHdbaxLQzjCq4QgdPlHe3083eTdmNkfXZ6YV81vTUA51qoNXH_g=s240-c-k-c0x00ffffff-no-rj",
@@ -1811,6 +1811,18 @@
     "descriptionPartnerIds": [
       "tal-000070"
     ]
+  },
+  {
+    "videoId": "uDJkie6IPSo",
+    "name": "天辻ゆらぐ",
+    "youtubeid": "UCeOFQCn_QZJMTszlRYRg3rQ",
+    "title": "【 #雑談 #歌枠】初見さん◎過去グッズ再販してるよ～～【天辻ゆらぐ/パレデミア学園】 #新人Vtuber #ゆらぐっどたいむ",
+    "date": "2026-12-17T17:19:25.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/uDJkie6IPSo/mqdefault.jpg?v=6b2416b1",
+    "channelIcon": "https://yt3.ggpht.com/Am7YiPKV2mx_EEJ8AGa3NXbU8sHgrB6sX4AnL75tKxTJq2MtA18t3NVK3S9-h6d3UKZHy7Bh=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=uDJkie6IPSo"
   },
   {
     "videoId": "yShELf3CRIs",

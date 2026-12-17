@@ -1024,11 +1024,13 @@
     "title": "投票イベが始まりましたね",
     "date": "2026-12-17T16:13:38.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kako_mui/live",
+    "url": "https://www.tiktok.com/@kako_mui",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T17:40:22.009Z",
+    "endedNotAfter": "2026-12-17T17:55:24.141Z"
   },
   {
     "name": "天辻ゆらぐ",

@@ -1829,7 +1829,8 @@
     "status": "live",
     "name": "汐月永遠",
     "title": "現在パレデミア学園投票イベント、1st期間中！",
-    "lastLiveAt": "2026-12-17T17:55:18.619Z"
+    "lastLiveAt": "2026-12-17T17:55:18.619Z",
+    "firstOfflineAt": "2026-12-17T18:10:38.868Z"
   },
   {
     "roomId": "7720306809550686977",
@@ -1838,11 +1839,12 @@
     "firstSeenAt": "2026-12-17T16:25:22.925Z",
     "date": "2026-12-17T16:13:38.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "火狐むい",
     "title": "投票イベが始まりましたね",
     "lastLiveAt": "2026-12-17T17:40:22.009Z",
-    "firstOfflineAt": "2026-12-17T17:55:24.141Z"
+    "endedNotBefore": "2026-12-17T17:40:22.009Z",
+    "endedNotAfter": "2026-12-17T17:55:24.141Z"
   },
   {
     "roomId": "7720323758154189574",
@@ -1854,7 +1856,7 @@
     "status": "live",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
-    "lastLiveAt": "2026-12-17T17:54:30.324Z"
+    "lastLiveAt": "2026-12-17T18:09:53.132Z"
   },
   {
     "roomId": "7720325916789934856",
@@ -1866,6 +1868,7 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-17T17:54:06.468Z"
+    "lastLiveAt": "2026-12-17T17:54:06.468Z",
+    "firstOfflineAt": "2026-12-17T18:09:30.386Z"
   }
 ]

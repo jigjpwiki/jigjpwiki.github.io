@@ -1069,11 +1069,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-17T09:03:00.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T10:09:05.138Z",
+    "endedNotAfter": "2026-12-17T10:24:07.326Z"
   },
   {
     "name": "藤森ちとせ",

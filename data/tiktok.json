@@ -1003,5 +1003,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-17T02:09:19.186Z",
     "endedNotAfter": "2026-12-17T02:24:34.125Z"
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7720118872623303430",
+    "title": "建築配信",
+    "date": "2026-12-17T04:04:24.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -1636,5 +1636,17 @@
     "lastLiveAt": "2026-12-17T02:09:19.186Z",
     "endedNotBefore": "2026-12-17T02:09:19.186Z",
     "endedNotAfter": "2026-12-17T02:24:34.125Z"
+  },
+  {
+    "roomId": "7720118872623303430",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-17T04:11:01.364Z",
+    "date": "2026-12-17T04:04:24.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "建築配信",
+    "lastLiveAt": "2026-12-17T04:11:01.364Z"
   }
 ]

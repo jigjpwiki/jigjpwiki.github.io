@@ -1854,11 +1854,12 @@
     "firstSeenAt": "2026-12-17T17:24:38.572Z",
     "date": "2026-12-17T17:19:30.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
     "lastLiveAt": "2026-12-17T19:39:32.352Z",
-    "firstOfflineAt": "2026-12-17T19:54:27.756Z"
+    "endedNotBefore": "2026-12-17T19:39:32.352Z",
+    "endedNotAfter": "2026-12-17T19:54:27.756Z"
   },
   {
     "roomId": "7720325916789934856",
@@ -1884,6 +1885,6 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手家Vtuberの朝活",
-    "lastLiveAt": "2026-12-17T19:54:58.994Z"
+    "lastLiveAt": "2026-12-17T20:25:26.998Z"
   }
 ]

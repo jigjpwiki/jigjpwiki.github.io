@@ -1406,7 +1406,7 @@
     "date": "2026-12-17T03:01:14.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/O_WwxL-v6TM/mqdefault.jpg?v=6b224522",
+    "thumbnail": "https://i.ytimg.com/vi/O_WwxL-v6TM/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=O_WwxL-v6TM"
   },
@@ -1589,7 +1589,7 @@
     "date": "2026-12-17T11:30:49.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/Gi4dv1mcncc/mqdefault.jpg?v=6b23c61f",
+    "thumbnail": "https://i.ytimg.com/vi/Gi4dv1mcncc/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Gi4dv1mcncc"
   },
@@ -1661,7 +1661,7 @@
     "date": "2026-12-17T13:00:09.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/rwK764BS9eU/mqdefault.jpg?v=6b1f2ad1",
+    "thumbnail": "https://i.ytimg.com/vi/rwK764BS9eU/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=rwK764BS9eU"
   },
@@ -1801,7 +1801,7 @@
     "videoId": "uDJkie6IPSo",
     "name": "天辻ゆらぐ",
     "youtubeid": "UCeOFQCn_QZJMTszlRYRg3rQ",
-    "title": "【 #雑談 #歌枠】初見さん◎過去グッズ再販してるよ～～【天辻ゆらぐ/パレデミア学園】 #新人Vtuber #ゆらぐっどたいむ",
+    "title": "【 #雑談 】初見さん◎過去グッズ再販してるよ～～【天辻ゆらぐ/パレデミア学園】 #新人Vtuber #ゆらぐっどたいむ",
     "date": "2026-12-17T17:19:25.000Z",
     "status": "archive",
     "type": "stream",
@@ -2156,6 +2156,18 @@
     "thumbnail": "https://i.ytimg.com/vi/vvvMii8K900/mqdefault.jpg?v=6b1edc3c",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=vvvMii8K900"
+  },
+  {
+    "videoId": "vLSLFx0jV6A",
+    "name": "瀬奈りるか",
+    "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
+    "title": "【第４回投票イベント開催中】公式ストアでイベント開催中です🌟1st突破目指してます✨【パレデミア学園】",
+    "date": "2027-03-02T22:03:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/vLSLFx0jV6A/mqdefault.jpg?v=6b22292b",
+    "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=vLSLFx0jV6A"
   },
   {
     "videoId": "nLjpdXkw--I",

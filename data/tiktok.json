@@ -1011,11 +1011,13 @@
     "title": "現在パレデミア学園投票イベント、1st期間中！",
     "date": "2026-12-17T16:02:44.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@eternal_par2604/live",
+    "url": "https://www.tiktok.com/@eternal_par2604",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T17:55:18.619Z",
+    "endedNotAfter": "2026-12-17T18:10:38.868Z"
   },
   {
     "name": "火狐むい",
@@ -1052,10 +1054,12 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-17T17:28:19.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T17:54:06.468Z",
+    "endedNotAfter": "2026-12-17T18:09:30.386Z"
   }
 ]

@@ -1117,5 +1117,18 @@
     "url": "https://www.tiktok.com/@amatoawa/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "桜庭羽奈",
+    "tiktokid": "unaunasakura",
+    "roomId": "7720233849719933714",
+    "title": "雑談＆歌枠",
+    "date": "2026-12-17T11:30:27.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

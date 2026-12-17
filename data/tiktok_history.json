@@ -1717,7 +1717,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "山削り配信",
-    "lastLiveAt": "2026-12-17T11:25:59.663Z"
+    "lastLiveAt": "2026-12-17T11:41:10.046Z"
   },
   {
     "roomId": "7720197062683380532",
@@ -1729,7 +1729,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手家Vtuberの山消す",
-    "lastLiveAt": "2026-12-17T11:25:05.471Z"
+    "lastLiveAt": "2026-12-17T11:40:06.951Z"
   },
   {
     "roomId": "7720224873700346625",
@@ -1741,6 +1741,18 @@
     "status": "live",
     "name": "天透あわ",
     "title": "雑談",
-    "lastLiveAt": "2026-12-17T11:24:39.510Z"
+    "lastLiveAt": "2026-12-17T11:39:34.039Z"
+  },
+  {
+    "roomId": "7720233849719933714",
+    "tiktokid": "unaunasakura",
+    "talentId": "tal-000049",
+    "firstSeenAt": "2026-12-17T11:40:11.309Z",
+    "date": "2026-12-17T11:30:27.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜庭羽奈",
+    "title": "雑談＆歌枠",
+    "lastLiveAt": "2026-12-17T11:40:11.309Z"
   }
 ]

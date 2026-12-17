@@ -994,10 +994,12 @@
     "title": "【#朝活】今日も元気におはよう！",
     "date": "2026-12-16T22:51:30.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "url": "https://www.tiktok.com/@tendo_lyra",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T02:09:19.186Z",
+    "endedNotAfter": "2026-12-17T02:24:34.125Z"
   }
 ]

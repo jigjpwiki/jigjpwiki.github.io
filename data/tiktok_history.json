@@ -1647,7 +1647,8 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "建築配信",
-    "lastLiveAt": "2026-12-17T08:10:45.782Z"
+    "lastLiveAt": "2026-12-17T08:10:45.782Z",
+    "firstOfflineAt": "2026-12-17T08:40:51.890Z"
   },
   {
     "roomId": "7720160493192694549",
@@ -1673,6 +1674,7 @@
     "status": "live",
     "name": "露草なぎ",
     "title": "uta",
-    "lastLiveAt": "2026-12-17T08:11:07.499Z"
+    "lastLiveAt": "2026-12-17T08:11:07.499Z",
+    "firstOfflineAt": "2026-12-17T08:41:11.176Z"
   }
 ]

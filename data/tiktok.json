@@ -1112,11 +1112,13 @@
     "title": "雑談",
     "date": "2026-12-17T10:55:41.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@amatoawa/live",
+    "url": "https://www.tiktok.com/@amatoawa",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T11:39:34.039Z",
+    "endedNotAfter": "2026-12-17T11:54:29.112Z"
   },
   {
     "name": "桜庭羽奈",

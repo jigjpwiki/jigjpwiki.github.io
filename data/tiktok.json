@@ -951,11 +951,13 @@
     "title": "木曜日のおはよう【パレデミア学園】#雑談 #新人Vtuber",
     "date": "2026-12-16T22:01:12.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "url": "https://www.tiktok.com/@hanaharelila",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T02:55:55.218Z",
+    "endedNotAfter": "2026-12-17T03:11:20.386Z"
   },
   {
     "name": "犬丸なでこ",

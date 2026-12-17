@@ -1829,7 +1829,7 @@
     "status": "live",
     "name": "汐月永遠",
     "title": "現在パレデミア学園投票イベント、1st期間中！",
-    "lastLiveAt": "2026-12-17T17:10:13.422Z"
+    "lastLiveAt": "2026-12-17T17:25:24.911Z"
   },
   {
     "roomId": "7720306809550686977",
@@ -1841,6 +1841,18 @@
     "status": "live",
     "name": "火狐むい",
     "title": "投票イベが始まりましたね",
-    "lastLiveAt": "2026-12-17T17:10:19.965Z"
+    "lastLiveAt": "2026-12-17T17:25:30.755Z"
+  },
+  {
+    "roomId": "7720323758154189574",
+    "tiktokid": "yuragu_amatsuji",
+    "talentId": "tal-000035",
+    "firstSeenAt": "2026-12-17T17:24:38.572Z",
+    "date": "2026-12-17T17:19:30.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "天辻ゆらぐ",
+    "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
+    "lastLiveAt": "2026-12-17T17:24:38.572Z"
   }
 ]

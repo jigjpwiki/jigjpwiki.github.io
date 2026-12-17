@@ -1127,11 +1127,13 @@
     "title": "雑談＆歌枠",
     "date": "2026-12-17T11:30:27.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T13:55:06.356Z",
+    "endedNotAfter": "2026-12-17T14:10:25.511Z"
   },
   {
     "name": "無月いお",
@@ -1155,11 +1157,13 @@
     "title": "ohanasi",
     "date": "2026-12-17T12:59:42.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nagi_tsuyukusa/live",
+    "url": "https://www.tiktok.com/@nagi_tsuyukusa",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T13:56:19.302Z",
+    "endedNotAfter": "2026-12-17T14:11:39.524Z"
   },
   {
     "name": "雪紫誉",
@@ -1183,10 +1187,12 @@
     "title": "TikTok LIVE",
     "date": "2026-12-17T13:24:00.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "url": "https://www.tiktok.com/@hidukirosebraid",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T13:55:48.658Z",
+    "endedNotAfter": "2026-12-17T14:11:09.667Z"
   }
 ]

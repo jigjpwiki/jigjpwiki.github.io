@@ -1717,7 +1717,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "山削り配信",
-    "lastLiveAt": "2026-12-17T14:11:21.155Z"
+    "lastLiveAt": "2026-12-17T14:26:18.307Z"
   },
   {
     "roomId": "7720197062683380532",
@@ -1729,7 +1729,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手家Vtuberの山消す",
-    "lastLiveAt": "2026-12-17T14:10:22.356Z"
+    "lastLiveAt": "2026-12-17T14:25:14.531Z"
   },
   {
     "roomId": "7720224873700346625",
@@ -1752,11 +1752,12 @@
     "firstSeenAt": "2026-12-17T11:40:11.309Z",
     "date": "2026-12-17T11:30:27.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2026-12-17T13:55:06.356Z",
-    "firstOfflineAt": "2026-12-17T14:10:25.511Z"
+    "endedNotBefore": "2026-12-17T13:55:06.356Z",
+    "endedNotAfter": "2026-12-17T14:10:25.511Z"
   },
   {
     "roomId": "7720249473192692498",
@@ -1779,11 +1780,12 @@
     "firstSeenAt": "2026-12-17T13:26:26.853Z",
     "date": "2026-12-17T12:59:42.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "露草なぎ",
     "title": "ohanasi",
     "lastLiveAt": "2026-12-17T13:56:19.302Z",
-    "firstOfflineAt": "2026-12-17T14:11:39.524Z"
+    "endedNotBefore": "2026-12-17T13:56:19.302Z",
+    "endedNotAfter": "2026-12-17T14:11:39.524Z"
   },
   {
     "roomId": "7720256817737878290",
@@ -1806,10 +1808,11 @@
     "firstSeenAt": "2026-12-17T13:25:54.315Z",
     "date": "2026-12-17T13:24:00.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
     "lastLiveAt": "2026-12-17T13:55:48.658Z",
-    "firstOfflineAt": "2026-12-17T14:11:09.667Z"
+    "endedNotBefore": "2026-12-17T13:55:48.658Z",
+    "endedNotAfter": "2026-12-17T14:11:09.667Z"
   }
 ]

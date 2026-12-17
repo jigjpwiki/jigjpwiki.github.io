@@ -1024,11 +1024,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-17T06:46:41.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "url": "https://www.tiktok.com/@natsunagi823",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T07:24:11.578Z",
+    "endedNotAfter": "2026-12-17T07:39:21.986Z"
   },
   {
     "name": "露草なぎ",

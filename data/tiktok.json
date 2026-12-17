@@ -1029,5 +1029,18 @@
     "url": "https://www.tiktok.com/@natsunagi823/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "露草なぎ",
+    "tiktokid": "nagi_tsuyukusa",
+    "roomId": "7720167837536537365",
+    "title": "uta",
+    "date": "2026-12-17T07:14:59.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nagi_tsuyukusa/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

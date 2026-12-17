@@ -1140,11 +1140,13 @@
     "title": "ハーゲンダッツたべる＃寝落ち＃パレデミア学園#低音女子",
     "date": "2026-12-17T12:31:21.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@62ki_10/live",
+    "url": "https://www.tiktok.com/@62ki_10",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T13:25:34.449Z",
+    "endedNotAfter": "2026-12-17T13:55:29.884Z"
   },
   {
     "name": "露草なぎ",
@@ -1166,11 +1168,13 @@
     "title": "【#雑談】#初見さん大歓迎 ◎",
     "date": "2026-12-17T12:59:58.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@parerapbcc1",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T13:26:23.435Z",
+    "endedNotAfter": "2026-12-17T13:56:15.935Z"
   },
   {
     "name": "緋月・ローズ・ブレイド",

@@ -1647,7 +1647,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "建築配信",
-    "lastLiveAt": "2026-12-17T07:25:52.677Z"
+    "lastLiveAt": "2026-12-17T07:41:00.064Z"
   },
   {
     "roomId": "7720160493192694549",
@@ -1659,7 +1659,8 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-17T07:24:11.578Z"
+    "lastLiveAt": "2026-12-17T07:24:11.578Z",
+    "firstOfflineAt": "2026-12-17T07:39:21.986Z"
   },
   {
     "roomId": "7720167837536537365",
@@ -1671,6 +1672,6 @@
     "status": "live",
     "name": "露草なぎ",
     "title": "uta",
-    "lastLiveAt": "2026-12-17T07:26:12.194Z"
+    "lastLiveAt": "2026-12-17T07:41:19.418Z"
   }
 ]

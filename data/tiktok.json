@@ -1056,11 +1056,13 @@
     "title": "【縦型雑談】のんびりできる、げーむしよ？クジラゲーム様【パレデミ",
     "date": "2026-12-17T09:01:51.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@aiue_ohana/live",
+    "url": "https://www.tiktok.com/@aiue_ohana",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T10:54:47.407Z",
+    "endedNotAfter": "2026-12-17T11:10:16.702Z"
   },
   {
     "name": "冬星れんこん",

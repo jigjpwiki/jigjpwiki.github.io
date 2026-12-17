@@ -1882,11 +1882,12 @@
     "firstSeenAt": "2026-12-17T19:40:02.880Z",
     "date": "2026-12-17T19:34:29.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜堂ねる",
     "title": "空手家Vtuberの朝活",
     "lastLiveAt": "2026-12-17T21:55:26.101Z",
-    "firstOfflineAt": "2026-12-17T22:10:09.329Z"
+    "endedNotBefore": "2026-12-17T21:55:26.101Z",
+    "endedNotAfter": "2026-12-17T22:10:09.329Z"
   },
   {
     "roomId": "7720388527628749620",
@@ -1898,7 +1899,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-17T22:10:12.536Z"
+    "lastLiveAt": "2026-12-17T22:25:02.737Z"
   },
   {
     "roomId": "7720396034928577287",
@@ -1910,7 +1911,7 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "おはなで(*^_^*)",
-    "lastLiveAt": "2026-12-17T22:10:41.999Z"
+    "lastLiveAt": "2026-12-17T22:25:33.532Z"
   },
   {
     "roomId": "7720396265544223494",
@@ -1922,7 +1923,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "金曜日のおはよう【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-17T22:11:03.986Z"
+    "lastLiveAt": "2026-12-17T22:25:54.737Z"
   },
   {
     "roomId": "7720396860346714886",
@@ -1934,6 +1935,6 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-17T22:09:21.179Z"
+    "lastLiveAt": "2026-12-17T22:24:09.746Z"
   }
 ]

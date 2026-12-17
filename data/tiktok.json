@@ -1071,11 +1071,13 @@
     "title": "空手家Vtuberの朝活",
     "date": "2026-12-17T19:34:29.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "url": "https://www.tiktok.com/@neruoudo_wh006",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T21:55:26.101Z",
+    "endedNotAfter": "2026-12-17T22:10:09.329Z"
   },
   {
     "name": "桜庭羽奈",

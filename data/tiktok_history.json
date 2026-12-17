@@ -1910,11 +1910,12 @@
     "firstSeenAt": "2026-12-17T22:10:41.999Z",
     "date": "2026-12-17T22:00:46.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "犬丸なでこ",
     "title": "おはなで(*^_^*)",
     "lastLiveAt": "2026-12-17T22:55:33.791Z",
-    "firstOfflineAt": "2026-12-17T23:10:28.066Z"
+    "endedNotBefore": "2026-12-17T22:55:33.791Z",
+    "endedNotAfter": "2026-12-17T23:10:28.066Z"
   },
   {
     "roomId": "7720396265544223494",
@@ -1926,7 +1927,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "金曜日のおはよう【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-17T23:10:52.454Z"
+    "lastLiveAt": "2026-12-17T23:26:09.511Z"
   },
   {
     "roomId": "7720396860346714886",
@@ -1935,10 +1936,11 @@
     "firstSeenAt": "2026-12-17T22:09:21.179Z",
     "date": "2026-12-17T22:03:08.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
     "lastLiveAt": "2026-12-17T22:54:06.628Z",
-    "firstOfflineAt": "2026-12-17T23:09:04.245Z"
+    "endedNotBefore": "2026-12-17T22:54:06.628Z",
+    "endedNotAfter": "2026-12-17T23:09:04.245Z"
   }
 ]

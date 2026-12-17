@@ -1101,11 +1101,13 @@
     "title": "おはなで(*^_^*)",
     "date": "2026-12-17T22:00:46.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "url": "https://www.tiktok.com/@nadeko_inumaru",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T22:55:33.791Z",
+    "endedNotAfter": "2026-12-17T23:10:28.066Z"
   },
   {
     "name": "花晴りら",
@@ -1127,10 +1129,12 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-17T22:03:08.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T22:54:06.628Z",
+    "endedNotAfter": "2026-12-17T23:09:04.245Z"
   }
 ]

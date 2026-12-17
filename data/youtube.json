@@ -1394,7 +1394,7 @@
     "date": "2026-12-17T02:58:49.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/SMqwrO_ZNN4/mqdefault.jpg?v=6b234d4b",
+    "thumbnail": "https://i.ytimg.com/vi/SMqwrO_ZNN4/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=SMqwrO_ZNN4"
   },
@@ -1721,7 +1721,7 @@
     "date": "2026-12-17T13:42:45.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/UGKOiQYx_TM/mqdefault.jpg?v=6b23e605",
+    "thumbnail": "https://i.ytimg.com/vi/UGKOiQYx_TM/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Cu6AMAZAEC_DTANKoaloA_4iLCuEUQ8BiAwyHGuOUG9GtoIw6s7mXCv1-49LV1IgODYZfGowzQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=UGKOiQYx_TM"
   },
@@ -1798,31 +1798,28 @@
     "url": "https://www.youtube.com/watch?v=WOmcQ_n9oQg"
   },
   {
-    "videoId": "9E328-qSOoY",
-    "name": "桜堂ねる",
-    "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
-    "title": "空手家Vtuberのマイクラ山消す",
-    "date": "2026-12-17T16:23:49.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/9E328-qSOoY/mqdefault.jpg?v=6b240c95",
-    "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=9E328-qSOoY",
-    "descriptionPartnerIds": [
-      "tal-000070"
-    ]
-  },
-  {
     "videoId": "uDJkie6IPSo",
     "name": "天辻ゆらぐ",
     "youtubeid": "UCeOFQCn_QZJMTszlRYRg3rQ",
     "title": "【 #雑談 #歌枠】初見さん◎過去グッズ再販してるよ～～【天辻ゆらぐ/パレデミア学園】 #新人Vtuber #ゆらぐっどたいむ",
     "date": "2026-12-17T17:19:25.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/uDJkie6IPSo/mqdefault.jpg?v=6b2416b1",
     "channelIcon": "https://yt3.ggpht.com/Am7YiPKV2mx_EEJ8AGa3NXbU8sHgrB6sX4AnL75tKxTJq2MtA18t3NVK3S9-h6d3UKZHy7Bh=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=uDJkie6IPSo"
+  },
+  {
+    "videoId": "9E328-qSOoY",
+    "name": "桜堂ねる",
+    "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
+    "title": "空手家Vtuberの朝活1218",
+    "date": "2026-12-17T19:34:12.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/9E328-qSOoY/mqdefault.jpg?v=6b243662",
+    "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=9E328-qSOoY"
   },
   {
     "videoId": "yShELf3CRIs",

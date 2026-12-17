@@ -1625,7 +1625,7 @@
     "date": "2026-12-17T12:01:48.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/iXWGLh08lfA/mqdefault.jpg?v=6b227101",
+    "thumbnail": "https://i.ytimg.com/vi/iXWGLh08lfA/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=iXWGLh08lfA"
   },
@@ -1955,6 +1955,18 @@
     "thumbnail": "https://i.ytimg.com/vi/QX6yQqqKJik/mqdefault.jpg?v=6b23e919",
     "channelIcon": "https://yt3.ggpht.com/Gwr7KJNWnI6CEgmIfEeMZahF5pbGNKlRhQXBEkuMWE0D66--IJE77z-5Zu2i5LFBc_CA6ZkqY4Y=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QX6yQqqKJik"
+  },
+  {
+    "videoId": "JYMFttYBW_Q",
+    "name": "水凪るぅ",
+    "youtubeid": "UCxAVEiT5nj07iqZo4Ymka0Q",
+    "title": "【#参加型雀魂】飛んだら罰ゲーム⁉飛ばせるもんならとばしてみなっ",
+    "date": "2026-12-18T13:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/JYMFttYBW_Q/mqdefault.jpg?v=6b2428c8",
+    "channelIcon": "https://yt3.ggpht.com/YuJRsXSyHIynSK5aH1253OBr92rKWvJFTLtED75w2KOY8dyS2DczAFECSGdeC4XV4D_Y_MYh=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=JYMFttYBW_Q"
   },
   {
     "videoId": "AjAjicu8K6Y",

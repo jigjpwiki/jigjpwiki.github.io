@@ -1012,5 +1012,18 @@
     "url": "https://www.tiktok.com/@eternal_par2604/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "火狐むい",
+    "tiktokid": "kako_mui",
+    "roomId": "7720306809550686977",
+    "title": "投票イベが始まりましたね",
+    "date": "2026-12-17T16:13:38.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@kako_mui/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

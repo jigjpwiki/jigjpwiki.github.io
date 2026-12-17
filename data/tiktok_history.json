@@ -1717,7 +1717,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "山削り配信",
-    "lastLiveAt": "2026-12-17T12:25:53.989Z"
+    "lastLiveAt": "2026-12-17T13:26:06.311Z"
   },
   {
     "roomId": "7720197062683380532",
@@ -1729,7 +1729,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手家Vtuberの山消す",
-    "lastLiveAt": "2026-12-17T12:24:53.456Z"
+    "lastLiveAt": "2026-12-17T13:25:06.725Z"
   },
   {
     "roomId": "7720224873700346625",
@@ -1755,6 +1755,54 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-17T12:24:57.170Z"
+    "lastLiveAt": "2026-12-17T13:25:10.101Z"
+  },
+  {
+    "roomId": "7720249473192692498",
+    "tiktokid": "62ki_10",
+    "talentId": "tal-000058",
+    "firstSeenAt": "2026-12-17T13:25:34.449Z",
+    "date": "2026-12-17T12:31:21.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "無月いお",
+    "title": "ハーゲンダッツたべる＃寝落ち＃パレデミア学園#低音女子",
+    "lastLiveAt": "2026-12-17T13:25:34.449Z"
+  },
+  {
+    "roomId": "7720256740693216001",
+    "tiktokid": "nagi_tsuyukusa",
+    "talentId": "tal-000077",
+    "firstSeenAt": "2026-12-17T13:26:26.853Z",
+    "date": "2026-12-17T12:59:42.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "露草なぎ",
+    "title": "ohanasi",
+    "lastLiveAt": "2026-12-17T13:26:26.853Z"
+  },
+  {
+    "roomId": "7720256817737878290",
+    "tiktokid": "parerapbcc1",
+    "talentId": "tal-000076",
+    "firstSeenAt": "2026-12-17T13:26:23.435Z",
+    "date": "2026-12-17T12:59:58.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雪紫誉",
+    "title": "【#雑談】#初見さん大歓迎 ◎",
+    "lastLiveAt": "2026-12-17T13:26:23.435Z"
+  },
+  {
+    "roomId": "7720262990336379669",
+    "tiktokid": "hidukirosebraid",
+    "talentId": "tal-000066",
+    "firstSeenAt": "2026-12-17T13:25:54.315Z",
+    "date": "2026-12-17T13:24:00.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "緋月・ローズ・ブレイド",
+    "title": "TikTok LIVE",
+    "lastLiveAt": "2026-12-17T13:25:54.315Z"
   }
 ]

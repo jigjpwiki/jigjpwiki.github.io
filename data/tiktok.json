@@ -1132,5 +1132,57 @@
     "url": "https://www.tiktok.com/@unaunasakura/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "無月いお",
+    "tiktokid": "62ki_10",
+    "roomId": "7720249473192692498",
+    "title": "ハーゲンダッツたべる＃寝落ち＃パレデミア学園#低音女子",
+    "date": "2026-12-17T12:31:21.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@62ki_10/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "露草なぎ",
+    "tiktokid": "nagi_tsuyukusa",
+    "roomId": "7720256740693216001",
+    "title": "ohanasi",
+    "date": "2026-12-17T12:59:42.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nagi_tsuyukusa/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "雪紫誉",
+    "tiktokid": "parerapbcc1",
+    "roomId": "7720256817737878290",
+    "title": "【#雑談】#初見さん大歓迎 ◎",
+    "date": "2026-12-17T12:59:58.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "緋月・ローズ・ブレイド",
+    "tiktokid": "hidukirosebraid",
+    "roomId": "7720262990336379669",
+    "title": "TikTok LIVE",
+    "date": "2026-12-17T13:24:00.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

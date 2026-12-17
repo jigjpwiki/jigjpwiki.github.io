@@ -1857,7 +1857,7 @@
     "status": "live",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
-    "lastLiveAt": "2026-12-17T19:24:39.463Z"
+    "lastLiveAt": "2026-12-17T19:39:32.352Z"
   },
   {
     "roomId": "7720325916789934856",
@@ -1872,5 +1872,17 @@
     "lastLiveAt": "2026-12-17T17:54:06.468Z",
     "endedNotBefore": "2026-12-17T17:54:06.468Z",
     "endedNotAfter": "2026-12-17T18:09:30.386Z"
+  },
+  {
+    "roomId": "7720358571384244993",
+    "tiktokid": "neruoudo_wh006",
+    "talentId": "tal-000048",
+    "firstSeenAt": "2026-12-17T19:40:02.880Z",
+    "date": "2026-12-17T19:34:29.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜堂ねる",
+    "title": "空手家Vtuberの朝活",
+    "lastLiveAt": "2026-12-17T19:40:02.880Z"
   }
 ]

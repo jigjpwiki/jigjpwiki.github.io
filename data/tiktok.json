@@ -1102,5 +1102,18 @@
     "url": "https://www.tiktok.com/@neruoudo_wh006/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "天透あわ",
+    "tiktokid": "amatoawa",
+    "roomId": "7720224873700346625",
+    "title": "雑談",
+    "date": "2026-12-17T10:55:41.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@amatoawa/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

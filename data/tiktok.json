@@ -891,11 +891,13 @@
     "title": "山削り配信",
     "date": "2026-12-17T09:07:42.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T16:10:55.974Z",
+    "endedNotAfter": "2026-12-17T16:25:59.558Z"
   },
   {
     "name": "桜堂ねる",
@@ -904,11 +906,13 @@
     "title": "空手家Vtuberの山消す",
     "date": "2026-12-17T09:07:49.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "url": "https://www.tiktok.com/@neruoudo_wh006",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-17T16:10:01.747Z",
+    "endedNotAfter": "2026-12-17T16:24:59.777Z"
   },
   {
     "name": "天透あわ",

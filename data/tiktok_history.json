@@ -1714,11 +1714,12 @@
     "firstSeenAt": "2026-12-17T09:10:51.939Z",
     "date": "2026-12-17T09:07:42.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "山削り配信",
     "lastLiveAt": "2026-12-17T16:10:55.974Z",
-    "firstOfflineAt": "2026-12-17T16:25:59.558Z"
+    "endedNotBefore": "2026-12-17T16:10:55.974Z",
+    "endedNotAfter": "2026-12-17T16:25:59.558Z"
   },
   {
     "roomId": "7720197062683380532",
@@ -1727,11 +1728,12 @@
     "firstSeenAt": "2026-12-17T09:09:53.805Z",
     "date": "2026-12-17T09:07:49.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜堂ねる",
     "title": "空手家Vtuberの山消す",
     "lastLiveAt": "2026-12-17T16:10:01.747Z",
-    "firstOfflineAt": "2026-12-17T16:24:59.777Z"
+    "endedNotBefore": "2026-12-17T16:10:01.747Z",
+    "endedNotAfter": "2026-12-17T16:24:59.777Z"
   },
   {
     "roomId": "7720224873700346625",
@@ -1827,7 +1829,7 @@
     "status": "live",
     "name": "汐月永遠",
     "title": "現在パレデミア学園投票イベント、1st期間中！",
-    "lastLiveAt": "2026-12-17T16:25:17.079Z"
+    "lastLiveAt": "2026-12-17T16:40:13.395Z"
   },
   {
     "roomId": "7720306809550686977",
@@ -1839,6 +1841,6 @@
     "status": "live",
     "name": "火狐むい",
     "title": "投票イベが始まりましたね",
-    "lastLiveAt": "2026-12-17T16:25:22.925Z"
+    "lastLiveAt": "2026-12-17T16:40:20.036Z"
   }
 ]

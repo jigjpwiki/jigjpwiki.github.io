@@ -1161,11 +1161,13 @@
     "title": "ぎゃるのすすめ💕",
     "date": "2026-12-18T10:30:03.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "url": "https://www.tiktok.com/@hinagiku_non",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-18T12:26:03.088Z",
+    "endedNotAfter": "2026-12-18T12:41:39.664Z"
   },
   {
     "name": "犬丸なでこ",

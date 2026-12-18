@@ -1966,11 +1966,12 @@
     "firstSeenAt": "2026-12-18T10:41:04.254Z",
     "date": "2026-12-18T10:30:03.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
     "lastLiveAt": "2026-12-18T12:26:03.088Z",
-    "firstOfflineAt": "2026-12-18T12:41:39.664Z"
+    "endedNotBefore": "2026-12-18T12:26:03.088Z",
+    "endedNotAfter": "2026-12-18T12:41:39.664Z"
   },
   {
     "roomId": "7720600519466634002",
@@ -1982,7 +1983,7 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "歌枠＆雑談(*^_^*)",
-    "lastLiveAt": "2026-12-18T12:41:02.243Z"
+    "lastLiveAt": "2026-12-18T12:55:37.276Z"
   },
   {
     "roomId": "7720612438945270529",
@@ -1994,7 +1995,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "すぱふぁん！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-18T12:41:26.116Z"
+    "lastLiveAt": "2026-12-18T12:55:59.742Z"
   },
   {
     "roomId": "7720613093021141766",
@@ -2006,6 +2007,6 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "歌いたい曲を歌いたいだけだにょん",
-    "lastLiveAt": "2026-12-18T12:41:37.131Z"
+    "lastLiveAt": "2026-12-18T12:56:11.061Z"
   }
 ]

@@ -966,11 +966,13 @@
     "title": "雑談＆歌枠",
     "date": "2026-12-18T21:31:23.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-18T23:10:24.742Z",
+    "endedNotAfter": "2026-12-18T23:24:57.929Z"
   },
   {
     "name": "花晴りら",

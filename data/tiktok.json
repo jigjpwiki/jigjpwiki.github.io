@@ -1179,5 +1179,31 @@
     "url": "https://www.tiktok.com/@nadeko_inumaru/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "花晴りら",
+    "tiktokid": "hanaharelila",
+    "roomId": "7720612438945270529",
+    "title": "すぱふぁん！【パレデミア学園】#雑談 #新人Vtuber",
+    "date": "2026-12-18T11:59:35.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "陰山アゲハ",
+    "tiktokid": "kageyama_ageha3",
+    "roomId": "7720613093021141766",
+    "title": "歌いたい曲を歌いたいだけだにょん",
+    "date": "2026-12-18T12:02:06.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@kageyama_ageha3/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

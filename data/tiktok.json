@@ -846,11 +846,13 @@
     "title": "歌いたい曲を歌いたいだけだにょん",
     "date": "2026-12-18T12:02:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kageyama_ageha3/live",
+    "url": "https://www.tiktok.com/@kageyama_ageha3",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-18T15:55:54.501Z",
+    "endedNotAfter": "2026-12-18T16:11:10.628Z"
   },
   {
     "name": "水凪るぅ",
@@ -907,6 +909,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@aisu._.ruju/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "冬星れんこん",
+    "tiktokid": "huyuboshi.renkon",
+    "roomId": "7720678652305083144",
+    "title": "Lets Go LIVE!",
+    "date": "2026-12-18T16:16:48.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
     "channelIcon": "",
     "thumbnail": ""
   }

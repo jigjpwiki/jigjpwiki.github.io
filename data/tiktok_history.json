@@ -2008,11 +2008,12 @@
     "firstSeenAt": "2026-12-18T12:11:12.441Z",
     "date": "2026-12-18T12:02:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "陰山アゲハ",
     "title": "歌いたい曲を歌いたいだけだにょん",
     "lastLiveAt": "2026-12-18T15:55:54.501Z",
-    "firstOfflineAt": "2026-12-18T16:11:10.628Z"
+    "endedNotBefore": "2026-12-18T15:55:54.501Z",
+    "endedNotAfter": "2026-12-18T16:11:10.628Z"
   },
   {
     "roomId": "7720627636272663348",
@@ -2066,6 +2067,18 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "あいすとおはなし",
-    "lastLiveAt": "2026-12-18T16:10:49.186Z"
+    "lastLiveAt": "2026-12-18T16:41:09.213Z"
+  },
+  {
+    "roomId": "7720678652305083144",
+    "tiktokid": "huyuboshi.renkon",
+    "talentId": "tal-000026",
+    "firstSeenAt": "2026-12-18T16:39:33.562Z",
+    "date": "2026-12-18T16:16:48.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "冬星れんこん",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-18T16:39:33.562Z"
   }
 ]

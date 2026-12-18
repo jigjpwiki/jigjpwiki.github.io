@@ -1997,7 +1997,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "すぱふぁん！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-18T14:56:07.402Z"
+    "lastLiveAt": "2026-12-18T15:10:58.205Z"
   },
   {
     "roomId": "7720613093021141766",
@@ -2009,7 +2009,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "歌いたい曲を歌いたいだけだにょん",
-    "lastLiveAt": "2026-12-18T14:56:19.070Z"
+    "lastLiveAt": "2026-12-18T15:11:11.389Z"
   },
   {
     "roomId": "7720627636272663348",
@@ -2038,5 +2038,17 @@
     "lastLiveAt": "2026-12-18T13:40:51.366Z",
     "endedNotBefore": "2026-12-18T13:40:51.366Z",
     "endedNotAfter": "2026-12-18T14:25:46.360Z"
+  },
+  {
+    "roomId": "7720660362353249042",
+    "tiktokid": "kirara_ginga",
+    "talentId": "tal-000072",
+    "firstSeenAt": "2026-12-18T15:11:07.727Z",
+    "date": "2026-12-18T15:05:45.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "銀河キララ",
+    "title": "CASE 28:プレゼントがもらえるなら何がほしい？",
+    "lastLiveAt": "2026-12-18T15:11:07.727Z"
   }
 ]

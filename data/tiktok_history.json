@@ -1924,11 +1924,12 @@
     "firstSeenAt": "2026-12-17T22:11:03.986Z",
     "date": "2026-12-17T22:00:54.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "花晴りら",
     "title": "金曜日のおはよう【パレデミア学園】#雑談 #新人Vtuber",
     "lastLiveAt": "2026-12-18T02:56:34.513Z",
-    "firstOfflineAt": "2026-12-18T03:10:52.956Z"
+    "endedNotBefore": "2026-12-18T02:56:34.513Z",
+    "endedNotAfter": "2026-12-18T03:10:52.956Z"
   },
   {
     "roomId": "7720396860346714886",
@@ -1954,6 +1955,6 @@
     "status": "live",
     "name": "無月いお",
     "title": "ちる雑談＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-18T03:10:26.542Z"
+    "lastLiveAt": "2026-12-18T03:25:22.958Z"
   }
 ]

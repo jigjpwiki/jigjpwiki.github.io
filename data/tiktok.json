@@ -1215,11 +1215,13 @@
     "title": "【＃雀魂】飛んだら罰ゲーム！？飛ばせるもんならとばしてみなっ",
     "date": "2026-12-18T12:58:46.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-18T13:40:08.888Z",
+    "endedNotAfter": "2026-12-18T14:25:06.722Z"
   },
   {
     "name": "緋月・ローズ・ブレイド",
@@ -1228,10 +1230,12 @@
     "title": "TikTok LIVE",
     "date": "2026-12-18T13:24:22.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "url": "https://www.tiktok.com/@hidukirosebraid",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-18T13:40:51.366Z",
+    "endedNotAfter": "2026-12-18T14:25:46.360Z"
   }
 ]

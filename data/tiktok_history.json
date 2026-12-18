@@ -1958,5 +1958,17 @@
     "lastLiveAt": "2026-12-18T07:10:25.013Z",
     "endedNotBefore": "2026-12-18T07:10:25.013Z",
     "endedNotAfter": "2026-12-18T07:25:20.611Z"
+  },
+  {
+    "roomId": "7720589283953806087",
+    "tiktokid": "hinagiku_non",
+    "talentId": "tal-000074",
+    "firstSeenAt": "2026-12-18T10:41:04.254Z",
+    "date": "2026-12-18T10:30:03.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雛菊のん",
+    "title": "ぎゃるのすすめ💕",
+    "lastLiveAt": "2026-12-18T10:41:04.254Z"
   }
 ]

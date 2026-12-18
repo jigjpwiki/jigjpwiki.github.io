@@ -1153,5 +1153,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-18T07:10:25.013Z",
     "endedNotAfter": "2026-12-18T07:25:20.611Z"
+  },
+  {
+    "name": "雛菊のん",
+    "tiktokid": "hinagiku_non",
+    "roomId": "7720589283953806087",
+    "title": "ぎゃるのすすめ💕",
+    "date": "2026-12-18T10:30:03.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

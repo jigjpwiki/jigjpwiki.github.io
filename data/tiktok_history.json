@@ -1997,7 +1997,8 @@
     "status": "live",
     "name": "花晴りら",
     "title": "すぱふぁん！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-18T15:10:58.205Z"
+    "lastLiveAt": "2026-12-18T15:10:58.205Z",
+    "firstOfflineAt": "2026-12-18T15:55:43.104Z"
   },
   {
     "roomId": "7720613093021141766",
@@ -2009,7 +2010,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "歌いたい曲を歌いたいだけだにょん",
-    "lastLiveAt": "2026-12-18T15:11:11.389Z"
+    "lastLiveAt": "2026-12-18T15:55:54.501Z"
   },
   {
     "roomId": "7720627636272663348",
@@ -2049,6 +2050,19 @@
     "status": "live",
     "name": "銀河キララ",
     "title": "CASE 28:プレゼントがもらえるなら何がほしい？",
-    "lastLiveAt": "2026-12-18T15:11:07.727Z"
+    "lastLiveAt": "2026-12-18T15:11:07.727Z",
+    "firstOfflineAt": "2026-12-18T15:55:51.026Z"
+  },
+  {
+    "roomId": "7720662672824273665",
+    "tiktokid": "aisu._.ruju",
+    "talentId": "tal-000065",
+    "firstSeenAt": "2026-12-18T15:55:32.678Z",
+    "date": "2026-12-18T15:15:12.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "相栖るじゅ",
+    "title": "あいすとおはなし",
+    "lastLiveAt": "2026-12-18T15:55:32.678Z"
   }
 ]

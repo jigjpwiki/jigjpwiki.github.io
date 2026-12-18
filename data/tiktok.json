@@ -892,5 +892,18 @@
     "url": "https://www.tiktok.com/@kirara_ginga/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "相栖るじゅ",
+    "tiktokid": "aisu._.ruju",
+    "roomId": "7720662672824273665",
+    "title": "あいすとおはなし",
+    "date": "2026-12-18T15:15:12.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@aisu._.ruju/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

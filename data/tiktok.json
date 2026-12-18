@@ -936,11 +936,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-18T16:47:46.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-18T17:24:07.757Z",
+    "endedNotAfter": "2026-12-18T17:39:13.308Z"
   },
   {
     "name": "天辻ゆらぐ",

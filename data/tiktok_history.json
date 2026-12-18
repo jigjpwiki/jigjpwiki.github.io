@@ -2067,7 +2067,8 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "あいすとおはなし",
-    "lastLiveAt": "2026-12-18T16:41:09.213Z"
+    "lastLiveAt": "2026-12-18T16:41:09.213Z",
+    "firstOfflineAt": "2026-12-18T16:55:38.554Z"
   },
   {
     "roomId": "7720678652305083144",
@@ -2076,9 +2077,23 @@
     "firstSeenAt": "2026-12-18T16:39:33.562Z",
     "date": "2026-12-18T16:16:48.000Z",
     "timeBasis": "room_created",
+    "status": "archive",
+    "name": "冬星れんこん",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-18T16:39:33.562Z",
+    "endedNotBefore": "2026-12-18T16:39:33.562Z",
+    "endedNotAfter": "2026-12-18T16:54:01.979Z"
+  },
+  {
+    "roomId": "7720686622764763922",
+    "tiktokid": "huyuboshi.renkon",
+    "talentId": "tal-000026",
+    "firstSeenAt": "2026-12-18T16:54:01.979Z",
+    "date": "2026-12-18T16:47:46.000Z",
+    "timeBasis": "room_created",
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-18T16:39:33.562Z"
+    "lastLiveAt": "2026-12-18T16:54:01.979Z"
   }
 ]

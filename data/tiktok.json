@@ -906,11 +906,13 @@
     "title": "あいすとおはなし",
     "date": "2026-12-18T15:15:12.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@aisu._.ruju/live",
+    "url": "https://www.tiktok.com/@aisu._.ruju",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-18T16:41:09.213Z",
+    "endedNotAfter": "2026-12-18T16:55:38.554Z"
   },
   {
     "name": "冬星れんこん",
@@ -937,6 +939,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "天辻ゆらぐ",
+    "tiktokid": "yuragu_amatsuji",
+    "roomId": "7720692170256698118",
+    "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
+    "date": "2026-12-18T17:09:02.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@yuragu_amatsuji/live",
     "channelIcon": "",
     "thumbnail": ""
   }

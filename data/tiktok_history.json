@@ -2064,11 +2064,12 @@
     "firstSeenAt": "2026-12-18T15:55:32.678Z",
     "date": "2026-12-18T15:15:12.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "相栖るじゅ",
     "title": "あいすとおはなし",
     "lastLiveAt": "2026-12-18T16:41:09.213Z",
-    "firstOfflineAt": "2026-12-18T16:55:38.554Z"
+    "endedNotBefore": "2026-12-18T16:41:09.213Z",
+    "endedNotAfter": "2026-12-18T16:55:38.554Z"
   },
   {
     "roomId": "7720678652305083144",
@@ -2094,6 +2095,18 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-18T16:54:01.979Z"
+    "lastLiveAt": "2026-12-18T17:09:07.674Z"
+  },
+  {
+    "roomId": "7720692170256698118",
+    "tiktokid": "yuragu_amatsuji",
+    "talentId": "tal-000035",
+    "firstSeenAt": "2026-12-18T17:09:30.714Z",
+    "date": "2026-12-18T17:09:02.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "天辻ゆらぐ",
+    "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
+    "lastLiveAt": "2026-12-18T17:09:30.714Z"
   }
 ]

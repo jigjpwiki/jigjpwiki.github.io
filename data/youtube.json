@@ -1841,7 +1841,7 @@
     "date": "2026-12-17T21:59:29.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/SbB97aQ07bs/mqdefault.jpg?v=6b23fe75",
+    "thumbnail": "https://i.ytimg.com/vi/SbB97aQ07bs/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=SbB97aQ07bs"
   },
@@ -1892,6 +1892,18 @@
     "thumbnail": "https://i.ytimg.com/vi/JA09lkRJ0Kg/mqdefault.jpg?v=6b23e84b",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=JA09lkRJ0Kg"
+  },
+  {
+    "videoId": "TheHwR05N8k",
+    "name": "緋雨柚",
+    "youtubeid": "UCrB-SfrqB5ChY8aAT99grXw",
+    "title": "【検品作業】何かが変らしい【パレデミア学園/緋雨柚】",
+    "date": "2026-12-18T03:45:12.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/TheHwR05N8k/mqdefault.jpg?v=6b24aa50",
+    "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=TheHwR05N8k"
   },
   {
     "videoId": "oNJMlOWBh2Q",

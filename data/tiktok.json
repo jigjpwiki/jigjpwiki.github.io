@@ -1176,11 +1176,13 @@
     "title": "歌枠＆雑談(*^_^*)",
     "date": "2026-12-18T11:13:48.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "url": "https://www.tiktok.com/@nadeko_inumaru",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-18T14:25:32.668Z",
+    "endedNotAfter": "2026-12-18T14:40:34.828Z"
   },
   {
     "name": "花晴りら",

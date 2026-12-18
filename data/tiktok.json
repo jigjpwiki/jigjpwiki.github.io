@@ -831,11 +831,13 @@
     "title": "すぱふぁん！【パレデミア学園】#雑談 #新人Vtuber",
     "date": "2026-12-18T11:59:35.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "url": "https://www.tiktok.com/@hanaharelila",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-18T15:10:58.205Z",
+    "endedNotAfter": "2026-12-18T15:55:43.104Z"
   },
   {
     "name": "陰山アゲハ",
@@ -887,11 +889,13 @@
     "title": "CASE 28:プレゼントがもらえるなら何がほしい？",
     "date": "2026-12-18T15:05:45.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kirara_ginga/live",
+    "url": "https://www.tiktok.com/@kirara_ginga",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-18T15:11:07.727Z",
+    "endedNotAfter": "2026-12-18T15:55:51.026Z"
   },
   {
     "name": "相栖るじゅ",

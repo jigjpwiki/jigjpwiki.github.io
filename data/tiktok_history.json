@@ -1994,11 +1994,12 @@
     "firstSeenAt": "2026-12-18T12:11:00.536Z",
     "date": "2026-12-18T11:59:35.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "花晴りら",
     "title": "すぱふぁん！【パレデミア学園】#雑談 #新人Vtuber",
     "lastLiveAt": "2026-12-18T15:10:58.205Z",
-    "firstOfflineAt": "2026-12-18T15:55:43.104Z"
+    "endedNotBefore": "2026-12-18T15:10:58.205Z",
+    "endedNotAfter": "2026-12-18T15:55:43.104Z"
   },
   {
     "roomId": "7720613093021141766",
@@ -2010,7 +2011,8 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "歌いたい曲を歌いたいだけだにょん",
-    "lastLiveAt": "2026-12-18T15:55:54.501Z"
+    "lastLiveAt": "2026-12-18T15:55:54.501Z",
+    "firstOfflineAt": "2026-12-18T16:11:10.628Z"
   },
   {
     "roomId": "7720627636272663348",
@@ -2047,11 +2049,12 @@
     "firstSeenAt": "2026-12-18T15:11:07.727Z",
     "date": "2026-12-18T15:05:45.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "銀河キララ",
     "title": "CASE 28:プレゼントがもらえるなら何がほしい？",
     "lastLiveAt": "2026-12-18T15:11:07.727Z",
-    "firstOfflineAt": "2026-12-18T15:55:51.026Z"
+    "endedNotBefore": "2026-12-18T15:11:07.727Z",
+    "endedNotAfter": "2026-12-18T15:55:51.026Z"
   },
   {
     "roomId": "7720662672824273665",
@@ -2063,6 +2066,6 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "あいすとおはなし",
-    "lastLiveAt": "2026-12-18T15:55:32.678Z"
+    "lastLiveAt": "2026-12-18T16:10:49.186Z"
   }
 ]

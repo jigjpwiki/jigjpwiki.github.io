@@ -1349,7 +1349,7 @@
     "date": "2026-12-18T03:45:12.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/TheHwR05N8k/mqdefault.jpg?v=6b24aa50",
+    "thumbnail": "https://i.ytimg.com/vi/TheHwR05N8k/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=TheHwR05N8k"
   },
@@ -1409,7 +1409,7 @@
     "date": "2026-12-18T10:34:10.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/oNJMlOWBh2Q/mqdefault.jpg?v=6b240e9a",
+    "thumbnail": "https://i.ytimg.com/vi/oNJMlOWBh2Q/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/86cM_4q1A56pIYgdKxh776hM0nropjiZIlmXbfroWHXQ-MjdGGsjLcL5hMDOFL-T2EJHmybT=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=oNJMlOWBh2Q"
   },
@@ -1623,7 +1623,7 @@
     "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
     "title": "【ICEY】完全初見？(リベンジ)！世界の真相を解き明かすアクションゲーム！✨真相を見つけて見せます🎶【＃パレデミア学園】＃せなりるライブ",
     "date": "2026-12-18T13:01:25.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/KJcQteyAO4c/mqdefault.jpg?v=6b252d59",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
@@ -1766,6 +1766,18 @@
     "url": "https://www.youtube.com/watch?v=bxVSQrHMUkw"
   },
   {
+    "videoId": "QPzmAD_1wYk",
+    "name": "相栖るじゅ",
+    "youtubeid": "UCrpdBoGpa6g2WEtRWsIlhDQ",
+    "title": "【雑談】かわちい格好だよっ！【相栖るじゅ/パレデミア学園】",
+    "date": "2026-12-18T15:15:16.000Z",
+    "status": "archive",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/QPzmAD_1wYk/mqdefault.jpg?v=6b25483b",
+    "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=QPzmAD_1wYk"
+  },
+  {
     "videoId": "nFIsmlm_Z1o",
     "name": "天辻ゆらぐ",
     "youtubeid": "UCeOFQCn_QZJMTszlRYRg3rQ",
@@ -1812,6 +1824,18 @@
     "thumbnail": "https://i.ytimg.com/vi/yGEGubwrgLw/mqdefault.jpg?v=6b250331",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=yGEGubwrgLw"
+  },
+  {
+    "videoId": "S4UBZaCleec",
+    "name": "猫乃間うと",
+    "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
+    "title": "【ほの暮しの庭】#91 🌸4年目の春🌸ストーリー完結後の村でスローライフを満喫したい朝活【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
+    "date": "2026-12-18T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/S4UBZaCleec/mqdefault.jpg?v=6b25744c",
+    "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=S4UBZaCleec"
   },
   {
     "videoId": "xN1Q8AkcKvY",

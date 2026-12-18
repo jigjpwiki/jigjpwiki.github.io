@@ -1829,7 +1829,7 @@
     "date": "2026-12-17T21:30:03.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/yShELf3CRIs/mqdefault.jpg?v=6b23f9a1",
+    "thumbnail": "https://i.ytimg.com/vi/yShELf3CRIs/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=yShELf3CRIs"
   },
@@ -1865,7 +1865,7 @@
     "date": "2026-12-17T22:00:58.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/ZScMrjiin8k/mqdefault.jpg?v=6b24018b",
+    "thumbnail": "https://i.ytimg.com/vi/ZScMrjiin8k/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/nMtec5z3KY5RUGCSbQENm9culC2VpB7Ate_dUueAINpAJdFK4wwe7Q6eH88QiMXqjImAleLI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=ZScMrjiin8k"
   },
@@ -1942,6 +1942,18 @@
     "url": "https://www.youtube.com/watch?v=Km4eQl8KJvM"
   },
   {
+    "videoId": "jRxlFcAHl4c",
+    "name": "雛菊のん",
+    "youtubeid": "UChccV6U0Tkx9de4YjXbEelw",
+    "title": "華金はギャルがいないと始まらない💕#新人vtuber #雑談",
+    "date": "2026-12-18T10:30:09.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/jRxlFcAHl4c/mqdefault.jpg?v=6b250a10",
+    "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=jRxlFcAHl4c"
+  },
+  {
     "videoId": "oNJMlOWBh2Q",
     "name": "七海ロナ",
     "youtubeid": "UCIaZylf5L9MsCMOJX3BdTEg",
@@ -1954,40 +1966,100 @@
     "url": "https://www.youtube.com/watch?v=oNJMlOWBh2Q"
   },
   {
-    "videoId": "ZFcRSLh2Z9c",
-    "name": "しーはむ",
-    "youtubeid": "UC5xSDiB2WG4pO_zUZ_t-n0Q",
-    "title": "〘#しーはむ3Dお披露目〙やっと君たちに会えるね…♡可愛いアイドルはむをいっぱい見て♡〘#しーはむ / #新人vtuber / ミニライブ〙",
-    "date": "2026-12-18T11:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/ZFcRSLh2Z9c/mqdefault.jpg?v=6a8fe06e",
-    "channelIcon": "https://yt3.ggpht.com/y0zP0Uz7HSLx5dv3xo488Suxk8rJQQUC1wXaymjUBIQIwa25WlVu_VmrsT1xAyVD-jgeL7hs=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=ZFcRSLh2Z9c"
+    "videoId": "TY7dWANoVLo",
+    "name": "堂下さとり",
+    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
+    "title": "【マイクラ】住人と寝る正統派アイドル【新人Vtuber】",
+    "date": "2026-12-18T10:54:29.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/TY7dWANoVLo/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=TY7dWANoVLo"
   },
   {
     "videoId": "eXvzAO2fm9Y",
     "name": "香鳴ハノン",
     "youtubeid": "UCay6Y3oEoiC6ZEE2G0UZu_A",
     "title": "【#雪降るホワイト歌枠リレー】冬にぴったりな、心あたたまるセトリをお楽しみください…✨【#パレプロ #香鳴ハノン】",
-    "date": "2026-12-18T11:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-18T10:58:22.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/eXvzAO2fm9Y/mqdefault.jpg?v=6b1eb1d2",
     "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=eXvzAO2fm9Y"
   },
   {
+    "videoId": "hDEWX18YacQ",
+    "name": "常磐カナメ",
+    "youtubeid": "UCbNEgJIF_ADD9e8-q7SoxCg",
+    "title": "初めての山口県旅行Vlog #常磐カナメ",
+    "date": "2026-12-18T11:00:19.000Z",
+    "status": "archive",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/hDEWX18YacQ/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=hDEWX18YacQ"
+  },
+  {
+    "videoId": "ZFcRSLh2Z9c",
+    "name": "しーはむ",
+    "youtubeid": "UC5xSDiB2WG4pO_zUZ_t-n0Q",
+    "title": "〘#しーはむ3Dお披露目〙やっと君たちに会えるね…♡可愛いアイドルはむをいっぱい見て♡〘#しーはむ / #新人vtuber / ミニライブ〙",
+    "date": "2026-12-18T11:00:42.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/ZFcRSLh2Z9c/mqdefault.jpg?v=6a8fe06e",
+    "channelIcon": "https://yt3.ggpht.com/y0zP0Uz7HSLx5dv3xo488Suxk8rJQQUC1wXaymjUBIQIwa25WlVu_VmrsT1xAyVD-jgeL7hs=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=ZFcRSLh2Z9c"
+  },
+  {
     "videoId": "3lVUZdHLlbE",
     "name": "夏渚まはろ",
     "youtubeid": "UC_a00ml_EVDXSrtY8ZuyqGQ",
     "title": "【Phasmophobia】幽霊の正体を暴け！4人の心霊調査員は無事に帰れるのか！？【#夏渚まはろ￤#パレプロ】",
-    "date": "2026-12-18T11:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-18T11:01:18.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/3lVUZdHLlbE/mqdefault.jpg?v=6b240493",
     "channelIcon": "https://yt3.ggpht.com/iktv-39nC7NDASD1WeXms-DEuHuVqB5RhwTtdDe26w-BCvqf6yq3r_8zBiv2i2CfNXCK0uE8=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=3lVUZdHLlbE"
+  },
+  {
+    "videoId": "SfTtHZoBNZo",
+    "name": "犬丸なでこ",
+    "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
+    "title": "【＃歌枠雑談】ちょっぴり歌枠＆雑談(*^_^*)【パレデミア学園/犬丸なでこ】",
+    "date": "2026-12-18T11:01:25.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/SfTtHZoBNZo/mqdefault.jpg?v=6b251158",
+    "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=SfTtHZoBNZo"
+  },
+  {
+    "videoId": "KRw-g1Tt2Ec",
+    "name": "暁月クララ",
+    "youtubeid": "UCn4XvlTXjGSvDynpxpOYZPQ",
+    "title": "✧︎*.〖 #学園アイドルマスター┊︎＃２７〗ほぼミリしら初見プレイ！氷渡香名江ちゃん編✨アイドルの学マスへの反応は！？💗※ネタバレあり〖#暁月クララ┊︎#パレプロ〗#学マス",
+    "date": "2026-12-18T11:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/KRw-g1Tt2Ec/mqdefault.jpg?v=6b25179f",
+    "channelIcon": "https://yt3.ggpht.com/8tcStp-WzdZPtf6bPq1DtUnFSd2Eq5AppSd3_CEQ7hNNpnRND8InaWdPCz6T1wIWWkGJuFrbT94=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=KRw-g1Tt2Ec"
+  },
+  {
+    "videoId": "nrSa7mjDRxI",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "#5　完全初見プレイ！新人Vtuberがテイルズシリーズを実況プレイしてみた！【テイルズ オブ グレイセス エフ リマスター／ゲーム実況配信】",
+    "date": "2026-12-18T11:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/nrSa7mjDRxI/mqdefault.jpg?v=6b251707",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=nrSa7mjDRxI"
   },
   {
     "videoId": "QX6yQqqKJik",
@@ -2012,6 +2084,18 @@
     "thumbnail": "https://i.ytimg.com/vi/orggRu-urTA/mqdefault.jpg?v=6b24fc37",
     "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=orggRu-urTA"
+  },
+  {
+    "videoId": "p2z0sJWnKT8",
+    "name": "猫乃間うと",
+    "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
+    "title": "【PUKEY GODDESS SHOT TRICK】可愛い女の子とお酒が飲めるって本当ですか！？【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
+    "date": "2026-12-18T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/p2z0sJWnKT8/mqdefault.jpg?v=6b251250",
+    "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=p2z0sJWnKT8"
   },
   {
     "videoId": "9n3qmJ2zeQc",

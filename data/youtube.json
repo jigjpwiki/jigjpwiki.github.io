@@ -1539,7 +1539,7 @@
     "youtubeid": "UCttSjPiwPYpiPuCrgxK7c1g",
     "title": "【ほの暮らしの庭】#08 ヤギはいつ入荷されるんですか？【愛乃宮ゆめ/パレデミア学園】",
     "date": "2026-12-18T12:00:33.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/QX6yQqqKJik/mqdefault.jpg?v=6b23e919",
     "channelIcon": "https://yt3.ggpht.com/Gwr7KJNWnI6CEgmIfEeMZahF5pbGNKlRhQXBEkuMWE0D66--IJE77z-5Zu2i5LFBc_CA6ZkqY4Y=s240-c-k-c0x00ffffff-no-rj",
@@ -1819,11 +1819,23 @@
     "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
     "title": "【ほの暮しの庭】#91 🌸4年目の春🌸ストーリー完結後の村でスローライフを満喫したい朝活【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
     "date": "2026-12-18T22:11:21.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/S4UBZaCleec/mqdefault.jpg?v=6b25744c",
     "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=S4UBZaCleec"
+  },
+  {
+    "videoId": "chQOeswSn5s",
+    "name": "水凪るぅ",
+    "youtubeid": "UCxAVEiT5nj07iqZo4Ymka0Q",
+    "title": "【朝活】寝起きから騒がしいおなごはこちらです。",
+    "date": "2026-12-19T00:04:12.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/chQOeswSn5s/mqdefault.jpg?v=6b25c71b",
+    "channelIcon": "https://yt3.ggpht.com/YuJRsXSyHIynSK5aH1253OBr92rKWvJFTLtED75w2KOY8dyS2DczAFECSGdeC4XV4D_Y_MYh=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=chQOeswSn5s"
   },
   {
     "videoId": "xN1Q8AkcKvY",

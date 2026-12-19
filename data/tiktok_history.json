@@ -2277,7 +2277,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "催眠歌枠",
-    "lastLiveAt": "2026-12-19T13:56:21.282Z"
+    "lastLiveAt": "2026-12-19T14:11:33.126Z"
   },
   {
     "roomId": "7720991577371478792",
@@ -2286,11 +2286,12 @@
     "firstSeenAt": "2026-12-19T12:40:37.075Z",
     "date": "2026-12-19T12:31:02.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "無月いお",
     "title": "新規グッズ紹介＃寝落ち＃パレデミア学園#低音女子",
     "lastLiveAt": "2026-12-19T13:40:57.590Z",
-    "firstOfflineAt": "2026-12-19T13:55:21.913Z"
+    "endedNotBefore": "2026-12-19T13:40:57.590Z",
+    "endedNotAfter": "2026-12-19T13:55:21.913Z"
   },
   {
     "roomId": "7720992418518715144",
@@ -2302,7 +2303,7 @@
     "status": "live",
     "name": "灯野ぺけ。",
     "title": "元気はない！！！",
-    "lastLiveAt": "2026-12-19T13:55:19.234Z"
+    "lastLiveAt": "2026-12-19T14:10:25.600Z"
   },
   {
     "roomId": "7721005475277376257",
@@ -2314,6 +2315,6 @@
     "status": "live",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
-    "lastLiveAt": "2026-12-19T13:55:42.178Z"
+    "lastLiveAt": "2026-12-19T14:10:50.125Z"
   }
 ]

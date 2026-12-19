@@ -861,11 +861,13 @@
     "title": "帰国",
     "date": "2026-12-19T14:19:44.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@seabass_sugar/live",
+    "url": "https://www.tiktok.com/@seabass_sugar",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-19T15:55:55.265Z",
+    "endedNotAfter": "2026-12-19T16:11:03.885Z"
   },
   {
     "name": "水凪るぅ",

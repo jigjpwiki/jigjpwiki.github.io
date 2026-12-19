@@ -2330,11 +2330,12 @@
     "firstSeenAt": "2026-12-19T15:11:30.675Z",
     "date": "2026-12-19T14:19:44.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "鈴木沙透",
     "title": "帰国",
     "lastLiveAt": "2026-12-19T15:55:55.265Z",
-    "firstOfflineAt": "2026-12-19T16:11:03.885Z"
+    "endedNotBefore": "2026-12-19T15:55:55.265Z",
+    "endedNotAfter": "2026-12-19T16:11:03.885Z"
   },
   {
     "roomId": "7721043168531909383",
@@ -2346,6 +2347,6 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "限定",
-    "lastLiveAt": "2026-12-19T16:10:11.532Z"
+    "lastLiveAt": "2026-12-19T16:25:35.632Z"
   }
 ]

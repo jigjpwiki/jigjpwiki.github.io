@@ -2137,7 +2137,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "土曜日朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-19T01:25:49.508Z"
+    "lastLiveAt": "2026-12-19T01:41:20.136Z"
   },
   {
     "roomId": "7720796546669677364",
@@ -2149,7 +2149,7 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-19T01:24:09.763Z"
+    "lastLiveAt": "2026-12-19T01:39:42.869Z"
   },
   {
     "roomId": "7720798994985995026",
@@ -2158,10 +2158,11 @@
     "firstSeenAt": "2026-12-19T00:09:56.531Z",
     "date": "2026-12-19T00:04:14.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "水凪るぅ",
     "title": "【朝活】寝起きから騒がしいおなごはこちら",
     "lastLiveAt": "2026-12-19T01:10:01.296Z",
-    "firstOfflineAt": "2026-12-19T01:25:01.176Z"
+    "endedNotBefore": "2026-12-19T01:10:01.296Z",
+    "endedNotAfter": "2026-12-19T01:25:01.176Z"
   }
 ]

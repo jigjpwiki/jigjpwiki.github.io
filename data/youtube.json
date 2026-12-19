@@ -1809,7 +1809,7 @@
     "date": "2026-12-18T21:59:34.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/yGEGubwrgLw/mqdefault.jpg?v=6b250331",
+    "thumbnail": "https://i.ytimg.com/vi/yGEGubwrgLw/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=yGEGubwrgLw"
   },
@@ -1938,12 +1938,24 @@
     "name": "銘兎目あう",
     "youtubeid": "UCpr-9ssUUgSb0EpDA8bRuTA",
     "title": "【スト６/Twitch同時配信】#魔竜祭 本番！Dチーム頑張りますっ🐰🩷【#銘兎目あう/#ぷろのゔぁ】#スト6 #VTuber",
-    "date": "2026-12-19T08:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-19T08:00:10.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/TXG6Tp6JPyg/mqdefault.jpg?v=6b25ed15",
     "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=TXG6Tp6JPyg"
+  },
+  {
+    "videoId": "DDUPJz9DYg0",
+    "name": "鬼多見アユム",
+    "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
+    "title": "【VCR STORY】今日もヘリを乗り回すぞおおお【鬼多見アユム🍊👹】",
+    "date": "2026-12-19T08:31:57.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/DDUPJz9DYg0/mqdefault.jpg?v=6b263fb3",
+    "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=DDUPJz9DYg0"
   },
   {
     "videoId": "JY-EAfLQqOQ",

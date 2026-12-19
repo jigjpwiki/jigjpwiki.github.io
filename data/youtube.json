@@ -1941,7 +1941,7 @@
     "date": "2026-12-19T08:31:57.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/DDUPJz9DYg0/mqdefault.jpg?v=6b263fb3",
+    "thumbnail": "https://i.ytimg.com/vi/DDUPJz9DYg0/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=DDUPJz9DYg0"
   },
@@ -2001,7 +2001,7 @@
     "date": "2026-12-19T10:30:24.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/KdjRNVMMoFE/mqdefault.jpg?v=6b265b29",
+    "thumbnail": "https://i.ytimg.com/vi/KdjRNVMMoFE/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=KdjRNVMMoFE"
   },
@@ -2083,7 +2083,7 @@
     "youtubeid": "UC5xSDiB2WG4pO_zUZ_t-n0Q",
     "title": "〘 #しーはむ3Dお披露目〙振り返り配信！裏話？やらなんやら！〘#VTuber│#しーはむ│ぷろのゔぁ〙",
     "date": "2026-12-19T12:30:21.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/797HbHKvxYs/mqdefault.jpg?v=6b1f8de5",
     "channelIcon": "https://yt3.ggpht.com/y0zP0Uz7HSLx5dv3xo488Suxk8rJQQUC1wXaymjUBIQIwa25WlVu_VmrsT1xAyVD-jgeL7hs=s240-c-k-c0x00ffffff-no-rj",
@@ -2114,6 +2114,42 @@
     "url": "https://www.youtube.com/watch?v=bxVSQrHMUkw"
   },
   {
+    "videoId": "tSht-cTXoz0",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "新人vtuber達の「初恋サイダー」聞いてみませんか？#初恋サイダー #パレデミア学園  #お茶会倶楽部 #歌ってみた #vtuber",
+    "date": "2026-12-19T12:52:50.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/tSht-cTXoz0/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=tSht-cTXoz0"
+  },
+  {
+    "videoId": "tKjYR18Ti3k",
+    "name": "瀬奈りるか",
+    "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
+    "title": "【異変麻雀】普通の麻雀じゃない？🀄何かがおかしい麻雀を完全初見でプレイします！🎶【＃パレデミア学園】＃せなりるライブ",
+    "date": "2026-12-19T13:02:01.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/tKjYR18Ti3k/mqdefault.jpg?v=6b267d49",
+    "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=tKjYR18Ti3k"
+  },
+  {
+    "videoId": "QoJHj6DbDcY",
+    "name": "水凪るぅ",
+    "youtubeid": "UCxAVEiT5nj07iqZo4Ymka0Q",
+    "title": "【#歌枠】リクエストOK！",
+    "date": "2026-12-19T13:02:22.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/QoJHj6DbDcY/mqdefault.jpg?v=6b267f06",
+    "channelIcon": "https://yt3.ggpht.com/YuJRsXSyHIynSK5aH1253OBr92rKWvJFTLtED75w2KOY8dyS2DczAFECSGdeC4XV4D_Y_MYh=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=QoJHj6DbDcY"
+  },
+  {
     "videoId": "UNlwSqolilw",
     "name": "橙葉ぽん",
     "youtubeid": "UC0aNUh8VfQwgqj0taB8MDpg",
@@ -2136,6 +2172,30 @@
     "thumbnail": "https://i.ytimg.com/vi/6_lebP5HC30/mqdefault.jpg?v=6b26623b",
     "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=6_lebP5HC30"
+  },
+  {
+    "videoId": "YcDboE7KlLI",
+    "name": "鬼多見アユム",
+    "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
+    "title": "【VCR STORY】本日第二部だあああ【鬼多見アユム🍊👹】",
+    "date": "2026-12-19T14:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/YcDboE7KlLI/mqdefault.jpg?v=6b267a10",
+    "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=YcDboE7KlLI"
+  },
+  {
+    "videoId": "5FjLz9jDfqk",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "【おはよう100目標！】とってもレア！日曜日の早朝！あなたのおはよう待ってます！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
+    "date": "2026-12-19T20:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/5FjLz9jDfqk/mqdefault.jpg?v=6b267b6f",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=5FjLz9jDfqk"
   },
   {
     "videoId": "6jrKVXQhRfE",

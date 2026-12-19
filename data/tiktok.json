@@ -1116,11 +1116,13 @@
     "title": "ぎゃるのすすめ💕",
     "date": "2026-12-19T10:41:18.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "url": "https://www.tiktok.com/@hinagiku_non",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-19T12:56:07.302Z",
+    "endedNotAfter": "2026-12-19T13:26:09.971Z"
   },
   {
     "name": "香桜あんにん",

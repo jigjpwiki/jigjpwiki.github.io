@@ -2218,10 +2218,23 @@
     "firstSeenAt": "2026-12-19T07:23:53.981Z",
     "date": "2026-12-19T07:10:58.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "久堂れしあ",
     "title": "リベンジ歌枠🎤",
     "lastLiveAt": "2026-12-19T09:09:07.185Z",
-    "firstOfflineAt": "2026-12-19T09:24:01.362Z"
+    "endedNotBefore": "2026-12-19T09:09:07.185Z",
+    "endedNotAfter": "2026-12-19T09:24:01.362Z"
+  },
+  {
+    "roomId": "7720945269298350900",
+    "tiktokid": "aiue_ohana",
+    "talentId": "tal-000043",
+    "firstSeenAt": "2026-12-19T09:39:47.818Z",
+    "date": "2026-12-19T09:32:08.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "愛上オハナ",
+    "title": "【縦型雑談】のんびりできる、げーむしよ？クジラゲーム様【パレデミ",
+    "lastLiveAt": "2026-12-19T09:39:47.818Z"
   }
 ]

@@ -1071,9 +1071,24 @@
     "title": "リベンジ歌枠🎤",
     "date": "2026-12-19T07:10:58.000Z",
     "timeBasis": "room_created",
+    "status": "archive",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@kudoureshia",
+    "channelIcon": "",
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-19T09:09:07.185Z",
+    "endedNotAfter": "2026-12-19T09:24:01.362Z"
+  },
+  {
+    "name": "愛上オハナ",
+    "tiktokid": "aiue_ohana",
+    "roomId": "7720945269298350900",
+    "title": "【縦型雑談】のんびりできる、げーむしよ？クジラゲーム様【パレデミ",
+    "date": "2026-12-19T09:32:08.000Z",
+    "timeBasis": "room_created",
     "status": "live",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kudoureshia/live",
+    "url": "https://www.tiktok.com/@aiue_ohana/live",
     "channelIcon": "",
     "thumbnail": ""
   }

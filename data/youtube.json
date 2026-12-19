@@ -1493,7 +1493,7 @@
     "date": "2026-12-18T11:30:44.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/nrSa7mjDRxI/mqdefault.jpg?v=6b251707",
+    "thumbnail": "https://i.ytimg.com/vi/nrSa7mjDRxI/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=nrSa7mjDRxI"
   },
@@ -1589,7 +1589,7 @@
     "date": "2026-12-18T12:31:05.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/9n3qmJ2zeQc/mqdefault.jpg?v=6b24bd79",
+    "thumbnail": "https://i.ytimg.com/vi/9n3qmJ2zeQc/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=9n3qmJ2zeQc"
   },
@@ -1601,7 +1601,7 @@
     "date": "2026-12-18T12:58:42.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/JYMFttYBW_Q/mqdefault.jpg?v=6b2428c8",
+    "thumbnail": "https://i.ytimg.com/vi/JYMFttYBW_Q/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/YuJRsXSyHIynSK5aH1253OBr92rKWvJFTLtED75w2KOY8dyS2DczAFECSGdeC4XV4D_Y_MYh=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=JYMFttYBW_Q"
   },
@@ -1862,6 +1862,18 @@
     "url": "https://www.youtube.com/watch?v=xN1Q8AkcKvY"
   },
   {
+    "videoId": "scDwiEy5D7w",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "コーヒー飲みながら話さない？《#パレデミア学園》#雑談#新人VTuber#vtuber#縦型Live#初見さん大歓迎#低音女子",
+    "date": "2026-12-19T03:02:41.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/scDwiEy5D7w/mqdefault.jpg?v=6b25f183",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=scDwiEy5D7w"
+  },
+  {
     "videoId": "jGAmU1EAJVc",
     "name": "江波キョウカ",
     "youtubeid": "UChpkyQ3O21OnkcMcgCoNHCg",
@@ -1872,6 +1884,30 @@
     "thumbnail": "https://i.ytimg.com/vi/jGAmU1EAJVc/mqdefault.jpg?v=6b24fcae",
     "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=jGAmU1EAJVc"
+  },
+  {
+    "videoId": "Nj2fYtyN_Gg",
+    "name": "瀬奈りるか",
+    "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
+    "title": "【#3 空の軌跡 the 2nd】完全初見！✨第1章のつづき！アガットさんとメインストーリーを進めていく！🎶※ネタバレ注意【＃パレデミア学園】＃せなりるライブ",
+    "date": "2026-12-19T04:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/Nj2fYtyN_Gg/mqdefault.jpg?v=6b25e045",
+    "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=Nj2fYtyN_Gg"
+  },
+  {
+    "videoId": "TXG6Tp6JPyg",
+    "name": "銘兎目あう",
+    "youtubeid": "UCpr-9ssUUgSb0EpDA8bRuTA",
+    "title": "【スト６/Twitch同時配信】#魔竜祭 本番！Dチーム頑張りますっ🐰🩷【#銘兎目あう/#ぷろのゔぁ】#スト6 #VTuber",
+    "date": "2026-12-19T08:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/TXG6Tp6JPyg/mqdefault.jpg?v=6b25ed15",
+    "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=TXG6Tp6JPyg"
   },
   {
     "videoId": "JY-EAfLQqOQ",

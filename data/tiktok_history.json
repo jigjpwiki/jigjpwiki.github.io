@@ -2204,10 +2204,23 @@
     "firstSeenAt": "2026-12-19T04:11:16.181Z",
     "date": "2026-12-19T04:00:15.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "建築します",
     "lastLiveAt": "2026-12-19T06:55:57.078Z",
-    "firstOfflineAt": "2026-12-19T07:10:48.716Z"
+    "endedNotBefore": "2026-12-19T06:55:57.078Z",
+    "endedNotAfter": "2026-12-19T07:10:48.716Z"
+  },
+  {
+    "roomId": "7720909129724185396",
+    "tiktokid": "kudoureshia",
+    "talentId": "tal-000024",
+    "firstSeenAt": "2026-12-19T07:23:53.981Z",
+    "date": "2026-12-19T07:10:58.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "久堂れしあ",
+    "title": "リベンジ歌枠🎤",
+    "lastLiveAt": "2026-12-19T07:23:53.981Z"
   }
 ]

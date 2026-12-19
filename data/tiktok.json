@@ -1056,9 +1056,24 @@
     "title": "建築します",
     "date": "2026-12-19T04:00:15.000Z",
     "timeBasis": "room_created",
+    "status": "archive",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
+    "channelIcon": "",
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-19T06:55:57.078Z",
+    "endedNotAfter": "2026-12-19T07:10:48.716Z"
+  },
+  {
+    "name": "久堂れしあ",
+    "tiktokid": "kudoureshia",
+    "roomId": "7720909129724185396",
+    "title": "リベンジ歌枠🎤",
+    "date": "2026-12-19T07:10:58.000Z",
+    "timeBasis": "room_created",
     "status": "live",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@kudoureshia/live",
     "channelIcon": "",
     "thumbnail": ""
   }

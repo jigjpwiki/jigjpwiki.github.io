@@ -1761,7 +1761,7 @@
     "date": "2026-12-18T15:15:16.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/QPzmAD_1wYk/mqdefault.jpg?v=6b25483b",
+    "thumbnail": "https://i.ytimg.com/vi/QPzmAD_1wYk/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QPzmAD_1wYk"
   },
@@ -1908,6 +1908,30 @@
     "thumbnail": "https://i.ytimg.com/vi/jGAmU1EAJVc/mqdefault.jpg?v=6b24fcae",
     "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=jGAmU1EAJVc"
+  },
+  {
+    "videoId": "OPO4FMgwimQ",
+    "name": "露草なぎ",
+    "youtubeid": "UC9nhm1B-XhPaUO8W8oc4thQ",
+    "title": "【minecraft】最新VerをNewワールドで遊びたい！【露草なぎ/パレデミア学園】#初見さん大歓迎",
+    "date": "2026-12-19T04:59:37.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/OPO4FMgwimQ/mqdefault.jpg?v=6b26096b",
+    "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=OPO4FMgwimQ"
+  },
+  {
+    "videoId": "PFTiMuFeio0",
+    "name": "陰山アゲハ",
+    "youtubeid": "UCIw8aQVRBwi72yOrPLgkbRQ",
+    "title": "【#apex 】開幕こわいめう【陰山アゲハ/#パレデミア学園 】",
+    "date": "2026-12-19T05:01:14.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/PFTiMuFeio0/mqdefault.jpg?v=6b260958",
+    "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=PFTiMuFeio0"
   },
   {
     "videoId": "TXG6Tp6JPyg",

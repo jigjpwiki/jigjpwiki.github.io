@@ -1850,26 +1850,14 @@
     "url": "https://www.youtube.com/watch?v=153WokdjlIA"
   },
   {
-    "videoId": "xN1Q8AkcKvY",
-    "name": "夏渚まはろ",
-    "youtubeid": "UC_a00ml_EVDXSrtY8ZuyqGQ",
-    "title": "【Don't Starve Together ＃5】3種類の姿に変身する！？ウッディのケンシキMAXを目指す！【#夏渚まはろ￤#パレプロ】",
-    "date": "2026-12-19T03:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/xN1Q8AkcKvY/mqdefault.jpg?v=6b1f4895",
-    "channelIcon": "https://yt3.ggpht.com/iktv-39nC7NDASD1WeXms-DEuHuVqB5RhwTtdDe26w-BCvqf6yq3r_8zBiv2i2CfNXCK0uE8=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=xN1Q8AkcKvY"
-  },
-  {
     "videoId": "scDwiEy5D7w",
     "name": "無月いお",
     "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
     "title": "コーヒー飲みながら話さない？《#パレデミア学園》#雑談#新人VTuber#vtuber#縦型Live#初見さん大歓迎#低音女子",
     "date": "2026-12-19T03:02:41.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/scDwiEy5D7w/mqdefault.jpg?v=6b25f183",
+    "thumbnail": "https://i.ytimg.com/vi/scDwiEy5D7w/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=scDwiEy5D7w"
   },
@@ -1915,7 +1903,7 @@
     "youtubeid": "UC9nhm1B-XhPaUO8W8oc4thQ",
     "title": "【minecraft】最新VerをNewワールドで遊びたい！【露草なぎ/パレデミア学園】#初見さん大歓迎",
     "date": "2026-12-19T04:59:37.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/OPO4FMgwimQ/mqdefault.jpg?v=6b26096b",
     "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
@@ -1932,6 +1920,18 @@
     "thumbnail": "https://i.ytimg.com/vi/PFTiMuFeio0/mqdefault.jpg?v=6b260958",
     "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=PFTiMuFeio0"
+  },
+  {
+    "videoId": "xN1Q8AkcKvY",
+    "name": "夏渚まはろ",
+    "youtubeid": "UC_a00ml_EVDXSrtY8ZuyqGQ",
+    "title": "【Don't Starve Together ＃5】3種類の姿に変身する！？ウッディのケンシキMAXを目指す！【#夏渚まはろ￤#パレプロ】",
+    "date": "2026-12-19T06:12:03.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/xN1Q8AkcKvY/mqdefault.jpg?v=6b1f4895",
+    "channelIcon": "https://yt3.ggpht.com/iktv-39nC7NDASD1WeXms-DEuHuVqB5RhwTtdDe26w-BCvqf6yq3r_8zBiv2i2CfNXCK0uE8=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=xN1Q8AkcKvY"
   },
   {
     "videoId": "TXG6Tp6JPyg",

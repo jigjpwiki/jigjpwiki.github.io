@@ -2137,7 +2137,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "土曜日朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-19T01:55:52.356Z"
+    "lastLiveAt": "2026-12-19T02:10:49.284Z"
   },
   {
     "roomId": "7720796546669677364",
@@ -2149,7 +2149,8 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-19T01:54:14.115Z"
+    "lastLiveAt": "2026-12-19T01:54:14.115Z",
+    "firstOfflineAt": "2026-12-19T02:09:10.336Z"
   },
   {
     "roomId": "7720798994985995026",
@@ -2164,5 +2165,17 @@
     "lastLiveAt": "2026-12-19T01:10:01.296Z",
     "endedNotBefore": "2026-12-19T01:10:01.296Z",
     "endedNotAfter": "2026-12-19T01:25:01.176Z"
+  },
+  {
+    "roomId": "7720828350901553940",
+    "tiktokid": "tendo_lyra",
+    "talentId": "tal-000034",
+    "firstSeenAt": "2026-12-19T02:09:22.193Z",
+    "date": "2026-12-19T01:58:00.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "天堂ライラ",
+    "title": "【#朝活】今日も元気におはよう！",
+    "lastLiveAt": "2026-12-19T02:09:22.193Z"
   }
 ]

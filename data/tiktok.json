@@ -1014,5 +1014,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-19T01:10:01.296Z",
     "endedNotAfter": "2026-12-19T01:25:01.176Z"
+  },
+  {
+    "name": "天堂ライラ",
+    "tiktokid": "tendo_lyra",
+    "roomId": "7720828350901553940",
+    "title": "【#朝活】今日も元気におはよう！",
+    "date": "2026-12-19T01:58:00.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

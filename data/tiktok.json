@@ -829,11 +829,13 @@
     "title": "元気はない！！！",
     "date": "2026-12-19T12:34:17.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@pekemmobznd/live",
+    "url": "https://www.tiktok.com/@pekemmobznd",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-19T14:10:25.600Z",
+    "endedNotAfter": "2026-12-19T15:10:51.484Z"
   },
   {
     "name": "緋月・ローズ・ブレイド",

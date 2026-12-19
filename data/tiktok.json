@@ -1101,11 +1101,13 @@
     "title": "雑談＆歌枠",
     "date": "2026-12-19T10:30:35.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-19T12:10:01.680Z",
+    "endedNotAfter": "2026-12-19T12:40:11.421Z"
   },
   {
     "name": "雛菊のん",

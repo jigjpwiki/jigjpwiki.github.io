@@ -986,5 +986,31 @@
     "url": "https://www.tiktok.com/@hanaharelila/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "夏凪はつみ",
+    "tiktokid": "natsunagi823",
+    "roomId": "7720796546669677364",
+    "title": "Lets Go LIVE!",
+    "date": "2026-12-18T23:54:57.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7720798994985995026",
+    "title": "【朝活】寝起きから騒がしいおなごはこちら",
+    "date": "2026-12-19T00:04:14.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

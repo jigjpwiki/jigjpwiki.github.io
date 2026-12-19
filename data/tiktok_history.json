@@ -2137,6 +2137,30 @@
     "status": "live",
     "name": "花晴りら",
     "title": "土曜日朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-18T23:55:48.291Z"
+    "lastLiveAt": "2026-12-19T00:10:42.446Z"
+  },
+  {
+    "roomId": "7720796546669677364",
+    "tiktokid": "natsunagi823",
+    "talentId": "tal-000029",
+    "firstSeenAt": "2026-12-19T00:09:04.643Z",
+    "date": "2026-12-18T23:54:57.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "夏凪はつみ",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-19T00:09:04.643Z"
+  },
+  {
+    "roomId": "7720798994985995026",
+    "tiktokid": "minagi_ruu",
+    "talentId": "tal-000051",
+    "firstSeenAt": "2026-12-19T00:09:56.531Z",
+    "date": "2026-12-19T00:04:14.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "水凪るぅ",
+    "title": "【朝活】寝起きから騒がしいおなごはこちら",
+    "lastLiveAt": "2026-12-19T00:09:56.531Z"
   }
 ]

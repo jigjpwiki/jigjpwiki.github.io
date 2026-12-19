@@ -801,11 +801,13 @@
     "title": "催眠歌枠",
     "date": "2026-12-19T12:30:39.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "url": "https://www.tiktok.com/@annin_kosakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-19T15:11:56.286Z",
+    "endedNotAfter": "2026-12-19T15:41:30.301Z"
   },
   {
     "name": "無月いお",
@@ -844,11 +846,13 @@
     "title": "TikTok LIVE",
     "date": "2026-12-19T13:25:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "url": "https://www.tiktok.com/@hidukirosebraid",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-19T15:11:15.839Z",
+    "endedNotAfter": "2026-12-19T15:40:49.379Z"
   },
   {
     "name": "鈴木沙透",
@@ -860,6 +864,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@seabass_sugar/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7721043168531909383",
+    "title": "限定",
+    "date": "2026-12-19T15:51:20.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
     "channelIcon": "",
     "thumbnail": ""
   }

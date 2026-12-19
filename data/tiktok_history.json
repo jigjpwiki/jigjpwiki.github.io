@@ -2274,11 +2274,12 @@
     "firstSeenAt": "2026-12-19T12:41:35.224Z",
     "date": "2026-12-19T12:30:39.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "香桜あんにん",
     "title": "催眠歌枠",
     "lastLiveAt": "2026-12-19T15:11:56.286Z",
-    "firstOfflineAt": "2026-12-19T15:41:30.301Z"
+    "endedNotBefore": "2026-12-19T15:11:56.286Z",
+    "endedNotAfter": "2026-12-19T15:41:30.301Z"
   },
   {
     "roomId": "7720991577371478792",
@@ -2315,11 +2316,12 @@
     "firstSeenAt": "2026-12-19T13:25:47.759Z",
     "date": "2026-12-19T13:25:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
     "lastLiveAt": "2026-12-19T15:11:15.839Z",
-    "firstOfflineAt": "2026-12-19T15:40:49.379Z"
+    "endedNotBefore": "2026-12-19T15:11:15.839Z",
+    "endedNotAfter": "2026-12-19T15:40:49.379Z"
   },
   {
     "roomId": "7721019655070616321",
@@ -2331,6 +2333,18 @@
     "status": "live",
     "name": "鈴木沙透",
     "title": "帰国",
-    "lastLiveAt": "2026-12-19T15:41:05.265Z"
+    "lastLiveAt": "2026-12-19T15:55:55.265Z"
+  },
+  {
+    "roomId": "7721043168531909383",
+    "tiktokid": "minagi_ruu",
+    "talentId": "tal-000051",
+    "firstSeenAt": "2026-12-19T15:55:01.113Z",
+    "date": "2026-12-19T15:51:20.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "水凪るぅ",
+    "title": "限定",
+    "lastLiveAt": "2026-12-19T15:55:01.113Z"
   }
 ]

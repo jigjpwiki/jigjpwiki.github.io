@@ -994,11 +994,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-18T23:54:57.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "url": "https://www.tiktok.com/@natsunagi823",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-19T01:54:14.115Z",
+    "endedNotAfter": "2026-12-19T02:09:10.336Z"
   },
   {
     "name": "水凪るぅ",

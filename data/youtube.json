@@ -1677,7 +1677,7 @@
     "date": "2026-12-18T13:30:18.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/AjAjicu8K6Y/mqdefault.jpg?v=6b23c7d9",
+    "thumbnail": "https://i.ytimg.com/vi/AjAjicu8K6Y/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=AjAjicu8K6Y"
   },
@@ -1689,7 +1689,7 @@
     "date": "2026-12-18T13:30:29.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/IlxiIrmpQCs/mqdefault.jpg?v=6b2520d3",
+    "thumbnail": "https://i.ytimg.com/vi/IlxiIrmpQCs/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=IlxiIrmpQCs"
   },
@@ -1874,28 +1874,40 @@
     "url": "https://www.youtube.com/watch?v=scDwiEy5D7w"
   },
   {
-    "videoId": "jGAmU1EAJVc",
-    "name": "江波キョウカ",
-    "youtubeid": "UChpkyQ3O21OnkcMcgCoNHCg",
-    "title": "꒰ঌ #BOMBANANA┆今日がほんとのラスト回！？ #ちせしらせきょんち で爆弾解除！💣【 #江波キョウカ 視点 / 白河しらせ / 伊月知世 】",
-    "date": "2026-12-19T04:00:00.000Z",
-    "status": "upcoming",
+    "videoId": "95WxupIqlfM",
+    "name": "藤森ちとせ",
+    "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
+    "title": "【#minecraft 】どんな建材使っちゃいましょうね～🤔【統合版参加型ワールド】【#新人vtuber 】#ちとせらいぶ",
+    "date": "2026-12-19T03:55:38.000Z",
+    "status": "live",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/jGAmU1EAJVc/mqdefault.jpg?v=6b24fcae",
-    "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=jGAmU1EAJVc"
+    "thumbnail": "https://i.ytimg.com/vi/95WxupIqlfM/mqdefault.jpg?v=6b25fbd0",
+    "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=95WxupIqlfM"
   },
   {
     "videoId": "Nj2fYtyN_Gg",
     "name": "瀬奈りるか",
     "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
     "title": "【#3 空の軌跡 the 2nd】完全初見！✨第1章のつづき！アガットさんとメインストーリーを進めていく！🎶※ネタバレ注意【＃パレデミア学園】＃せなりるライブ",
-    "date": "2026-12-19T04:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-19T04:00:10.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/Nj2fYtyN_Gg/mqdefault.jpg?v=6b25e045",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Nj2fYtyN_Gg"
+  },
+  {
+    "videoId": "jGAmU1EAJVc",
+    "name": "江波キョウカ",
+    "youtubeid": "UChpkyQ3O21OnkcMcgCoNHCg",
+    "title": "꒰ঌ #BOMBANANA┆今日がほんとのラスト回！？ #ちせしらせきょんち で爆弾解除！💣【 #江波キョウカ 視点 / 白河しらせ / 伊月知世 】",
+    "date": "2026-12-19T04:00:47.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/jGAmU1EAJVc/mqdefault.jpg?v=6b24fcae",
+    "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=jGAmU1EAJVc"
   },
   {
     "videoId": "TXG6Tp6JPyg",

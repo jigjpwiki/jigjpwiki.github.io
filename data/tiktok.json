@@ -898,5 +898,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-19T20:54:58.094Z",
     "endedNotAfter": "2026-12-19T21:10:09.956Z"
+  },
+  {
+    "name": "花晴りら",
+    "tiktokid": "hanaharelila",
+    "roomId": "7721138468730571521",
+    "title": "日曜日朝活！【パレデミア学園】#雑談 #新人Vtuber",
+    "date": "2026-12-19T22:00:54.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -2364,5 +2364,17 @@
     "lastLiveAt": "2026-12-19T20:54:58.094Z",
     "endedNotBefore": "2026-12-19T20:54:58.094Z",
     "endedNotAfter": "2026-12-19T21:10:09.956Z"
+  },
+  {
+    "roomId": "7721138468730571521",
+    "tiktokid": "hanaharelila",
+    "talentId": "tal-000069",
+    "firstSeenAt": "2026-12-19T22:11:12.209Z",
+    "date": "2026-12-19T22:00:54.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "花晴りら",
+    "title": "日曜日朝活！【パレデミア学園】#雑談 #新人Vtuber",
+    "lastLiveAt": "2026-12-19T22:11:12.209Z"
   }
 ]

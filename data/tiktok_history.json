@@ -2235,7 +2235,7 @@
     "status": "live",
     "name": "愛上オハナ",
     "title": "【縦型雑談】のんびりできる、げーむしよ？クジラゲーム様【パレデミ",
-    "lastLiveAt": "2026-12-19T10:39:38.791Z"
+    "lastLiveAt": "2026-12-19T10:54:36.983Z"
   },
   {
     "roomId": "7720960563848776454",
@@ -2247,6 +2247,18 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-19T10:39:55.696Z"
+    "lastLiveAt": "2026-12-19T10:54:54.439Z"
+  },
+  {
+    "roomId": "7720963260094106386",
+    "tiktokid": "hinagiku_non",
+    "talentId": "tal-000074",
+    "firstSeenAt": "2026-12-19T10:55:58.907Z",
+    "date": "2026-12-19T10:41:18.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雛菊のん",
+    "title": "ぎゃるのすすめ💕",
+    "lastLiveAt": "2026-12-19T10:55:58.907Z"
   }
 ]

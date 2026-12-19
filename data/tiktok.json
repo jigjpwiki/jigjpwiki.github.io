@@ -1104,5 +1104,18 @@
     "url": "https://www.tiktok.com/@unaunasakura/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "雛菊のん",
+    "tiktokid": "hinagiku_non",
+    "roomId": "7720963260094106386",
+    "title": "ぎゃるのすすめ💕",
+    "date": "2026-12-19T10:41:18.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

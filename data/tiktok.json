@@ -876,10 +876,12 @@
     "title": "限定",
     "date": "2026-12-19T15:51:20.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-19T16:40:02.849Z",
+    "endedNotAfter": "2026-12-19T16:55:01.910Z"
   }
 ]

@@ -2277,7 +2277,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "催眠歌枠",
-    "lastLiveAt": "2026-12-19T14:11:33.126Z"
+    "lastLiveAt": "2026-12-19T15:11:56.286Z"
   },
   {
     "roomId": "7720991577371478792",
@@ -2303,7 +2303,8 @@
     "status": "live",
     "name": "灯野ぺけ。",
     "title": "元気はない！！！",
-    "lastLiveAt": "2026-12-19T14:10:25.600Z"
+    "lastLiveAt": "2026-12-19T14:10:25.600Z",
+    "firstOfflineAt": "2026-12-19T15:10:51.484Z"
   },
   {
     "roomId": "7721005475277376257",
@@ -2315,6 +2316,18 @@
     "status": "live",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
-    "lastLiveAt": "2026-12-19T14:10:50.125Z"
+    "lastLiveAt": "2026-12-19T15:11:15.839Z"
+  },
+  {
+    "roomId": "7721019655070616321",
+    "tiktokid": "seabass_sugar",
+    "talentId": "tal-000071",
+    "firstSeenAt": "2026-12-19T15:11:30.675Z",
+    "date": "2026-12-19T14:19:44.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "鈴木沙透",
+    "title": "帰国",
+    "lastLiveAt": "2026-12-19T15:11:30.675Z"
   }
 ]

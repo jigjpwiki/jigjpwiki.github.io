@@ -981,11 +981,13 @@
     "title": "土曜日朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "date": "2026-12-18T22:00:46.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "url": "https://www.tiktok.com/@hanaharelila",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-19T03:25:57.277Z",
+    "endedNotAfter": "2026-12-19T03:40:49.980Z"
   },
   {
     "name": "夏凪はつみ",
@@ -1024,11 +1026,13 @@
     "title": "【#朝活】今日も元気におはよう！",
     "date": "2026-12-19T01:58:00.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "url": "https://www.tiktok.com/@tendo_lyra",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-19T03:24:29.972Z",
+    "endedNotAfter": "2026-12-19T03:39:23.921Z"
   },
   {
     "name": "無月いお",

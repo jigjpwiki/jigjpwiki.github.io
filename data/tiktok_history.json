@@ -2134,11 +2134,12 @@
     "firstSeenAt": "2026-12-18T22:10:52.022Z",
     "date": "2026-12-18T22:00:46.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "花晴りら",
     "title": "土曜日朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "lastLiveAt": "2026-12-19T03:25:57.277Z",
-    "firstOfflineAt": "2026-12-19T03:40:49.980Z"
+    "endedNotBefore": "2026-12-19T03:25:57.277Z",
+    "endedNotAfter": "2026-12-19T03:40:49.980Z"
   },
   {
     "roomId": "7720796546669677364",
@@ -2175,11 +2176,12 @@
     "firstSeenAt": "2026-12-19T02:09:22.193Z",
     "date": "2026-12-19T01:58:00.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "天堂ライラ",
     "title": "【#朝活】今日も元気におはよう！",
     "lastLiveAt": "2026-12-19T03:24:29.972Z",
-    "firstOfflineAt": "2026-12-19T03:39:23.921Z"
+    "endedNotBefore": "2026-12-19T03:24:29.972Z",
+    "endedNotAfter": "2026-12-19T03:39:23.921Z"
   },
   {
     "roomId": "7720844912803056392",
@@ -2191,6 +2193,6 @@
     "status": "live",
     "name": "無月いお",
     "title": "ちる雑談＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-19T03:40:22.666Z"
+    "lastLiveAt": "2026-12-19T03:55:29.973Z"
   }
 ]

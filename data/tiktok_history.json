@@ -2249,7 +2249,8 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-19T12:10:01.680Z"
+    "lastLiveAt": "2026-12-19T12:10:01.680Z",
+    "firstOfflineAt": "2026-12-19T12:40:11.421Z"
   },
   {
     "roomId": "7720963260094106386",
@@ -2261,6 +2262,42 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-19T12:11:06.584Z"
+    "lastLiveAt": "2026-12-19T12:41:17.628Z"
+  },
+  {
+    "roomId": "7720991475991186184",
+    "tiktokid": "annin_kosakura",
+    "talentId": "tal-000080",
+    "firstSeenAt": "2026-12-19T12:41:35.224Z",
+    "date": "2026-12-19T12:30:39.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "香桜あんにん",
+    "title": "催眠歌枠",
+    "lastLiveAt": "2026-12-19T12:41:35.224Z"
+  },
+  {
+    "roomId": "7720991577371478792",
+    "tiktokid": "62ki_10",
+    "talentId": "tal-000058",
+    "firstSeenAt": "2026-12-19T12:40:37.075Z",
+    "date": "2026-12-19T12:31:02.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "無月いお",
+    "title": "新規グッズ紹介＃寝落ち＃パレデミア学園#低音女子",
+    "lastLiveAt": "2026-12-19T12:40:37.075Z"
+  },
+  {
+    "roomId": "7720992418518715144",
+    "tiktokid": "pekemmobznd",
+    "talentId": "tal-000057",
+    "firstSeenAt": "2026-12-19T12:40:33.482Z",
+    "date": "2026-12-19T12:34:17.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "灯野ぺけ。",
+    "title": "元気はない！！！",
+    "lastLiveAt": "2026-12-19T12:40:33.482Z"
   }
 ]

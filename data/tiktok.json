@@ -1119,5 +1119,44 @@
     "url": "https://www.tiktok.com/@hinagiku_non/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "香桜あんにん",
+    "tiktokid": "annin_kosakura",
+    "roomId": "7720991475991186184",
+    "title": "催眠歌枠",
+    "date": "2026-12-19T12:30:39.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "無月いお",
+    "tiktokid": "62ki_10",
+    "roomId": "7720991577371478792",
+    "title": "新規グッズ紹介＃寝落ち＃パレデミア学園#低音女子",
+    "date": "2026-12-19T12:31:02.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@62ki_10/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "灯野ぺけ。",
+    "tiktokid": "pekemmobznd",
+    "roomId": "7720992418518715144",
+    "title": "元気はない！！！",
+    "date": "2026-12-19T12:34:17.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@pekemmobznd/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

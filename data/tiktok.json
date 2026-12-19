@@ -1160,5 +1160,18 @@
     "url": "https://www.tiktok.com/@pekemmobznd/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "緋月・ローズ・ブレイド",
+    "tiktokid": "hidukirosebraid",
+    "roomId": "7721005475277376257",
+    "title": "TikTok LIVE",
+    "date": "2026-12-19T13:25:06.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

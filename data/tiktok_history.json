@@ -2263,7 +2263,8 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-19T12:56:07.302Z"
+    "lastLiveAt": "2026-12-19T12:56:07.302Z",
+    "firstOfflineAt": "2026-12-19T13:26:09.971Z"
   },
   {
     "roomId": "7720991475991186184",
@@ -2275,7 +2276,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "催眠歌枠",
-    "lastLiveAt": "2026-12-19T12:56:24.424Z"
+    "lastLiveAt": "2026-12-19T13:26:26.738Z"
   },
   {
     "roomId": "7720991577371478792",
@@ -2287,7 +2288,7 @@
     "status": "live",
     "name": "無月いお",
     "title": "新規グッズ紹介＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-19T12:55:23.720Z"
+    "lastLiveAt": "2026-12-19T13:25:28.305Z"
   },
   {
     "roomId": "7720992418518715144",
@@ -2299,6 +2300,18 @@
     "status": "live",
     "name": "灯野ぺけ。",
     "title": "元気はない！！！",
-    "lastLiveAt": "2026-12-19T12:55:19.757Z"
+    "lastLiveAt": "2026-12-19T13:25:25.018Z"
+  },
+  {
+    "roomId": "7721005475277376257",
+    "tiktokid": "hidukirosebraid",
+    "talentId": "tal-000066",
+    "firstSeenAt": "2026-12-19T13:25:47.759Z",
+    "date": "2026-12-19T13:25:06.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "緋月・ローズ・ブレイド",
+    "title": "TikTok LIVE",
+    "lastLiveAt": "2026-12-19T13:25:47.759Z"
   }
 ]

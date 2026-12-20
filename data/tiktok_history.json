@@ -2459,6 +2459,18 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "限定",
-    "lastLiveAt": "2026-12-20T13:25:24.041Z"
+    "lastLiveAt": "2026-12-20T13:40:05.453Z"
+  },
+  {
+    "roomId": "7721378131701648149",
+    "tiktokid": "aisu._.ruju",
+    "talentId": "tal-000065",
+    "firstSeenAt": "2026-12-20T13:40:41.613Z",
+    "date": "2026-12-20T13:31:28.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "相栖るじゅ",
+    "title": "あいすとおはなし",
+    "lastLiveAt": "2026-12-20T13:40:41.613Z"
   }
 ]

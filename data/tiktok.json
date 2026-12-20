@@ -757,5 +757,18 @@
     "url": "https://www.tiktok.com/@nadeko_inumaru/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "天堂ライラ",
+    "tiktokid": "tendo_lyra",
+    "roomId": "7721520136335411969",
+    "title": "【#朝活】月曜日も元気におはよう！",
+    "date": "2026-12-20T22:43:25.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

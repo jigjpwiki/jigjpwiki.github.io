@@ -2434,5 +2434,17 @@
     "lastLiveAt": "2026-12-20T09:26:04.713Z",
     "endedNotBefore": "2026-12-20T09:26:04.713Z",
     "endedNotAfter": "2026-12-20T09:41:45.698Z"
+  },
+  {
+    "roomId": "7721365253627988743",
+    "tiktokid": "annin_kosakura",
+    "talentId": "tal-000080",
+    "firstSeenAt": "2026-12-20T12:41:22.229Z",
+    "date": "2026-12-20T12:41:05.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "香桜あんにん",
+    "title": "すこしだけ",
+    "lastLiveAt": "2026-12-20T12:41:22.229Z"
   }
 ]

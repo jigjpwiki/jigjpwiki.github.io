@@ -2445,6 +2445,19 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "すこしだけ",
-    "lastLiveAt": "2026-12-20T12:56:34.442Z"
+    "lastLiveAt": "2026-12-20T12:56:34.442Z",
+    "firstOfflineAt": "2026-12-20T13:11:15.934Z"
+  },
+  {
+    "roomId": "7721370264265198356",
+    "tiktokid": "minagi_ruu",
+    "talentId": "tal-000051",
+    "firstSeenAt": "2026-12-20T13:10:01.161Z",
+    "date": "2026-12-20T13:00:44.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "水凪るぅ",
+    "title": "限定",
+    "lastLiveAt": "2026-12-20T13:10:01.161Z"
   }
 ]

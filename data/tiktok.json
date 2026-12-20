@@ -932,11 +932,13 @@
     "title": "にちあさあ＃寝落ち＃パレデミア学園#低音女子",
     "date": "2026-12-19T23:02:00.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@62ki_10/live",
+    "url": "https://www.tiktok.com/@62ki_10",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-20T01:55:38.327Z",
+    "endedNotAfter": "2026-12-20T02:10:13.997Z"
   },
   {
     "name": "水凪るぅ",

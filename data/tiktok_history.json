@@ -2442,11 +2442,12 @@
     "firstSeenAt": "2026-12-20T12:41:22.229Z",
     "date": "2026-12-20T12:41:05.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "香桜あんにん",
     "title": "すこしだけ",
     "lastLiveAt": "2026-12-20T12:56:34.442Z",
-    "firstOfflineAt": "2026-12-20T13:11:15.934Z"
+    "endedNotBefore": "2026-12-20T12:56:34.442Z",
+    "endedNotAfter": "2026-12-20T13:11:15.934Z"
   },
   {
     "roomId": "7721370264265198356",
@@ -2458,6 +2459,6 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "限定",
-    "lastLiveAt": "2026-12-20T13:10:01.161Z"
+    "lastLiveAt": "2026-12-20T13:25:24.041Z"
   }
 ]

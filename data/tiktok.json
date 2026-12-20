@@ -744,5 +744,18 @@
     "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "犬丸なでこ",
+    "tiktokid": "nadeko_inumaru",
+    "roomId": "7721512503431318290",
+    "title": "歌枠＆雑談(*^_^*)",
+    "date": "2026-12-20T22:12:54.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

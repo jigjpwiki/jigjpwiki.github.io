@@ -2501,7 +2501,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "日曜日朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-20T22:10:48.353Z"
+    "lastLiveAt": "2026-12-20T22:25:58.846Z"
   },
   {
     "roomId": "7721510830507838260",
@@ -2513,6 +2513,18 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-20T22:09:04.678Z"
+    "lastLiveAt": "2026-12-20T22:24:17.130Z"
+  },
+  {
+    "roomId": "7721512503431318290",
+    "tiktokid": "nadeko_inumaru",
+    "talentId": "tal-000060",
+    "firstSeenAt": "2026-12-20T22:25:37.799Z",
+    "date": "2026-12-20T22:12:54.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "犬丸なでこ",
+    "title": "歌枠＆雑談(*^_^*)",
+    "lastLiveAt": "2026-12-20T22:25:37.799Z"
   }
 ]

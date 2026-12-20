@@ -1542,7 +1542,7 @@
     "date": "2026-12-19T13:30:48.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/0lMpyGHJZso/mqdefault.jpg?v=6b2683ed",
+    "thumbnail": "https://i.ytimg.com/vi/0lMpyGHJZso/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/eVD8Ygm7KVyh3dvWnyebfYlbYpD13ZYQ-Bos8WdR5LDE61A3svHVHCLEY-rM3IQgw9O4uvdd=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=0lMpyGHJZso"
   },
@@ -1650,7 +1650,7 @@
     "date": "2026-12-19T21:59:48.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/6jrKVXQhRfE/mqdefault.jpg?v=6b265835",
+    "thumbnail": "https://i.ytimg.com/vi/6jrKVXQhRfE/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=6jrKVXQhRfE"
   },
@@ -1703,12 +1703,24 @@
     "url": "https://www.youtube.com/watch?v=ot21gm9ghW8"
   },
   {
+    "videoId": "czc91KzLfZs",
+    "name": "堂下さとり",
+    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
+    "title": "どん兵衛アイスでおしるこ作ってみた【新人Vtuber】",
+    "date": "2026-12-20T03:15:45.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/czc91KzLfZs/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=czc91KzLfZs"
+  },
+  {
     "videoId": "MozqmbRWFw8",
     "name": "暁月クララ",
     "youtubeid": "UCn4XvlTXjGSvDynpxpOYZPQ",
     "title": "✧︎*.〖 メン限Lv.4⤴ 〗12月のオンラインチェキ会 ♡ 第2回⋆꙳〖#暁月クララ┊︎#パレプロ〗",
-    "date": "2026-12-20T04:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-20T04:01:43.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/MozqmbRWFw8/mqdefault.jpg?v=6b274c78",
     "channelIcon": "https://yt3.ggpht.com/8tcStp-WzdZPtf6bPq1DtUnFSd2Eq5AppSd3_CEQ7hNNpnRND8InaWdPCz6T1wIWWkGJuFrbT94=s240-c-k-c0x00ffffff-no-rj",

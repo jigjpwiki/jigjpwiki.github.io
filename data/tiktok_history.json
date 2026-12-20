@@ -2456,11 +2456,12 @@
     "firstSeenAt": "2026-12-20T13:10:01.161Z",
     "date": "2026-12-20T13:00:44.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "水凪るぅ",
     "title": "限定",
     "lastLiveAt": "2026-12-20T15:10:17.236Z",
-    "firstOfflineAt": "2026-12-20T15:25:17.251Z"
+    "endedNotBefore": "2026-12-20T15:10:17.236Z",
+    "endedNotAfter": "2026-12-20T15:25:17.251Z"
   },
   {
     "roomId": "7721378131701648149",
@@ -2486,6 +2487,7 @@
     "status": "live",
     "name": "銀河キララ",
     "title": "CASE 29:雪が降ったらしたいこと",
-    "lastLiveAt": "2026-12-20T15:26:13.599Z"
+    "lastLiveAt": "2026-12-20T15:26:13.599Z",
+    "firstOfflineAt": "2026-12-20T15:41:02.158Z"
   }
 ]

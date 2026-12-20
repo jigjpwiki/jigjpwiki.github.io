@@ -2375,7 +2375,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "日曜日朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-20T02:25:50.281Z"
+    "lastLiveAt": "2026-12-20T02:40:55.948Z"
   },
   {
     "roomId": "7721153866000763654",
@@ -2384,11 +2384,12 @@
     "firstSeenAt": "2026-12-19T23:09:19.606Z",
     "date": "2026-12-19T23:01:20.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "天堂ライラ",
     "title": "【#朝活】日曜日の朝はお馬さんの事考えながらおはよう！",
     "lastLiveAt": "2026-12-20T02:09:16.799Z",
-    "firstOfflineAt": "2026-12-20T02:24:22.659Z"
+    "endedNotBefore": "2026-12-20T02:09:16.799Z",
+    "endedNotAfter": "2026-12-20T02:24:22.659Z"
   },
   {
     "roomId": "7721154065605937927",

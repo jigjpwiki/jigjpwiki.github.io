@@ -919,11 +919,13 @@
     "title": "【#朝活】日曜日の朝はお馬さんの事考えながらおはよう！",
     "date": "2026-12-19T23:01:20.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "url": "https://www.tiktok.com/@tendo_lyra",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-20T02:09:16.799Z",
+    "endedNotAfter": "2026-12-20T02:24:22.659Z"
   },
   {
     "name": "無月いお",

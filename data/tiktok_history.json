@@ -2484,10 +2484,11 @@
     "firstSeenAt": "2026-12-20T15:11:12.263Z",
     "date": "2026-12-20T15:02:38.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "銀河キララ",
     "title": "CASE 29:雪が降ったらしたいこと",
     "lastLiveAt": "2026-12-20T15:26:13.599Z",
-    "firstOfflineAt": "2026-12-20T15:41:02.158Z"
+    "endedNotBefore": "2026-12-20T15:26:13.599Z",
+    "endedNotAfter": "2026-12-20T15:41:02.158Z"
   }
 ]

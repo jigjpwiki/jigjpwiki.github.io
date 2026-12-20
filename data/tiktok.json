@@ -718,5 +718,31 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-20T15:26:13.599Z",
     "endedNotAfter": "2026-12-20T15:41:02.158Z"
+  },
+  {
+    "name": "花晴りら",
+    "tiktokid": "hanaharelila",
+    "roomId": "7721509522639997702",
+    "title": "日曜日朝活！【パレデミア学園】#雑談 #新人Vtuber",
+    "date": "2026-12-20T22:00:55.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "冬星れんこん",
+    "tiktokid": "huyuboshi.renkon",
+    "roomId": "7721510830507838260",
+    "title": "Lets Go LIVE!",
+    "date": "2026-12-20T22:05:52.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

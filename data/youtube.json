@@ -1607,18 +1607,6 @@
     "url": "https://www.youtube.com/watch?v=VqNCUhGuVPo"
   },
   {
-    "videoId": "i_T_IBMJw14",
-    "name": "雛菊のん",
-    "youtubeid": "UChccV6U0Tkx9de4YjXbEelw",
-    "title": "直下掘りギャルのマイクラハードコアチャレンジ💕#新人vtuber #マイクラ #minecraft",
-    "date": "2026-12-19T17:05:45.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/i_T_IBMJw14/mqdefault.jpg?v=6b26bb61",
-    "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=i_T_IBMJw14"
-  },
-  {
     "videoId": "5FjLz9jDfqk",
     "name": "桜庭羽奈",
     "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
@@ -1734,7 +1722,7 @@
     "date": "2026-12-20T06:00:02.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/9r0eOeMRU-I/mqdefault.jpg?v=6b2759d6",
+    "thumbnail": "https://i.ytimg.com/vi/9r0eOeMRU-I/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=9r0eOeMRU-I"
   },
@@ -1823,6 +1811,18 @@
     "url": "https://www.youtube.com/watch?v=3xd1_ht5UMk"
   },
   {
+    "videoId": "vuTu3nmoXTs",
+    "name": "鈴木沙透",
+    "youtubeid": "UCj5nRzNFXZn9GRhITRkKElA",
+    "title": "【#歌枠 】帰国後一発目【鈴木沙透/パレデミア学園】",
+    "date": "2026-12-20T09:49:20.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/vuTu3nmoXTs/mqdefault.jpg?v=6b27a4a0",
+    "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=vuTu3nmoXTs"
+  },
+  {
     "videoId": "fFgzwRAuZbo",
     "name": "桜堂ねる",
     "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
@@ -1845,6 +1845,54 @@
     "thumbnail": "https://i.ytimg.com/vi/QRIDkjmRgNo/mqdefault.jpg?v=6b1f4a11",
     "channelIcon": "https://yt3.ggpht.com/iktv-39nC7NDASD1WeXms-DEuHuVqB5RhwTtdDe26w-BCvqf6yq3r_8zBiv2i2CfNXCK0uE8=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QRIDkjmRgNo"
+  },
+  {
+    "videoId": "Hwh6U4flCgM",
+    "name": "香鳴ハノン",
+    "youtubeid": "UCay6Y3oEoiC6ZEE2G0UZu_A",
+    "title": "【録画してください！】魅力的なCM作りの極意とは？監督！教えてください！え？監督は視聴者のみなさんですよ…？【#パレプロ #香鳴ハノン】",
+    "date": "2026-12-20T10:31:17.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/Hwh6U4flCgM/mqdefault.jpg?v=6b27ac4c",
+    "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=Hwh6U4flCgM"
+  },
+  {
+    "videoId": "GvB3U-Vzn5Q",
+    "name": "鈴木沙透",
+    "youtubeid": "UCj5nRzNFXZn9GRhITRkKElA",
+    "title": "【#雑談 】概要欄にECサイトを貼っています！！【パレデミア学園/『※これはフィクションです』】",
+    "date": "2026-12-20T10:31:20.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/GvB3U-Vzn5Q/mqdefault.jpg?v=6b27a7d7",
+    "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=GvB3U-Vzn5Q"
+  },
+  {
+    "videoId": "i_T_IBMJw14",
+    "name": "雛菊のん",
+    "youtubeid": "UChccV6U0Tkx9de4YjXbEelw",
+    "title": "直下掘りギャルのマイクラハードコアチャレンジ💕#新人vtuber #マイクラ #minecraft",
+    "date": "2026-12-20T10:34:57.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/i_T_IBMJw14/mqdefault.jpg?v=6b26bb61",
+    "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=i_T_IBMJw14"
+  },
+  {
+    "videoId": "j1Bgxr-DvS4",
+    "name": "小澄くろまる",
+    "youtubeid": "UC1Eq7ExEH0XO380it8cZYZg",
+    "title": "【大会】初めての団体戦！お肉を勝ち取りにまいります！！！！チームメイト：Gさん＆うましかさん【#小澄くろまる /ぷろのゔぁ】",
+    "date": "2026-12-20T10:44:02.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/j1Bgxr-DvS4/mqdefault.jpg?v=6b27a875",
+    "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=j1Bgxr-DvS4"
   },
   {
     "videoId": "Dw-7K88aDO0",
@@ -1881,6 +1929,45 @@
     "thumbnail": "https://i.ytimg.com/vi/6HK_IWuP0qc/mqdefault.jpg?v=6b2785c2",
     "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=6HK_IWuP0qc"
+  },
+  {
+    "videoId": "C2-QjdKjqB4",
+    "name": "しーはむ",
+    "youtubeid": "UC5xSDiB2WG4pO_zUZ_t-n0Q",
+    "title": "〘Dumpster Gang〙アライグマになって大暴れ！？アライグマコラボ〘VTuber│#しーはむ│〙",
+    "date": "2026-12-20T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/C2-QjdKjqB4/mqdefault.jpg?v=6b27a95e",
+    "channelIcon": "https://yt3.ggpht.com/y0zP0Uz7HSLx5dv3xo488Suxk8rJQQUC1wXaymjUBIQIwa25WlVu_VmrsT1xAyVD-jgeL7hs=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=C2-QjdKjqB4",
+    "descriptionPartnerIds": [
+      "tal-000001"
+    ]
+  },
+  {
+    "videoId": "bizTiXRxokg",
+    "name": "牡丹雪",
+    "youtubeid": "UCl-qrfygvCjyA_lMR5lJzig",
+    "title": "【 #コラボ / We Were Here  】2期生高身長コンビ！2人で雪山から無事脱出せよ！！【 牡丹雪/夕凪万夜/ #パレデミア学園 】#牡丹の雪宿り",
+    "date": "2026-12-20T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/bizTiXRxokg/mqdefault.jpg?v=6b27ae28",
+    "channelIcon": "https://yt3.ggpht.com/K9NG8yMDYt1GGoQjhc9c-XEBm1PxGVkEhIQxos6ODhB_pk5HpUvETjUOe5LLkzzJ3biot_nWwQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=bizTiXRxokg"
+  },
+  {
+    "videoId": "YPscM99qsGg",
+    "name": "猫乃間うと",
+    "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
+    "title": "【雀魂】3位になる度ばぶ化！？視聴者参加型の三人麻雀❤️‍🔥初見さん歓迎【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
+    "date": "2026-12-20T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/YPscM99qsGg/mqdefault.jpg?v=6b27a99a",
+    "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=YPscM99qsGg"
   },
   {
     "videoId": "TnpTR7U9CBo",

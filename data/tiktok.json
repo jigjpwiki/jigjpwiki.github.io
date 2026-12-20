@@ -739,11 +739,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-20T22:05:52.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-20T22:54:04.833Z",
+    "endedNotAfter": "2026-12-20T23:09:29.358Z"
   },
   {
     "name": "犬丸なでこ",

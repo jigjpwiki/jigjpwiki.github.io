@@ -2459,7 +2459,7 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "限定",
-    "lastLiveAt": "2026-12-20T14:55:27.175Z"
+    "lastLiveAt": "2026-12-20T15:10:17.236Z"
   },
   {
     "roomId": "7721378131701648149",
@@ -2474,5 +2474,17 @@
     "lastLiveAt": "2026-12-20T13:55:43.633Z",
     "endedNotBefore": "2026-12-20T13:55:43.633Z",
     "endedNotAfter": "2026-12-20T14:25:39.200Z"
+  },
+  {
+    "roomId": "7721401681237920520",
+    "tiktokid": "kirara_ginga",
+    "talentId": "tal-000072",
+    "firstSeenAt": "2026-12-20T15:11:12.263Z",
+    "date": "2026-12-20T15:02:38.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "銀河キララ",
+    "title": "CASE 29:雪が降ったらしたいこと",
+    "lastLiveAt": "2026-12-20T15:11:12.263Z"
   }
 ]

@@ -1009,10 +1009,12 @@
     "title": "あいすとおはなし",
     "date": "2026-12-20T13:31:28.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@aisu._.ruju/live",
+    "url": "https://www.tiktok.com/@aisu._.ruju",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-20T13:55:43.633Z",
+    "endedNotAfter": "2026-12-20T14:25:39.200Z"
   }
 ]

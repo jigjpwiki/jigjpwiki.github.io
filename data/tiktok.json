@@ -945,10 +945,12 @@
     "title": "おはよ",
     "date": "2026-12-20T00:02:53.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-20T00:40:23.608Z",
+    "endedNotAfter": "2026-12-20T01:10:09.186Z"
   }
 ]

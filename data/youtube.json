@@ -1551,7 +1551,7 @@
     "date": "2026-12-20T15:01:58.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/kzEj03TN8bE/mqdefault.jpg?v=6b240835",
+    "thumbnail": "https://i.ytimg.com/vi/kzEj03TN8bE/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=kzEj03TN8bE"
   },
@@ -1645,7 +1645,7 @@
     "youtubeid": "UCrB-SfrqB5ChY8aAT99grXw",
     "title": "【恐応研式 恐怖診断】虫のステージにいけるまでおわれまてん！！！！！【パレデミア学園/緋雨柚】",
     "date": "2026-12-21T03:00:15.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/NK4LmvXmW0M/mqdefault.jpg?v=6b2891b1",
     "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
@@ -1655,7 +1655,7 @@
     "videoId": "-P7xz5sqJ94",
     "name": "江波キョウカ",
     "youtubeid": "UChpkyQ3O21OnkcMcgCoNHCg",
-    "title": "The Rolling Riceball / 初星学園 & 花海佑芽 歌ってみた！ #江波キョウカ",
+    "title": "フルも聴いてね🎵The Rolling Riceball / 初星学園 & 花海佑芽 歌ってみた！ #江波キョウカ",
     "date": "2026-12-21T03:04:33.000Z",
     "status": "archive",
     "type": "video",
@@ -1686,6 +1686,18 @@
     "thumbnail": "https://i.ytimg.com/vi/H8OkOBViDGg/mqdefault.jpg?v=6b28997d",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=H8OkOBViDGg"
+  },
+  {
+    "videoId": "eHX7uS7yMRs",
+    "name": "藤森ちとせ",
+    "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
+    "title": "【#minecraft  】ねるちゃんに内緒で山をたくさん削っちゃう配信⛰✨｜山削り雑談配信💬作業用にも☺ROM歓迎🎉【#vtuber 】#ちとせらいぶ #パレデミア学園",
+    "date": "2026-12-21T04:08:06.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/eHX7uS7yMRs/mqdefault.jpg?v=6b28a5e7",
+    "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=eHX7uS7yMRs"
   },
   {
     "videoId": "R2aWi9yz3ns",

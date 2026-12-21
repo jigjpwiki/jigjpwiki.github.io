@@ -2557,6 +2557,18 @@
     "status": "live",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
-    "lastLiveAt": "2026-12-21T03:41:10.938Z"
+    "lastLiveAt": "2026-12-21T03:55:46.973Z"
+  },
+  {
+    "roomId": "7721597013070727957",
+    "tiktokid": "tendo_lyra",
+    "talentId": "tal-000034",
+    "firstSeenAt": "2026-12-21T03:54:25.339Z",
+    "date": "2026-12-21T03:41:13.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "天堂ライラ",
+    "title": "【#歌雑】おはなししながらたまに歌うよ",
+    "lastLiveAt": "2026-12-21T03:54:25.339Z"
   }
 ]

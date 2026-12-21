@@ -791,5 +791,18 @@
     "url": "https://www.tiktok.com/@hidukirosebraid/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "天堂ライラ",
+    "tiktokid": "tendo_lyra",
+    "roomId": "7721597013070727957",
+    "title": "【#歌雑】おはなししながらたまに歌うよ",
+    "date": "2026-12-21T03:41:13.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

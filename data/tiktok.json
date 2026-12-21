@@ -726,11 +726,13 @@
     "title": "日曜日朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "date": "2026-12-20T22:00:55.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "url": "https://www.tiktok.com/@hanaharelila",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-20T23:55:56.103Z",
+    "endedNotAfter": "2026-12-21T00:10:42.147Z"
   },
   {
     "name": "冬星れんこん",

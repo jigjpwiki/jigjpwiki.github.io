@@ -2610,11 +2610,12 @@
     "firstSeenAt": "2026-12-21T09:10:25.024Z",
     "date": "2026-12-21T09:06:17.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜堂ねる",
     "title": "空手家Vtuberのマイクラ山を消す",
     "lastLiveAt": "2026-12-21T13:55:37.799Z",
-    "firstOfflineAt": "2026-12-21T14:54:57.941Z"
+    "endedNotBefore": "2026-12-21T13:55:37.799Z",
+    "endedNotAfter": "2026-12-21T14:54:57.941Z"
   },
   {
     "roomId": "7721681062002314036",
@@ -2623,11 +2624,12 @@
     "firstSeenAt": "2026-12-21T09:11:21.951Z",
     "date": "2026-12-21T09:06:30.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "山を削るのもり⛰",
     "lastLiveAt": "2026-12-21T13:56:38.545Z",
-    "firstOfflineAt": "2026-12-21T14:55:56.163Z"
+    "endedNotBefore": "2026-12-21T13:56:38.545Z",
+    "endedNotAfter": "2026-12-21T14:55:56.163Z"
   },
   {
     "roomId": "7721695252171492097",
@@ -2664,11 +2666,12 @@
     "firstSeenAt": "2026-12-21T11:10:33.652Z",
     "date": "2026-12-21T11:08:08.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "犬丸なでこ",
     "title": "歌枠＆雑談(*^_^*)",
     "lastLiveAt": "2026-12-21T13:56:11.060Z",
-    "firstOfflineAt": "2026-12-21T14:55:30.172Z"
+    "endedNotBefore": "2026-12-21T13:56:11.060Z",
+    "endedNotAfter": "2026-12-21T14:55:30.172Z"
   },
   {
     "roomId": "7721726259034737414",
@@ -2680,7 +2683,7 @@
     "status": "live",
     "name": "猫乃間うと",
     "title": "お誕生日カウントダウン",
-    "lastLiveAt": "2026-12-21T14:55:36.748Z"
+    "lastLiveAt": "2026-12-21T15:10:42.715Z"
   },
   {
     "roomId": "7721749215349197576",
@@ -2689,11 +2692,12 @@
     "firstSeenAt": "2026-12-21T13:41:29.672Z",
     "date": "2026-12-21T13:31:04.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "香桜あんにん",
     "title": "すこしだけ",
     "lastLiveAt": "2026-12-21T13:57:06.725Z",
-    "firstOfflineAt": "2026-12-21T14:56:22.488Z"
+    "endedNotBefore": "2026-12-21T13:57:06.725Z",
+    "endedNotAfter": "2026-12-21T14:56:22.488Z"
   },
   {
     "roomId": "7721749632803867413",
@@ -2719,6 +2723,18 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "あいすとおはなし",
-    "lastLiveAt": "2026-12-21T14:55:42.725Z"
+    "lastLiveAt": "2026-12-21T15:10:49.533Z"
+  },
+  {
+    "roomId": "7721772745256585992",
+    "tiktokid": "kirara_ginga",
+    "talentId": "tal-000072",
+    "firstSeenAt": "2026-12-21T15:11:10.504Z",
+    "date": "2026-12-21T15:02:26.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "銀河キララ",
+    "title": "CASE 30:ちょい画質悪めでごめん",
+    "lastLiveAt": "2026-12-21T15:11:10.504Z"
   }
 ]

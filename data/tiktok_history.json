@@ -2546,5 +2546,17 @@
     "lastLiveAt": "2026-12-21T00:54:26.663Z",
     "endedNotBefore": "2026-12-21T00:54:26.663Z",
     "endedNotAfter": "2026-12-21T01:24:33.903Z"
+  },
+  {
+    "roomId": "7721589944132619060",
+    "tiktokid": "hidukirosebraid",
+    "talentId": "tal-000066",
+    "firstSeenAt": "2026-12-21T03:25:44.441Z",
+    "date": "2026-12-21T03:14:10.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "緋月・ローズ・ブレイド",
+    "title": "TikTok LIVE",
+    "lastLiveAt": "2026-12-21T03:25:44.441Z"
   }
 ]

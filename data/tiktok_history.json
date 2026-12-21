@@ -2613,7 +2613,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手家Vtuberのマイクラ山を消す",
-    "lastLiveAt": "2026-12-21T13:39:57.688Z"
+    "lastLiveAt": "2026-12-21T13:55:37.799Z"
   },
   {
     "roomId": "7721681062002314036",
@@ -2625,7 +2625,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "山を削るのもり⛰",
-    "lastLiveAt": "2026-12-21T13:41:01.596Z"
+    "lastLiveAt": "2026-12-21T13:56:38.545Z"
   },
   {
     "roomId": "7721695252171492097",
@@ -2665,7 +2665,7 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "歌枠＆雑談(*^_^*)",
-    "lastLiveAt": "2026-12-21T13:40:33.062Z"
+    "lastLiveAt": "2026-12-21T13:56:11.060Z"
   },
   {
     "roomId": "7721726259034737414",
@@ -2677,7 +2677,7 @@
     "status": "live",
     "name": "猫乃間うと",
     "title": "お誕生日カウントダウン",
-    "lastLiveAt": "2026-12-21T13:40:40.047Z"
+    "lastLiveAt": "2026-12-21T13:56:17.242Z"
   },
   {
     "roomId": "7721749215349197576",
@@ -2689,7 +2689,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "すこしだけ",
-    "lastLiveAt": "2026-12-21T13:41:29.672Z"
+    "lastLiveAt": "2026-12-21T13:57:06.725Z"
   },
   {
     "roomId": "7721749632803867413",
@@ -2698,9 +2698,23 @@
     "firstSeenAt": "2026-12-21T13:40:46.458Z",
     "date": "2026-12-21T13:32:59.000Z",
     "timeBasis": "room_created",
+    "status": "archive",
+    "name": "相栖るじゅ",
+    "title": "あいすとおはなし",
+    "lastLiveAt": "2026-12-21T13:40:46.458Z",
+    "endedNotBefore": "2026-12-21T13:40:46.458Z",
+    "endedNotAfter": "2026-12-21T13:56:23.625Z"
+  },
+  {
+    "roomId": "7721754801759587092",
+    "tiktokid": "aisu._.ruju",
+    "talentId": "tal-000065",
+    "firstSeenAt": "2026-12-21T13:56:23.625Z",
+    "date": "2026-12-21T13:53:03.000Z",
+    "timeBasis": "room_created",
     "status": "live",
     "name": "相栖るじゅ",
     "title": "あいすとおはなし",
-    "lastLiveAt": "2026-12-21T13:40:46.458Z"
+    "lastLiveAt": "2026-12-21T13:56:23.625Z"
   }
 ]

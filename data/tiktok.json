@@ -872,11 +872,13 @@
     "title": "雑談＆歌枠",
     "date": "2026-12-21T10:01:29.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-21T11:10:01.842Z",
+    "endedNotAfter": "2026-12-21T11:40:23.818Z"
   },
   {
     "name": "亀城ちかり",

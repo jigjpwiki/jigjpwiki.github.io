@@ -2613,7 +2613,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手家Vtuberのマイクラ山を消す",
-    "lastLiveAt": "2026-12-21T11:40:20.468Z"
+    "lastLiveAt": "2026-12-21T11:55:07.181Z"
   },
   {
     "roomId": "7721681062002314036",
@@ -2625,7 +2625,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "山を削るのもり⛰",
-    "lastLiveAt": "2026-12-21T11:41:19.094Z"
+    "lastLiveAt": "2026-12-21T11:56:09.313Z"
   },
   {
     "roomId": "7721695252171492097",
@@ -2634,11 +2634,12 @@
     "firstSeenAt": "2026-12-21T10:25:28.736Z",
     "date": "2026-12-21T10:01:29.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2026-12-21T11:10:01.842Z",
-    "firstOfflineAt": "2026-12-21T11:40:23.818Z"
+    "endedNotBefore": "2026-12-21T11:10:01.842Z",
+    "endedNotAfter": "2026-12-21T11:40:23.818Z"
   },
   {
     "roomId": "7721697121161841426",
@@ -2650,7 +2651,7 @@
     "status": "live",
     "name": "亀城ちかり",
     "title": "話しますよ！！！",
-    "lastLiveAt": "2026-12-21T11:39:25.743Z"
+    "lastLiveAt": "2026-12-21T11:54:09.281Z"
   },
   {
     "roomId": "7721712296757578503",
@@ -2662,6 +2663,6 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "歌枠＆雑談(*^_^*)",
-    "lastLiveAt": "2026-12-21T11:40:53.847Z"
+    "lastLiveAt": "2026-12-21T11:55:41.495Z"
   }
 ]

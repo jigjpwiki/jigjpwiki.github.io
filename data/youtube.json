@@ -1487,7 +1487,7 @@
     "date": "2026-12-21T13:33:06.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/dZWJr4sjaBc/mqdefault.jpg?v=6b292283",
+    "thumbnail": "https://i.ytimg.com/vi/dZWJr4sjaBc/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=dZWJr4sjaBc"
   },
@@ -1648,6 +1648,18 @@
     "url": "https://www.youtube.com/watch?v=sa7YnlfnfjY"
   },
   {
+    "videoId": "NKW_hTfjHuk",
+    "name": "猫乃間うと",
+    "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
+    "title": "【朝活】誕生日の朝活！おはよう100人目指します✨【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
+    "date": "2026-12-21T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/NKW_hTfjHuk/mqdefault.jpg?v=6b296498",
+    "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=NKW_hTfjHuk"
+  },
+  {
     "videoId": "lNKrbc5wNpM",
     "name": "無月いお",
     "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
@@ -1670,6 +1682,18 @@
     "thumbnail": "https://i.ytimg.com/vi/Iop9NFOdEjE/mqdefault.jpg?v=6b281027",
     "channelIcon": "https://yt3.ggpht.com/neZ2Mw2PcuimtH172AaHAlm5eKk_O17aEJ8aMGhme708zPqxyZB6QhS89qzSt30uXnGLLbgdliw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Iop9NFOdEjE"
+  },
+  {
+    "videoId": "-E4mdh__A0c",
+    "name": "香鳴ハノン",
+    "youtubeid": "UCay6Y3oEoiC6ZEE2G0UZu_A",
+    "title": "【歌枠】だいすきウタノンと！#ハノウタノン でコラボ歌枠🎶【#白玖ウタノ #香鳴ハノン】",
+    "date": "2026-12-22T11:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/-E4mdh__A0c/mqdefault.jpg?v=6b2962c7",
+    "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=-E4mdh__A0c"
   },
   {
     "videoId": "EzvkspA9AYg",

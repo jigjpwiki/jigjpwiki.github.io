@@ -887,11 +887,13 @@
     "title": "話しますよ！！！",
     "date": "2026-12-21T10:09:10.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kamekichikari/live",
+    "url": "https://www.tiktok.com/@kamekichikari",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-21T12:24:09.256Z",
+    "endedNotAfter": "2026-12-21T12:54:25.710Z"
   },
   {
     "name": "犬丸なでこ",
@@ -916,6 +918,32 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@nekonoma_uto/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "香桜あんにん",
+    "tiktokid": "annin_kosakura",
+    "roomId": "7721749215349197576",
+    "title": "すこしだけ",
+    "date": "2026-12-21T13:31:04.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "相栖るじゅ",
+    "tiktokid": "aisu._.ruju",
+    "roomId": "7721749632803867413",
+    "title": "あいすとおはなし",
+    "date": "2026-12-21T13:32:59.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@aisu._.ruju/live",
     "channelIcon": "",
     "thumbnail": ""
   }

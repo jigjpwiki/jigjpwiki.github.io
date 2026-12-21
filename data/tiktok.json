@@ -814,11 +814,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-21T22:00:39.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-21T22:39:02.130Z",
+    "endedNotAfter": "2026-12-21T22:54:39.374Z"
   },
   {
     "name": "花晴りら",

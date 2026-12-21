@@ -823,5 +823,44 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-21T07:41:21.107Z",
     "endedNotAfter": "2026-12-21T07:55:54.611Z"
+  },
+  {
+    "name": "冬星れんこん",
+    "tiktokid": "huyuboshi.renkon",
+    "roomId": "7721679837139684097",
+    "title": "Lets Go LIVE!",
+    "date": "2026-12-21T09:01:44.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "桜堂ねる",
+    "tiktokid": "neruoudo_wh006",
+    "roomId": "7721681000987757318",
+    "title": "空手家Vtuberのマイクラ山を消す",
+    "date": "2026-12-21T09:06:17.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7721681062002314036",
+    "title": "山を削るのもり⛰",
+    "date": "2026-12-21T09:06:30.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

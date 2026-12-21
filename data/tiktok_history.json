@@ -2588,5 +2588,41 @@
     "lastLiveAt": "2026-12-21T07:41:21.107Z",
     "endedNotBefore": "2026-12-21T07:41:21.107Z",
     "endedNotAfter": "2026-12-21T07:55:54.611Z"
+  },
+  {
+    "roomId": "7721679837139684097",
+    "tiktokid": "huyuboshi.renkon",
+    "talentId": "tal-000026",
+    "firstSeenAt": "2026-12-21T09:09:34.477Z",
+    "date": "2026-12-21T09:01:44.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "冬星れんこん",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-21T09:09:34.477Z"
+  },
+  {
+    "roomId": "7721681000987757318",
+    "tiktokid": "neruoudo_wh006",
+    "talentId": "tal-000048",
+    "firstSeenAt": "2026-12-21T09:10:25.024Z",
+    "date": "2026-12-21T09:06:17.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜堂ねる",
+    "title": "空手家Vtuberのマイクラ山を消す",
+    "lastLiveAt": "2026-12-21T09:10:25.024Z"
+  },
+  {
+    "roomId": "7721681062002314036",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-21T09:11:21.951Z",
+    "date": "2026-12-21T09:06:30.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "山を削るのもり⛰",
+    "lastLiveAt": "2026-12-21T09:11:21.951Z"
   }
 ]

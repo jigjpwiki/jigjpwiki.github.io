@@ -804,5 +804,18 @@
     "url": "https://www.tiktok.com/@tendo_lyra/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7721605427087067910",
+    "title": "山を削るのもり⛰",
+    "date": "2026-12-21T04:13:02.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

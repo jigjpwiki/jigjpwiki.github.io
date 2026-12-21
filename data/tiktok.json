@@ -799,11 +799,13 @@
     "title": "【#歌雑】おはなししながらたまに歌うよ",
     "date": "2026-12-21T03:41:13.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "url": "https://www.tiktok.com/@tendo_lyra",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-21T05:09:47.582Z",
+    "endedNotAfter": "2026-12-21T05:24:31.080Z"
   },
   {
     "name": "藤森ちとせ",

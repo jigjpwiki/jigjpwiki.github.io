@@ -769,10 +769,12 @@
     "title": "洗濯終わるまで",
     "date": "2026-12-21T16:04:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@seabass_sugar/live",
+    "url": "https://www.tiktok.com/@seabass_sugar",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-21T16:26:00.351Z",
+    "endedNotAfter": "2026-12-21T16:41:19.127Z"
   }
 ]

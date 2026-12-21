@@ -2753,7 +2753,7 @@
     "status": "live",
     "name": "夕凪万夜",
     "title": "ざっつだぁぁぁあん",
-    "lastLiveAt": "2026-12-21T16:39:39.032Z"
+    "lastLiveAt": "2026-12-21T17:09:25.500Z"
   },
   {
     "roomId": "7721788693513521926",
@@ -2762,10 +2762,11 @@
     "firstSeenAt": "2026-12-21T16:11:15.068Z",
     "date": "2026-12-21T16:04:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "鈴木沙透",
     "title": "洗濯終わるまで",
     "lastLiveAt": "2026-12-21T16:26:00.351Z",
-    "firstOfflineAt": "2026-12-21T16:41:19.127Z"
+    "endedNotBefore": "2026-12-21T16:26:00.351Z",
+    "endedNotAfter": "2026-12-21T16:41:19.127Z"
   }
 ]

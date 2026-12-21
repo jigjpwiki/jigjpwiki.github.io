@@ -1515,7 +1515,7 @@
     "date": "2026-12-20T13:31:35.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/B64kc63r8BE/mqdefault.jpg?v=6b27d37b",
+    "thumbnail": "https://i.ytimg.com/vi/B64kc63r8BE/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/yQbh9vEEgS_UapoQhIxxoTSy13bDxlHYC-ncTcO9VIDBN2NvrLTAWeKGQ72CN2fhOOrHqYaFDA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=B64kc63r8BE"
   },
@@ -1561,9 +1561,9 @@
     "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
     "title": "【昼11時まで】花の種を生んでくれる生物を探しに【マイクラ耐久・ＲＯＭ専大歓迎・コメント勢大感謝】",
     "date": "2026-12-20T20:46:46.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/Go7nHfj-hzo/mqdefault.jpg?v=6b283ea9",
+    "thumbnail": "https://i.ytimg.com/vi/Go7nHfj-hzo/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Go7nHfj-hzo"
   },
@@ -1575,7 +1575,7 @@
     "date": "2026-12-20T22:00:04.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/pFNShjc3brg/mqdefault.jpg?v=6b288600",
+    "thumbnail": "https://i.ytimg.com/vi/pFNShjc3brg/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=pFNShjc3brg"
   },
@@ -1676,18 +1676,6 @@
     "url": "https://www.youtube.com/watch?v=jg5snuW3thk"
   },
   {
-    "videoId": "rlz-U-bYt4M",
-    "name": "小澄くろまる",
-    "youtubeid": "UC1Eq7ExEH0XO380it8cZYZg",
-    "title": "【ポケモンチャンピオンズ】オーバーリアクションで初めてのポケチャンをやるます！略してオバチャン！【#小澄くろまる /ぷろのゔぁ】",
-    "date": "2026-12-21T12:30:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/rlz-U-bYt4M/mqdefault.jpg?v=6b09064f",
-    "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=rlz-U-bYt4M"
-  },
-  {
     "videoId": "Iop9NFOdEjE",
     "name": "愛上オハナ",
     "youtubeid": "UCwxQdxFJW67WGv-s5_z030w",
@@ -1758,6 +1746,18 @@
     "thumbnail": "https://i.ytimg.com/vi/7Ujx2D8a2HM/mqdefault.jpg?v=6b23ef6e",
     "channelIcon": "https://yt3.ggpht.com/Gwr7KJNWnI6CEgmIfEeMZahF5pbGNKlRhQXBEkuMWE0D66--IJE77z-5Zu2i5LFBc_CA6ZkqY4Y=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=7Ujx2D8a2HM"
+  },
+  {
+    "videoId": "rlz-U-bYt4M",
+    "name": "小澄くろまる",
+    "youtubeid": "UC1Eq7ExEH0XO380it8cZYZg",
+    "title": "【ポケモンチャンピオンズ】オーバーリアクションで初めてのポケチャンをやるます！略してオバチャン！【#小澄くろまる /ぷろのゔぁ】",
+    "date": "2026-12-28T12:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/rlz-U-bYt4M/mqdefault.jpg?v=6b09064f",
+    "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=rlz-U-bYt4M"
   },
   {
     "videoId": "xJjjdVi7rBY",

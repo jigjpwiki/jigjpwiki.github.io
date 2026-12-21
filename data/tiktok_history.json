@@ -2613,7 +2613,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手家Vtuberのマイクラ山を消す",
-    "lastLiveAt": "2026-12-21T11:55:07.181Z"
+    "lastLiveAt": "2026-12-21T12:10:00.970Z"
   },
   {
     "roomId": "7721681062002314036",
@@ -2625,7 +2625,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "山を削るのもり⛰",
-    "lastLiveAt": "2026-12-21T11:56:09.313Z"
+    "lastLiveAt": "2026-12-21T12:10:59.352Z"
   },
   {
     "roomId": "7721695252171492097",
@@ -2651,7 +2651,7 @@
     "status": "live",
     "name": "亀城ちかり",
     "title": "話しますよ！！！",
-    "lastLiveAt": "2026-12-21T11:54:09.281Z"
+    "lastLiveAt": "2026-12-21T12:09:03.321Z"
   },
   {
     "roomId": "7721712296757578503",
@@ -2663,6 +2663,18 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "歌枠＆雑談(*^_^*)",
-    "lastLiveAt": "2026-12-21T11:55:41.495Z"
+    "lastLiveAt": "2026-12-21T12:10:33.257Z"
+  },
+  {
+    "roomId": "7721726259034737414",
+    "tiktokid": "nekonoma_uto",
+    "talentId": "tal-000062",
+    "firstSeenAt": "2026-12-21T12:10:39.184Z",
+    "date": "2026-12-21T12:02:05.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "猫乃間うと",
+    "title": "お誕生日カウントダウン",
+    "lastLiveAt": "2026-12-21T12:10:39.184Z"
   }
 ]

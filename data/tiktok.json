@@ -905,5 +905,18 @@
     "url": "https://www.tiktok.com/@nadeko_inumaru/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "猫乃間うと",
+    "tiktokid": "nekonoma_uto",
+    "roomId": "7721726259034737414",
+    "title": "お誕生日カウントダウン",
+    "date": "2026-12-21T12:02:05.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nekonoma_uto/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

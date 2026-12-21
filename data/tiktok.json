@@ -681,11 +681,13 @@
     "title": "お誕生日カウントダウン",
     "date": "2026-12-21T12:02:05.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nekonoma_uto/live",
+    "url": "https://www.tiktok.com/@nekonoma_uto",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-21T15:40:50.406Z",
+    "endedNotAfter": "2026-12-21T16:10:49.435Z"
   },
   {
     "name": "香桜あんにん",
@@ -737,11 +739,13 @@
     "title": "CASE 30:ちょい画質悪めでごめん",
     "date": "2026-12-21T15:02:26.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kirara_ginga/live",
+    "url": "https://www.tiktok.com/@kirara_ginga",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-21T15:41:16.338Z",
+    "endedNotAfter": "2026-12-21T16:11:17.678Z"
   },
   {
     "name": "夕凪万夜",

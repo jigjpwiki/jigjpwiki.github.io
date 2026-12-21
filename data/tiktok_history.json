@@ -2680,11 +2680,12 @@
     "firstSeenAt": "2026-12-21T12:10:39.184Z",
     "date": "2026-12-21T12:02:05.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "猫乃間うと",
     "title": "お誕生日カウントダウン",
     "lastLiveAt": "2026-12-21T15:40:50.406Z",
-    "firstOfflineAt": "2026-12-21T16:10:49.435Z"
+    "endedNotBefore": "2026-12-21T15:40:50.406Z",
+    "endedNotAfter": "2026-12-21T16:10:49.435Z"
   },
   {
     "roomId": "7721749215349197576",
@@ -2724,7 +2725,8 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "あいすとおはなし",
-    "lastLiveAt": "2026-12-21T16:10:56.636Z"
+    "lastLiveAt": "2026-12-21T16:10:56.636Z",
+    "firstOfflineAt": "2026-12-21T16:25:42.658Z"
   },
   {
     "roomId": "7721772745256585992",
@@ -2733,11 +2735,12 @@
     "firstSeenAt": "2026-12-21T15:11:10.504Z",
     "date": "2026-12-21T15:02:26.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "銀河キララ",
     "title": "CASE 30:ちょい画質悪めでごめん",
     "lastLiveAt": "2026-12-21T15:41:16.338Z",
-    "firstOfflineAt": "2026-12-21T16:11:17.678Z"
+    "endedNotBefore": "2026-12-21T15:41:16.338Z",
+    "endedNotAfter": "2026-12-21T16:11:17.678Z"
   },
   {
     "roomId": "7721780566753102599",
@@ -2749,7 +2752,7 @@
     "status": "live",
     "name": "夕凪万夜",
     "title": "ざっつだぁぁぁあん",
-    "lastLiveAt": "2026-12-21T16:09:21.588Z"
+    "lastLiveAt": "2026-12-21T16:24:15.762Z"
   },
   {
     "roomId": "7721788693513521926",
@@ -2761,6 +2764,6 @@
     "status": "live",
     "name": "鈴木沙透",
     "title": "洗濯終わるまで",
-    "lastLiveAt": "2026-12-21T16:11:15.068Z"
+    "lastLiveAt": "2026-12-21T16:26:00.351Z"
   }
 ]

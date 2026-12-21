@@ -2683,7 +2683,8 @@
     "status": "live",
     "name": "猫乃間うと",
     "title": "お誕生日カウントダウン",
-    "lastLiveAt": "2026-12-21T15:40:50.406Z"
+    "lastLiveAt": "2026-12-21T15:40:50.406Z",
+    "firstOfflineAt": "2026-12-21T16:10:49.435Z"
   },
   {
     "roomId": "7721749215349197576",
@@ -2723,7 +2724,7 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "あいすとおはなし",
-    "lastLiveAt": "2026-12-21T15:40:56.235Z"
+    "lastLiveAt": "2026-12-21T16:10:56.636Z"
   },
   {
     "roomId": "7721772745256585992",
@@ -2735,7 +2736,8 @@
     "status": "live",
     "name": "銀河キララ",
     "title": "CASE 30:ちょい画質悪めでごめん",
-    "lastLiveAt": "2026-12-21T15:41:16.338Z"
+    "lastLiveAt": "2026-12-21T15:41:16.338Z",
+    "firstOfflineAt": "2026-12-21T16:11:17.678Z"
   },
   {
     "roomId": "7721780566753102599",
@@ -2747,6 +2749,18 @@
     "status": "live",
     "name": "夕凪万夜",
     "title": "ざっつだぁぁぁあん",
-    "lastLiveAt": "2026-12-21T15:39:28.314Z"
+    "lastLiveAt": "2026-12-21T16:09:21.588Z"
+  },
+  {
+    "roomId": "7721788693513521926",
+    "tiktokid": "seabass_sugar",
+    "talentId": "tal-000071",
+    "firstSeenAt": "2026-12-21T16:11:15.068Z",
+    "date": "2026-12-21T16:04:06.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "鈴木沙透",
+    "title": "洗濯終わるまで",
+    "lastLiveAt": "2026-12-21T16:11:15.068Z"
   }
 ]

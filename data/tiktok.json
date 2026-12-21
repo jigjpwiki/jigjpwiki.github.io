@@ -755,5 +755,18 @@
     "url": "https://www.tiktok.com/@mayo_yunagi/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "鈴木沙透",
+    "tiktokid": "seabass_sugar",
+    "roomId": "7721788693513521926",
+    "title": "洗濯終わるまで",
+    "date": "2026-12-21T16:04:06.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@seabass_sugar/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

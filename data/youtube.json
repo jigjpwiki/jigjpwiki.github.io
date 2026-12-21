@@ -1491,7 +1491,7 @@
     "date": "2026-12-20T13:00:02.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/OOS3uaFlpi4/mqdefault.jpg?v=6b27cf28",
+    "thumbnail": "https://i.ytimg.com/vi/OOS3uaFlpi4/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=OOS3uaFlpi4"
   },
@@ -1527,7 +1527,7 @@
     "date": "2026-12-20T13:35:43.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/2VEM23HGB9A/mqdefault.jpg?v=6b27d870",
+    "thumbnail": "https://i.ytimg.com/vi/2VEM23HGB9A/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=2VEM23HGB9A"
   },
@@ -1628,16 +1628,64 @@
     "url": "https://www.youtube.com/watch?v=9Ucr06dVbp0"
   },
   {
+    "videoId": "XHvvpKhuJco",
+    "name": "飛渡ココ",
+    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
+    "title": "【昼11時まで】花の種を生んでくれる生物を探しに【マイクラ耐久・ＲＯＭ専大歓迎・コメント勢大感謝】",
+    "date": "2026-12-21T02:10:03.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/XHvvpKhuJco/mqdefault.jpg?v=6b288a7b",
+    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=XHvvpKhuJco"
+  },
+  {
+    "videoId": "NK4LmvXmW0M",
+    "name": "緋雨柚",
+    "youtubeid": "UCrB-SfrqB5ChY8aAT99grXw",
+    "title": "【恐応研式 恐怖診断】虫のステージにいけるまでおわれまてん！！！！！【パレデミア学園/緋雨柚】",
+    "date": "2026-12-21T03:00:15.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/NK4LmvXmW0M/mqdefault.jpg?v=6b2891b1",
+    "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=NK4LmvXmW0M"
+  },
+  {
+    "videoId": "-P7xz5sqJ94",
+    "name": "江波キョウカ",
+    "youtubeid": "UChpkyQ3O21OnkcMcgCoNHCg",
+    "title": "The Rolling Riceball / 初星学園 & 花海佑芽 歌ってみた！ #江波キョウカ",
+    "date": "2026-12-21T03:04:33.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/-P7xz5sqJ94/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=-P7xz5sqJ94"
+  },
+  {
     "videoId": "hyF2OP825xc",
     "name": "天堂ライラ",
     "youtubeid": "UCpdWNjSU-onhmcARqgHIfpg",
     "title": "【#歌雑 テスト】初めての歌枠に向けて雑談しながらテスト！#新人vtuber  #天堂観測【パレデミア学園/天堂ライラ】",
-    "date": "2026-12-21T03:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-21T03:27:36.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/hyF2OP825xc/mqdefault.jpg?v=6b2881cd",
     "channelIcon": "https://yt3.ggpht.com/6QXGvenKC_ssgHLjSjbxboEcVDgYLRoG529bCe5qbXnBc0Va-2qWJ2xvg3A7hOSQlOG0r5F9=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=hyF2OP825xc"
+  },
+  {
+    "videoId": "H8OkOBViDGg",
+    "name": "瀬奈りるか",
+    "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
+    "title": "【ブルアカ大決戦】まだ1枚もチケットを使っていないカイテン大決戦！✨急いで3属性通したい！🌟人のTLを参考にチナトロを目指す作業配信🪄ROM・並走・寝落ち大歓迎✨【ブルーアーカイブ】 ＃せなりるライブ",
+    "date": "2026-12-21T04:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/H8OkOBViDGg/mqdefault.jpg?v=6b28997d",
+    "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=H8OkOBViDGg"
   },
   {
     "videoId": "R2aWi9yz3ns",
@@ -1674,6 +1722,30 @@
     "thumbnail": "https://i.ytimg.com/vi/jg5snuW3thk/mqdefault.jpg?v=6b288981",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=jg5snuW3thk"
+  },
+  {
+    "videoId": "nCtXkUNV3fY",
+    "name": "小澄くろまる",
+    "youtubeid": "UC1Eq7ExEH0XO380it8cZYZg",
+    "title": "【完全初見】鉄拳に勇次郎が来るまでに学ぶ バキ#20話～【#小澄くろまる /ぷろのゔぁ】",
+    "date": "2026-12-21T12:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/nCtXkUNV3fY/mqdefault.jpg?v=6b28981e",
+    "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=nCtXkUNV3fY"
+  },
+  {
+    "videoId": "fj9EuBM9gzw",
+    "name": "花晴りら",
+    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
+    "title": "【 毎日朝活/初見歓迎 】2026年ももうちょっとげ！月曜日のおはよう200人耐久朝活✨【 花晴りら / パレデミア学園 】#れりライブ #新人vtuber",
+    "date": "2026-12-21T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/fj9EuBM9gzw/mqdefault.jpg?v=6b288b46",
+    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=fj9EuBM9gzw"
   },
   {
     "videoId": "Iop9NFOdEjE",

@@ -890,5 +890,18 @@
     "url": "https://www.tiktok.com/@kamekichikari/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "犬丸なでこ",
+    "tiktokid": "nadeko_inumaru",
+    "roomId": "7721712296757578503",
+    "title": "歌枠＆雑談(*^_^*)",
+    "date": "2026-12-21T11:08:08.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -2599,7 +2599,8 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-21T09:54:02.980Z"
+    "lastLiveAt": "2026-12-21T09:54:02.980Z",
+    "firstOfflineAt": "2026-12-21T10:24:34.208Z"
   },
   {
     "roomId": "7721681000987757318",
@@ -2611,7 +2612,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手家Vtuberのマイクラ山を消す",
-    "lastLiveAt": "2026-12-21T09:54:54.590Z"
+    "lastLiveAt": "2026-12-21T10:25:25.574Z"
   },
   {
     "roomId": "7721681062002314036",
@@ -2623,6 +2624,30 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "山を削るのもり⛰",
-    "lastLiveAt": "2026-12-21T09:55:50.986Z"
+    "lastLiveAt": "2026-12-21T10:26:24.529Z"
+  },
+  {
+    "roomId": "7721695252171492097",
+    "tiktokid": "unaunasakura",
+    "talentId": "tal-000049",
+    "firstSeenAt": "2026-12-21T10:25:28.736Z",
+    "date": "2026-12-21T10:01:29.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜庭羽奈",
+    "title": "雑談＆歌枠",
+    "lastLiveAt": "2026-12-21T10:25:28.736Z"
+  },
+  {
+    "roomId": "7721697121161841426",
+    "tiktokid": "kamekichikari",
+    "talentId": "tal-000025",
+    "firstSeenAt": "2026-12-21T10:24:31.500Z",
+    "date": "2026-12-21T10:09:10.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "亀城ちかり",
+    "title": "話しますよ！！！",
+    "lastLiveAt": "2026-12-21T10:24:31.500Z"
   }
 ]

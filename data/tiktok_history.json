@@ -2554,11 +2554,12 @@
     "firstSeenAt": "2026-12-21T03:25:44.441Z",
     "date": "2026-12-21T03:14:10.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
     "lastLiveAt": "2026-12-21T07:10:37.307Z",
-    "firstOfflineAt": "2026-12-21T07:41:09.534Z"
+    "endedNotBefore": "2026-12-21T07:10:37.307Z",
+    "endedNotAfter": "2026-12-21T07:41:09.534Z"
   },
   {
     "roomId": "7721597013070727957",
@@ -2584,6 +2585,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "山を削るのもり⛰",
-    "lastLiveAt": "2026-12-21T07:41:21.107Z"
+    "lastLiveAt": "2026-12-21T07:41:21.107Z",
+    "firstOfflineAt": "2026-12-21T07:55:54.611Z"
   }
 ]

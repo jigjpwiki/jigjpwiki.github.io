@@ -941,5 +941,18 @@
     "url": "https://www.tiktok.com/@hinagiku_non/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "桜堂ねる",
+    "tiktokid": "neruoudo_wh006",
+    "roomId": "7722081408994560820",
+    "title": "空手家Vtuberのお知らせ",
+    "date": "2026-12-22T10:59:59.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

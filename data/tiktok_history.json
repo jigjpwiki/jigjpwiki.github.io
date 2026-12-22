@@ -2932,10 +2932,12 @@
     "firstSeenAt": "2026-12-22T11:10:01.616Z",
     "date": "2026-12-22T10:59:59.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜堂ねる",
     "title": "空手家Vtuberのお知らせ",
-    "lastLiveAt": "2026-12-22T13:40:03.399Z"
+    "lastLiveAt": "2026-12-22T13:40:03.399Z",
+    "endedNotBefore": "2026-12-22T13:40:03.399Z",
+    "endedNotAfter": "2026-12-22T14:09:56.500Z"
   },
   {
     "roomId": "7722089294436797191",
@@ -2944,11 +2946,12 @@
     "firstSeenAt": "2026-12-22T11:40:07.490Z",
     "date": "2026-12-22T11:30:35.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2026-12-22T13:10:33.451Z",
-    "firstOfflineAt": "2026-12-22T13:40:06.378Z"
+    "endedNotBefore": "2026-12-22T13:10:33.451Z",
+    "endedNotAfter": "2026-12-22T13:40:06.378Z"
   },
   {
     "roomId": "7722096886928182017",
@@ -2960,7 +2963,8 @@
     "status": "live",
     "name": "天透あわ",
     "title": "雑談",
-    "lastLiveAt": "2026-12-22T13:39:33.564Z"
+    "lastLiveAt": "2026-12-22T13:39:33.564Z",
+    "firstOfflineAt": "2026-12-22T14:09:28.486Z"
   },
   {
     "roomId": "7722104972308908807",
@@ -2972,7 +2976,8 @@
     "status": "live",
     "name": "無月いお",
     "title": "段位戦麻雀＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-22T13:40:33.266Z"
+    "lastLiveAt": "2026-12-22T13:40:33.266Z",
+    "firstOfflineAt": "2026-12-22T14:10:26.543Z"
   },
   {
     "roomId": "7722106119330138901",
@@ -2984,7 +2989,7 @@
     "status": "live",
     "name": "牡丹雪",
     "title": "クリスマス何食べよう？久々チル雑談。",
-    "lastLiveAt": "2026-12-22T13:40:36.730Z"
+    "lastLiveAt": "2026-12-22T14:10:29.992Z"
   },
   {
     "roomId": "7722107762167089972",
@@ -2996,7 +3001,8 @@
     "status": "live",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
-    "lastLiveAt": "2026-12-22T13:40:53.454Z"
+    "lastLiveAt": "2026-12-22T13:40:53.454Z",
+    "firstOfflineAt": "2026-12-22T14:10:46.259Z"
   },
   {
     "roomId": "7722120254888971015",
@@ -3008,6 +3014,42 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-22T13:41:21.663Z"
+    "lastLiveAt": "2026-12-22T14:11:15.425Z"
+  },
+  {
+    "roomId": "7722127966863379208",
+    "tiktokid": "neruoudo_wh006",
+    "talentId": "tal-000048",
+    "firstSeenAt": "2026-12-22T14:09:56.500Z",
+    "date": "2026-12-22T14:00:33.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜堂ねる",
+    "title": "ちとねる雑談",
+    "lastLiveAt": "2026-12-22T14:09:56.500Z"
+  },
+  {
+    "roomId": "7722128560662219521",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-22T14:10:58.182Z",
+    "date": "2026-12-22T14:02:54.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "ねるちゃんと雑談配信💬🌸",
+    "lastLiveAt": "2026-12-22T14:10:58.182Z"
+  },
+  {
+    "roomId": "7722128540400995092",
+    "tiktokid": "ouun_howari",
+    "talentId": "tal-000050",
+    "firstSeenAt": "2026-12-22T14:10:02.893Z",
+    "date": "2026-12-22T14:03:22.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜雲ほわり",
+    "title": "【ゆる雑談】もうすぐクリスマスだね🌸",
+    "lastLiveAt": "2026-12-22T14:10:02.893Z"
   }
 ]

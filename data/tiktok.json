@@ -951,11 +951,13 @@
     "title": "空手家Vtuberのお知らせ",
     "date": "2026-12-22T10:59:59.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "url": "https://www.tiktok.com/@neruoudo_wh006",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T13:40:03.399Z",
+    "endedNotAfter": "2026-12-22T14:09:56.500Z"
   },
   {
     "name": "桜庭羽奈",
@@ -964,11 +966,13 @@
     "title": "雑談＆歌枠",
     "date": "2026-12-22T11:30:35.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T13:10:33.451Z",
+    "endedNotAfter": "2026-12-22T13:40:06.378Z"
   },
   {
     "name": "天透あわ",
@@ -1032,6 +1036,45 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "桜堂ねる",
+    "tiktokid": "neruoudo_wh006",
+    "roomId": "7722127966863379208",
+    "title": "ちとねる雑談",
+    "date": "2026-12-22T14:00:33.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7722128560662219521",
+    "title": "ねるちゃんと雑談配信💬🌸",
+    "date": "2026-12-22T14:02:54.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "桜雲ほわり",
+    "tiktokid": "ouun_howari",
+    "roomId": "7722128540400995092",
+    "title": "【ゆる雑談】もうすぐクリスマスだね🌸",
+    "date": "2026-12-22T14:03:22.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@ouun_howari/live",
     "channelIcon": "",
     "thumbnail": ""
   }

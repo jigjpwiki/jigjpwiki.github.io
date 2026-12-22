@@ -2921,7 +2921,7 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-22T12:26:07.179Z"
+    "lastLiveAt": "2026-12-22T12:41:17.461Z"
   },
   {
     "roomId": "7722081408994560820",
@@ -2933,7 +2933,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手家Vtuberのお知らせ",
-    "lastLiveAt": "2026-12-22T12:24:58.337Z"
+    "lastLiveAt": "2026-12-22T12:40:05.006Z"
   },
   {
     "roomId": "7722089294436797191",
@@ -2945,7 +2945,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-22T12:25:02.021Z"
+    "lastLiveAt": "2026-12-22T12:40:08.772Z"
   },
   {
     "roomId": "7722096886928182017",
@@ -2957,6 +2957,30 @@
     "status": "live",
     "name": "天透あわ",
     "title": "雑談",
-    "lastLiveAt": "2026-12-22T12:24:31.019Z"
+    "lastLiveAt": "2026-12-22T12:39:37.153Z"
+  },
+  {
+    "roomId": "7722104972308908807",
+    "tiktokid": "62ki_10",
+    "talentId": "tal-000058",
+    "firstSeenAt": "2026-12-22T12:40:33.452Z",
+    "date": "2026-12-22T12:31:44.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "無月いお",
+    "title": "段位戦麻雀＃寝落ち＃パレデミア学園#低音女子",
+    "lastLiveAt": "2026-12-22T12:40:33.452Z"
+  },
+  {
+    "roomId": "7722106119330138901",
+    "tiktokid": "botan_setu119",
+    "talentId": "tal-000059",
+    "firstSeenAt": "2026-12-22T12:40:36.976Z",
+    "date": "2026-12-22T12:36:10.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "牡丹雪",
+    "title": "クリスマス何食べよう？久々チル雑談。",
+    "lastLiveAt": "2026-12-22T12:40:36.976Z"
   }
 ]

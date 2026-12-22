@@ -981,11 +981,13 @@
     "title": "雑談",
     "date": "2026-12-22T11:59:59.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@amatoawa/live",
+    "url": "https://www.tiktok.com/@amatoawa",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T13:39:33.564Z",
+    "endedNotAfter": "2026-12-22T14:09:28.486Z"
   },
   {
     "name": "無月いお",
@@ -994,11 +996,13 @@
     "title": "段位戦麻雀＃寝落ち＃パレデミア学園#低音女子",
     "date": "2026-12-22T12:31:44.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@62ki_10/live",
+    "url": "https://www.tiktok.com/@62ki_10",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T13:40:33.266Z",
+    "endedNotAfter": "2026-12-22T14:10:26.543Z"
   },
   {
     "name": "牡丹雪",
@@ -1020,11 +1024,13 @@
     "title": "TikTok LIVE",
     "date": "2026-12-22T12:42:45.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "url": "https://www.tiktok.com/@hidukirosebraid",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T13:40:53.454Z",
+    "endedNotAfter": "2026-12-22T14:10:46.259Z"
   },
   {
     "name": "雪紫誉",

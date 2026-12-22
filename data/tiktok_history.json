@@ -2921,7 +2921,7 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-22T11:26:14.907Z"
+    "lastLiveAt": "2026-12-22T11:41:15.222Z"
   },
   {
     "roomId": "7722081408994560820",
@@ -2933,6 +2933,18 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手家Vtuberのお知らせ",
-    "lastLiveAt": "2026-12-22T11:25:04.768Z"
+    "lastLiveAt": "2026-12-22T11:40:03.848Z"
+  },
+  {
+    "roomId": "7722089294436797191",
+    "tiktokid": "unaunasakura",
+    "talentId": "tal-000049",
+    "firstSeenAt": "2026-12-22T11:40:07.490Z",
+    "date": "2026-12-22T11:30:35.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜庭羽奈",
+    "title": "雑談＆歌枠",
+    "lastLiveAt": "2026-12-22T11:40:07.490Z"
   }
 ]

@@ -889,10 +889,12 @@
     "title": "なんかこっちひさびさ",
     "date": "2026-12-22T03:08:36.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kageyama_ageha3/live",
+    "url": "https://www.tiktok.com/@kageyama_ageha3",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T04:41:06.087Z",
+    "endedNotAfter": "2026-12-22T04:56:06.836Z"
   }
 ]

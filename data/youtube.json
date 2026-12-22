@@ -1881,7 +1881,7 @@
     "youtubeid": "UCay6Y3oEoiC6ZEE2G0UZu_A",
     "title": "【歌枠】だいすきウタノンと！#ハノウタノン でコラボ歌枠🎶【#白玖ウタノ #香鳴ハノン】",
     "date": "2026-12-22T11:00:13.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/-E4mdh__A0c/mqdefault.jpg?v=6b2962c7",
     "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
@@ -1972,6 +1972,18 @@
     "url": "https://www.youtube.com/watch?v=yub0uCZdKGU"
   },
   {
+    "videoId": "se8UTIdimPk",
+    "name": "露草なぎ",
+    "youtubeid": "UC9nhm1B-XhPaUO8W8oc4thQ",
+    "title": "【雑談】マイクラしながらーん【露草なぎ/パレデミア学園】#初見さん大歓迎",
+    "date": "2026-12-22T12:58:45.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/se8UTIdimPk/mqdefault.jpg?v=6b2a70f9",
+    "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=se8UTIdimPk"
+  },
+  {
     "videoId": "EzvkspA9AYg",
     "name": "江波キョウカ",
     "youtubeid": "UChpkyQ3O21OnkcMcgCoNHCg",
@@ -1982,6 +1994,30 @@
     "thumbnail": "https://i.ytimg.com/vi/EzvkspA9AYg/mqdefault.jpg?v=6b28e4fc",
     "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=EzvkspA9AYg"
+  },
+  {
+    "videoId": "wDb7NoOVurQ",
+    "name": "灯野ぺけ。",
+    "youtubeid": "UCldoz5HLh6BMW29HGnRpC0Q",
+    "title": "【 #雀魂 】三麻で雀豪目指して頑張るぞ💥 初見さん/ROMさんもおいで～💥≪パレデミア学園 / 灯野ぺけ。≫ #vtuber #麻雀",
+    "date": "2026-12-22T13:01:33.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/wDb7NoOVurQ/mqdefault.jpg?v=6b2a71b7",
+    "channelIcon": "https://yt3.ggpht.com/sYbvo_2nSCW162VEArIwu7v1B3bl159gmEnGgGei8I8drc4l7huPP7q6aWZ4AfXi5wTMACmGow=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=wDb7NoOVurQ"
+  },
+  {
+    "videoId": "IIJ_PbCUw2M",
+    "name": "犬丸なでこ",
+    "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
+    "title": "【＃コラボ】【負けないけど？】先輩 VS 後輩！！本気のワンワン🐶バトォォォル！！【パレデミア学園/犬丸なでこ＆水凪るぅ】",
+    "date": "2026-12-22T13:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/IIJ_PbCUw2M/mqdefault.jpg?v=6b2a6ec3",
+    "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=IIJ_PbCUw2M"
   },
   {
     "videoId": "IMpBfO7MEjQ",

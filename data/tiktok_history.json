@@ -2921,7 +2921,7 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-22T11:41:15.222Z"
+    "lastLiveAt": "2026-12-22T12:11:30.506Z"
   },
   {
     "roomId": "7722081408994560820",
@@ -2933,7 +2933,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手家Vtuberのお知らせ",
-    "lastLiveAt": "2026-12-22T11:40:03.848Z"
+    "lastLiveAt": "2026-12-22T12:10:19.323Z"
   },
   {
     "roomId": "7722089294436797191",
@@ -2945,6 +2945,18 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-22T11:40:07.490Z"
+    "lastLiveAt": "2026-12-22T12:10:23.071Z"
+  },
+  {
+    "roomId": "7722096886928182017",
+    "tiktokid": "amatoawa",
+    "talentId": "tal-000036",
+    "firstSeenAt": "2026-12-22T12:09:50.010Z",
+    "date": "2026-12-22T11:59:59.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "天透あわ",
+    "title": "雑談",
+    "lastLiveAt": "2026-12-22T12:09:50.010Z"
   }
 ]

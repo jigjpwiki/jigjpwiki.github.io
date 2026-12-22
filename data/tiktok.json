@@ -739,11 +739,13 @@
     "title": "ちとねる雑談",
     "date": "2026-12-22T14:00:33.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "url": "https://www.tiktok.com/@neruoudo_wh006",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T15:09:53.711Z",
+    "endedNotAfter": "2026-12-22T15:40:13.395Z"
   },
   {
     "name": "藤森ちとせ",
@@ -752,11 +754,13 @@
     "title": "ねるちゃんと雑談配信💬🌸",
     "date": "2026-12-22T14:02:54.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T15:10:56.430Z",
+    "endedNotAfter": "2026-12-22T15:41:09.014Z"
   },
   {
     "name": "桜雲ほわり",
@@ -765,11 +769,13 @@
     "title": "【ゆる雑談】もうすぐクリスマスだね🌸",
     "date": "2026-12-22T14:03:22.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@ouun_howari/live",
+    "url": "https://www.tiktok.com/@ouun_howari",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T15:10:00.382Z",
+    "endedNotAfter": "2026-12-22T15:40:18.493Z"
   },
   {
     "name": "銀河キララ",
@@ -778,10 +784,12 @@
     "title": "CASE 31:",
     "date": "2026-12-22T15:02:33.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kirara_ginga/live",
+    "url": "https://www.tiktok.com/@kirara_ginga",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T15:11:03.557Z",
+    "endedNotAfter": "2026-12-22T15:41:14.164Z"
   }
 ]

@@ -936,11 +936,13 @@
     "title": "ぎゃるのすすめ💕",
     "date": "2026-12-22T10:30:26.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "url": "https://www.tiktok.com/@hinagiku_non",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T12:41:17.461Z",
+    "endedNotAfter": "2026-12-22T13:11:44.311Z"
   },
   {
     "name": "桜堂ねる",
@@ -1017,6 +1019,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "雪紫誉",
+    "tiktokid": "parerapbcc1",
+    "roomId": "7722120254888971015",
+    "title": "【#雑談】#初見さん大歓迎 ◎",
+    "date": "2026-12-22T13:31:00.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@parerapbcc1/live",
     "channelIcon": "",
     "thumbnail": ""
   }

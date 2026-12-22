@@ -1259,7 +1259,7 @@
     "date": "2026-12-21T10:00:44.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/1_Ra8mCCito/mqdefault.jpg?v=6b28f7fc",
+    "thumbnail": "https://i.ytimg.com/vi/1_Ra8mCCito/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=1_Ra8mCCito"
   },
@@ -1641,7 +1641,7 @@
     "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
     "title": "【 毎日朝活/初見歓迎 】クリスマスイブイブイブ🎄🎁火曜日のおはよう200人耐久朝活✨【 花晴りら / パレデミア学園 】#れりライブ #新人vtuber",
     "date": "2026-12-21T22:00:27.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/fj9EuBM9gzw/mqdefault.jpg?v=6b288b46",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
@@ -1682,6 +1682,18 @@
     "thumbnail": "https://i.ytimg.com/vi/So5Du1xBgWE/mqdefault.jpg?v=6b297ca3",
     "channelIcon": "https://yt3.ggpht.com/6QXGvenKC_ssgHLjSjbxboEcVDgYLRoG529bCe5qbXnBc0Va-2qWJ2xvg3A7hOSQlOG0r5F9=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=So5Du1xBgWE"
+  },
+  {
+    "videoId": "WF2MCWUTOwY",
+    "name": "夏凪はつみ",
+    "youtubeid": "UCjGfpZuK6__30b6IpMhR_SQ",
+    "title": "♡",
+    "date": "2026-12-21T22:59:24.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/WF2MCWUTOwY/mqdefault.jpg?v=e",
+    "channelIcon": "https://yt3.ggpht.com/INy08-sy4lc_VdFTnVS-UPNN_GEq6QlR7G4csb265LOfP97BLr1C7Z8uqU9CX28UILGPsrqTmiQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=WF2MCWUTOwY"
   },
   {
     "videoId": "lNKrbc5wNpM",

@@ -724,11 +724,13 @@
     "title": "【#雑談】#初見さん大歓迎 ◎",
     "date": "2026-12-22T13:31:00.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@parerapbcc1",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T14:56:38.911Z",
+    "endedNotAfter": "2026-12-22T15:11:14.221Z"
   },
   {
     "name": "桜堂ねる",

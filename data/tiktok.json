@@ -831,11 +831,13 @@
     "title": "雑談(*^_^*)",
     "date": "2026-12-22T22:01:18.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "url": "https://www.tiktok.com/@nadeko_inumaru",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T22:40:32.656Z",
+    "endedNotAfter": "2026-12-22T23:40:20.956Z"
   },
   {
     "name": "花晴りら",
@@ -857,11 +859,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-22T22:11:59.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T22:39:07.658Z",
+    "endedNotAfter": "2026-12-22T23:38:58.585Z"
   },
   {
     "name": "天堂ライラ",

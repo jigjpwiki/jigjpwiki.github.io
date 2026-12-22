@@ -3086,10 +3086,11 @@
     "firstSeenAt": "2026-12-22T16:25:14.175Z",
     "date": "2026-12-22T16:20:23.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "火狐むい",
     "title": "深夜の秘密の配信",
     "lastLiveAt": "2026-12-22T17:10:20.316Z",
-    "firstOfflineAt": "2026-12-22T17:25:16.863Z"
+    "endedNotBefore": "2026-12-22T17:10:20.316Z",
+    "endedNotAfter": "2026-12-22T17:25:16.863Z"
   }
 ]

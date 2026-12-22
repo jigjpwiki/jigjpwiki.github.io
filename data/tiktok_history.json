@@ -2882,5 +2882,29 @@
     "lastLiveAt": "2026-12-22T04:41:06.087Z",
     "endedNotBefore": "2026-12-22T04:41:06.087Z",
     "endedNotAfter": "2026-12-22T04:56:06.836Z"
+  },
+  {
+    "roomId": "7722051008515754753",
+    "tiktokid": "aiue_ohana",
+    "talentId": "tal-000043",
+    "firstSeenAt": "2026-12-22T09:09:44.868Z",
+    "date": "2026-12-22T09:02:27.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "愛上オハナ",
+    "title": "【縦型雑談】最高にうれしいこと、教えてください！【パレデミア学園",
+    "lastLiveAt": "2026-12-22T09:09:44.868Z"
+  },
+  {
+    "roomId": "7722051645119400756",
+    "tiktokid": "huyuboshi.renkon",
+    "talentId": "tal-000026",
+    "firstSeenAt": "2026-12-22T09:09:05.491Z",
+    "date": "2026-12-22T09:04:34.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "冬星れんこん",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-22T09:09:05.491Z"
   }
 ]

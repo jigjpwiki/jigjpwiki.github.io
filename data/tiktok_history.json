@@ -2862,11 +2862,12 @@
     "firstSeenAt": "2026-12-22T03:25:32.733Z",
     "date": "2026-12-22T03:04:14.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "無月いお",
     "title": "ちる雑談＃寝落ち＃パレデミア学園#低音女子",
     "lastLiveAt": "2026-12-22T05:55:28.536Z",
-    "firstOfflineAt": "2026-12-22T06:10:20.355Z"
+    "endedNotBefore": "2026-12-22T05:55:28.536Z",
+    "endedNotAfter": "2026-12-22T06:10:20.355Z"
   },
   {
     "roomId": "7721959925617855233",

@@ -846,11 +846,13 @@
     "title": "お誕生日",
     "date": "2026-12-21T22:06:36.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nekonoma_uto/live",
+    "url": "https://www.tiktok.com/@nekonoma_uto",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-22T00:10:57.680Z",
+    "endedNotAfter": "2026-12-22T00:25:33.856Z"
   },
   {
     "name": "天堂ライラ",

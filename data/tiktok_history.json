@@ -2834,11 +2834,12 @@
     "firstSeenAt": "2026-12-21T22:10:39.047Z",
     "date": "2026-12-21T22:06:36.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "猫乃間うと",
     "title": "お誕生日",
     "lastLiveAt": "2026-12-22T00:10:57.680Z",
-    "firstOfflineAt": "2026-12-22T00:25:33.856Z"
+    "endedNotBefore": "2026-12-22T00:10:57.680Z",
+    "endedNotAfter": "2026-12-22T00:25:33.856Z"
   },
   {
     "roomId": "7721891614567009030",
@@ -2850,6 +2851,6 @@
     "status": "live",
     "name": "天堂ライラ",
     "title": "【#朝活】今日もおはようしにきてね！",
-    "lastLiveAt": "2026-12-22T00:24:27.397Z"
+    "lastLiveAt": "2026-12-22T00:39:23.934Z"
   }
 ]

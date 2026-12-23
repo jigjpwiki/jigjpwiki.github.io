@@ -3271,7 +3271,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "ゾンビ刑事と一緒のクリスマスはいかがですか",
-    "lastLiveAt": "2026-12-23T15:56:05.597Z"
+    "lastLiveAt": "2026-12-23T16:11:16.571Z"
   },
   {
     "roomId": "7722476243815320328",
@@ -3353,7 +3353,7 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-23T15:54:16.408Z"
+    "lastLiveAt": "2026-12-23T16:09:28.589Z"
   },
   {
     "roomId": "7722503415875554055",
@@ -3376,11 +3376,12 @@
     "firstSeenAt": "2026-12-23T14:39:29.214Z",
     "date": "2026-12-23T14:32:23.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "夜雨ねむる",
     "title": "【雑談】お久しゅう【夜雨ねむる】",
     "lastLiveAt": "2026-12-23T15:39:28.365Z",
-    "firstOfflineAt": "2026-12-23T15:54:24.150Z"
+    "endedNotBefore": "2026-12-23T15:39:28.365Z",
+    "endedNotAfter": "2026-12-23T15:54:24.150Z"
   },
   {
     "roomId": "7722514875213957896",

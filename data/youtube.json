@@ -1296,7 +1296,7 @@
     "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
     "title": "【VCR STORY】病院ポスター作ったから貼ってまわる✨【鬼多見アユム🍊👹】",
     "date": "2026-12-23T08:16:24.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/tzIvE3cNtwk/mqdefault.jpg?v=6b2b7318",
     "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
@@ -1738,6 +1738,18 @@
     "url": "https://www.youtube.com/watch?v=9p3v3ZzSwfM"
   },
   {
+    "videoId": "xL4mxuqmWcM",
+    "name": "猫乃間うと",
+    "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
+    "title": "【ほの暮しの庭】#92 🌸4年目の春🌸ストーリー完結後の村でスローライフを満喫したい朝活【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
+    "date": "2026-12-23T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/xL4mxuqmWcM/mqdefault.jpg?v=6b2c0dad",
+    "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=xL4mxuqmWcM"
+  },
+  {
     "videoId": "QctosU_TADY",
     "name": "愛上オハナ",
     "youtubeid": "UCwxQdxFJW67WGv-s5_z030w",
@@ -1760,6 +1772,18 @@
     "thumbnail": "https://i.ytimg.com/vi/nhmGXJnAuH0/mqdefault.jpg?v=6b2bf9d3",
     "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=nhmGXJnAuH0"
+  },
+  {
+    "videoId": "eQEemPwCeOg",
+    "name": "藤森ちとせ",
+    "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
+    "title": "【#歌枠 】クリスマスに歌っちゃいましょうね～🎄✨【#vtuber 】#ちとせらいぶ #パレデミア学園",
+    "date": "2026-12-24T09:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/eQEemPwCeOg/mqdefault.jpg?v=6b2c116a",
+    "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=eQEemPwCeOg"
   },
   {
     "videoId": "AUR8mNaneIg",

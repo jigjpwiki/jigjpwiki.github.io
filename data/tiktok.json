@@ -883,5 +883,31 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-23T00:09:28.601Z",
     "endedNotAfter": "2026-12-23T01:09:17.233Z"
+  },
+  {
+    "name": "無月いお",
+    "tiktokid": "62ki_10",
+    "roomId": "7722329592681351944",
+    "title": "ohiruzatudann＃寝落ち＃パレデミア学園#低音女子",
+    "date": "2026-12-23T03:03:42.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@62ki_10/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "陰山アゲハ",
+    "tiktokid": "kageyama_ageha3",
+    "roomId": "7722330342044093190",
+    "title": "かっ食らう",
+    "date": "2026-12-23T03:06:05.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@kageyama_ageha3/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

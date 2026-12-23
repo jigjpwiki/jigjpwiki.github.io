@@ -3271,7 +3271,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "ゾンビ刑事と一緒のクリスマスはいかがですか",
-    "lastLiveAt": "2026-12-23T13:56:29.480Z"
+    "lastLiveAt": "2026-12-23T14:11:10.094Z"
   },
   {
     "roomId": "7722476243815320328",
@@ -3283,7 +3283,8 @@
     "status": "live",
     "name": "無月いお",
     "title": "お散歩しよ＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-23T13:55:50.569Z"
+    "lastLiveAt": "2026-12-23T13:55:50.569Z",
+    "firstOfflineAt": "2026-12-23T14:10:32.835Z"
   },
   {
     "roomId": "7722483151762705170",
@@ -3295,7 +3296,8 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "【#雑談】寒ーい冬をのりきれ！！！",
-    "lastLiveAt": "2026-12-23T13:55:29.620Z"
+    "lastLiveAt": "2026-12-23T13:55:29.620Z",
+    "firstOfflineAt": "2026-12-23T14:10:14.649Z"
   },
   {
     "roomId": "7722485832909769480",
@@ -3307,6 +3309,42 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "すこしだけ",
-    "lastLiveAt": "2026-12-23T13:56:48.887Z"
+    "lastLiveAt": "2026-12-23T14:11:29.212Z"
+  },
+  {
+    "roomId": "7722498959247215412",
+    "tiktokid": "neruoudo_wh006",
+    "talentId": "tal-000048",
+    "firstSeenAt": "2026-12-23T14:10:07.068Z",
+    "date": "2026-12-23T14:00:14.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜堂ねる",
+    "title": "ちとねる雑談",
+    "lastLiveAt": "2026-12-23T14:10:07.068Z"
+  },
+  {
+    "roomId": "7722499205104700161",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-23T14:11:01.766Z",
+    "date": "2026-12-23T14:01:08.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "ねるちゃんと雑談配信💬🌸",
+    "lastLiveAt": "2026-12-23T14:11:01.766Z"
+  },
+  {
+    "roomId": "7722500855746235157",
+    "tiktokid": "natsunagi823",
+    "talentId": "tal-000029",
+    "firstSeenAt": "2026-12-23T14:09:25.768Z",
+    "date": "2026-12-23T14:08:05.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "夏凪はつみ",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-23T14:09:25.768Z"
   }
 ]

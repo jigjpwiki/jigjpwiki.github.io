@@ -3198,11 +3198,12 @@
     "firstSeenAt": "2026-12-23T07:09:13.815Z",
     "date": "2026-12-23T06:59:02.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "夕凪万夜",
     "title": "ざっつだぁぁぁあん",
     "lastLiveAt": "2026-12-23T08:09:19.224Z",
-    "firstOfflineAt": "2026-12-23T08:24:13.119Z"
+    "endedNotBefore": "2026-12-23T08:09:19.224Z",
+    "endedNotAfter": "2026-12-23T08:24:13.119Z"
   },
   {
     "roomId": "7722398136685153042",
@@ -3214,6 +3215,6 @@
     "status": "live",
     "name": "火狐むい",
     "title": "ざつだん",
-    "lastLiveAt": "2026-12-23T08:25:19.020Z"
+    "lastLiveAt": "2026-12-23T08:40:44.143Z"
   }
 ]

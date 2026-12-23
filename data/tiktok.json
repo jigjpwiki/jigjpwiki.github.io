@@ -921,11 +921,13 @@
     "title": "ざっつだぁぁぁあん",
     "date": "2026-12-23T06:59:02.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@mayo_yunagi/live",
+    "url": "https://www.tiktok.com/@mayo_yunagi",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-23T08:09:19.224Z",
+    "endedNotAfter": "2026-12-23T08:24:13.119Z"
   },
   {
     "name": "火狐むい",

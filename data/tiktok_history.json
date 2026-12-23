@@ -3271,7 +3271,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "ゾンビ刑事と一緒のクリスマスはいかがですか",
-    "lastLiveAt": "2026-12-23T15:41:09.950Z"
+    "lastLiveAt": "2026-12-23T15:56:05.597Z"
   },
   {
     "roomId": "7722476243815320328",
@@ -3322,11 +3322,12 @@
     "firstSeenAt": "2026-12-23T14:10:07.068Z",
     "date": "2026-12-23T14:00:14.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜堂ねる",
     "title": "ちとねる雑談",
     "lastLiveAt": "2026-12-23T15:25:18.974Z",
-    "firstOfflineAt": "2026-12-23T15:40:02.488Z"
+    "endedNotBefore": "2026-12-23T15:25:18.974Z",
+    "endedNotAfter": "2026-12-23T15:40:02.488Z"
   },
   {
     "roomId": "7722499205104700161",
@@ -3335,11 +3336,12 @@
     "firstSeenAt": "2026-12-23T14:11:01.766Z",
     "date": "2026-12-23T14:01:08.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "ねるちゃんと雑談配信💬🌸",
     "lastLiveAt": "2026-12-23T15:26:15.464Z",
-    "firstOfflineAt": "2026-12-23T15:41:01.716Z"
+    "endedNotBefore": "2026-12-23T15:26:15.464Z",
+    "endedNotAfter": "2026-12-23T15:41:01.716Z"
   },
   {
     "roomId": "7722500855746235157",
@@ -3351,7 +3353,7 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-23T15:39:20.035Z"
+    "lastLiveAt": "2026-12-23T15:54:16.408Z"
   },
   {
     "roomId": "7722503415875554055",
@@ -3377,7 +3379,8 @@
     "status": "live",
     "name": "夜雨ねむる",
     "title": "【雑談】お久しゅう【夜雨ねむる】",
-    "lastLiveAt": "2026-12-23T15:39:28.365Z"
+    "lastLiveAt": "2026-12-23T15:39:28.365Z",
+    "firstOfflineAt": "2026-12-23T15:54:24.150Z"
   },
   {
     "roomId": "7722514875213957896",
@@ -3386,10 +3389,11 @@
     "firstSeenAt": "2026-12-23T15:26:21.674Z",
     "date": "2026-12-23T15:02:13.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "銀河キララ",
     "title": "CASE 32:winter bell",
     "lastLiveAt": "2026-12-23T15:26:21.674Z",
-    "firstOfflineAt": "2026-12-23T15:41:06.712Z"
+    "endedNotBefore": "2026-12-23T15:26:21.674Z",
+    "endedNotAfter": "2026-12-23T15:41:06.712Z"
   }
 ]

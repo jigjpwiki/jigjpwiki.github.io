@@ -1274,7 +1274,7 @@
     "date": "2026-12-23T07:29:26.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/NLcJ5mv8XWA/mqdefault.jpg?v=6b2b7842",
+    "thumbnail": "https://i.ytimg.com/vi/NLcJ5mv8XWA/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/hl89JE2NAP5BVl-HV8uv5_W8GUXgnmJdhxXZv6En8GqzHMsdWHWRbxLsti6amESp6V-Uu0oZBmc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=NLcJ5mv8XWA"
   },
@@ -1440,7 +1440,7 @@
     "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
     "title": "【 UMIGARI | ウミガリ #2 】不気味な海から今日こそ帰りたい！【 花晴りら/パレデミア学園 】#れりライブ #新人vtuber",
     "date": "2026-12-23T11:59:40.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/3fltn_9A6LU/mqdefault.jpg?v=6b2b95a6",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
@@ -1488,7 +1488,7 @@
     "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
     "title": "【モンスターハンターワイルズ】#38 ✴︎参加型✴︎みんなのクリスマス重ね着を見たい！一緒にデート(狩)しよう⚔️【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
     "date": "2026-12-23T12:02:45.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/DXORF3zaO5U/mqdefault.jpg?v=6b2b92d4",
     "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
@@ -1567,6 +1567,18 @@
     "url": "https://www.youtube.com/watch?v=xBncQANFInc"
   },
   {
+    "videoId": "fEksiqCR8O4",
+    "name": "水凪るぅ",
+    "youtubeid": "UCxAVEiT5nj07iqZo4Ymka0Q",
+    "title": "【#雑談】寒ーい冬をのりきれ！！！",
+    "date": "2026-12-23T13:03:01.000Z",
+    "status": "archive",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/fEksiqCR8O4/mqdefault.jpg?v=6b2bc318",
+    "channelIcon": "https://yt3.ggpht.com/YuJRsXSyHIynSK5aH1253OBr92rKWvJFTLtED75w2KOY8dyS2DczAFECSGdeC4XV4D_Y_MYh=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=fEksiqCR8O4"
+  },
+  {
     "videoId": "0mXph416mqg",
     "name": "香桜あんにん",
     "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
@@ -1642,6 +1654,18 @@
     "url": "https://www.youtube.com/watch?v=t1wvkkwGaK0"
   },
   {
+    "videoId": "g7-l3EWBfUg",
+    "name": "夜雨ねむる",
+    "youtubeid": "UC1hxdM37vjjqr-IfZuDn1iw",
+    "title": "【雑談】　とてつもなく久しぶりな気がする雑談。",
+    "date": "2026-12-23T14:31:29.000Z",
+    "status": "archive",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/g7-l3EWBfUg/mqdefault.jpg?v=6b2bd807",
+    "channelIcon": "https://yt3.ggpht.com/1if2rdJdkKHQBsQt5RZ4twlSmWQPwGGt0mxNiloT9Ee7L8caGbGaIVy3HnJdXX-BUhHUeBAo-xY=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=g7-l3EWBfUg"
+  },
+  {
     "videoId": "lJF8FFwUzfY",
     "name": "香桜あんにん",
     "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
@@ -1654,16 +1678,40 @@
     "url": "https://www.youtube.com/watch?v=lJF8FFwUzfY"
   },
   {
+    "videoId": "8D1rgt2i-AA",
+    "name": "七音うら",
+    "youtubeid": "UCv2IYO-4waCpHvn50SWWY2A",
+    "title": "【#雑談配信】え…？クリスマスイブ…？【七音うら】",
+    "date": "2026-12-23T15:02:17.000Z",
+    "status": "archive",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/8D1rgt2i-AA/mqdefault.jpg?v=6b2be1ee",
+    "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=8D1rgt2i-AA"
+  },
+  {
     "videoId": "DcfyboaRSvE",
     "name": "夕凪万夜",
     "youtubeid": "UCJLYktDEOak1rSOGRVRKlLQ",
     "title": "【雑談】気持ちひそひそ配信(長くて1：30まで)【パレデミア学園/夕凪万夜】",
     "date": "2026-12-23T15:19:39.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/DcfyboaRSvE/mqdefault.jpg?v=6b2be5d3",
     "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=DcfyboaRSvE"
+  },
+  {
+    "videoId": "aHwdQpiONao",
+    "name": "七音うら",
+    "youtubeid": "UCv2IYO-4waCpHvn50SWWY2A",
+    "title": "【#雑談配信】え…？クリスマスイブ…？【七音うら】",
+    "date": "2026-12-23T16:11:30.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/aHwdQpiONao/mqdefault.jpg?v=6b2bf2b2",
+    "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=aHwdQpiONao"
   },
   {
     "videoId": "Y1zADlseRkk",
@@ -1700,6 +1748,18 @@
     "thumbnail": "https://i.ytimg.com/vi/QctosU_TADY/mqdefault.jpg?v=6b280eea",
     "channelIcon": "https://yt3.ggpht.com/neZ2Mw2PcuimtH172AaHAlm5eKk_O17aEJ8aMGhme708zPqxyZB6QhS89qzSt30uXnGLLbgdliw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QctosU_TADY"
+  },
+  {
+    "videoId": "nhmGXJnAuH0",
+    "name": "江波キョウカ",
+    "youtubeid": "UChpkyQ3O21OnkcMcgCoNHCg",
+    "title": "꒰ঌ 雑談┆明後日開催の6thワンマンライブに向けてキョウカと持ち物チェックしよ～！【 #江波キョウカ / パレプロ 】",
+    "date": "2026-12-24T09:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/nhmGXJnAuH0/mqdefault.jpg?v=6b2bf9d3",
+    "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=nhmGXJnAuH0"
   },
   {
     "videoId": "AUR8mNaneIg",
@@ -1921,11 +1981,11 @@
     "videoId": "vvvMii8K900",
     "name": "瀬奈りるか",
     "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
-    "title": "【今週のスケジュール📅】12/7~12/13の配信スケジュールです🌟【パレデミア学園】",
+    "title": "【今週のスケジュール📅】12/21~12/27の配信スケジュールです🌟【パレデミア学園】",
     "date": "2027-03-02T15:00:00.000Z",
     "status": "upcoming",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/vvvMii8K900/mqdefault.jpg?v=6b1edc3c",
+    "thumbnail": "https://i.ytimg.com/vi/vvvMii8K900/mqdefault.jpg?v=6b2bf75c",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=vvvMii8K900"
   },
@@ -1933,11 +1993,11 @@
     "videoId": "vLSLFx0jV6A",
     "name": "瀬奈りるか",
     "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
-    "title": "【第４回投票イベント開催中】公式ストアでイベント開催中です🌟1st突破ありがとうございます！🎄🌟【パレデミア学園】",
+    "title": "【すずせなっ！グッズ販売】12/24(木)20:00~1/16(土)23:59まで🌟パレデミア学園公式サイトにて受注販売🌟【パレデミア学園】",
     "date": "2027-03-02T22:03:00.000Z",
     "status": "upcoming",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/vLSLFx0jV6A/mqdefault.jpg?v=6b249077",
+    "thumbnail": "https://i.ytimg.com/vi/vLSLFx0jV6A/mqdefault.jpg?v=6b2bf7f4",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=vLSLFx0jV6A"
   },

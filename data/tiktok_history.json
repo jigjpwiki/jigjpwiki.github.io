@@ -3268,11 +3268,12 @@
     "firstSeenAt": "2026-12-23T12:11:07.472Z",
     "date": "2026-12-23T12:01:05.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "陰山アゲハ",
     "title": "ゾンビ刑事と一緒のクリスマスはいかがですか",
     "lastLiveAt": "2026-12-23T18:41:01.685Z",
-    "firstOfflineAt": "2026-12-23T18:56:01.522Z"
+    "endedNotBefore": "2026-12-23T18:41:01.685Z",
+    "endedNotAfter": "2026-12-23T18:56:01.522Z"
   },
   {
     "roomId": "7722476243815320328",

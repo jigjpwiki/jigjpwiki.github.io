@@ -846,11 +846,13 @@
     "title": "ゾンビ刑事と一緒のクリスマスはいかがですか",
     "date": "2026-12-23T12:01:05.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kageyama_ageha3/live",
+    "url": "https://www.tiktok.com/@kageyama_ageha3",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-23T18:41:01.685Z",
+    "endedNotAfter": "2026-12-23T18:56:01.522Z"
   },
   {
     "name": "無月いお",

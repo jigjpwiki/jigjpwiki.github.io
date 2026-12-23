@@ -906,10 +906,12 @@
     "title": "かっ食らう",
     "date": "2026-12-23T03:06:05.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kageyama_ageha3/live",
+    "url": "https://www.tiktok.com/@kageyama_ageha3",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-23T05:26:10.335Z",
+    "endedNotAfter": "2026-12-23T06:26:01.256Z"
   }
 ]

@@ -3184,10 +3184,11 @@
     "firstSeenAt": "2026-12-23T03:40:59.488Z",
     "date": "2026-12-23T03:06:05.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "陰山アゲハ",
     "title": "かっ食らう",
     "lastLiveAt": "2026-12-23T05:26:10.335Z",
-    "firstOfflineAt": "2026-12-23T06:26:01.256Z"
+    "endedNotBefore": "2026-12-23T05:26:10.335Z",
+    "endedNotAfter": "2026-12-23T06:26:01.256Z"
   }
 ]

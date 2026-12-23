@@ -913,5 +913,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-23T05:26:10.335Z",
     "endedNotAfter": "2026-12-23T06:26:01.256Z"
+  },
+  {
+    "name": "夕凪万夜",
+    "tiktokid": "mayo_yunagi",
+    "roomId": "7722390265238997767",
+    "title": "ざっつだぁぁぁあん",
+    "date": "2026-12-23T06:59:02.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@mayo_yunagi/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

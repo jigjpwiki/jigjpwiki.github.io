@@ -3190,5 +3190,17 @@
     "lastLiveAt": "2026-12-23T05:26:10.335Z",
     "endedNotBefore": "2026-12-23T05:26:10.335Z",
     "endedNotAfter": "2026-12-23T06:26:01.256Z"
+  },
+  {
+    "roomId": "7722390265238997767",
+    "tiktokid": "mayo_yunagi",
+    "talentId": "tal-000030",
+    "firstSeenAt": "2026-12-23T07:09:13.815Z",
+    "date": "2026-12-23T06:59:02.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "夕凪万夜",
+    "title": "ざっつだぁぁぁあん",
+    "lastLiveAt": "2026-12-23T07:09:13.815Z"
   }
 ]

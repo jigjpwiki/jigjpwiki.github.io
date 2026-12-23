@@ -951,9 +951,24 @@
     "title": "洗濯終わるまで",
     "date": "2026-12-23T09:14:59.000Z",
     "timeBasis": "room_created",
+    "status": "archive",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@seabass_sugar",
+    "channelIcon": "",
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-23T10:11:18.280Z",
+    "endedNotAfter": "2026-12-23T10:26:00.860Z"
+  },
+  {
+    "name": "雛菊のん",
+    "tiktokid": "hinagiku_non",
+    "roomId": "7722444757801732872",
+    "title": "ぎゃるのすすめ💕",
+    "date": "2026-12-23T10:30:37.000Z",
+    "timeBasis": "room_created",
     "status": "live",
     "type": "stream",
-    "url": "https://www.tiktok.com/@seabass_sugar/live",
+    "url": "https://www.tiktok.com/@hinagiku_non/live",
     "channelIcon": "",
     "thumbnail": ""
   }

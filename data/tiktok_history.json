@@ -3226,10 +3226,23 @@
     "firstSeenAt": "2026-12-23T09:26:04.616Z",
     "date": "2026-12-23T09:14:59.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "鈴木沙透",
     "title": "洗濯終わるまで",
     "lastLiveAt": "2026-12-23T10:11:18.280Z",
-    "firstOfflineAt": "2026-12-23T10:26:00.860Z"
+    "endedNotBefore": "2026-12-23T10:11:18.280Z",
+    "endedNotAfter": "2026-12-23T10:26:00.860Z"
+  },
+  {
+    "roomId": "7722444757801732872",
+    "tiktokid": "hinagiku_non",
+    "talentId": "tal-000074",
+    "firstSeenAt": "2026-12-23T10:41:02.341Z",
+    "date": "2026-12-23T10:30:37.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雛菊のん",
+    "title": "ぎゃるのすすめ💕",
+    "lastLiveAt": "2026-12-23T10:41:02.341Z"
   }
 ]

@@ -966,11 +966,13 @@
     "title": "ぎゃるのすすめ💕",
     "date": "2026-12-23T10:30:37.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "url": "https://www.tiktok.com/@hinagiku_non",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-23T12:56:10.311Z",
+    "endedNotAfter": "2026-12-23T13:11:15.750Z"
   },
   {
     "name": "桜庭羽奈",

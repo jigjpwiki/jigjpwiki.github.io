@@ -876,10 +876,12 @@
     "title": "【#朝活】今日もおはようしにきてね！",
     "date": "2026-12-22T23:01:27.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "url": "https://www.tiktok.com/@tendo_lyra",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-23T00:09:28.601Z",
+    "endedNotAfter": "2026-12-23T01:09:17.233Z"
   }
 ]

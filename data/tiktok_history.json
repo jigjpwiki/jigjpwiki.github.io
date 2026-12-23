@@ -3156,10 +3156,11 @@
     "firstSeenAt": "2026-12-22T23:39:18.253Z",
     "date": "2026-12-22T23:01:27.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "天堂ライラ",
     "title": "【#朝活】今日もおはようしにきてね！",
     "lastLiveAt": "2026-12-23T00:09:28.601Z",
-    "firstOfflineAt": "2026-12-23T01:09:17.233Z"
+    "endedNotBefore": "2026-12-23T00:09:28.601Z",
+    "endedNotAfter": "2026-12-23T01:09:17.233Z"
   }
 ]

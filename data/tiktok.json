@@ -1009,11 +1009,13 @@
     "title": "お散歩しよ＃寝落ち＃パレデミア学園#低音女子",
     "date": "2026-12-23T12:32:34.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@62ki_10/live",
+    "url": "https://www.tiktok.com/@62ki_10",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-23T13:55:50.569Z",
+    "endedNotAfter": "2026-12-23T14:10:32.835Z"
   },
   {
     "name": "水凪るぅ",
@@ -1022,11 +1024,13 @@
     "title": "【#雑談】寒ーい冬をのりきれ！！！",
     "date": "2026-12-23T12:58:59.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-23T13:55:29.620Z",
+    "endedNotAfter": "2026-12-23T14:40:14.269Z"
   },
   {
     "name": "香桜あんにん",
@@ -1077,6 +1081,32 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@natsunagi823/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7722503415875554055",
+    "title": "TikTok LIVE",
+    "date": "2026-12-23T14:17:40.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "夜雨ねむる",
+    "tiktokid": "yaunemuru",
+    "roomId": "7722507160428530450",
+    "title": "【雑談】お久しゅう【夜雨ねむる】",
+    "date": "2026-12-23T14:32:23.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@yaunemuru/live",
     "channelIcon": "",
     "thumbnail": ""
   }

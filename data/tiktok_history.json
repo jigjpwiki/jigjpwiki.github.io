@@ -3271,7 +3271,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "ゾンビ刑事と一緒のクリスマスはいかがですか",
-    "lastLiveAt": "2026-12-23T14:11:10.094Z"
+    "lastLiveAt": "2026-12-23T14:41:12.581Z"
   },
   {
     "roomId": "7722476243815320328",
@@ -3280,11 +3280,12 @@
     "firstSeenAt": "2026-12-23T12:55:27.156Z",
     "date": "2026-12-23T12:32:34.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "無月いお",
     "title": "お散歩しよ＃寝落ち＃パレデミア学園#低音女子",
     "lastLiveAt": "2026-12-23T13:55:50.569Z",
-    "firstOfflineAt": "2026-12-23T14:10:32.835Z"
+    "endedNotBefore": "2026-12-23T13:55:50.569Z",
+    "endedNotAfter": "2026-12-23T14:10:32.835Z"
   },
   {
     "roomId": "7722483151762705170",
@@ -3293,11 +3294,12 @@
     "firstSeenAt": "2026-12-23T13:10:11.603Z",
     "date": "2026-12-23T12:58:59.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "水凪るぅ",
     "title": "【#雑談】寒ーい冬をのりきれ！！！",
     "lastLiveAt": "2026-12-23T13:55:29.620Z",
-    "firstOfflineAt": "2026-12-23T14:10:14.649Z"
+    "endedNotBefore": "2026-12-23T13:55:29.620Z",
+    "endedNotAfter": "2026-12-23T14:40:14.269Z"
   },
   {
     "roomId": "7722485832909769480",
@@ -3309,7 +3311,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "すこしだけ",
-    "lastLiveAt": "2026-12-23T14:11:29.212Z"
+    "lastLiveAt": "2026-12-23T14:41:32.881Z"
   },
   {
     "roomId": "7722498959247215412",
@@ -3321,7 +3323,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "ちとねる雑談",
-    "lastLiveAt": "2026-12-23T14:10:07.068Z"
+    "lastLiveAt": "2026-12-23T14:40:05.269Z"
   },
   {
     "roomId": "7722499205104700161",
@@ -3333,7 +3335,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "ねるちゃんと雑談配信💬🌸",
-    "lastLiveAt": "2026-12-23T14:11:01.766Z"
+    "lastLiveAt": "2026-12-23T14:41:03.925Z"
   },
   {
     "roomId": "7722500855746235157",
@@ -3345,6 +3347,30 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-23T14:09:25.768Z"
+    "lastLiveAt": "2026-12-23T14:39:20.305Z"
+  },
+  {
+    "roomId": "7722503415875554055",
+    "tiktokid": "minagi_ruu",
+    "talentId": "tal-000051",
+    "firstSeenAt": "2026-12-23T14:40:14.269Z",
+    "date": "2026-12-23T14:17:40.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "水凪るぅ",
+    "title": "TikTok LIVE",
+    "lastLiveAt": "2026-12-23T14:40:14.269Z"
+  },
+  {
+    "roomId": "7722507160428530450",
+    "tiktokid": "yaunemuru",
+    "talentId": "tal-000032",
+    "firstSeenAt": "2026-12-23T14:39:29.214Z",
+    "date": "2026-12-23T14:32:23.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "夜雨ねむる",
+    "title": "【雑談】お久しゅう【夜雨ねむる】",
+    "lastLiveAt": "2026-12-23T14:39:29.214Z"
   }
 ]

@@ -1634,7 +1634,7 @@
     "date": "2026-12-22T16:13:27.000Z",
     "status": "archive",
     "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/YffGZ9v6788/mqdefault.jpg?v=6b2aa1a7",
+    "thumbnail": "https://i.ytimg.com/vi/YffGZ9v6788/mqdefault.jpg?v=6b2bb329",
     "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=YffGZ9v6788",
     "descriptionPartnerIds": [
@@ -1846,18 +1846,6 @@
     "url": "https://www.youtube.com/watch?v=IiTf772PKj4"
   },
   {
-    "videoId": "aWopP0oc9SY",
-    "name": "橙葉ぽん",
-    "youtubeid": "UC0aNUh8VfQwgqj0taB8MDpg",
-    "title": "【 ポケモンHGSS 】完全初見！！！人生初めてのポケモン...！ハートゴールドします！#16  もっと！ポケモンを育てたい！カントージムいくぞ！🧡【橙葉ぽん/ぷろのゔぁ 】",
-    "date": "2026-12-23T11:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/aWopP0oc9SY/mqdefault.jpg?v=6b2a51d5",
-    "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=aWopP0oc9SY"
-  },
-  {
     "videoId": "9-F3BdvUIc4",
     "name": "露草なぎ",
     "youtubeid": "UC9nhm1B-XhPaUO8W8oc4thQ",
@@ -1880,6 +1868,18 @@
     "thumbnail": "https://i.ytimg.com/vi/_0wjtO6y1hY/mqdefault.jpg?v=6b2b98f9",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=_0wjtO6y1hY"
+  },
+  {
+    "videoId": "aWopP0oc9SY",
+    "name": "橙葉ぽん",
+    "youtubeid": "UC0aNUh8VfQwgqj0taB8MDpg",
+    "title": "【 ポケモンHGSS 】完全初見！！！人生初めてのポケモン...！ハートゴールドします！#16  もっと！ポケモンを育てたい！カントージムいくぞ！🧡【橙葉ぽん/ぷろのゔぁ 】",
+    "date": "2026-12-23T11:12:49.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/aWopP0oc9SY/mqdefault.jpg?v=6b2a51d5",
+    "channelIcon": "https://yt3.ggpht.com/av9H0_OxG16zI7tQKGwYEwhIZd1RXZQKGjkWfgHslvYRTV5aJBEInW2q0qDzb51lttFjkJ_pBw=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=aWopP0oc9SY"
   },
   {
     "videoId": "Xy1pGR--Qwo",
@@ -2233,11 +2233,11 @@
     "videoId": "paxNCK9lT-0",
     "name": "桜堂ねる",
     "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
-    "title": "バースデーグッズ2026販売中！！",
+    "title": "ときめき☆アイドリーグッズ販売中！！",
     "date": "2027-09-20T11:00:00.000Z",
     "status": "upcoming",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/paxNCK9lT-0/mqdefault.jpg?v=6ab1b5da",
+    "thumbnail": "https://i.ytimg.com/vi/paxNCK9lT-0/mqdefault.jpg?v=6b2bb178",
     "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=paxNCK9lT-0"
   },

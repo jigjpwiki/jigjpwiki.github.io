@@ -292,18 +292,6 @@
     "url": "https://www.youtube.com/watch?v=3xd1_ht5UMk"
   },
   {
-    "videoId": "vuTu3nmoXTs",
-    "name": "鈴木沙透",
-    "youtubeid": "UCj5nRzNFXZn9GRhITRkKElA",
-    "title": "【#歌枠 】帰国後一発目【鈴木沙透/パレデミア学園】",
-    "date": "2026-12-20T09:49:20.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/vuTu3nmoXTs/mqdefault.jpg?v=6b27a4a0",
-    "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=vuTu3nmoXTs"
-  },
-  {
     "videoId": "fFgzwRAuZbo",
     "name": "桜堂ねる",
     "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
@@ -1798,12 +1786,24 @@
     "url": "https://www.youtube.com/watch?v=tzIvE3cNtwk"
   },
   {
+    "videoId": "vuTu3nmoXTs",
+    "name": "鈴木沙透",
+    "youtubeid": "UCj5nRzNFXZn9GRhITRkKElA",
+    "title": "【#歌枠 】お帰りの時間帯に喋り歌う【鈴木沙透/パレデミア学園】",
+    "date": "2026-12-23T09:05:51.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/vuTu3nmoXTs/mqdefault.jpg?v=6b2b8b02",
+    "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=vuTu3nmoXTs"
+  },
+  {
     "videoId": "mIeMC8KYK5g",
     "name": "夏渚まはろ",
     "youtubeid": "UC_a00ml_EVDXSrtY8ZuyqGQ",
     "title": "【歌枠】ハノン先輩選曲！まはろが歌う特別歌枠🎶【#夏渚まはろ￤#パレプロ】",
-    "date": "2026-12-23T09:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-23T09:09:12.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/mIeMC8KYK5g/mqdefault.jpg?v=6b28ea9d",
     "channelIcon": "https://yt3.ggpht.com/iktv-39nC7NDASD1WeXms-DEuHuVqB5RhwTtdDe26w-BCvqf6yq3r_8zBiv2i2CfNXCK0uE8=s240-c-k-c0x00ffffff-no-rj",

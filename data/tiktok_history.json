@@ -3215,6 +3215,18 @@
     "status": "live",
     "name": "火狐むい",
     "title": "ざつだん",
-    "lastLiveAt": "2026-12-23T09:10:20.119Z"
+    "lastLiveAt": "2026-12-23T09:25:27.665Z"
+  },
+  {
+    "roomId": "7722425432615701249",
+    "tiktokid": "seabass_sugar",
+    "talentId": "tal-000071",
+    "firstSeenAt": "2026-12-23T09:26:04.616Z",
+    "date": "2026-12-23T09:14:59.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "鈴木沙透",
+    "title": "洗濯終わるまで",
+    "lastLiveAt": "2026-12-23T09:26:04.616Z"
   }
 ]

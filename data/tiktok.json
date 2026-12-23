@@ -984,5 +984,18 @@
     "url": "https://www.tiktok.com/@unaunasakura/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "陰山アゲハ",
+    "tiktokid": "kageyama_ageha3",
+    "roomId": "7722468256388254470",
+    "title": "ゾンビ刑事と一緒のクリスマスはいかがですか",
+    "date": "2026-12-23T12:01:05.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@kageyama_ageha3/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

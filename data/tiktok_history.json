@@ -3243,7 +3243,7 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-23T11:56:05.112Z"
+    "lastLiveAt": "2026-12-23T12:11:10.800Z"
   },
   {
     "roomId": "7722460497613769478",
@@ -3255,6 +3255,18 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-23T11:54:59.099Z"
+    "lastLiveAt": "2026-12-23T12:10:08.777Z"
+  },
+  {
+    "roomId": "7722468256388254470",
+    "tiktokid": "kageyama_ageha3",
+    "talentId": "tal-000073",
+    "firstSeenAt": "2026-12-23T12:11:07.472Z",
+    "date": "2026-12-23T12:01:05.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "陰山アゲハ",
+    "title": "ゾンビ刑事と一緒のクリスマスはいかがですか",
+    "lastLiveAt": "2026-12-23T12:11:07.472Z"
   }
 ]

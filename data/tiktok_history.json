@@ -3170,11 +3170,12 @@
     "firstSeenAt": "2026-12-23T03:40:21.001Z",
     "date": "2026-12-23T03:03:42.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "無月いお",
     "title": "ohiruzatudann＃寝落ち＃パレデミア学園#低音女子",
     "lastLiveAt": "2026-12-23T04:25:31.869Z",
-    "firstOfflineAt": "2026-12-23T05:25:31.116Z"
+    "endedNotBefore": "2026-12-23T04:25:31.869Z",
+    "endedNotAfter": "2026-12-23T05:25:31.116Z"
   },
   {
     "roomId": "7722330342044093190",
@@ -3186,6 +3187,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "かっ食らう",
-    "lastLiveAt": "2026-12-23T05:26:10.335Z"
+    "lastLiveAt": "2026-12-23T05:26:10.335Z",
+    "firstOfflineAt": "2026-12-23T06:26:01.256Z"
   }
 ]

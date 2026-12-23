@@ -926,5 +926,18 @@
     "url": "https://www.tiktok.com/@mayo_yunagi/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "火狐むい",
+    "tiktokid": "kako_mui",
+    "roomId": "7722398136685153042",
+    "title": "ざつだん",
+    "date": "2026-12-23T07:29:31.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@kako_mui/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

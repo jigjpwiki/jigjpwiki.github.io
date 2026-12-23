@@ -3271,7 +3271,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "ゾンビ刑事と一緒のクリスマスはいかがですか",
-    "lastLiveAt": "2026-12-23T14:56:01.673Z"
+    "lastLiveAt": "2026-12-23T15:26:24.996Z"
   },
   {
     "roomId": "7722476243815320328",
@@ -3308,11 +3308,12 @@
     "firstSeenAt": "2026-12-23T13:11:33.087Z",
     "date": "2026-12-23T13:09:35.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "香桜あんにん",
     "title": "すこしだけ",
     "lastLiveAt": "2026-12-23T14:41:32.881Z",
-    "firstOfflineAt": "2026-12-23T14:56:21.867Z"
+    "endedNotBefore": "2026-12-23T14:41:32.881Z",
+    "endedNotAfter": "2026-12-23T14:56:21.867Z"
   },
   {
     "roomId": "7722498959247215412",
@@ -3324,7 +3325,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "ちとねる雑談",
-    "lastLiveAt": "2026-12-23T14:54:55.605Z"
+    "lastLiveAt": "2026-12-23T15:25:18.974Z"
   },
   {
     "roomId": "7722499205104700161",
@@ -3336,7 +3337,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "ねるちゃんと雑談配信💬🌸",
-    "lastLiveAt": "2026-12-23T14:55:53.190Z"
+    "lastLiveAt": "2026-12-23T15:26:15.464Z"
   },
   {
     "roomId": "7722500855746235157",
@@ -3348,7 +3349,7 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-23T14:54:09.967Z"
+    "lastLiveAt": "2026-12-23T15:24:35.027Z"
   },
   {
     "roomId": "7722503415875554055",
@@ -3357,11 +3358,12 @@
     "firstSeenAt": "2026-12-23T14:40:14.269Z",
     "date": "2026-12-23T14:17:40.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "水凪るぅ",
     "title": "TikTok LIVE",
     "lastLiveAt": "2026-12-23T14:40:14.269Z",
-    "firstOfflineAt": "2026-12-23T14:55:03.539Z"
+    "endedNotBefore": "2026-12-23T14:40:14.269Z",
+    "endedNotAfter": "2026-12-23T14:55:03.539Z"
   },
   {
     "roomId": "7722507160428530450",
@@ -3373,6 +3375,18 @@
     "status": "live",
     "name": "夜雨ねむる",
     "title": "【雑談】お久しゅう【夜雨ねむる】",
-    "lastLiveAt": "2026-12-23T14:54:19.416Z"
+    "lastLiveAt": "2026-12-23T15:24:43.792Z"
+  },
+  {
+    "roomId": "7722514875213957896",
+    "tiktokid": "kirara_ginga",
+    "talentId": "tal-000072",
+    "firstSeenAt": "2026-12-23T15:26:21.674Z",
+    "date": "2026-12-23T15:02:13.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "銀河キララ",
+    "title": "CASE 32:winter bell",
+    "lastLiveAt": "2026-12-23T15:26:21.674Z"
   }
 ]

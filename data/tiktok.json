@@ -1010,5 +1010,31 @@
     "url": "https://www.tiktok.com/@62ki_10/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7722483151762705170",
+    "title": "【#雑談】寒ーい冬をのりきれ！！！",
+    "date": "2026-12-23T12:58:59.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "香桜あんにん",
+    "tiktokid": "annin_kosakura",
+    "roomId": "7722485832909769480",
+    "title": "すこしだけ",
+    "date": "2026-12-23T13:09:35.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

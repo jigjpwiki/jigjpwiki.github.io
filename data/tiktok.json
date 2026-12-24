@@ -1161,11 +1161,13 @@
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
     "date": "2026-12-24T17:16:37.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@yuragu_amatsuji/live",
+    "url": "https://www.tiktok.com/@yuragu_amatsuji",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T20:39:26.029Z",
+    "endedNotAfter": "2026-12-24T21:09:25.236Z"
   },
   {
     "name": "冬星れんこん",

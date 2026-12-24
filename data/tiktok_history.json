@@ -3422,10 +3422,23 @@
     "firstSeenAt": "2026-12-23T22:25:47.087Z",
     "date": "2026-12-23T22:00:47.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "花晴りら",
     "title": "イブ！朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "lastLiveAt": "2026-12-24T02:25:51.823Z",
-    "firstOfflineAt": "2026-12-24T03:55:59.202Z"
+    "endedNotBefore": "2026-12-24T02:25:51.823Z",
+    "endedNotAfter": "2026-12-24T03:55:59.202Z"
+  },
+  {
+    "roomId": "7722716385499712308",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-24T04:10:55.392Z",
+    "date": "2026-12-24T04:04:12.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "Christmasなので山を消します😉✨",
+    "lastLiveAt": "2026-12-24T04:10:55.392Z"
   }
 ]

@@ -1011,9 +1011,24 @@
     "title": "イブ！朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "date": "2026-12-23T22:00:47.000Z",
     "timeBasis": "room_created",
+    "status": "archive",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hanaharelila",
+    "channelIcon": "",
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T02:25:51.823Z",
+    "endedNotAfter": "2026-12-24T03:55:59.202Z"
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7722716385499712308",
+    "title": "Christmasなので山を消します😉✨",
+    "date": "2026-12-24T04:04:12.000Z",
+    "timeBasis": "room_created",
     "status": "live",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
     "channelIcon": "",
     "thumbnail": ""
   }

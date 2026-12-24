@@ -1196,5 +1196,31 @@
     "url": "https://www.tiktok.com/@unaunasakura/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "花晴りら",
+    "tiktokid": "hanaharelila",
+    "roomId": "7722993868618074932",
+    "title": "メリクリ！朝活！【パレデミア学園】#雑談 #新人Vtuber",
+    "date": "2026-12-24T22:00:49.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "猫乃間うと",
+    "tiktokid": "nekonoma_uto",
+    "roomId": "7722996205352930066",
+    "title": "めりくり",
+    "date": "2026-12-24T22:10:16.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nekonoma_uto/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

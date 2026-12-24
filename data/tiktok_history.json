@@ -3450,11 +3450,12 @@
     "firstSeenAt": "2026-12-24T04:41:26.278Z",
     "date": "2026-12-24T04:30:57.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "陰山アゲハ",
     "title": "第二回ゾンビ刑事と一緒のクリスマスはいかがですか",
     "lastLiveAt": "2026-12-24T10:41:06.162Z",
-    "firstOfflineAt": "2026-12-24T10:55:57.407Z"
+    "endedNotBefore": "2026-12-24T10:41:06.162Z",
+    "endedNotAfter": "2026-12-24T10:55:57.407Z"
   },
   {
     "roomId": "7722793127484050184",
@@ -3494,7 +3495,7 @@
     "status": "live",
     "name": "亀城ちかり",
     "title": "【歌枠】少しだけ歌わせてくだせえ",
-    "lastLiveAt": "2026-12-24T10:53:58.750Z"
+    "lastLiveAt": "2026-12-24T11:09:04.499Z"
   },
   {
     "roomId": "7722816723654806280",
@@ -3506,6 +3507,6 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-24T10:56:01.272Z"
+    "lastLiveAt": "2026-12-24T11:11:02.981Z"
   }
 ]

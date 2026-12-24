@@ -1041,11 +1041,13 @@
     "title": "第二回ゾンビ刑事と一緒のクリスマスはいかがですか",
     "date": "2026-12-24T04:30:57.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kageyama_ageha3/live",
+    "url": "https://www.tiktok.com/@kageyama_ageha3",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T10:41:06.162Z",
+    "endedNotAfter": "2026-12-24T10:55:57.407Z"
   },
   {
     "name": "藤森ちとせ",

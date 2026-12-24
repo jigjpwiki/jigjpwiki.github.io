@@ -1037,11 +1037,13 @@
     "title": "ケーキを食べるという口実の日",
     "date": "2026-12-24T14:30:58.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kageyama_ageha3/live",
+    "url": "https://www.tiktok.com/@kageyama_ageha3",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T16:11:01.144Z",
+    "endedNotAfter": "2026-12-24T16:26:08.693Z"
   },
   {
     "name": "夕凪万夜",
@@ -1124,6 +1126,21 @@
     "roomId": "7722906286618725141",
     "title": "あ",
     "date": "2026-12-24T16:21:21.000Z",
+    "timeBasis": "room_created",
+    "status": "archive",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@rose.damaskht",
+    "channelIcon": "",
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T16:23:54.458Z",
+    "endedNotAfter": "2026-12-24T16:39:22.039Z"
+  },
+  {
+    "name": "ローズ・ダマスクハート",
+    "tiktokid": "rose.damaskht",
+    "roomId": "7722908293894589205",
+    "title": "あ",
+    "date": "2026-12-24T16:29:08.000Z",
     "timeBasis": "room_created",
     "status": "live",
     "type": "stream",

@@ -3436,11 +3436,12 @@
     "firstSeenAt": "2026-12-24T04:10:55.392Z",
     "date": "2026-12-24T04:04:12.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "Christmasなので山を消します😉✨",
     "lastLiveAt": "2026-12-24T07:40:54.295Z",
-    "firstOfflineAt": "2026-12-24T08:25:47.922Z"
+    "endedNotBefore": "2026-12-24T07:40:54.295Z",
+    "endedNotAfter": "2026-12-24T08:25:47.922Z"
   },
   {
     "roomId": "7722723306691889921",
@@ -3452,6 +3453,6 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "第二回ゾンビ刑事と一緒のクリスマスはいかがですか",
-    "lastLiveAt": "2026-12-24T08:25:57.685Z"
+    "lastLiveAt": "2026-12-24T08:41:06.730Z"
   }
 ]

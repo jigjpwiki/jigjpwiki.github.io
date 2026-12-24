@@ -3506,11 +3506,12 @@
     "firstSeenAt": "2026-12-24T10:41:09.427Z",
     "date": "2026-12-24T10:33:45.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
     "lastLiveAt": "2026-12-24T12:56:07.787Z",
-    "firstOfflineAt": "2026-12-24T14:11:40.033Z"
+    "endedNotBefore": "2026-12-24T12:56:07.787Z",
+    "endedNotAfter": "2026-12-24T14:11:40.033Z"
   },
   {
     "roomId": "7722832572501510964",
@@ -3519,11 +3520,12 @@
     "firstSeenAt": "2026-12-24T11:40:26.597Z",
     "date": "2026-12-24T11:34:53.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2026-12-24T12:54:58.600Z",
-    "firstOfflineAt": "2026-12-24T14:10:28.918Z"
+    "endedNotBefore": "2026-12-24T12:54:58.600Z",
+    "endedNotAfter": "2026-12-24T14:10:28.918Z"
   },
   {
     "roomId": "7722840490660137735",
@@ -3535,7 +3537,8 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "わんにゃんクリスマス(*^_^*)",
-    "lastLiveAt": "2026-12-24T14:11:01.269Z"
+    "lastLiveAt": "2026-12-24T14:11:01.269Z",
+    "firstOfflineAt": "2026-12-24T14:55:33.905Z"
   },
   {
     "roomId": "7722848875950312244",
@@ -3544,11 +3547,12 @@
     "firstSeenAt": "2026-12-24T12:39:45.534Z",
     "date": "2026-12-24T12:38:25.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
     "lastLiveAt": "2026-12-24T12:54:08.372Z",
-    "firstOfflineAt": "2026-12-24T14:09:39.754Z"
+    "endedNotBefore": "2026-12-24T12:54:08.372Z",
+    "endedNotAfter": "2026-12-24T14:09:39.754Z"
   },
   {
     "roomId": "7722850883607808786",
@@ -3560,7 +3564,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "クリスマスイヴひとりじゃない！",
-    "lastLiveAt": "2026-12-24T14:11:57.166Z"
+    "lastLiveAt": "2026-12-24T14:56:33.406Z"
   },
   {
     "roomId": "7722853183260871425",
@@ -3586,7 +3590,7 @@
     "status": "live",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
-    "lastLiveAt": "2026-12-24T14:11:16.784Z"
+    "lastLiveAt": "2026-12-24T14:55:50.810Z"
   },
   {
     "roomId": "7722862975631018760",
@@ -3598,7 +3602,7 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-24T14:11:45.717Z"
+    "lastLiveAt": "2026-12-24T14:56:21.090Z"
   },
   {
     "roomId": "7722863651742173973",
@@ -3610,7 +3614,7 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-24T14:09:43.276Z"
+    "lastLiveAt": "2026-12-24T14:54:11.386Z"
   },
   {
     "roomId": "7722864054528346932",
@@ -3619,10 +3623,12 @@
     "firstSeenAt": "2026-12-24T14:10:35.177Z",
     "date": "2026-12-24T13:37:10.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "水凪るぅ",
     "title": "【雑談】手芸しながらおはなししよ",
-    "lastLiveAt": "2026-12-24T14:10:35.177Z"
+    "lastLiveAt": "2026-12-24T14:10:35.177Z",
+    "endedNotBefore": "2026-12-24T14:10:35.177Z",
+    "endedNotAfter": "2026-12-24T14:55:06.971Z"
   },
   {
     "roomId": "7722864575057627911",
@@ -3634,7 +3640,7 @@
     "status": "live",
     "name": "火狐むい",
     "title": "クリスマス！！",
-    "lastLiveAt": "2026-12-24T14:10:49.680Z"
+    "lastLiveAt": "2026-12-24T14:55:21.715Z"
   },
   {
     "roomId": "7722870510295796487",
@@ -3646,7 +3652,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "ちとねる雑談",
-    "lastLiveAt": "2026-12-24T14:10:26.411Z"
+    "lastLiveAt": "2026-12-24T14:54:57.640Z"
   },
   {
     "roomId": "7722870948282207028",
@@ -3658,6 +3664,78 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "20分だけねるちゃんと雑談🌸",
-    "lastLiveAt": "2026-12-24T14:11:28.549Z"
+    "lastLiveAt": "2026-12-24T14:56:02.222Z"
+  },
+  {
+    "roomId": "7722872469891320577",
+    "tiktokid": "aisu._.ruju",
+    "talentId": "tal-000065",
+    "firstSeenAt": "2026-12-24T14:55:46.819Z",
+    "date": "2026-12-24T14:09:37.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "相栖るじゅ",
+    "title": "クリスマス🎄",
+    "lastLiveAt": "2026-12-24T14:55:46.819Z"
+  },
+  {
+    "roomId": "7722877968745270017",
+    "tiktokid": "kageyama_ageha3",
+    "talentId": "tal-000073",
+    "firstSeenAt": "2026-12-24T14:56:11.747Z",
+    "date": "2026-12-24T14:30:58.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "陰山アゲハ",
+    "title": "ケーキを食べるという口実の日",
+    "lastLiveAt": "2026-12-24T14:56:11.747Z"
+  },
+  {
+    "roomId": "7722879344795781940",
+    "tiktokid": "mayo_yunagi",
+    "talentId": "tal-000030",
+    "firstSeenAt": "2026-12-24T14:54:14.849Z",
+    "date": "2026-12-24T14:36:29.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "夕凪万夜",
+    "title": "ざっつだぁぁぁあん",
+    "lastLiveAt": "2026-12-24T14:54:14.849Z"
+  },
+  {
+    "roomId": "7722880061527870215",
+    "tiktokid": "62ki_10",
+    "talentId": "tal-000058",
+    "firstSeenAt": "2026-12-24T14:55:28.045Z",
+    "date": "2026-12-24T14:39:27.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "無月いお",
+    "title": "ちょっとだけ＃寝落ち＃パレデミア学園#低音女子",
+    "lastLiveAt": "2026-12-24T14:55:28.045Z"
+  },
+  {
+    "roomId": "7722882838718204673",
+    "tiktokid": "yuragu_amatsuji",
+    "talentId": "tal-000035",
+    "firstSeenAt": "2026-12-24T14:54:26.777Z",
+    "date": "2026-12-24T14:49:52.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "天辻ゆらぐ",
+    "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
+    "lastLiveAt": "2026-12-24T14:54:26.777Z"
+  },
+  {
+    "roomId": "7722883002463767303",
+    "tiktokid": "minagi_ruu",
+    "talentId": "tal-000051",
+    "firstSeenAt": "2026-12-24T14:55:06.971Z",
+    "date": "2026-12-24T14:50:46.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "水凪るぅ",
+    "title": "投票イベント見守り配信",
+    "lastLiveAt": "2026-12-24T14:55:06.971Z"
   }
 ]

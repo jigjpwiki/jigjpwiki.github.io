@@ -1101,11 +1101,13 @@
     "title": "ぎゃるのすすめ💕",
     "date": "2026-12-24T10:33:45.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "url": "https://www.tiktok.com/@hinagiku_non",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T12:56:07.787Z",
+    "endedNotAfter": "2026-12-24T14:11:40.033Z"
   },
   {
     "name": "桜庭羽奈",
@@ -1114,11 +1116,13 @@
     "title": "雑談＆歌枠",
     "date": "2026-12-24T11:34:53.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T12:54:58.600Z",
+    "endedNotAfter": "2026-12-24T14:10:28.918Z"
   },
   {
     "name": "犬丸なでこ",
@@ -1140,11 +1144,13 @@
     "title": "事務所投票イベント！",
     "date": "2026-12-24T12:38:25.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "url": "https://www.tiktok.com/@satoridoushita",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T12:54:08.372Z",
+    "endedNotAfter": "2026-12-24T14:09:39.754Z"
   },
   {
     "name": "香桜あんにん",
@@ -1220,11 +1226,13 @@
     "title": "【雑談】手芸しながらおはなししよ",
     "date": "2026-12-24T13:37:10.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T14:10:35.177Z",
+    "endedNotAfter": "2026-12-24T14:55:06.971Z"
   },
   {
     "name": "火狐むい",
@@ -1262,6 +1270,84 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "相栖るじゅ",
+    "tiktokid": "aisu._.ruju",
+    "roomId": "7722872469891320577",
+    "title": "クリスマス🎄",
+    "date": "2026-12-24T14:09:37.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@aisu._.ruju/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "陰山アゲハ",
+    "tiktokid": "kageyama_ageha3",
+    "roomId": "7722877968745270017",
+    "title": "ケーキを食べるという口実の日",
+    "date": "2026-12-24T14:30:58.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@kageyama_ageha3/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "夕凪万夜",
+    "tiktokid": "mayo_yunagi",
+    "roomId": "7722879344795781940",
+    "title": "ざっつだぁぁぁあん",
+    "date": "2026-12-24T14:36:29.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@mayo_yunagi/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "無月いお",
+    "tiktokid": "62ki_10",
+    "roomId": "7722880061527870215",
+    "title": "ちょっとだけ＃寝落ち＃パレデミア学園#低音女子",
+    "date": "2026-12-24T14:39:27.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@62ki_10/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "天辻ゆらぐ",
+    "tiktokid": "yuragu_amatsuji",
+    "roomId": "7722882838718204673",
+    "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
+    "date": "2026-12-24T14:49:52.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@yuragu_amatsuji/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7722883002463767303",
+    "title": "投票イベント見守り配信",
+    "date": "2026-12-24T14:50:46.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
     "channelIcon": "",
     "thumbnail": ""
   }

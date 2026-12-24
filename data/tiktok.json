@@ -891,11 +891,13 @@
     "title": "クリスマスイヴひとりじゃない！",
     "date": "2026-12-24T12:46:08.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "url": "https://www.tiktok.com/@annin_kosakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T15:27:02.337Z",
+    "endedNotAfter": "2026-12-24T15:56:29.687Z"
   },
   {
     "name": "緋月・ローズ・ブレイド",
@@ -919,11 +921,13 @@
     "title": "TikTok LIVE",
     "date": "2026-12-24T13:24:11.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "url": "https://www.tiktok.com/@hidukirosebraid",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T15:26:19.768Z",
+    "endedNotAfter": "2026-12-24T15:55:51.658Z"
   },
   {
     "name": "雪紫誉",
@@ -947,11 +951,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-24T13:35:47.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "url": "https://www.tiktok.com/@natsunagi823",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T15:24:45.686Z",
+    "endedNotAfter": "2026-12-24T15:54:23.834Z"
   },
   {
     "name": "水凪るぅ",
@@ -1016,11 +1022,13 @@
     "title": "クリスマス🎄",
     "date": "2026-12-24T14:09:37.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@aisu._.ruju/live",
+    "url": "https://www.tiktok.com/@aisu._.ruju",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T15:26:16.410Z",
+    "endedNotAfter": "2026-12-24T15:55:49.114Z"
   },
   {
     "name": "陰山アゲハ",
@@ -1072,11 +1080,13 @@
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
     "date": "2026-12-24T14:49:52.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@yuragu_amatsuji/live",
+    "url": "https://www.tiktok.com/@yuragu_amatsuji",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T15:25:00.853Z",
+    "endedNotAfter": "2026-12-24T15:54:37.094Z"
   },
   {
     "name": "水凪るぅ",
@@ -1100,10 +1110,12 @@
     "title": "CASE 33:Merry Christmas🎄",
     "date": "2026-12-24T15:03:17.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kirara_ginga/live",
+    "url": "https://www.tiktok.com/@kirara_ginga",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T15:26:38.161Z",
+    "endedNotAfter": "2026-12-24T15:56:07.785Z"
   }
 ]

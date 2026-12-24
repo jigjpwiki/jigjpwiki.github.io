@@ -3660,11 +3660,12 @@
     "firstSeenAt": "2026-12-24T14:10:26.411Z",
     "date": "2026-12-24T14:01:58.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜堂ねる",
     "title": "ちとねる雑談",
     "lastLiveAt": "2026-12-24T16:40:26.787Z",
-    "firstOfflineAt": "2026-12-24T16:55:13.058Z"
+    "endedNotBefore": "2026-12-24T16:40:26.787Z",
+    "endedNotAfter": "2026-12-24T16:55:13.058Z"
   },
   {
     "roomId": "7722870948282207028",
@@ -3673,11 +3674,12 @@
     "firstSeenAt": "2026-12-24T14:11:28.549Z",
     "date": "2026-12-24T14:03:45.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "20分だけねるちゃんと雑談🌸",
     "lastLiveAt": "2026-12-24T16:41:26.786Z",
-    "firstOfflineAt": "2026-12-24T16:56:11.825Z"
+    "endedNotBefore": "2026-12-24T16:41:26.786Z",
+    "endedNotAfter": "2026-12-24T16:56:11.825Z"
   },
   {
     "roomId": "7722872469891320577",
@@ -3801,6 +3803,6 @@
     "status": "live",
     "name": "ローズ・ダマスクハート",
     "title": "あ",
-    "lastLiveAt": "2026-12-24T16:54:06.844Z"
+    "lastLiveAt": "2026-12-24T17:08:54.463Z"
   }
 ]

@@ -996,11 +996,13 @@
     "title": "ちとねる雑談",
     "date": "2026-12-24T14:01:58.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "url": "https://www.tiktok.com/@neruoudo_wh006",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T16:40:26.787Z",
+    "endedNotAfter": "2026-12-24T16:55:13.058Z"
   },
   {
     "name": "藤森ちとせ",
@@ -1009,11 +1011,13 @@
     "title": "20分だけねるちゃんと雑談🌸",
     "date": "2026-12-24T14:03:45.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T16:41:26.786Z",
+    "endedNotAfter": "2026-12-24T16:56:11.825Z"
   },
   {
     "name": "相栖るじゅ",

@@ -1151,5 +1151,18 @@
     "url": "https://www.tiktok.com/@rose.damaskht/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "天辻ゆらぐ",
+    "tiktokid": "yuragu_amatsuji",
+    "roomId": "7722920633214061318",
+    "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
+    "date": "2026-12-24T17:16:37.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@yuragu_amatsuji/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -1285,7 +1285,7 @@
     "date": "2026-12-24T08:31:15.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/HLkSqEM--zA/mqdefault.jpg?v=6b2cc8e0",
+    "thumbnail": "https://i.ytimg.com/vi/HLkSqEM--zA/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=HLkSqEM--zA"
   },
@@ -1309,7 +1309,7 @@
     "date": "2026-12-24T09:00:28.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/eQEemPwCeOg/mqdefault.jpg?v=6b2c116a",
+    "thumbnail": "https://i.ytimg.com/vi/eQEemPwCeOg/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=eQEemPwCeOg"
   },
@@ -1333,7 +1333,7 @@
     "date": "2026-12-24T09:06:02.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/QctosU_TADY/mqdefault.jpg?v=6b280eea",
+    "thumbnail": "https://i.ytimg.com/vi/QctosU_TADY/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/neZ2Mw2PcuimtH172AaHAlm5eKk_O17aEJ8aMGhme708zPqxyZB6QhS89qzSt30uXnGLLbgdliw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=QctosU_TADY"
   },
@@ -1876,24 +1876,9 @@
     "date": "2026-12-24T16:00:32.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/fG9V6bR4oRA/mqdefault.jpg?v=6b2d3fa6",
+    "thumbnail": "https://i.ytimg.com/vi/fG9V6bR4oRA/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=fG9V6bR4oRA"
-  },
-  {
-    "videoId": "9YrE4IZgbiY",
-    "name": "桜堂ねる",
-    "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
-    "title": "ちとねる雑談！",
-    "date": "2026-12-24T16:52:46.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/9YrE4IZgbiY/mqdefault.jpg?v=6b2d4dde",
-    "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=9YrE4IZgbiY",
-    "descriptionPartnerIds": [
-      "tal-000070"
-    ]
   },
   {
     "videoId": "oiWzd1XdvmA",
@@ -1949,47 +1934,59 @@
     "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
     "title": "【おはよう100目標！クリスマスの朝！あなたのおはよう待ってます！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
     "date": "2026-12-24T21:30:34.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/hxcsgS8svuY/mqdefault.jpg?v=6b2d8dc0",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=hxcsgS8svuY"
   },
   {
-    "videoId": "0Fkf2oX7eiM",
-    "name": "犬丸なでこ",
-    "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
-    "title": "【 #朝活】金曜日～～ぃぃぃ(*^_^*)【犬丸なでこ/パレデミア学園】",
-    "date": "2026-12-24T22:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/0Fkf2oX7eiM/mqdefault.jpg?v=6b2d3b1f",
-    "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=0Fkf2oX7eiM"
-  },
-  {
     "videoId": "P0qvNg4-hNk",
     "name": "花晴りら",
     "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
     "title": "【 毎日朝活/初見歓迎 】メリークリスマス朝活🎅🎁 おはよう300人耐久朝活✨【 花晴りら / パレデミア学園 】#れりライブ #新人vtuber",
-    "date": "2026-12-24T22:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-24T21:59:30.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/P0qvNg4-hNk/mqdefault.jpg?v=6b2d3d0d",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=P0qvNg4-hNk"
   },
   {
+    "videoId": "0Fkf2oX7eiM",
+    "name": "犬丸なでこ",
+    "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
+    "title": "【 #朝活】金曜日～～ぃぃぃ(*^_^*)【犬丸なでこ/パレデミア学園】",
+    "date": "2026-12-24T21:59:53.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/0Fkf2oX7eiM/mqdefault.jpg?v=6b2d3b1f",
+    "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=0Fkf2oX7eiM"
+  },
+  {
     "videoId": "kvoQoW8cXA8",
     "name": "猫乃間うと",
     "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
     "title": "【朝活】おはよう100人目標✨クリスマスに欲しいものは何？【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
-    "date": "2026-12-24T22:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-24T22:06:58.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/kvoQoW8cXA8/mqdefault.jpg?v=6b2d6140",
     "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=kvoQoW8cXA8"
+  },
+  {
+    "videoId": "9YrE4IZgbiY",
+    "name": "桜堂ねる",
+    "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
+    "title": "空手家Vtuberの朝活1225",
+    "date": "2026-12-24T22:24:37.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/9YrE4IZgbiY/mqdefault.jpg?v=6b2d98bd",
+    "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=9YrE4IZgbiY"
   },
   {
     "videoId": "Z-ZU6F6bsus",

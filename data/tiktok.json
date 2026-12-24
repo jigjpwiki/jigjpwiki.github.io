@@ -1248,5 +1248,18 @@
     "url": "https://www.tiktok.com/@neruoudo_wh006/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "天堂ライラ",
+    "tiktokid": "tendo_lyra",
+    "roomId": "7723003268531768065",
+    "title": "【#朝活】クリスマスもおはようしにきてね！",
+    "date": "2026-12-24T22:38:06.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -1805,7 +1805,7 @@
     "date": "2026-12-24T03:59:45.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/ug8Oib6rWqQ/mqdefault.jpg?v=6b2c9571",
+    "thumbnail": "https://i.ytimg.com/vi/ug8Oib6rWqQ/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=ug8Oib6rWqQ"
   },
@@ -1875,7 +1875,7 @@
     "youtubeid": "UChpkyQ3O21OnkcMcgCoNHCg",
     "title": "꒰ঌ 雑談┆明後日開催の6thワンマンライブに向けてキョウカと持ち物チェックしよ～！【 #江波キョウカ / パレプロ 】",
     "date": "2026-12-24T09:00:18.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/nhmGXJnAuH0/mqdefault.jpg?v=6b2bf9d3",
     "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
@@ -1966,6 +1966,18 @@
     "url": "https://www.youtube.com/watch?v=RCJcnkA9lXA"
   },
   {
+    "videoId": "F9QVr4OXREQ",
+    "name": "雛菊のん",
+    "youtubeid": "UChccV6U0Tkx9de4YjXbEelw",
+    "title": "クリスマスイブらしいですね、世の中💕#新人vtuber #雑談",
+    "date": "2026-12-24T10:33:54.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/F9QVr4OXREQ/mqdefault.jpg?v=6b2cf41b",
+    "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=F9QVr4OXREQ"
+  },
+  {
     "videoId": "WeD7y6NEdJ4",
     "name": "緋雨柚",
     "youtubeid": "UCrB-SfrqB5ChY8aAT99grXw",
@@ -1976,6 +1988,30 @@
     "thumbnail": "https://i.ytimg.com/vi/WeD7y6NEdJ4/mqdefault.jpg?v=6b2cc01c",
     "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=WeD7y6NEdJ4"
+  },
+  {
+    "videoId": "eSbK0pn5tK0",
+    "name": "鈴木沙透",
+    "youtubeid": "UCj5nRzNFXZn9GRhITRkKElA",
+    "title": "【#歌枠 】お帰りの時間帯に喋り歌う【鈴木沙透/パレデミア学園】",
+    "date": "2026-12-24T11:19:15.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/eSbK0pn5tK0/mqdefault.jpg?v=6b2cffb3",
+    "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=eSbK0pn5tK0"
+  },
+  {
+    "videoId": "h-QXGN8gCsc",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "【初見さん20人目指す！！】メリクリイブ！一緒にチキンを食べよう！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
+    "date": "2026-12-24T11:32:59.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/h-QXGN8gCsc/mqdefault.jpg?v=6b2d0231",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=h-QXGN8gCsc"
   },
   {
     "videoId": "kRwZz7i2LfY",
@@ -2062,6 +2098,30 @@
     "url": "https://www.youtube.com/watch?v=nPQOr7Nlct4"
   },
   {
+    "videoId": "zoLY3wrKWds",
+    "name": "七海ロナ",
+    "youtubeid": "UCIaZylf5L9MsCMOJX3BdTEg",
+    "title": "【Cooking Simulator】クリスマスイブだしみんなのためにケーキ作っちゃうぞ💙【パレプロ／七海ロナ】",
+    "date": "2026-12-24T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/zoLY3wrKWds/mqdefault.jpg?v=6b2cf7c8",
+    "channelIcon": "https://yt3.ggpht.com/86cM_4q1A56pIYgdKxh776hM0nropjiZIlmXbfroWHXQ-MjdGGsjLcL5hMDOFL-T2EJHmybT=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=zoLY3wrKWds"
+  },
+  {
+    "videoId": "N8-gLIr2AV4",
+    "name": "鈴木沙透",
+    "youtubeid": "UCj5nRzNFXZn9GRhITRkKElA",
+    "title": "【#歌枠 】今日はただの平日です。【鈴木沙透/パレデミア学園】",
+    "date": "2026-12-24T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/N8-gLIr2AV4/mqdefault.jpg?v=6b2d032a",
+    "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=N8-gLIr2AV4"
+  },
+  {
     "videoId": "1ASHNQsVa60",
     "name": "小澄くろまる",
     "youtubeid": "UC1Eq7ExEH0XO380it8cZYZg",
@@ -2120,6 +2180,18 @@
     "thumbnail": "https://i.ytimg.com/vi/d1l4ZBfyago/mqdefault.jpg?v=6b2b5fdb",
     "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=d1l4ZBfyago"
+  },
+  {
+    "videoId": "s_7BTrRqIfQ",
+    "name": "七海ロナ",
+    "youtubeid": "UCIaZylf5L9MsCMOJX3BdTEg",
+    "title": "【パレプロ6thワンマンライブ直前！】みなさん準備は出来てますか？の雑談【パレプロ／七海ロナ】",
+    "date": "2026-12-25T11:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/s_7BTrRqIfQ/mqdefault.jpg?v=6b2cf8fb",
+    "channelIcon": "https://yt3.ggpht.com/86cM_4q1A56pIYgdKxh776hM0nropjiZIlmXbfroWHXQ-MjdGGsjLcL5hMDOFL-T2EJHmybT=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=s_7BTrRqIfQ"
   },
   {
     "videoId": "DL3vutw2mSg",

@@ -1405,7 +1405,7 @@
     "date": "2026-12-24T10:33:54.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/F9QVr4OXREQ/mqdefault.jpg?v=6b2cf41b",
+    "thumbnail": "https://i.ytimg.com/vi/F9QVr4OXREQ/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=F9QVr4OXREQ"
   },
@@ -1573,7 +1573,7 @@
     "date": "2026-12-24T12:05:12.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/UH4HM4gVB_g/mqdefault.jpg?v=6b2ce9f7",
+    "thumbnail": "https://i.ytimg.com/vi/UH4HM4gVB_g/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=UH4HM4gVB_g"
   },
@@ -1867,6 +1867,33 @@
     "thumbnail": "https://i.ytimg.com/vi/fG9V6bR4oRA/mqdefault.jpg?v=6b2d3fa6",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=fG9V6bR4oRA"
+  },
+  {
+    "videoId": "9YrE4IZgbiY",
+    "name": "桜堂ねる",
+    "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
+    "title": "ちとねる雑談！",
+    "date": "2026-12-24T16:52:46.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/9YrE4IZgbiY/mqdefault.jpg?v=6b2d4dde",
+    "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=9YrE4IZgbiY",
+    "descriptionPartnerIds": [
+      "tal-000070"
+    ]
+  },
+  {
+    "videoId": "DchcI5aVDDk",
+    "name": "雛菊のん",
+    "youtubeid": "UChccV6U0Tkx9de4YjXbEelw",
+    "title": "クリスマスイブらしいですね、世の中💕#新人vtuber #雑談",
+    "date": "2026-12-24T17:47:08.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/DchcI5aVDDk/mqdefault.jpg?v=6b2d5a9c",
+    "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=DchcI5aVDDk"
   },
   {
     "videoId": "0Fkf2oX7eiM",

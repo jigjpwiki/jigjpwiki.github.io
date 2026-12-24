@@ -1166,5 +1166,18 @@
     "url": "https://www.tiktok.com/@yuragu_amatsuji/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "冬星れんこん",
+    "tiktokid": "huyuboshi.renkon",
+    "roomId": "7722954887425198866",
+    "title": "Lets Go LIVE!",
+    "date": "2026-12-24T19:29:53.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

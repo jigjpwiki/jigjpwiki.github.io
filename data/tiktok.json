@@ -1117,5 +1117,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-24T15:26:38.161Z",
     "endedNotAfter": "2026-12-24T15:56:07.785Z"
+  },
+  {
+    "name": "ローズ・ダマスクハート",
+    "tiktokid": "rose.damaskht",
+    "roomId": "7722906286618725141",
+    "title": "あ",
+    "date": "2026-12-24T16:21:21.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@rose.damaskht/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

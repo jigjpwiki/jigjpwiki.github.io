@@ -3663,7 +3663,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "ちとねる雑談",
-    "lastLiveAt": "2026-12-24T16:09:53.955Z"
+    "lastLiveAt": "2026-12-24T16:24:59.042Z"
   },
   {
     "roomId": "7722870948282207028",
@@ -3675,7 +3675,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "20分だけねるちゃんと雑談🌸",
-    "lastLiveAt": "2026-12-24T16:10:52.339Z"
+    "lastLiveAt": "2026-12-24T16:26:00.435Z"
   },
   {
     "roomId": "7722872469891320577",
@@ -3701,7 +3701,8 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "ケーキを食べるという口実の日",
-    "lastLiveAt": "2026-12-24T16:11:01.144Z"
+    "lastLiveAt": "2026-12-24T16:11:01.144Z",
+    "firstOfflineAt": "2026-12-24T16:26:08.693Z"
   },
   {
     "roomId": "7722879344795781940",
@@ -3772,5 +3773,17 @@
     "lastLiveAt": "2026-12-24T15:26:38.161Z",
     "endedNotBefore": "2026-12-24T15:26:38.161Z",
     "endedNotAfter": "2026-12-24T15:56:07.785Z"
+  },
+  {
+    "roomId": "7722906286618725141",
+    "tiktokid": "rose.damaskht",
+    "talentId": "tal-000022",
+    "firstSeenAt": "2026-12-24T16:23:54.458Z",
+    "date": "2026-12-24T16:21:21.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "ローズ・ダマスクハート",
+    "title": "あ",
+    "lastLiveAt": "2026-12-24T16:23:54.458Z"
   }
 ]

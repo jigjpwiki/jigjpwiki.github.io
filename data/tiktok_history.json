@@ -3565,7 +3565,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "クリスマスイヴひとりじゃない！",
-    "lastLiveAt": "2026-12-24T15:11:44.824Z"
+    "lastLiveAt": "2026-12-24T15:27:02.337Z"
   },
   {
     "roomId": "7722853183260871425",
@@ -3591,7 +3591,7 @@
     "status": "live",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
-    "lastLiveAt": "2026-12-24T15:11:01.710Z"
+    "lastLiveAt": "2026-12-24T15:26:19.768Z"
   },
   {
     "roomId": "7722862975631018760",
@@ -3600,11 +3600,12 @@
     "firstSeenAt": "2026-12-24T14:11:45.717Z",
     "date": "2026-12-24T13:32:59.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雪紫誉",
     "title": "【#雑談】#初見さん大歓迎 ◎",
     "lastLiveAt": "2026-12-24T14:56:21.090Z",
-    "firstOfflineAt": "2026-12-24T15:11:32.688Z"
+    "endedNotBefore": "2026-12-24T14:56:21.090Z",
+    "endedNotAfter": "2026-12-24T15:11:32.688Z"
   },
   {
     "roomId": "7722863651742173973",
@@ -3616,7 +3617,7 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-24T15:09:21.834Z"
+    "lastLiveAt": "2026-12-24T15:24:45.686Z"
   },
   {
     "roomId": "7722864054528346932",
@@ -3639,11 +3640,12 @@
     "firstSeenAt": "2026-12-24T14:10:49.680Z",
     "date": "2026-12-24T13:39:16.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "火狐むい",
     "title": "クリスマス！！",
     "lastLiveAt": "2026-12-24T14:55:21.715Z",
-    "firstOfflineAt": "2026-12-24T15:10:30.298Z"
+    "endedNotBefore": "2026-12-24T14:55:21.715Z",
+    "endedNotAfter": "2026-12-24T15:10:30.298Z"
   },
   {
     "roomId": "7722870510295796487",
@@ -3655,7 +3657,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "ちとねる雑談",
-    "lastLiveAt": "2026-12-24T15:10:07.962Z"
+    "lastLiveAt": "2026-12-24T15:25:31.982Z"
   },
   {
     "roomId": "7722870948282207028",
@@ -3667,7 +3669,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "20分だけねるちゃんと雑談🌸",
-    "lastLiveAt": "2026-12-24T15:11:14.708Z"
+    "lastLiveAt": "2026-12-24T15:26:31.490Z"
   },
   {
     "roomId": "7722872469891320577",
@@ -3679,7 +3681,7 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "クリスマス🎄",
-    "lastLiveAt": "2026-12-24T15:10:57.590Z"
+    "lastLiveAt": "2026-12-24T15:26:16.410Z"
   },
   {
     "roomId": "7722877968745270017",
@@ -3691,7 +3693,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "ケーキを食べるという口実の日",
-    "lastLiveAt": "2026-12-24T15:11:24.504Z"
+    "lastLiveAt": "2026-12-24T15:26:41.813Z"
   },
   {
     "roomId": "7722879344795781940",
@@ -3703,7 +3705,8 @@
     "status": "live",
     "name": "夕凪万夜",
     "title": "ざっつだぁぁぁあん",
-    "lastLiveAt": "2026-12-24T15:09:25.250Z"
+    "lastLiveAt": "2026-12-24T15:09:25.250Z",
+    "firstOfflineAt": "2026-12-24T15:24:48.236Z"
   },
   {
     "roomId": "7722880061527870215",
@@ -3715,7 +3718,8 @@
     "status": "live",
     "name": "無月いお",
     "title": "ちょっとだけ＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-24T15:10:39.634Z"
+    "lastLiveAt": "2026-12-24T15:10:39.634Z",
+    "firstOfflineAt": "2026-12-24T15:25:59.162Z"
   },
   {
     "roomId": "7722882838718204673",
@@ -3727,7 +3731,7 @@
     "status": "live",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
-    "lastLiveAt": "2026-12-24T15:09:37.827Z"
+    "lastLiveAt": "2026-12-24T15:25:00.853Z"
   },
   {
     "roomId": "7722883002463767303",
@@ -3736,11 +3740,12 @@
     "firstSeenAt": "2026-12-24T14:55:06.971Z",
     "date": "2026-12-24T14:50:46.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "水凪るぅ",
     "title": "投票イベント見守り配信",
     "lastLiveAt": "2026-12-24T14:55:06.971Z",
-    "firstOfflineAt": "2026-12-24T15:10:15.865Z"
+    "endedNotBefore": "2026-12-24T14:55:06.971Z",
+    "endedNotAfter": "2026-12-24T15:10:15.865Z"
   },
   {
     "roomId": "7722886249118173970",
@@ -3752,6 +3757,6 @@
     "status": "live",
     "name": "銀河キララ",
     "title": "CASE 33:Merry Christmas🎄",
-    "lastLiveAt": "2026-12-24T15:11:20.999Z"
+    "lastLiveAt": "2026-12-24T15:26:38.161Z"
   }
 ]

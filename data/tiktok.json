@@ -932,11 +932,13 @@
     "title": "【#雑談】#初見さん大歓迎 ◎",
     "date": "2026-12-24T13:32:59.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@parerapbcc1",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T14:56:21.090Z",
+    "endedNotAfter": "2026-12-24T15:11:32.688Z"
   },
   {
     "name": "夏凪はつみ",
@@ -973,11 +975,13 @@
     "title": "クリスマス！！",
     "date": "2026-12-24T13:39:16.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kako_mui/live",
+    "url": "https://www.tiktok.com/@kako_mui",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T14:55:21.715Z",
+    "endedNotAfter": "2026-12-24T15:10:30.298Z"
   },
   {
     "name": "桜堂ねる",
@@ -1077,11 +1081,13 @@
     "title": "投票イベント見守り配信",
     "date": "2026-12-24T14:50:46.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T14:55:06.971Z",
+    "endedNotAfter": "2026-12-24T15:10:15.865Z"
   },
   {
     "name": "銀河キララ",

@@ -3495,7 +3495,8 @@
     "status": "live",
     "name": "亀城ちかり",
     "title": "【歌枠】少しだけ歌わせてくだせえ",
-    "lastLiveAt": "2026-12-24T12:39:36.859Z"
+    "lastLiveAt": "2026-12-24T12:39:36.859Z",
+    "firstOfflineAt": "2026-12-24T12:53:59.234Z"
   },
   {
     "roomId": "7722816723654806280",
@@ -3507,7 +3508,7 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-24T12:41:43.598Z"
+    "lastLiveAt": "2026-12-24T12:56:07.787Z"
   },
   {
     "roomId": "7722832572501510964",
@@ -3519,7 +3520,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-24T12:40:37.048Z"
+    "lastLiveAt": "2026-12-24T12:54:58.600Z"
   },
   {
     "roomId": "7722840490660137735",
@@ -3531,7 +3532,7 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "わんにゃんクリスマス(*^_^*)",
-    "lastLiveAt": "2026-12-24T12:41:08.900Z"
+    "lastLiveAt": "2026-12-24T12:55:30.545Z"
   },
   {
     "roomId": "7722848875950312244",
@@ -3543,6 +3544,30 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
-    "lastLiveAt": "2026-12-24T12:39:45.534Z"
+    "lastLiveAt": "2026-12-24T12:54:08.372Z"
+  },
+  {
+    "roomId": "7722850883607808786",
+    "tiktokid": "annin_kosakura",
+    "talentId": "tal-000080",
+    "firstSeenAt": "2026-12-24T12:56:24.190Z",
+    "date": "2026-12-24T12:46:08.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "香桜あんにん",
+    "title": "クリスマスイヴひとりじゃない！",
+    "lastLiveAt": "2026-12-24T12:56:24.190Z"
+  },
+  {
+    "roomId": "7722853183260871425",
+    "tiktokid": "hidukirosebraid",
+    "talentId": "tal-000066",
+    "firstSeenAt": "2026-12-24T12:55:44.597Z",
+    "date": "2026-12-24T12:55:14.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "緋月・ローズ・ブレイド",
+    "title": "TikTok LIVE",
+    "lastLiveAt": "2026-12-24T12:55:44.597Z"
   }
 ]

@@ -1143,5 +1143,31 @@
     "url": "https://www.tiktok.com/@satoridoushita/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "香桜あんにん",
+    "tiktokid": "annin_kosakura",
+    "roomId": "7722850883607808786",
+    "title": "クリスマスイヴひとりじゃない！",
+    "date": "2026-12-24T12:46:08.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "緋月・ローズ・ブレイド",
+    "tiktokid": "hidukirosebraid",
+    "roomId": "7722853183260871425",
+    "title": "TikTok LIVE",
+    "date": "2026-12-24T12:55:14.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -1054,11 +1054,13 @@
     "title": "クリスマス歌枠✨",
     "date": "2026-12-24T09:01:51.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T10:10:48.345Z",
+    "endedNotAfter": "2026-12-24T10:26:24.517Z"
   },
   {
     "name": "愛上オハナ",
@@ -1067,9 +1069,37 @@
     "title": "【縦型雑談】わたしがサンタになってやる。これは自暴自棄ではない。",
     "date": "2026-12-24T09:06:44.000Z",
     "timeBasis": "room_created",
+    "status": "archive",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@aiue_ohana",
+    "channelIcon": "",
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T10:09:36.645Z",
+    "endedNotAfter": "2026-12-24T10:25:13.256Z"
+  },
+  {
+    "name": "亀城ちかり",
+    "tiktokid": "kamekichikari",
+    "roomId": "7722815508537772806",
+    "title": "【歌枠】少しだけ歌わせてくだせえ",
+    "date": "2026-12-24T10:29:03.000Z",
+    "timeBasis": "room_created",
     "status": "live",
     "type": "stream",
-    "url": "https://www.tiktok.com/@aiue_ohana/live",
+    "url": "https://www.tiktok.com/@kamekichikari/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "雛菊のん",
+    "tiktokid": "hinagiku_non",
+    "roomId": "7722816723654806280",
+    "title": "ぎゃるのすすめ💕",
+    "date": "2026-12-24T10:33:45.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hinagiku_non/live",
     "channelIcon": "",
     "thumbnail": ""
   }

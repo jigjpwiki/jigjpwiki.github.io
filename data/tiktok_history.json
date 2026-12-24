@@ -3453,7 +3453,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "第二回ゾンビ刑事と一緒のクリスマスはいかがですか",
-    "lastLiveAt": "2026-12-24T10:26:33.630Z"
+    "lastLiveAt": "2026-12-24T10:41:06.162Z"
   },
   {
     "roomId": "7722793127484050184",
@@ -3462,11 +3462,12 @@
     "firstSeenAt": "2026-12-24T09:11:00.876Z",
     "date": "2026-12-24T09:01:51.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "クリスマス歌枠✨",
     "lastLiveAt": "2026-12-24T10:10:48.345Z",
-    "firstOfflineAt": "2026-12-24T10:26:24.517Z"
+    "endedNotBefore": "2026-12-24T10:10:48.345Z",
+    "endedNotAfter": "2026-12-24T10:26:24.517Z"
   },
   {
     "roomId": "7722794360409262849",
@@ -3475,10 +3476,35 @@
     "firstSeenAt": "2026-12-24T09:09:53.593Z",
     "date": "2026-12-24T09:06:44.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "愛上オハナ",
     "title": "【縦型雑談】わたしがサンタになってやる。これは自暴自棄ではない。",
     "lastLiveAt": "2026-12-24T10:09:36.645Z",
-    "firstOfflineAt": "2026-12-24T10:25:13.256Z"
+    "endedNotBefore": "2026-12-24T10:09:36.645Z",
+    "endedNotAfter": "2026-12-24T10:25:13.256Z"
+  },
+  {
+    "roomId": "7722815508537772806",
+    "tiktokid": "kamekichikari",
+    "talentId": "tal-000025",
+    "firstSeenAt": "2026-12-24T10:39:08.255Z",
+    "date": "2026-12-24T10:29:03.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "亀城ちかり",
+    "title": "【歌枠】少しだけ歌わせてくだせえ",
+    "lastLiveAt": "2026-12-24T10:39:08.255Z"
+  },
+  {
+    "roomId": "7722816723654806280",
+    "tiktokid": "hinagiku_non",
+    "talentId": "tal-000074",
+    "firstSeenAt": "2026-12-24T10:41:09.427Z",
+    "date": "2026-12-24T10:33:45.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雛菊のん",
+    "title": "ぎゃるのすすめ💕",
+    "lastLiveAt": "2026-12-24T10:41:09.427Z"
   }
 ]

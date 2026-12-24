@@ -3800,11 +3800,12 @@
     "firstSeenAt": "2026-12-24T16:39:22.039Z",
     "date": "2026-12-24T16:29:08.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "ローズ・ダマスクハート",
     "title": "あ",
     "lastLiveAt": "2026-12-24T17:54:17.452Z",
-    "firstOfflineAt": "2026-12-24T18:09:03.829Z"
+    "endedNotBefore": "2026-12-24T17:54:17.452Z",
+    "endedNotAfter": "2026-12-24T18:09:03.829Z"
   },
   {
     "roomId": "7722920633214061318",
@@ -3816,6 +3817,6 @@
     "status": "live",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
-    "lastLiveAt": "2026-12-24T18:09:37.164Z"
+    "lastLiveAt": "2026-12-24T18:24:26.307Z"
   }
 ]

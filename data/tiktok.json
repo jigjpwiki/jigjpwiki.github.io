@@ -1046,5 +1046,31 @@
     "url": "https://www.tiktok.com/@kageyama_ageha3/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7722793127484050184",
+    "title": "クリスマス歌枠✨",
+    "date": "2026-12-24T09:01:51.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "愛上オハナ",
+    "tiktokid": "aiue_ohana",
+    "roomId": "7722794360409262849",
+    "title": "【縦型雑談】わたしがサンタになってやる。これは自暴自棄ではない。",
+    "date": "2026-12-24T09:06:44.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@aiue_ohana/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

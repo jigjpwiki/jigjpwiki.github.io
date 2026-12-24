@@ -3845,7 +3845,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-24T22:09:52.345Z"
+    "lastLiveAt": "2026-12-24T22:25:00.293Z"
   },
   {
     "roomId": "7722993868618074932",
@@ -3857,7 +3857,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "メリクリ！朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-24T22:10:43.694Z"
+    "lastLiveAt": "2026-12-24T22:25:58.589Z"
   },
   {
     "roomId": "7722996205352930066",
@@ -3869,6 +3869,30 @@
     "status": "live",
     "name": "猫乃間うと",
     "title": "めりくり",
-    "lastLiveAt": "2026-12-24T22:10:27.038Z"
+    "lastLiveAt": "2026-12-24T22:25:39.934Z"
+  },
+  {
+    "roomId": "7722999719949699858",
+    "tiktokid": "nadeko_inumaru",
+    "talentId": "tal-000060",
+    "firstSeenAt": "2026-12-24T22:25:33.305Z",
+    "date": "2026-12-24T22:24:32.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "犬丸なでこ",
+    "title": "わんにゃんクリスマス(*^_^*)",
+    "lastLiveAt": "2026-12-24T22:25:33.305Z"
+  },
+  {
+    "roomId": "7722999979111500551",
+    "tiktokid": "neruoudo_wh006",
+    "talentId": "tal-000048",
+    "firstSeenAt": "2026-12-24T22:24:56.954Z",
+    "date": "2026-12-24T22:24:36.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜堂ねる",
+    "title": "空手かVtuberの朝活1225雑談",
+    "lastLiveAt": "2026-12-24T22:24:56.954Z"
   }
 ]

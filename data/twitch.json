@@ -24,5 +24,29 @@
     "url": "https://www.twitch.tv/videos/2966692246",
     "channelIcon": "https://static-cdn.jtvnw.net/jtv_user_pictures/6eea4ef4-a33b-4c66-9378-ad3aa84b1187-profile_image-300x300.png",
     "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/66925b4dc820a6aefb9f_metome_au_316960385523_1798027362//thumb/thumb0-320x180.jpg"
+  },
+  {
+    "name": "銘兎目あう",
+    "twitchid": "metome_au",
+    "streamId": "316964780659",
+    "title": "【めとめあうクイズ】🚨チャネポを賭けてっ🐰⭐",
+    "date": "2026-12-24T11:58:09.000Z",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.twitch.tv/metome_au",
+    "channelIcon": "https://static-cdn.jtvnw.net/jtv_user_pictures/6eea4ef4-a33b-4c66-9378-ad3aa84b1187-profile_image-300x300.png",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_metome_au-320x180.jpg"
+  },
+  {
+    "name": "火乃晴るい",
+    "twitchid": "hinoha_rui",
+    "streamId": "316901311858",
+    "title": "【 #雑談 】最後の配信 少しだけ🎄",
+    "date": "2026-12-24T12:02:27.000Z",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.twitch.tv/hinoha_rui",
+    "channelIcon": "https://static-cdn.jtvnw.net/jtv_user_pictures/9e02effe-cf25-4ba0-9fe7-da457d4e8c87-profile_image-300x300.png",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hinoha_rui-320x180.jpg"
   }
 ]

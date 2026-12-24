@@ -1514,7 +1514,7 @@
     "date": "2026-12-23T12:21:56.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/1j5JuYJMhMI/mqdefault.jpg?v=6b2bbbc4",
+    "thumbnail": "https://i.ytimg.com/vi/1j5JuYJMhMI/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/rthBXvqjNFcVwEp-AWpiZDXnNjBodSXlsDTa-sjW6uR6Ssv3wuOw2dMXDZLlYaf_c4YiKfItHXU=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=1j5JuYJMhMI"
   },
@@ -1649,7 +1649,7 @@
     "date": "2026-12-23T14:31:29.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/g7-l3EWBfUg/mqdefault.jpg?v=6b2bd807",
+    "thumbnail": "https://i.ytimg.com/vi/g7-l3EWBfUg/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/1if2rdJdkKHQBsQt5RZ4twlSmWQPwGGt0mxNiloT9Ee7L8caGbGaIVy3HnJdXX-BUhHUeBAo-xY=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=g7-l3EWBfUg"
   },
@@ -1673,7 +1673,7 @@
     "date": "2026-12-23T15:02:17.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/8D1rgt2i-AA/mqdefault.jpg?v=6b2be1ee",
+    "thumbnail": "https://i.ytimg.com/vi/8D1rgt2i-AA/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=8D1rgt2i-AA"
   },
@@ -1745,7 +1745,7 @@
     "date": "2026-12-23T21:59:48.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/9p3v3ZzSwfM/mqdefault.jpg?v=6b2b9c59",
+    "thumbnail": "https://i.ytimg.com/vi/9p3v3ZzSwfM/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=9p3v3ZzSwfM"
   },
@@ -1798,6 +1798,30 @@
     "url": "https://www.youtube.com/watch?v=O_ms0FTS3vc"
   },
   {
+    "videoId": "ug8Oib6rWqQ",
+    "name": "藤森ちとせ",
+    "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
+    "title": "【#minecraft  】クリスマスなので山を消しましょうね～⛰✨｜山削り雑談配信💬作業用にも☺ROM歓迎🎉【#vtuber 】#ちとせらいぶ #パレデミア学園",
+    "date": "2026-12-24T03:59:45.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/ug8Oib6rWqQ/mqdefault.jpg?v=6b2c9571",
+    "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=ug8Oib6rWqQ"
+  },
+  {
+    "videoId": "MJ2EZ4izc7Q",
+    "name": "陰山アゲハ",
+    "youtubeid": "UCIw8aQVRBwi72yOrPLgkbRQ",
+    "title": "【#昼活 】俺たちのクリスマスは、ゾンビ刑事と一緒だ#2【陰山アゲハ/#パレデミア学園 】",
+    "date": "2026-12-24T04:31:00.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/MJ2EZ4izc7Q/mqdefault.jpg?v=6b2c9437",
+    "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=MJ2EZ4izc7Q"
+  },
+  {
     "videoId": "QctosU_TADY",
     "name": "愛上オハナ",
     "youtubeid": "UCwxQdxFJW67WGv-s5_z030w",
@@ -1846,6 +1870,18 @@
     "url": "https://www.youtube.com/watch?v=AUR8mNaneIg"
   },
   {
+    "videoId": "pCTljpU8RwI",
+    "name": "桜堂ねる",
+    "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
+    "title": "【歌ってみた】White Night! White Wish! (cover)【桜堂ねる/藤森ちとせ/緋月・ローズ・ブレイド(パレデミア学園)】",
+    "date": "2026-12-24T10:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/pCTljpU8RwI/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=pCTljpU8RwI"
+  },
+  {
     "videoId": "UIuTwGtqkzU",
     "name": "愛乃宮ゆめ",
     "youtubeid": "UCttSjPiwPYpiPuCrgxK7c1g",
@@ -1861,7 +1897,7 @@
     "videoId": "WX8ImHLWklM",
     "name": "夏渚まはろ",
     "youtubeid": "UC_a00ml_EVDXSrtY8ZuyqGQ",
-    "title": "【Cursed Companions】おしゃべり厳禁！？言葉が命取りになる協力ホラーでクリスマスイブ！【#夏渚まはろ￤#パレプロ】",
+    "title": "【Cursed Companions】おしゃべり厳禁！？言葉が命取りになる協力ゲームででクリスマスイブ！【#夏渚まはろ￤#パレプロ】",
     "date": "2026-12-24T12:00:00.000Z",
     "status": "upcoming",
     "type": "stream",

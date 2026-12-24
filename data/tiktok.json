@@ -1031,5 +1031,18 @@
     "url": "https://www.tiktok.com/@fujinomorichitose/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "陰山アゲハ",
+    "tiktokid": "kageyama_ageha3",
+    "roomId": "7722723306691889921",
+    "title": "第二回ゾンビ刑事と一緒のクリスマスはいかがですか",
+    "date": "2026-12-24T04:30:57.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@kageyama_ageha3/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

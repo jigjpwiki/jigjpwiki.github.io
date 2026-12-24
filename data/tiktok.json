@@ -1232,11 +1232,13 @@
     "title": "わんにゃんクリスマス(*^_^*)",
     "date": "2026-12-24T22:24:32.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "url": "https://www.tiktok.com/@nadeko_inumaru",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T22:40:40.240Z",
+    "endedNotAfter": "2026-12-24T22:55:21.131Z"
   },
   {
     "name": "桜堂ねる",

@@ -1206,11 +1206,13 @@
     "title": "メリクリ！朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "date": "2026-12-24T22:00:49.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "url": "https://www.tiktok.com/@hanaharelila",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-25T02:55:57.641Z",
+    "endedNotAfter": "2026-12-25T03:10:49.844Z"
   },
   {
     "name": "猫乃間うと",

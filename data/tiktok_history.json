@@ -3856,11 +3856,12 @@
     "firstSeenAt": "2026-12-24T22:10:43.694Z",
     "date": "2026-12-24T22:00:49.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "花晴りら",
     "title": "メリクリ！朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "lastLiveAt": "2026-12-25T02:55:57.641Z",
-    "firstOfflineAt": "2026-12-25T03:10:49.844Z"
+    "endedNotBefore": "2026-12-25T02:55:57.641Z",
+    "endedNotAfter": "2026-12-25T03:10:49.844Z"
   },
   {
     "roomId": "7722996205352930066",

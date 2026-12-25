@@ -1281,11 +1281,13 @@
     "title": "5000名様来ないかあな＃寝落ち＃パレデミア学園#低音女子",
     "date": "2026-12-25T03:31:35.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@62ki_10/live",
+    "url": "https://www.tiktok.com/@62ki_10",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-25T06:25:28.487Z",
+    "endedNotAfter": "2026-12-25T06:55:26.147Z"
   },
   {
     "name": "藤森ちとせ",

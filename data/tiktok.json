@@ -1316,5 +1316,18 @@
     "url": "https://www.tiktok.com/@satoridoushita/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7723186487805725446",
+    "title": "急に始まるスーパーファン配信",
+    "date": "2026-12-25T10:28:16.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

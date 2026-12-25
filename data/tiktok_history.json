@@ -3859,7 +3859,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "メリクリ！朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-25T00:10:46.243Z"
+    "lastLiveAt": "2026-12-25T00:41:16.852Z"
   },
   {
     "roomId": "7722996205352930066",
@@ -3871,7 +3871,8 @@
     "status": "live",
     "name": "猫乃間うと",
     "title": "めりくり",
-    "lastLiveAt": "2026-12-25T00:10:30.204Z"
+    "lastLiveAt": "2026-12-25T00:10:30.204Z",
+    "firstOfflineAt": "2026-12-25T00:41:00.637Z"
   },
   {
     "roomId": "7722999719949699858",
@@ -3908,10 +3909,11 @@
     "firstSeenAt": "2026-12-24T22:39:26.970Z",
     "date": "2026-12-24T22:38:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "天堂ライラ",
     "title": "【#朝活】クリスマスもおはようしにきてね！",
     "lastLiveAt": "2026-12-24T23:54:18.659Z",
-    "firstOfflineAt": "2026-12-25T00:09:20.438Z"
+    "endedNotBefore": "2026-12-24T23:54:18.659Z",
+    "endedNotAfter": "2026-12-25T00:09:20.438Z"
   }
 ]

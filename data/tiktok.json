@@ -1262,10 +1262,12 @@
     "title": "【#朝活】クリスマスもおはようしにきてね！",
     "date": "2026-12-24T22:38:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "url": "https://www.tiktok.com/@tendo_lyra",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T23:54:18.659Z",
+    "endedNotAfter": "2026-12-25T00:09:20.438Z"
   }
 ]

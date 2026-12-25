@@ -2068,7 +2068,7 @@
     "date": "2026-12-25T04:59:52.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/-c25bX3xoig/mqdefault.jpg?v=6b2df08f",
+    "thumbnail": "https://i.ytimg.com/vi/-c25bX3xoig/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=-c25bX3xoig"
   },
@@ -2080,7 +2080,7 @@
     "date": "2026-12-25T06:09:38.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/Xve8lD11c4I/mqdefault.jpg?v=6b2e0875",
+    "thumbnail": "https://i.ytimg.com/vi/Xve8lD11c4I/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/hl89JE2NAP5BVl-HV8uv5_W8GUXgnmJdhxXZv6En8GqzHMsdWHWRbxLsti6amESp6V-Uu0oZBmc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Xve8lD11c4I"
   },
@@ -2109,6 +2109,42 @@
     "url": "https://www.youtube.com/watch?v=x-hcnplWXDU"
   },
   {
+    "videoId": "RmZYpnFQJqM",
+    "name": "堂下さとり",
+    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
+    "title": "【雑談】忘年会行く？行かない？【堂下さとり/パレデミア学園】",
+    "date": "2026-12-25T08:39:17.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/RmZYpnFQJqM/mqdefault.jpg?v=6b2e2acb",
+    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=RmZYpnFQJqM"
+  },
+  {
+    "videoId": "5oMRcZReDD0",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "Hello, Again ～昔からある場所～／My Little Lover 【歌ってみた】（桜庭羽奈）",
+    "date": "2026-12-25T09:00:15.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/5oMRcZReDD0/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=5oMRcZReDD0"
+  },
+  {
+    "videoId": "SjUMSF8Bkus",
+    "name": "七海ロナ",
+    "youtubeid": "UCIaZylf5L9MsCMOJX3BdTEg",
+    "title": "ついに明日は年末ワンマンライブ！見てね〜っ👋🏻‪♡ PaletteProjectオリジナル曲「ギミラビ」#vtuber #shorts",
+    "date": "2026-12-25T09:00:35.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/SjUMSF8Bkus/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/86cM_4q1A56pIYgdKxh776hM0nropjiZIlmXbfroWHXQ-MjdGGsjLcL5hMDOFL-T2EJHmybT=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=SjUMSF8Bkus"
+  },
+  {
     "videoId": "tOQ8AqVbaxM",
     "name": "夏渚まはろ",
     "youtubeid": "UC_a00ml_EVDXSrtY8ZuyqGQ",
@@ -2119,6 +2155,18 @@
     "thumbnail": "https://i.ytimg.com/vi/tOQ8AqVbaxM/mqdefault.jpg?v=6b28ecfe",
     "channelIcon": "https://yt3.ggpht.com/iktv-39nC7NDASD1WeXms-DEuHuVqB5RhwTtdDe26w-BCvqf6yq3r_8zBiv2i2CfNXCK0uE8=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=tOQ8AqVbaxM"
+  },
+  {
+    "videoId": "rkVKSkpl1uE",
+    "name": "鬼多見アユム",
+    "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
+    "title": "【VCR STORY】メリークリスマス‼プレゼントはどこだああああ【鬼多見アユム🍊👹】",
+    "date": "2026-12-25T09:01:51.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/rkVKSkpl1uE/mqdefault.jpg?v=6b2e3098",
+    "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=rkVKSkpl1uE"
   },
   {
     "videoId": "m1-gJ0BGa8k",
@@ -2155,6 +2203,18 @@
     "thumbnail": "https://i.ytimg.com/vi/mWQGUkGstN4/mqdefault.jpg?v=6b2d081e",
     "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=mWQGUkGstN4"
+  },
+  {
+    "videoId": "95sd61HbU6M",
+    "name": "藤森ちとせ",
+    "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
+    "title": "【#雑談】和やかなクリスマスの夜を過ごしちゃいましょうね～🎄✨【#vtuber 】#ちとせらいぶ #パレデミア学園",
+    "date": "2026-12-25T11:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/95sd61HbU6M/mqdefault.jpg?v=6b2e3854",
+    "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=95sd61HbU6M"
   },
   {
     "videoId": "s_7BTrRqIfQ",
@@ -2203,6 +2263,18 @@
     "thumbnail": "https://i.ytimg.com/vi/NKxHL-ITuT4/mqdefault.jpg?v=6b2dcd2f",
     "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=NKxHL-ITuT4"
+  },
+  {
+    "videoId": "REUajwY5ilk",
+    "name": "花晴りら",
+    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
+    "title": "【 参加型ガーティックフォン 】メリークリスマス🎄✨ みんなでお絵描きして遊ぼう！🎶【花晴りら/パレデミア学園 】#れりライブ #新人vtuber",
+    "date": "2026-12-25T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/REUajwY5ilk/mqdefault.jpg?v=6b2e3279",
+    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=REUajwY5ilk"
   },
   {
     "videoId": "g1-jdx2al5M",

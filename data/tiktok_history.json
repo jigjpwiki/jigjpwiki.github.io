@@ -3954,11 +3954,12 @@
     "firstSeenAt": "2026-12-25T08:54:16.126Z",
     "date": "2026-12-25T08:42:34.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
     "lastLiveAt": "2026-12-25T10:24:08.647Z",
-    "firstOfflineAt": "2026-12-25T10:39:10.359Z"
+    "endedNotBefore": "2026-12-25T10:24:08.647Z",
+    "endedNotAfter": "2026-12-25T10:39:10.359Z"
   },
   {
     "roomId": "7723186487805725446",
@@ -3970,6 +3971,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "急に始まるスーパーファン配信",
-    "lastLiveAt": "2026-12-25T10:40:51.362Z"
+    "lastLiveAt": "2026-12-25T10:40:51.362Z",
+    "firstOfflineAt": "2026-12-25T10:56:16.379Z"
   }
 ]

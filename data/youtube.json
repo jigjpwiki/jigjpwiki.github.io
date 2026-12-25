@@ -1881,18 +1881,6 @@
     "url": "https://www.youtube.com/watch?v=oiWzd1XdvmA"
   },
   {
-    "videoId": "DchcI5aVDDk",
-    "name": "雛菊のん",
-    "youtubeid": "UChccV6U0Tkx9de4YjXbEelw",
-    "title": "逃げながら夢を届ける⁉サンタさんの悩み事💕#新人vtuber #クリスマス #ゲーム実況",
-    "date": "2026-12-24T17:47:08.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/DchcI5aVDDk/mqdefault.jpg?v=6b2d61e6",
-    "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=DchcI5aVDDk"
-  },
-  {
     "videoId": "grEBxag-N5k",
     "name": "汐月永遠",
     "youtubeid": "UCCCm2ueQtW3mYUMB7Excq8g",
@@ -2114,7 +2102,7 @@
     "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
     "title": "【雑談】忘年会行く？行かない？【堂下さとり/パレデミア学園】",
     "date": "2026-12-25T08:39:17.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/RmZYpnFQJqM/mqdefault.jpg?v=6b2e2acb",
     "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
@@ -2169,16 +2157,52 @@
     "url": "https://www.youtube.com/watch?v=rkVKSkpl1uE"
   },
   {
+    "videoId": "T-pHh5-DR3g",
+    "name": "暁月クララ",
+    "youtubeid": "UCn4XvlTXjGSvDynpxpOYZPQ",
+    "title": "✧︎*.〖 ライブ直前 〗歌いながら明日への気持ちを高めよう✨⋆꙳〖#暁月クララ┊︎#パレプロ〗",
+    "date": "2026-12-25T10:02:05.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/T-pHh5-DR3g/mqdefault.jpg?v=6b2e3d0e",
+    "channelIcon": "https://yt3.ggpht.com/8tcStp-WzdZPtf6bPq1DtUnFSd2Eq5AppSd3_CEQ7hNNpnRND8InaWdPCz6T1wIWWkGJuFrbT94=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=T-pHh5-DR3g"
+  },
+  {
     "videoId": "m1-gJ0BGa8k",
     "name": "新巻るろな",
     "youtubeid": "UCUd4wJjvPQflbLnsk_YHleA",
     "title": "【コミュ力に難のある #雑談】クリスマスケーキを食べよう！【新巻るろな／パレデミア学園】#VTuber",
-    "date": "2026-12-25T10:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-25T10:20:05.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/m1-gJ0BGa8k/mqdefault.jpg?v=6b2d39ad",
     "channelIcon": "https://yt3.ggpht.com/-4sLuWCih-DlfhpwpDQEuB6eupCB6kTImkIPmKnh54vu5I0F49RkveNQGiqy0p8t0GDU6eiegGE=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=m1-gJ0BGa8k"
+  },
+  {
+    "videoId": "k6dES_aVY5g",
+    "name": "七音うら",
+    "youtubeid": "UCv2IYO-4waCpHvn50SWWY2A",
+    "title": "【#雑談配信】クリスマスだ！ちきんだ！【七音うら】",
+    "date": "2026-12-25T10:22:57.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/k6dES_aVY5g/mqdefault.jpg?v=6b2e4401",
+    "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=k6dES_aVY5g"
+  },
+  {
+    "videoId": "DchcI5aVDDk",
+    "name": "雛菊のん",
+    "youtubeid": "UChccV6U0Tkx9de4YjXbEelw",
+    "title": "逃げながら夢を届ける⁉サンタさんの悩み事💕#新人vtuber #クリスマス #ゲーム実況",
+    "date": "2026-12-25T10:32:00.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/DchcI5aVDDk/mqdefault.jpg?v=6b2d61e6",
+    "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=DchcI5aVDDk"
   },
   {
     "videoId": "d1l4ZBfyago",
@@ -2212,9 +2236,21 @@
     "date": "2026-12-25T11:00:00.000Z",
     "status": "upcoming",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/95sd61HbU6M/mqdefault.jpg?v=6b2e3854",
+    "thumbnail": "https://i.ytimg.com/vi/95sd61HbU6M/mqdefault.jpg?v=6b2e4902",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=95sd61HbU6M"
+  },
+  {
+    "videoId": "YSkiunl8B0s",
+    "name": "堂下さとり",
+    "youtubeid": "UCBq6MSUL-Ermvnoj3PtX7Iw",
+    "title": "【参加型】私物大喜利【堂下さとり/パレデミア学園】",
+    "date": "2026-12-25T11:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/YSkiunl8B0s/mqdefault.jpg?v=6b2e47e8",
+    "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=YSkiunl8B0s"
   },
   {
     "videoId": "s_7BTrRqIfQ",
@@ -2275,6 +2311,42 @@
     "thumbnail": "https://i.ytimg.com/vi/REUajwY5ilk/mqdefault.jpg?v=6b2e3279",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=REUajwY5ilk"
+  },
+  {
+    "videoId": "F5sIqcfIdS0",
+    "name": "雪紫誉",
+    "youtubeid": "UCdbYinKlpkB_uMt_wPmYcsw",
+    "title": "【#歌枠】聖なる夜の低音歌枠#初見さん大歓迎 ◎【#パレデミア学園/#ゆきむらじお】＃新人VTuber＃雑談#耐久",
+    "date": "2026-12-25T13:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/F5sIqcfIdS0/mqdefault.jpg?v=6b2e4333",
+    "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=F5sIqcfIdS0"
+  },
+  {
+    "videoId": "fAJWFlUjcoE",
+    "name": "七音うら",
+    "youtubeid": "UCv2IYO-4waCpHvn50SWWY2A",
+    "title": "【#shake 】クリスマスだし(？)川に帰ろう！【#七音うら】",
+    "date": "2026-12-25T15:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/fAJWFlUjcoE/mqdefault.jpg?v=6b2e4459",
+    "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=fAJWFlUjcoE"
+  },
+  {
+    "videoId": "JSQR7bcz1uA",
+    "name": "花晴りら",
+    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
+    "title": "【 耐久朝活/初見歓迎 】夏のリベンジ！リスナーさんの誕生日366日集めたい！🎂✨【 花晴りら / パレデミア学園 】#れりライブ #新人vtuber",
+    "date": "2026-12-25T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/JSQR7bcz1uA/mqdefault.jpg?v=6b2e3b76",
+    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=JSQR7bcz1uA"
   },
   {
     "videoId": "g1-jdx2al5M",

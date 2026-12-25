@@ -4055,7 +4055,8 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#歌枠　#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-25T15:56:40.791Z"
+    "lastLiveAt": "2026-12-25T15:56:40.791Z",
+    "firstOfflineAt": "2026-12-25T16:11:07.320Z"
   },
   {
     "roomId": "7723233662484908818",
@@ -4081,7 +4082,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手かVtuberのクリスマス",
-    "lastLiveAt": "2026-12-25T15:55:28.361Z"
+    "lastLiveAt": "2026-12-25T16:09:51.729Z"
   },
   {
     "roomId": "7723243069319285522",
@@ -4090,11 +4091,12 @@
     "firstSeenAt": "2026-12-25T14:10:45.582Z",
     "date": "2026-12-25T14:07:55.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "狛社なの",
     "title": "メリクリ！冬の歌うたう！ケーキ食べる！🎄❄🎂",
     "lastLiveAt": "2026-12-25T15:40:35.809Z",
-    "firstOfflineAt": "2026-12-25T15:56:03.127Z"
+    "endedNotBefore": "2026-12-25T15:40:35.809Z",
+    "endedNotAfter": "2026-12-25T15:56:03.127Z"
   },
   {
     "roomId": "7723257317457791796",

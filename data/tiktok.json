@@ -1097,11 +1097,13 @@
     "title": "メリクリ！冬の歌うたう！ケーキ食べる！🎄❄🎂",
     "date": "2026-12-25T14:07:55.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@komashironano/live",
+    "url": "https://www.tiktok.com/@komashironano",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-25T15:40:35.809Z",
+    "endedNotAfter": "2026-12-25T15:56:03.127Z"
   },
   {
     "name": "銀河キララ",

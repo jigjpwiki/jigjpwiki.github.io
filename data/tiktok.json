@@ -1326,9 +1326,37 @@
     "title": "急に始まるスーパーファン配信",
     "date": "2026-12-25T10:28:16.000Z",
     "timeBasis": "room_created",
+    "status": "archive",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
+    "channelIcon": "",
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-25T10:40:51.362Z",
+    "endedNotAfter": "2026-12-25T11:10:52.301Z"
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7723195691723492097",
+    "title": "クリスマス爆食配信",
+    "date": "2026-12-25T11:03:59.000Z",
+    "timeBasis": "room_created",
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "堂下さとり",
+    "tiktokid": "satoridoushita",
+    "roomId": "7723196336786475782",
+    "title": "事務所投票イベント！",
+    "date": "2026-12-25T11:07:03.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@satoridoushita/live",
     "channelIcon": "",
     "thumbnail": ""
   }

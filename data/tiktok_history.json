@@ -3968,10 +3968,35 @@
     "firstSeenAt": "2026-12-25T10:40:51.362Z",
     "date": "2026-12-25T10:28:16.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "急に始まるスーパーファン配信",
     "lastLiveAt": "2026-12-25T10:40:51.362Z",
-    "firstOfflineAt": "2026-12-25T10:56:16.379Z"
+    "endedNotBefore": "2026-12-25T10:40:51.362Z",
+    "endedNotAfter": "2026-12-25T11:10:52.301Z"
+  },
+  {
+    "roomId": "7723195691723492097",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-25T11:10:52.301Z",
+    "date": "2026-12-25T11:03:59.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "クリスマス爆食配信",
+    "lastLiveAt": "2026-12-25T11:10:52.301Z"
+  },
+  {
+    "roomId": "7723196336786475782",
+    "tiktokid": "satoridoushita",
+    "talentId": "tal-000028",
+    "firstSeenAt": "2026-12-25T11:09:11.201Z",
+    "date": "2026-12-25T11:07:03.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "堂下さとり",
+    "title": "事務所投票イベント！",
+    "lastLiveAt": "2026-12-25T11:09:11.201Z"
   }
 ]

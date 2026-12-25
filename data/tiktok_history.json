@@ -3985,7 +3985,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "クリスマス爆食配信",
-    "lastLiveAt": "2026-12-25T13:25:49.824Z"
+    "lastLiveAt": "2026-12-25T13:55:58.114Z"
   },
   {
     "roomId": "7723196336786475782",
@@ -4011,7 +4011,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-25T13:24:53.915Z"
+    "lastLiveAt": "2026-12-25T13:55:00.817Z"
   },
   {
     "roomId": "7723204077232605958",
@@ -4023,7 +4023,7 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-25T13:24:09.213Z"
+    "lastLiveAt": "2026-12-25T13:54:13.877Z"
   },
   {
     "roomId": "7723218385445604104",
@@ -4035,6 +4035,30 @@
     "status": "live",
     "name": "無月いお",
     "title": "クリスマスも麻雀＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-25T13:25:19.697Z"
+    "lastLiveAt": "2026-12-25T13:55:26.731Z"
+  },
+  {
+    "roomId": "7723233363779504914",
+    "tiktokid": "parerapbcc1",
+    "talentId": "tal-000076",
+    "firstSeenAt": "2026-12-25T13:56:15.011Z",
+    "date": "2026-12-25T13:30:16.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雪紫誉",
+    "title": "【#雑談】#歌枠　#初見さん大歓迎 ◎",
+    "lastLiveAt": "2026-12-25T13:56:15.011Z"
+  },
+  {
+    "roomId": "7723233662484908818",
+    "tiktokid": "kako_mui",
+    "talentId": "tal-000056",
+    "firstSeenAt": "2026-12-25T13:55:20.265Z",
+    "date": "2026-12-25T13:31:27.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "火狐むい",
+    "title": "クリスマス！！",
+    "lastLiveAt": "2026-12-25T13:55:20.265Z"
   }
 ]

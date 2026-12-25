@@ -1247,11 +1247,13 @@
     "title": "空手かVtuberの朝活1225雑談",
     "date": "2026-12-24T22:24:36.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "url": "https://www.tiktok.com/@neruoudo_wh006",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-24T23:40:01.212Z",
+    "endedNotAfter": "2026-12-24T23:54:49.282Z"
   },
   {
     "name": "天堂ライラ",

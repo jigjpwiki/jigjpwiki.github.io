@@ -3985,7 +3985,8 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "クリスマス爆食配信",
-    "lastLiveAt": "2026-12-25T13:55:58.114Z"
+    "lastLiveAt": "2026-12-25T13:55:58.114Z",
+    "firstOfflineAt": "2026-12-25T14:11:08.589Z"
   },
   {
     "roomId": "7723196336786475782",
@@ -4011,7 +4012,8 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-25T13:55:00.817Z"
+    "lastLiveAt": "2026-12-25T13:55:00.817Z",
+    "firstOfflineAt": "2026-12-25T14:10:12.810Z"
   },
   {
     "roomId": "7723204077232605958",
@@ -4023,7 +4025,7 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-25T13:54:13.877Z"
+    "lastLiveAt": "2026-12-25T14:09:21.136Z"
   },
   {
     "roomId": "7723218385445604104",
@@ -4035,7 +4037,8 @@
     "status": "live",
     "name": "無月いお",
     "title": "クリスマスも麻雀＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-25T13:55:26.731Z"
+    "lastLiveAt": "2026-12-25T13:55:26.731Z",
+    "firstOfflineAt": "2026-12-25T14:10:36.829Z"
   },
   {
     "roomId": "7723233363779504914",
@@ -4047,7 +4050,7 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#歌枠　#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-25T13:56:15.011Z"
+    "lastLiveAt": "2026-12-25T14:11:25.879Z"
   },
   {
     "roomId": "7723233662484908818",
@@ -4059,6 +4062,30 @@
     "status": "live",
     "name": "火狐むい",
     "title": "クリスマス！！",
-    "lastLiveAt": "2026-12-25T13:55:20.265Z"
+    "lastLiveAt": "2026-12-25T14:10:31.622Z"
+  },
+  {
+    "roomId": "7723241094460328705",
+    "tiktokid": "neruoudo_wh006",
+    "talentId": "tal-000048",
+    "firstSeenAt": "2026-12-25T14:10:10.015Z",
+    "date": "2026-12-25T14:00:05.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜堂ねる",
+    "title": "空手かVtuberのクリスマス",
+    "lastLiveAt": "2026-12-25T14:10:10.015Z"
+  },
+  {
+    "roomId": "7723243069319285522",
+    "tiktokid": "komashironano",
+    "talentId": "tal-000061",
+    "firstSeenAt": "2026-12-25T14:10:45.582Z",
+    "date": "2026-12-25T14:07:55.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "狛社なの",
+    "title": "メリクリ！冬の歌うたう！ケーキ食べる！🎄❄🎂",
+    "lastLiveAt": "2026-12-25T14:10:45.582Z"
   }
 ]

@@ -1965,18 +1965,6 @@
     "url": "https://www.youtube.com/watch?v=cgCNS_BGNfA"
   },
   {
-    "videoId": "prtgtBbK1MY",
-    "name": "桜堂ねる",
-    "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
-    "title": "空手家Vtuberのクリスマス",
-    "date": "2026-12-24T23:47:08.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/prtgtBbK1MY/mqdefault.jpg?v=6b2e67b6",
-    "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=prtgtBbK1MY"
-  },
-  {
     "videoId": "1yPPjWe817c",
     "name": "緋雨柚",
     "youtubeid": "UCrB-SfrqB5ChY8aAT99grXw",
@@ -2210,7 +2198,7 @@
     "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
     "title": "【#雑談】和やかなクリスマスの夜を過ごしちゃいましょうね～🎄✨【#vtuber 】#ちとせらいぶ #パレデミア学園",
     "date": "2026-12-25T11:00:59.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/95sd61HbU6M/mqdefault.jpg?v=6b2e4902",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
@@ -2342,7 +2330,7 @@
     "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
     "title": "【発狂】クリスマスにも麻雀やんねん《#パレデミア学園》#雑談#新人VTuber#麻雀#雀魂#低音女子",
     "date": "2026-12-25T12:32:40.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/RR_dzN-rdhE/mqdefault.jpg?v=6b2e600c",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
@@ -2431,6 +2419,18 @@
     "thumbnail": "https://i.ytimg.com/vi/F5sIqcfIdS0/mqdefault.jpg?v=6b2e4333",
     "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=F5sIqcfIdS0"
+  },
+  {
+    "videoId": "prtgtBbK1MY",
+    "name": "桜堂ねる",
+    "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
+    "title": "空手家Vtuberのクリスマス",
+    "date": "2026-12-25T14:00:08.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/prtgtBbK1MY/mqdefault.jpg?v=6b2e67b6",
+    "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=prtgtBbK1MY"
   },
   {
     "videoId": "Zfu9hK1WkeQ",

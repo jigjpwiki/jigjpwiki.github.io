@@ -1386,11 +1386,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-25T11:37:01.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "url": "https://www.tiktok.com/@natsunagi823",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-25T14:09:21.136Z",
+    "endedNotAfter": "2026-12-25T14:39:12.918Z"
   },
   {
     "name": "無月いお",

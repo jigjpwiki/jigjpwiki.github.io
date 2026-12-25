@@ -3940,10 +3940,11 @@
     "firstSeenAt": "2026-12-25T04:10:52.662Z",
     "date": "2026-12-25T04:03:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "クリスマスなので山削っちゃいましょうね～✨",
     "lastLiveAt": "2026-12-25T07:55:50.858Z",
-    "firstOfflineAt": "2026-12-25T08:10:52.125Z"
+    "endedNotBefore": "2026-12-25T07:55:50.858Z",
+    "endedNotAfter": "2026-12-25T08:10:52.125Z"
   }
 ]

@@ -3982,11 +3982,12 @@
     "firstSeenAt": "2026-12-25T11:10:52.301Z",
     "date": "2026-12-25T11:03:59.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "クリスマス爆食配信",
     "lastLiveAt": "2026-12-25T13:55:58.114Z",
-    "firstOfflineAt": "2026-12-25T14:11:08.589Z"
+    "endedNotBefore": "2026-12-25T13:55:58.114Z",
+    "endedNotAfter": "2026-12-25T14:11:08.589Z"
   },
   {
     "roomId": "7723196336786475782",
@@ -4009,11 +4010,12 @@
     "firstSeenAt": "2026-12-25T11:40:09.462Z",
     "date": "2026-12-25T11:30:41.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2026-12-25T13:55:00.817Z",
-    "firstOfflineAt": "2026-12-25T14:10:12.810Z"
+    "endedNotBefore": "2026-12-25T13:55:00.817Z",
+    "endedNotAfter": "2026-12-25T14:10:12.810Z"
   },
   {
     "roomId": "7723204077232605958",
@@ -4025,7 +4027,8 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-25T14:09:21.136Z"
+    "lastLiveAt": "2026-12-25T14:09:21.136Z",
+    "firstOfflineAt": "2026-12-25T14:39:12.918Z"
   },
   {
     "roomId": "7723218385445604104",
@@ -4034,11 +4037,12 @@
     "firstSeenAt": "2026-12-25T12:40:24.933Z",
     "date": "2026-12-25T12:32:10.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "無月いお",
     "title": "クリスマスも麻雀＃寝落ち＃パレデミア学園#低音女子",
     "lastLiveAt": "2026-12-25T13:55:26.731Z",
-    "firstOfflineAt": "2026-12-25T14:10:36.829Z"
+    "endedNotBefore": "2026-12-25T13:55:26.731Z",
+    "endedNotAfter": "2026-12-25T14:10:36.829Z"
   },
   {
     "roomId": "7723233363779504914",
@@ -4050,7 +4054,7 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#歌枠　#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-25T14:11:25.879Z"
+    "lastLiveAt": "2026-12-25T14:41:15.154Z"
   },
   {
     "roomId": "7723233662484908818",
@@ -4062,7 +4066,7 @@
     "status": "live",
     "name": "火狐むい",
     "title": "クリスマス！！",
-    "lastLiveAt": "2026-12-25T14:10:31.622Z"
+    "lastLiveAt": "2026-12-25T14:40:21.425Z"
   },
   {
     "roomId": "7723241094460328705",
@@ -4074,7 +4078,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手かVtuberのクリスマス",
-    "lastLiveAt": "2026-12-25T14:10:10.015Z"
+    "lastLiveAt": "2026-12-25T14:39:57.649Z"
   },
   {
     "roomId": "7723243069319285522",
@@ -4086,6 +4090,6 @@
     "status": "live",
     "name": "狛社なの",
     "title": "メリクリ！冬の歌うたう！ケーキ食べる！🎄❄🎂",
-    "lastLiveAt": "2026-12-25T14:10:45.582Z"
+    "lastLiveAt": "2026-12-25T14:40:35.934Z"
   }
 ]

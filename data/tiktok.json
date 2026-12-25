@@ -1341,11 +1341,13 @@
     "title": "クリスマス爆食配信",
     "date": "2026-12-25T11:03:59.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-25T13:55:58.114Z",
+    "endedNotAfter": "2026-12-25T14:11:08.589Z"
   },
   {
     "name": "堂下さとり",
@@ -1369,11 +1371,13 @@
     "title": "雑談＆歌枠",
     "date": "2026-12-25T11:30:41.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-25T13:55:00.817Z",
+    "endedNotAfter": "2026-12-25T14:10:12.810Z"
   },
   {
     "name": "夏凪はつみ",
@@ -1395,11 +1399,13 @@
     "title": "クリスマスも麻雀＃寝落ち＃パレデミア学園#低音女子",
     "date": "2026-12-25T12:32:10.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@62ki_10/live",
+    "url": "https://www.tiktok.com/@62ki_10",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-25T13:55:26.731Z",
+    "endedNotAfter": "2026-12-25T14:10:36.829Z"
   },
   {
     "name": "雪紫誉",

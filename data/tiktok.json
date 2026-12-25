@@ -1219,11 +1219,13 @@
     "title": "めりくり",
     "date": "2026-12-24T22:10:16.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nekonoma_uto/live",
+    "url": "https://www.tiktok.com/@nekonoma_uto",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-25T00:10:30.204Z",
+    "endedNotAfter": "2026-12-25T00:41:00.637Z"
   },
   {
     "name": "犬丸なでこ",

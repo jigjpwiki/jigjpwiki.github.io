@@ -1645,7 +1645,7 @@
     "date": "2026-12-25T10:32:00.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/DchcI5aVDDk/mqdefault.jpg?v=6b2d61e6",
+    "thumbnail": "https://i.ytimg.com/vi/DchcI5aVDDk/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/-7v40HQCqllHpJD69LHIo2n5lUt-pZ-bLtfrKAXhZk9OF06nj4Lno3gwBvO8d1jBSl5dCCxAxQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=DchcI5aVDDk"
   },
@@ -1669,7 +1669,7 @@
     "date": "2026-12-25T11:00:59.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/95sd61HbU6M/mqdefault.jpg?v=6b2e4902",
+    "thumbnail": "https://i.ytimg.com/vi/95sd61HbU6M/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=95sd61HbU6M"
   },
@@ -1955,7 +1955,7 @@
     "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
     "title": "PUKEY GODDESS SHOT TRICK【犬丸なでこ/パレデミア学園】",
     "date": "2026-12-25T15:02:43.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/Zfu9hK1WkeQ/mqdefault.jpg?v=6b2e71cc",
     "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
@@ -1996,6 +1996,18 @@
     "thumbnail": "https://i.ytimg.com/vi/bH_QWefhfH0/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=bH_QWefhfH0"
+  },
+  {
+    "videoId": "3yTuUgr5DaY",
+    "name": "瀬奈りるか",
+    "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
+    "title": "【#6 テニスの王子様ドキドキサバイバル】伊武サバ！✨クリスマス伊武を過ぎましたがひきつづき伊武くんを攻略します🎄✨※ネタバレ注意【＃パレデミア学園】＃せなりるライブ",
+    "date": "2026-12-25T17:08:42.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/3yTuUgr5DaY/mqdefault.jpg?v=6b2ea141",
+    "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=3yTuUgr5DaY"
   },
   {
     "videoId": "6ezGUWv26zY",

@@ -3985,7 +3985,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "クリスマス爆食配信",
-    "lastLiveAt": "2026-12-25T12:25:59.765Z"
+    "lastLiveAt": "2026-12-25T12:40:54.286Z"
   },
   {
     "roomId": "7723196336786475782",
@@ -3997,7 +3997,8 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
-    "lastLiveAt": "2026-12-25T12:24:19.827Z"
+    "lastLiveAt": "2026-12-25T12:24:19.827Z",
+    "firstOfflineAt": "2026-12-25T12:39:07.020Z"
   },
   {
     "roomId": "7723202579659754241",
@@ -4009,7 +4010,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-25T12:25:06.942Z"
+    "lastLiveAt": "2026-12-25T12:39:58.170Z"
   },
   {
     "roomId": "7723204077232605958",
@@ -4021,6 +4022,18 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-25T12:24:22.903Z"
+    "lastLiveAt": "2026-12-25T12:39:10.914Z"
+  },
+  {
+    "roomId": "7723218385445604104",
+    "tiktokid": "62ki_10",
+    "talentId": "tal-000058",
+    "firstSeenAt": "2026-12-25T12:40:24.933Z",
+    "date": "2026-12-25T12:32:10.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "無月いお",
+    "title": "クリスマスも麻雀＃寝落ち＃パレデミア学園#低音女子",
+    "lastLiveAt": "2026-12-25T12:40:24.933Z"
   }
 ]

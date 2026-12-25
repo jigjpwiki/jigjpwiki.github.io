@@ -4052,11 +4052,12 @@
     "firstSeenAt": "2026-12-25T13:56:15.011Z",
     "date": "2026-12-25T13:30:16.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雪紫誉",
     "title": "【#雑談】#歌枠　#初見さん大歓迎 ◎",
     "lastLiveAt": "2026-12-25T15:56:40.791Z",
-    "firstOfflineAt": "2026-12-25T16:11:07.320Z"
+    "endedNotBefore": "2026-12-25T15:56:40.791Z",
+    "endedNotAfter": "2026-12-25T16:11:07.320Z"
   },
   {
     "roomId": "7723233662484908818",
@@ -4082,7 +4083,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手かVtuberのクリスマス",
-    "lastLiveAt": "2026-12-25T16:09:51.729Z"
+    "lastLiveAt": "2026-12-25T16:24:57.561Z"
   },
   {
     "roomId": "7723243069319285522",

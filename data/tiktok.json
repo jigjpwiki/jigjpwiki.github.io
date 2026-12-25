@@ -1056,11 +1056,13 @@
     "title": "【#雑談】#歌枠　#初見さん大歓迎 ◎",
     "date": "2026-12-25T13:30:16.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@parerapbcc1",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-25T15:56:40.791Z",
+    "endedNotAfter": "2026-12-25T16:11:07.320Z"
   },
   {
     "name": "火狐むい",

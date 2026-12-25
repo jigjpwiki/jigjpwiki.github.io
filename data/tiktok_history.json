@@ -3946,5 +3946,17 @@
     "lastLiveAt": "2026-12-25T07:55:50.858Z",
     "endedNotBefore": "2026-12-25T07:55:50.858Z",
     "endedNotAfter": "2026-12-25T08:10:52.125Z"
+  },
+  {
+    "roomId": "7723159031375842068",
+    "tiktokid": "satoridoushita",
+    "talentId": "tal-000028",
+    "firstSeenAt": "2026-12-25T08:54:16.126Z",
+    "date": "2026-12-25T08:42:34.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "堂下さとり",
+    "title": "事務所投票イベント！",
+    "lastLiveAt": "2026-12-25T08:54:16.126Z"
   }
 ]

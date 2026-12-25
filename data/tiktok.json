@@ -1086,11 +1086,13 @@
     "title": "空手かVtuberのクリスマス",
     "date": "2026-12-25T14:00:05.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "url": "https://www.tiktok.com/@neruoudo_wh006",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-25T17:25:27.180Z",
+    "endedNotAfter": "2026-12-25T17:39:57.691Z"
   },
   {
     "name": "狛社なの",

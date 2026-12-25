@@ -4080,11 +4080,12 @@
     "firstSeenAt": "2026-12-25T14:10:10.015Z",
     "date": "2026-12-25T14:00:05.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜堂ねる",
     "title": "空手かVtuberのクリスマス",
     "lastLiveAt": "2026-12-25T17:25:27.180Z",
-    "firstOfflineAt": "2026-12-25T17:39:57.691Z"
+    "endedNotBefore": "2026-12-25T17:25:27.180Z",
+    "endedNotAfter": "2026-12-25T17:39:57.691Z"
   },
   {
     "roomId": "7723243069319285522",

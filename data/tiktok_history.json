@@ -4055,7 +4055,7 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#歌枠　#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-25T15:41:15.194Z"
+    "lastLiveAt": "2026-12-25T15:56:40.791Z"
   },
   {
     "roomId": "7723233662484908818",
@@ -4081,7 +4081,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "空手かVtuberのクリスマス",
-    "lastLiveAt": "2026-12-25T15:39:58.665Z"
+    "lastLiveAt": "2026-12-25T15:55:28.361Z"
   },
   {
     "roomId": "7723243069319285522",
@@ -4093,7 +4093,8 @@
     "status": "live",
     "name": "狛社なの",
     "title": "メリクリ！冬の歌うたう！ケーキ食べる！🎄❄🎂",
-    "lastLiveAt": "2026-12-25T15:40:35.809Z"
+    "lastLiveAt": "2026-12-25T15:40:35.809Z",
+    "firstOfflineAt": "2026-12-25T15:56:03.127Z"
   },
   {
     "roomId": "7723257317457791796",
@@ -4102,10 +4103,11 @@
     "firstSeenAt": "2026-12-25T15:11:03.766Z",
     "date": "2026-12-25T15:03:19.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "銀河キララ",
     "title": "CASE 34:",
     "lastLiveAt": "2026-12-25T15:26:03.327Z",
-    "firstOfflineAt": "2026-12-25T15:41:03.477Z"
+    "endedNotBefore": "2026-12-25T15:26:03.327Z",
+    "endedNotAfter": "2026-12-25T15:41:03.477Z"
   }
 ]

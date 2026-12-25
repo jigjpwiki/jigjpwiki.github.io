@@ -1069,11 +1069,13 @@
     "title": "クリスマス！！",
     "date": "2026-12-25T13:31:27.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kako_mui/live",
+    "url": "https://www.tiktok.com/@kako_mui",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-25T14:55:48.659Z",
+    "endedNotAfter": "2026-12-25T15:10:20.256Z"
   },
   {
     "name": "桜堂ねる",

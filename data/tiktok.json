@@ -919,11 +919,13 @@
     "title": "クリスマス歌枠",
     "date": "2026-12-26T12:35:42.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "url": "https://www.tiktok.com/@annin_kosakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T14:56:31.097Z",
+    "endedNotAfter": "2026-12-26T15:26:54.950Z"
   },
   {
     "name": "堂下さとり",
@@ -947,11 +949,13 @@
     "title": "イベント見守り＃寝落ち＃パレデミア学園#低音女子",
     "date": "2026-12-26T13:07:53.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@62ki_10/live",
+    "url": "https://www.tiktok.com/@62ki_10",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T14:55:31.658Z",
+    "endedNotAfter": "2026-12-26T15:25:55.788Z"
   },
   {
     "name": "雪紫誉",
@@ -973,11 +977,13 @@
     "title": "ちとねる雑談",
     "date": "2026-12-26T14:00:28.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "url": "https://www.tiktok.com/@neruoudo_wh006",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T14:55:03.017Z",
+    "endedNotAfter": "2026-12-26T15:25:28.520Z"
   },
   {
     "name": "藤森ちとせ",
@@ -986,11 +992,13 @@
     "title": "ねるちゃんと雑談しちゃいましょうね～🌸💬",
     "date": "2026-12-26T14:00:51.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T14:56:01.770Z",
+    "endedNotAfter": "2026-12-26T15:26:25.038Z"
   },
   {
     "name": "陰山アゲハ",

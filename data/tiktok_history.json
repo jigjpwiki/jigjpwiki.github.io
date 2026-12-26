@@ -4246,11 +4246,12 @@
     "firstSeenAt": "2026-12-26T12:41:17.204Z",
     "date": "2026-12-26T12:35:42.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "香桜あんにん",
     "title": "クリスマス歌枠",
     "lastLiveAt": "2026-12-26T14:56:31.097Z",
-    "firstOfflineAt": "2026-12-26T15:26:54.950Z"
+    "endedNotBefore": "2026-12-26T14:56:31.097Z",
+    "endedNotAfter": "2026-12-26T15:26:54.950Z"
   },
   {
     "roomId": "7723592799240620821",
@@ -4273,11 +4274,12 @@
     "firstSeenAt": "2026-12-26T13:10:55.475Z",
     "date": "2026-12-26T13:07:53.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "無月いお",
     "title": "イベント見守り＃寝落ち＃パレデミア学園#低音女子",
     "lastLiveAt": "2026-12-26T14:55:31.658Z",
-    "firstOfflineAt": "2026-12-26T15:25:55.788Z"
+    "endedNotBefore": "2026-12-26T14:55:31.658Z",
+    "endedNotAfter": "2026-12-26T15:25:55.788Z"
   },
   {
     "roomId": "7723604538212584200",
@@ -4289,7 +4291,8 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#歌枠　#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-26T15:26:44.585Z"
+    "lastLiveAt": "2026-12-26T15:26:44.585Z",
+    "firstOfflineAt": "2026-12-26T15:41:11.378Z"
   },
   {
     "roomId": "7723612287672863489",
@@ -4298,11 +4301,12 @@
     "firstSeenAt": "2026-12-26T14:40:05.319Z",
     "date": "2026-12-26T14:00:28.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜堂ねる",
     "title": "ちとねる雑談",
     "lastLiveAt": "2026-12-26T14:55:03.017Z",
-    "firstOfflineAt": "2026-12-26T15:25:28.520Z"
+    "endedNotBefore": "2026-12-26T14:55:03.017Z",
+    "endedNotAfter": "2026-12-26T15:25:28.520Z"
   },
   {
     "roomId": "7723612386414693126",
@@ -4311,11 +4315,12 @@
     "firstSeenAt": "2026-12-26T14:41:01.879Z",
     "date": "2026-12-26T14:00:51.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "ねるちゃんと雑談しちゃいましょうね～🌸💬",
     "lastLiveAt": "2026-12-26T14:56:01.770Z",
-    "firstOfflineAt": "2026-12-26T15:26:25.038Z"
+    "endedNotBefore": "2026-12-26T14:56:01.770Z",
+    "endedNotAfter": "2026-12-26T15:26:25.038Z"
   },
   {
     "roomId": "7723612387073297204",
@@ -4327,7 +4332,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "一日遅れのクリスマス",
-    "lastLiveAt": "2026-12-26T15:26:35.795Z"
+    "lastLiveAt": "2026-12-26T15:41:03.584Z"
   },
   {
     "roomId": "7723612835653257992",
@@ -4339,7 +4344,7 @@
     "status": "live",
     "name": "夕凪万夜",
     "title": "ざっつだぁぁぁあん",
-    "lastLiveAt": "2026-12-26T15:24:47.050Z"
+    "lastLiveAt": "2026-12-26T15:39:16.175Z"
   },
   {
     "roomId": "7723614243564882740",
@@ -4351,7 +4356,8 @@
     "status": "live",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
-    "lastLiveAt": "2026-12-26T15:24:59.265Z"
+    "lastLiveAt": "2026-12-26T15:24:59.265Z",
+    "firstOfflineAt": "2026-12-26T15:39:27.287Z"
   },
   {
     "roomId": "7723622793019558663",
@@ -4363,7 +4369,8 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "投票イベント見守り",
-    "lastLiveAt": "2026-12-26T15:25:37.136Z"
+    "lastLiveAt": "2026-12-26T15:25:37.136Z",
+    "firstOfflineAt": "2026-12-26T15:40:04.987Z"
   },
   {
     "roomId": "7723628420571073287",
@@ -4375,6 +4382,6 @@
     "status": "live",
     "name": "銀河キララ",
     "title": "CASE 34:好きな曲を教えて",
-    "lastLiveAt": "2026-12-26T15:26:31.889Z"
+    "lastLiveAt": "2026-12-26T15:41:00.241Z"
   }
 ]

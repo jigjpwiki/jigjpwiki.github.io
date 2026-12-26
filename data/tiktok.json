@@ -1024,11 +1024,13 @@
     "title": "ざっつだぁぁぁあん",
     "date": "2026-12-26T14:02:52.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@mayo_yunagi/live",
+    "url": "https://www.tiktok.com/@mayo_yunagi",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T16:24:11.063Z",
+    "endedNotAfter": "2026-12-26T17:09:22.561Z"
   },
   {
     "name": "天辻ゆらぐ",

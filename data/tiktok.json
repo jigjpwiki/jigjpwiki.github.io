@@ -1221,11 +1221,13 @@
     "title": "【縦型雑談】大掃除しよ【パレデミア学園】",
     "date": "2026-12-26T09:05:53.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@aiue_ohana/live",
+    "url": "https://www.tiktok.com/@aiue_ohana",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T11:39:40.561Z",
+    "endedNotAfter": "2026-12-26T11:54:48.727Z"
   },
   {
     "name": "桜庭羽奈",

@@ -4206,11 +4206,12 @@
     "firstSeenAt": "2026-12-26T09:09:43.343Z",
     "date": "2026-12-26T09:05:53.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "愛上オハナ",
     "title": "【縦型雑談】大掃除しよ【パレデミア学園】",
     "lastLiveAt": "2026-12-26T11:39:40.561Z",
-    "firstOfflineAt": "2026-12-26T11:54:48.727Z"
+    "endedNotBefore": "2026-12-26T11:39:40.561Z",
+    "endedNotAfter": "2026-12-26T11:54:48.727Z"
   },
   {
     "roomId": "7723550272065522438",
@@ -4222,7 +4223,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-26T11:55:07.161Z"
+    "lastLiveAt": "2026-12-26T12:10:15.703Z"
   },
   {
     "roomId": "7723574104859298580",
@@ -4234,6 +4235,6 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-26T11:54:18.535Z"
+    "lastLiveAt": "2026-12-26T12:09:28.879Z"
   }
 ]

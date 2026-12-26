@@ -1011,11 +1011,13 @@
     "title": "一日遅れのクリスマス",
     "date": "2026-12-26T14:00:51.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kageyama_ageha3/live",
+    "url": "https://www.tiktok.com/@kageyama_ageha3",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T17:11:05.528Z",
+    "endedNotAfter": "2026-12-26T17:26:04.092Z"
   },
   {
     "name": "夕凪万夜",

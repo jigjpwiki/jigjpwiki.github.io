@@ -372,18 +372,6 @@
     "url": "https://www.youtube.com/watch?v=WeD7y6NEdJ4"
   },
   {
-    "videoId": "eSbK0pn5tK0",
-    "name": "鈴木沙透",
-    "youtubeid": "UCj5nRzNFXZn9GRhITRkKElA",
-    "title": "【#歌枠 】お帰りの時間帯に喋り歌う【鈴木沙透/パレデミア学園】",
-    "date": "2026-12-24T11:19:15.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/eSbK0pn5tK0/mqdefault.jpg?v=6b2cffb3",
-    "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=eSbK0pn5tK0"
-  },
-  {
     "videoId": "h-QXGN8gCsc",
     "name": "桜庭羽奈",
     "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
@@ -1787,7 +1775,7 @@
     "youtubeid": "UCJLYktDEOak1rSOGRVRKlLQ",
     "title": "【雑談】初見さんおいでませ。パレ学投票イベ3ndステージを見守ったから雑談したり【パレデミア学園/夕凪万夜】",
     "date": "2026-12-26T14:01:52.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/6Hxj76G_HFM/mqdefault.jpg?v=6b2fc79f",
     "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
@@ -1830,6 +1818,33 @@
     "url": "https://www.youtube.com/watch?v=tMYxJ3GdFlI"
   },
   {
+    "videoId": "OwBDsfYbFSg",
+    "name": "香桜あんにん",
+    "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
+    "title": "【クリスマス歌枠】ちょっとのんびりサンタさんの歌枠　#あんにんたいむ #222【パレデミア学園/香桜あんにん/＃新人VTuber】",
+    "date": "2026-12-26T15:24:29.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/OwBDsfYbFSg/mqdefault.jpg?v=6b2fdc2d",
+    "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=OwBDsfYbFSg"
+  },
+  {
+    "videoId": "LBBlBnsJrM0",
+    "name": "桜堂ねる",
+    "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
+    "title": "ちとねる雑談1226",
+    "date": "2026-12-26T15:25:06.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/LBBlBnsJrM0/mqdefault.jpg?v=6b2fdc52",
+    "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=LBBlBnsJrM0",
+    "descriptionPartnerIds": [
+      "tal-000070"
+    ]
+  },
+  {
     "videoId": "Cud1B_o6hNw",
     "name": "露草なぎ",
     "youtubeid": "UC9nhm1B-XhPaUO8W8oc4thQ",
@@ -1840,6 +1855,18 @@
     "thumbnail": "https://i.ytimg.com/vi/Cud1B_o6hNw/mqdefault.jpg?v=6b2fdbc3",
     "channelIcon": "https://yt3.ggpht.com/IDANEjX1oOsVujBMpgQ5ykYQTADCpm-3nTt5xRq57ANTyeS-Y4bs0PHI2ETag99WXNrjqOYBoA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Cud1B_o6hNw"
+  },
+  {
+    "videoId": "eSbK0pn5tK0",
+    "name": "鈴木沙透",
+    "youtubeid": "UCj5nRzNFXZn9GRhITRkKElA",
+    "title": "【#歌枠 】投票イベとかコラボの話とか歌【鈴木沙透/パレデミア学園】",
+    "date": "2026-12-26T16:30:30.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/eSbK0pn5tK0/mqdefault.jpg?v=6b2fe68f",
+    "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=eSbK0pn5tK0"
   },
   {
     "videoId": "VBXf4n5bxek",
@@ -1864,6 +1891,18 @@
     "thumbnail": "https://i.ytimg.com/vi/ZbhkXuug9Fc/mqdefault.jpg?v=6b2f94df",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=ZbhkXuug9Fc"
+  },
+  {
+    "videoId": "Ol5qqLCY6RI",
+    "name": "雪紫誉",
+    "youtubeid": "UCdbYinKlpkB_uMt_wPmYcsw",
+    "title": "【#雑談】おはようを集める配信！！！#初見さん大歓迎 ◎【#パレデミア学園/#ゆきむらじお】＃新人VTuber＃雑談#耐久",
+    "date": "2026-12-27T00:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/Ol5qqLCY6RI/mqdefault.jpg?v=6b2fe346",
+    "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=Ol5qqLCY6RI"
   },
   {
     "videoId": "7Ujx2D8a2HM",

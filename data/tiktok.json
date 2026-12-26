@@ -1091,5 +1091,18 @@
     "url": "https://www.tiktok.com/@unaunasakura/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "花晴りら",
+    "tiktokid": "hanaharelila",
+    "roomId": "7723736028452915974",
+    "title": "日曜！朝活！【パレデミア学園】#雑談 #新人Vtuber",
+    "date": "2026-12-26T22:00:51.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

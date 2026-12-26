@@ -1277,11 +1277,13 @@
     "title": "事務所投票イベント！",
     "date": "2026-12-26T12:45:27.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "url": "https://www.tiktok.com/@satoridoushita",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T13:39:15.317Z",
+    "endedNotAfter": "2026-12-26T14:39:18.162Z"
   },
   {
     "name": "無月いお",
@@ -1371,6 +1373,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@yuragu_amatsuji/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7723622793019558663",
+    "title": "投票イベント見守り",
+    "date": "2026-12-26T14:41:33.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
     "channelIcon": "",
     "thumbnail": ""
   }

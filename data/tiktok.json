@@ -1267,5 +1267,31 @@
     "url": "https://www.tiktok.com/@annin_kosakura/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "堂下さとり",
+    "tiktokid": "satoridoushita",
+    "roomId": "7723592799240620821",
+    "title": "事務所投票イベント！",
+    "date": "2026-12-26T12:45:27.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "無月いお",
+    "tiktokid": "62ki_10",
+    "roomId": "7723598672630729480",
+    "title": "イベント見守り＃寝落ち＃パレデミア学園#低音女子",
+    "date": "2026-12-26T13:07:53.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@62ki_10/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

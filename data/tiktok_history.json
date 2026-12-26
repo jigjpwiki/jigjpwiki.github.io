@@ -4223,7 +4223,8 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-26T12:39:56.824Z"
+    "lastLiveAt": "2026-12-26T12:39:56.824Z",
+    "firstOfflineAt": "2026-12-26T13:10:28.701Z"
   },
   {
     "roomId": "7723574104859298580",
@@ -4235,7 +4236,7 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-26T12:39:10.633Z"
+    "lastLiveAt": "2026-12-26T13:09:40.307Z"
   },
   {
     "roomId": "7723590348069079815",
@@ -4247,6 +4248,30 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "クリスマス歌枠",
-    "lastLiveAt": "2026-12-26T12:41:17.204Z"
+    "lastLiveAt": "2026-12-26T13:11:58.214Z"
+  },
+  {
+    "roomId": "7723592799240620821",
+    "tiktokid": "satoridoushita",
+    "talentId": "tal-000028",
+    "firstSeenAt": "2026-12-26T13:09:36.899Z",
+    "date": "2026-12-26T12:45:27.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "堂下さとり",
+    "title": "事務所投票イベント！",
+    "lastLiveAt": "2026-12-26T13:09:36.899Z"
+  },
+  {
+    "roomId": "7723598672630729480",
+    "tiktokid": "62ki_10",
+    "talentId": "tal-000058",
+    "firstSeenAt": "2026-12-26T13:10:55.475Z",
+    "date": "2026-12-26T13:07:53.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "無月いお",
+    "title": "イベント見守り＃寝落ち＃パレデミア学園#低音女子",
+    "lastLiveAt": "2026-12-26T13:10:55.475Z"
   }
 ]

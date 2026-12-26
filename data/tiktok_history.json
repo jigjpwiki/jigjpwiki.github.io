@@ -4136,11 +4136,12 @@
     "firstSeenAt": "2026-12-25T22:25:56.248Z",
     "date": "2026-12-25T22:00:50.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "花晴りら",
     "title": "誕生日耐久朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "lastLiveAt": "2026-12-26T05:10:45.859Z",
-    "firstOfflineAt": "2026-12-26T05:26:18.837Z"
+    "endedNotBefore": "2026-12-26T05:10:45.859Z",
+    "endedNotAfter": "2026-12-26T05:26:18.837Z"
   },
   {
     "roomId": "7723397170052844306",
@@ -4163,11 +4164,12 @@
     "firstSeenAt": "2026-12-26T02:09:23.155Z",
     "date": "2026-12-26T02:08:36.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "天堂ライラ",
     "title": "【#歌枠】初めての歌枠！",
     "lastLiveAt": "2026-12-26T05:09:19.686Z",
-    "firstOfflineAt": "2026-12-26T05:24:54.530Z"
+    "endedNotBefore": "2026-12-26T05:09:19.686Z",
+    "endedNotAfter": "2026-12-26T05:24:54.530Z"
   },
   {
     "roomId": "7723458512006073089",
@@ -4179,6 +4181,6 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "建築しちゃう配信",
-    "lastLiveAt": "2026-12-26T05:26:22.073Z"
+    "lastLiveAt": "2026-12-26T05:40:48.027Z"
   }
 ]

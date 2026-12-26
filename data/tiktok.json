@@ -1206,11 +1206,13 @@
     "title": "歌枠しちゃいましょうね～🎤",
     "date": "2026-12-26T09:00:56.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T09:55:57.458Z",
+    "endedNotAfter": "2026-12-26T10:56:30.231Z"
   },
   {
     "name": "愛上オハナ",

@@ -4192,11 +4192,12 @@
     "firstSeenAt": "2026-12-26T09:10:52.802Z",
     "date": "2026-12-26T09:00:56.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "歌枠しちゃいましょうね～🎤",
     "lastLiveAt": "2026-12-26T09:55:57.458Z",
-    "firstOfflineAt": "2026-12-26T10:56:30.231Z"
+    "endedNotBefore": "2026-12-26T09:55:57.458Z",
+    "endedNotAfter": "2026-12-26T10:56:30.231Z"
   },
   {
     "roomId": "7723536270135970568",
@@ -4208,7 +4209,7 @@
     "status": "live",
     "name": "愛上オハナ",
     "title": "【縦型雑談】大掃除しよ【パレデミア学園】",
-    "lastLiveAt": "2026-12-26T10:55:13.939Z"
+    "lastLiveAt": "2026-12-26T11:09:44.903Z"
   },
   {
     "roomId": "7723550272065522438",
@@ -4220,6 +4221,6 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-26T10:55:32.397Z"
+    "lastLiveAt": "2026-12-26T11:10:02.965Z"
   }
 ]

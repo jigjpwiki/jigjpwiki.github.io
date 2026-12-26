@@ -1104,5 +1104,31 @@
     "url": "https://www.tiktok.com/@hanaharelila/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "天堂ライラ",
+    "tiktokid": "tendo_lyra",
+    "roomId": "7723750176225905429",
+    "title": "【#朝活】お馬さんの事考えながらおはよう！",
+    "date": "2026-12-26T22:56:54.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "堂下さとり",
+    "tiktokid": "satoridoushita",
+    "roomId": "7723753132810996500",
+    "title": "事務所投票イベント！",
+    "date": "2026-12-26T23:08:07.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

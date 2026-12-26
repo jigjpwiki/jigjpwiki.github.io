@@ -1657,7 +1657,7 @@
     "date": "2026-12-25T11:00:57.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/d1l4ZBfyago/mqdefault.jpg?v=6b2b5fdb",
+    "thumbnail": "https://i.ytimg.com/vi/d1l4ZBfyago/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=d1l4ZBfyago"
   },
@@ -1693,7 +1693,7 @@
     "date": "2026-12-25T11:07:48.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/YSkiunl8B0s/mqdefault.jpg?v=6b2e47e8",
+    "thumbnail": "https://i.ytimg.com/vi/YSkiunl8B0s/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=YSkiunl8B0s"
   },
@@ -1717,7 +1717,7 @@
     "date": "2026-12-25T11:45:33.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/s_7BTrRqIfQ/mqdefault.jpg?v=6b2cf8fb",
+    "thumbnail": "https://i.ytimg.com/vi/s_7BTrRqIfQ/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/86cM_4q1A56pIYgdKxh776hM0nropjiZIlmXbfroWHXQ-MjdGGsjLcL5hMDOFL-T2EJHmybT=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=s_7BTrRqIfQ"
   },
@@ -1729,7 +1729,7 @@
     "date": "2026-12-25T11:59:40.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/NYB8v96WXWo/mqdefault.jpg?v=6b2b9bf7",
+    "thumbnail": "https://i.ytimg.com/vi/NYB8v96WXWo/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=NYB8v96WXWo"
   },
@@ -2058,6 +2058,18 @@
     "url": "https://www.youtube.com/watch?v=b6m-IzzxN34"
   },
   {
+    "videoId": "DRpahT1GRfA",
+    "name": "水凪るぅ",
+    "youtubeid": "UCxAVEiT5nj07iqZo4Ymka0Q",
+    "title": "【#朝活】朝だ！！おはよう言いに来て！！",
+    "date": "2026-12-26T00:06:16.000Z",
+    "status": "archive",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/DRpahT1GRfA/mqdefault.jpg?v=6b2f032d",
+    "channelIcon": "https://yt3.ggpht.com/YuJRsXSyHIynSK5aH1253OBr92rKWvJFTLtED75w2KOY8dyS2DczAFECSGdeC4XV4D_Y_MYh=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=DRpahT1GRfA"
+  },
+  {
     "videoId": "mGsUNt7jOBQ",
     "name": "天堂ライラ",
     "youtubeid": "UCpdWNjSU-onhmcARqgHIfpg",
@@ -2065,7 +2077,7 @@
     "date": "2026-12-26T02:00:00.000Z",
     "status": "upcoming",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/mGsUNt7jOBQ/mqdefault.jpg?v=6b2eb191",
+    "thumbnail": "https://i.ytimg.com/vi/mGsUNt7jOBQ/mqdefault.jpg?v=6b2f144b",
     "channelIcon": "https://yt3.ggpht.com/6QXGvenKC_ssgHLjSjbxboEcVDgYLRoG529bCe5qbXnBc0Va-2qWJ2xvg3A7hOSQlOG0r5F9=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=mGsUNt7jOBQ"
   },

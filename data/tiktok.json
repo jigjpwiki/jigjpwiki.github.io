@@ -1224,5 +1224,18 @@
     "url": "https://www.tiktok.com/@aiue_ohana/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "桜庭羽奈",
+    "tiktokid": "unaunasakura",
+    "roomId": "7723550272065522438",
+    "title": "雑談＆歌枠",
+    "date": "2026-12-26T09:59:58.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

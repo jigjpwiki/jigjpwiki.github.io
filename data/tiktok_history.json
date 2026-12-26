@@ -4237,7 +4237,7 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-26T13:24:20.755Z"
+    "lastLiveAt": "2026-12-26T13:39:19.217Z"
   },
   {
     "roomId": "7723590348069079815",
@@ -4249,7 +4249,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "クリスマス歌枠",
-    "lastLiveAt": "2026-12-26T13:26:25.284Z"
+    "lastLiveAt": "2026-12-26T13:41:29.359Z"
   },
   {
     "roomId": "7723592799240620821",
@@ -4261,7 +4261,7 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
-    "lastLiveAt": "2026-12-26T13:24:17.514Z"
+    "lastLiveAt": "2026-12-26T13:39:15.317Z"
   },
   {
     "roomId": "7723598672630729480",
@@ -4273,6 +4273,18 @@
     "status": "live",
     "name": "無月いお",
     "title": "イベント見守り＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-26T13:25:30.608Z"
+    "lastLiveAt": "2026-12-26T13:40:29.779Z"
+  },
+  {
+    "roomId": "7723604538212584200",
+    "tiktokid": "parerapbcc1",
+    "talentId": "tal-000076",
+    "firstSeenAt": "2026-12-26T13:41:17.178Z",
+    "date": "2026-12-26T13:30:37.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雪紫誉",
+    "title": "【#雑談】#歌枠　#初見さん大歓迎 ◎",
+    "lastLiveAt": "2026-12-26T13:41:17.178Z"
   }
 ]

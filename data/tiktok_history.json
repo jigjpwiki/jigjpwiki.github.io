@@ -4249,7 +4249,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "クリスマス歌枠",
-    "lastLiveAt": "2026-12-26T13:41:29.359Z"
+    "lastLiveAt": "2026-12-26T14:41:30.765Z"
   },
   {
     "roomId": "7723592799240620821",
@@ -4261,7 +4261,8 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
-    "lastLiveAt": "2026-12-26T13:39:15.317Z"
+    "lastLiveAt": "2026-12-26T13:39:15.317Z",
+    "firstOfflineAt": "2026-12-26T14:39:18.162Z"
   },
   {
     "roomId": "7723598672630729480",
@@ -4273,7 +4274,7 @@
     "status": "live",
     "name": "無月いお",
     "title": "イベント見守り＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-26T13:40:29.779Z"
+    "lastLiveAt": "2026-12-26T14:40:32.887Z"
   },
   {
     "roomId": "7723604538212584200",
@@ -4285,6 +4286,66 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】#歌枠　#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-26T13:41:17.178Z"
+    "lastLiveAt": "2026-12-26T14:41:19.538Z"
+  },
+  {
+    "roomId": "7723612287672863489",
+    "tiktokid": "neruoudo_wh006",
+    "talentId": "tal-000048",
+    "firstSeenAt": "2026-12-26T14:40:05.319Z",
+    "date": "2026-12-26T14:00:28.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜堂ねる",
+    "title": "ちとねる雑談",
+    "lastLiveAt": "2026-12-26T14:40:05.319Z"
+  },
+  {
+    "roomId": "7723612386414693126",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-26T14:41:01.879Z",
+    "date": "2026-12-26T14:00:51.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "ねるちゃんと雑談しちゃいましょうね～🌸💬",
+    "lastLiveAt": "2026-12-26T14:41:01.879Z"
+  },
+  {
+    "roomId": "7723612387073297204",
+    "tiktokid": "kageyama_ageha3",
+    "talentId": "tal-000073",
+    "firstSeenAt": "2026-12-26T14:41:11.169Z",
+    "date": "2026-12-26T14:00:51.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "陰山アゲハ",
+    "title": "一日遅れのクリスマス",
+    "lastLiveAt": "2026-12-26T14:41:11.169Z"
+  },
+  {
+    "roomId": "7723612835653257992",
+    "tiktokid": "mayo_yunagi",
+    "talentId": "tal-000030",
+    "firstSeenAt": "2026-12-26T14:39:24.657Z",
+    "date": "2026-12-26T14:02:52.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "夕凪万夜",
+    "title": "ざっつだぁぁぁあん",
+    "lastLiveAt": "2026-12-26T14:39:24.657Z"
+  },
+  {
+    "roomId": "7723614243564882740",
+    "tiktokid": "yuragu_amatsuji",
+    "talentId": "tal-000035",
+    "firstSeenAt": "2026-12-26T14:39:36.122Z",
+    "date": "2026-12-26T14:08:03.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "天辻ゆらぐ",
+    "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
+    "lastLiveAt": "2026-12-26T14:39:36.122Z"
   }
 ]

@@ -4234,11 +4234,12 @@
     "firstSeenAt": "2026-12-26T11:39:08.974Z",
     "date": "2026-12-26T11:32:43.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
     "lastLiveAt": "2026-12-26T13:39:19.217Z",
-    "firstOfflineAt": "2026-12-26T16:09:11.439Z"
+    "endedNotBefore": "2026-12-26T13:39:19.217Z",
+    "endedNotAfter": "2026-12-26T16:09:11.439Z"
   },
   {
     "roomId": "7723590348069079815",
@@ -4334,7 +4335,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "一日遅れのクリスマス",
-    "lastLiveAt": "2026-12-26T16:11:01.251Z"
+    "lastLiveAt": "2026-12-26T16:26:02.168Z"
   },
   {
     "roomId": "7723612835653257992",
@@ -4346,7 +4347,7 @@
     "status": "live",
     "name": "夕凪万夜",
     "title": "ざっつだぁぁぁあん",
-    "lastLiveAt": "2026-12-26T16:09:15.109Z"
+    "lastLiveAt": "2026-12-26T16:24:11.063Z"
   },
   {
     "roomId": "7723614243564882740",

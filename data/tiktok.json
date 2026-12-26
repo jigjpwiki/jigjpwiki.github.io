@@ -906,11 +906,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-26T11:32:43.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "url": "https://www.tiktok.com/@natsunagi823",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T13:39:19.217Z",
+    "endedNotAfter": "2026-12-26T16:09:11.439Z"
   },
   {
     "name": "香桜あんにん",

@@ -1191,10 +1191,12 @@
     "title": "建築しちゃう配信",
     "date": "2026-12-26T04:03:55.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T07:56:11.311Z",
+    "endedNotAfter": "2026-12-26T08:11:00.023Z"
   }
 ]

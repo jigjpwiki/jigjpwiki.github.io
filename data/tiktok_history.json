@@ -4178,10 +4178,11 @@
     "firstSeenAt": "2026-12-26T04:10:56.391Z",
     "date": "2026-12-26T04:03:55.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "建築しちゃう配信",
     "lastLiveAt": "2026-12-26T07:56:11.311Z",
-    "firstOfflineAt": "2026-12-26T08:11:00.023Z"
+    "endedNotBefore": "2026-12-26T07:56:11.311Z",
+    "endedNotAfter": "2026-12-26T08:11:00.023Z"
   }
 ]

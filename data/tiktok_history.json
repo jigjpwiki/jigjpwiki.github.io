@@ -4184,5 +4184,29 @@
     "lastLiveAt": "2026-12-26T07:56:11.311Z",
     "endedNotBefore": "2026-12-26T07:56:11.311Z",
     "endedNotAfter": "2026-12-26T08:11:00.023Z"
+  },
+  {
+    "roomId": "7723535076893444916",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-26T09:10:52.802Z",
+    "date": "2026-12-26T09:00:56.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "歌枠しちゃいましょうね～🎤",
+    "lastLiveAt": "2026-12-26T09:10:52.802Z"
+  },
+  {
+    "roomId": "7723536270135970568",
+    "tiktokid": "aiue_ohana",
+    "talentId": "tal-000043",
+    "firstSeenAt": "2026-12-26T09:09:43.343Z",
+    "date": "2026-12-26T09:05:53.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "愛上オハナ",
+    "title": "【縦型雑談】大掃除しよ【パレデミア学園】",
+    "lastLiveAt": "2026-12-26T09:09:43.343Z"
   }
 ]

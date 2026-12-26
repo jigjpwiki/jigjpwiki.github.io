@@ -1198,5 +1198,31 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-26T07:56:11.311Z",
     "endedNotAfter": "2026-12-26T08:11:00.023Z"
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7723535076893444916",
+    "title": "歌枠しちゃいましょうね～🎤",
+    "date": "2026-12-26T09:00:56.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "愛上オハナ",
+    "tiktokid": "aiue_ohana",
+    "roomId": "7723536270135970568",
+    "title": "【縦型雑談】大掃除しよ【パレデミア学園】",
+    "date": "2026-12-26T09:05:53.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@aiue_ohana/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

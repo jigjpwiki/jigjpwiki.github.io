@@ -4223,7 +4223,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-26T12:24:59.694Z"
+    "lastLiveAt": "2026-12-26T12:39:56.824Z"
   },
   {
     "roomId": "7723574104859298580",
@@ -4235,6 +4235,18 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-26T12:24:13.479Z"
+    "lastLiveAt": "2026-12-26T12:39:10.633Z"
+  },
+  {
+    "roomId": "7723590348069079815",
+    "tiktokid": "annin_kosakura",
+    "talentId": "tal-000080",
+    "firstSeenAt": "2026-12-26T12:41:17.204Z",
+    "date": "2026-12-26T12:35:42.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "香桜あんにん",
+    "title": "クリスマス歌枠",
+    "lastLiveAt": "2026-12-26T12:41:17.204Z"
   }
 ]

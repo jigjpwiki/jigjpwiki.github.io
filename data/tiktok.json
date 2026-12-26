@@ -1254,5 +1254,18 @@
     "url": "https://www.tiktok.com/@natsunagi823/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "香桜あんにん",
+    "tiktokid": "annin_kosakura",
+    "roomId": "7723590348069079815",
+    "title": "クリスマス歌枠",
+    "date": "2026-12-26T12:35:42.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@annin_kosakura/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

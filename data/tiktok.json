@@ -964,11 +964,13 @@
     "title": "【#雑談】#歌枠　#初見さん大歓迎 ◎",
     "date": "2026-12-26T13:30:37.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@parerapbcc1",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T15:26:44.585Z",
+    "endedNotAfter": "2026-12-26T15:41:11.378Z"
   },
   {
     "name": "桜堂ねる",
@@ -1033,11 +1035,13 @@
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
     "date": "2026-12-26T14:08:03.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@yuragu_amatsuji/live",
+    "url": "https://www.tiktok.com/@yuragu_amatsuji",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T15:24:59.265Z",
+    "endedNotAfter": "2026-12-26T15:39:27.287Z"
   },
   {
     "name": "水凪るぅ",
@@ -1046,11 +1050,13 @@
     "title": "投票イベント見守り",
     "date": "2026-12-26T14:41:33.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T15:25:37.136Z",
+    "endedNotAfter": "2026-12-26T15:40:04.987Z"
   },
   {
     "name": "銀河キララ",

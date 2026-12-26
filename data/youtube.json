@@ -1837,7 +1837,7 @@
     "date": "2026-12-25T13:30:22.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/mggQbBYqxl4/mqdefault.jpg?v=6b2e6f05",
+    "thumbnail": "https://i.ytimg.com/vi/mggQbBYqxl4/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/hl89JE2NAP5BVl-HV8uv5_W8GUXgnmJdhxXZv6En8GqzHMsdWHWRbxLsti6amESp6V-Uu0oZBmc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=mggQbBYqxl4"
   },
@@ -2027,7 +2027,7 @@
     "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
     "title": "【 耐久朝活/初見歓迎 】夏のリベンジ！リスナーさんの誕生日366日集めたい！🎂✨【 花晴りら / パレデミア学園 】#れりライブ #新人vtuber",
     "date": "2026-12-25T21:59:07.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/JSQR7bcz1uA/mqdefault.jpg?v=6b2e3b76",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
@@ -2063,7 +2063,7 @@
     "youtubeid": "UCpdWNjSU-onhmcARqgHIfpg",
     "title": "【2400人耐久】アニソン多め？の初めての #歌枠 ！#新人vtuber  #天堂観測【パレデミア学園/天堂ライラ】",
     "date": "2026-12-26T02:01:51.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/mGsUNt7jOBQ/mqdefault.jpg?v=6b2f144b",
     "channelIcon": "https://yt3.ggpht.com/6QXGvenKC_ssgHLjSjbxboEcVDgYLRoG529bCe5qbXnBc0Va-2qWJ2xvg3A7hOSQlOG0r5F9=s240-c-k-c0x00ffffff-no-rj",
@@ -2118,6 +2118,18 @@
     "url": "https://www.youtube.com/watch?v=k7HtfiQbqDU"
   },
   {
+    "videoId": "D4S81yuXtDA",
+    "name": "飛渡ココ",
+    "youtubeid": "UCMElh_FlHyzp_obVe-b3Qrg",
+    "title": "【祝・歴史的瞬間】みんなと歩いた軌跡と奇跡。",
+    "date": "2026-12-26T04:03:07.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/D4S81yuXtDA/mqdefault.jpg?v=6b2f3c7b",
+    "channelIcon": "https://yt3.ggpht.com/8I1SuqBXvb4dRY9bcXYc8xxSxL-L2CAe4YvBx2x3kOkyboXRq-G0rVo7pYflUmvo0UKIyxnlRA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=D4S81yuXtDA"
+  },
+  {
     "videoId": "g1-jdx2al5M",
     "name": "愛上オハナ",
     "youtubeid": "UCwxQdxFJW67WGv-s5_z030w",
@@ -2140,6 +2152,18 @@
     "thumbnail": "https://i.ytimg.com/vi/zXMhQFQxg30/mqdefault.jpg?v=6b2c12bc",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=zXMhQFQxg30"
+  },
+  {
+    "videoId": "ME0fqkvzrAs",
+    "name": "藤森ちとせ",
+    "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
+    "title": "【#雑談】20分だけ！ちと☆ねると一緒にお喋りしちゃいましょうね～💬🌸【#vtuber 】#ちとせらいぶ #パレデミア学園 #ちとねる",
+    "date": "2026-12-26T14:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/ME0fqkvzrAs/mqdefault.jpg?v=6b2f3b99",
+    "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=ME0fqkvzrAs"
   },
   {
     "videoId": "7Ujx2D8a2HM",

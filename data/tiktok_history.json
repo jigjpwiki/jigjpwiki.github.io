@@ -4237,7 +4237,8 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-26T13:39:19.217Z"
+    "lastLiveAt": "2026-12-26T13:39:19.217Z",
+    "firstOfflineAt": "2026-12-26T16:09:11.439Z"
   },
   {
     "roomId": "7723590348069079815",
@@ -4333,7 +4334,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "一日遅れのクリスマス",
-    "lastLiveAt": "2026-12-26T15:56:08.259Z"
+    "lastLiveAt": "2026-12-26T16:11:01.251Z"
   },
   {
     "roomId": "7723612835653257992",
@@ -4345,7 +4346,7 @@
     "status": "live",
     "name": "夕凪万夜",
     "title": "ざっつだぁぁぁあん",
-    "lastLiveAt": "2026-12-26T15:54:18.815Z"
+    "lastLiveAt": "2026-12-26T16:09:15.109Z"
   },
   {
     "roomId": "7723614243564882740",
@@ -4382,10 +4383,11 @@
     "firstSeenAt": "2026-12-26T15:26:31.889Z",
     "date": "2026-12-26T15:03:18.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "銀河キララ",
     "title": "CASE 34:好きな曲を教えて",
     "lastLiveAt": "2026-12-26T15:41:00.241Z",
-    "firstOfflineAt": "2026-12-26T15:56:04.499Z"
+    "endedNotBefore": "2026-12-26T15:41:00.241Z",
+    "endedNotAfter": "2026-12-26T15:56:04.499Z"
   }
 ]

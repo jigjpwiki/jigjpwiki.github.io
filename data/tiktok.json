@@ -1065,10 +1065,12 @@
     "title": "CASE 34:好きな曲を教えて",
     "date": "2026-12-26T15:03:18.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kirara_ginga/live",
+    "url": "https://www.tiktok.com/@kirara_ginga",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-26T15:41:00.241Z",
+    "endedNotAfter": "2026-12-26T15:56:04.499Z"
   }
 ]

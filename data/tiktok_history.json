@@ -4220,11 +4220,12 @@
     "firstSeenAt": "2026-12-26T10:55:32.397Z",
     "date": "2026-12-26T09:59:58.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2026-12-26T12:39:56.824Z",
-    "firstOfflineAt": "2026-12-26T13:10:28.701Z"
+    "endedNotBefore": "2026-12-26T12:39:56.824Z",
+    "endedNotAfter": "2026-12-26T13:10:28.701Z"
   },
   {
     "roomId": "7723574104859298580",
@@ -4236,7 +4237,7 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-26T13:09:40.307Z"
+    "lastLiveAt": "2026-12-26T13:24:20.755Z"
   },
   {
     "roomId": "7723590348069079815",
@@ -4248,7 +4249,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "クリスマス歌枠",
-    "lastLiveAt": "2026-12-26T13:11:58.214Z"
+    "lastLiveAt": "2026-12-26T13:26:25.284Z"
   },
   {
     "roomId": "7723592799240620821",
@@ -4260,7 +4261,7 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
-    "lastLiveAt": "2026-12-26T13:09:36.899Z"
+    "lastLiveAt": "2026-12-26T13:24:17.514Z"
   },
   {
     "roomId": "7723598672630729480",
@@ -4272,6 +4273,6 @@
     "status": "live",
     "name": "無月いお",
     "title": "イベント見守り＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-26T13:10:55.475Z"
+    "lastLiveAt": "2026-12-26T13:25:30.608Z"
   }
 ]

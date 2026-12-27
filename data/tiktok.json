@@ -921,11 +921,13 @@
     "title": "【もぐ雑談】マックグラコロ第２弾！食べながら雑談🍟",
     "date": "2026-12-27T14:31:35.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@ouun_howari/live",
+    "url": "https://www.tiktok.com/@ouun_howari",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T15:39:58.669Z",
+    "endedNotAfter": "2026-12-27T15:54:58.682Z"
   },
   {
     "name": "天辻ゆらぐ",

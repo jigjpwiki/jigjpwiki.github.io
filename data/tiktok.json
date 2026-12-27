@@ -1183,5 +1183,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-27T04:10:36.735Z",
     "endedNotAfter": "2026-12-27T04:25:21.862Z"
+  },
+  {
+    "name": "犬丸なでこ",
+    "tiktokid": "nadeko_inumaru",
+    "roomId": "7723863703376153362",
+    "title": "作業配信(*^_^*)",
+    "date": "2026-12-27T06:16:47.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -4492,5 +4492,17 @@
     "lastLiveAt": "2026-12-27T04:10:36.735Z",
     "endedNotBefore": "2026-12-27T04:10:36.735Z",
     "endedNotAfter": "2026-12-27T04:25:21.862Z"
+  },
+  {
+    "roomId": "7723863703376153362",
+    "tiktokid": "nadeko_inumaru",
+    "talentId": "tal-000060",
+    "firstSeenAt": "2026-12-27T06:25:26.381Z",
+    "date": "2026-12-27T06:16:47.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "犬丸なでこ",
+    "title": "作業配信(*^_^*)",
+    "lastLiveAt": "2026-12-27T06:25:26.381Z"
   }
 ]

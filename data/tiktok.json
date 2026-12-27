@@ -1114,11 +1114,13 @@
     "title": "【#朝活】お馬さんの事考えながらおはよう！",
     "date": "2026-12-26T22:56:54.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "url": "https://www.tiktok.com/@tendo_lyra",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T01:09:21.604Z",
+    "endedNotAfter": "2026-12-27T01:24:29.702Z"
   },
   {
     "name": "堂下さとり",
@@ -1140,9 +1142,24 @@
     "title": "ohayo",
     "date": "2026-12-27T00:04:50.000Z",
     "timeBasis": "room_created",
+    "status": "archive",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu",
+    "channelIcon": "",
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T01:10:04.460Z",
+    "endedNotAfter": "2026-12-27T01:25:08.802Z"
+  },
+  {
+    "name": "雪紫誉",
+    "tiktokid": "parerapbcc1",
+    "roomId": "7723790211913419528",
+    "title": "【#雑談】#歌枠　#初見さん大歓迎 ◎",
+    "date": "2026-12-27T01:31:22.000Z",
+    "timeBasis": "room_created",
     "status": "live",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@parerapbcc1/live",
     "channelIcon": "",
     "thumbnail": ""
   }

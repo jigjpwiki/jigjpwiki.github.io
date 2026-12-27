@@ -4545,7 +4545,8 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-27T13:10:11.022Z"
+    "lastLiveAt": "2026-12-27T13:10:11.022Z",
+    "firstOfflineAt": "2026-12-27T14:39:57.106Z"
   },
   {
     "roomId": "7723944858142296840",
@@ -4557,7 +4558,8 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#麻雀】段位戦をやってく　#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-27T13:11:19.837Z"
+    "lastLiveAt": "2026-12-27T13:11:19.837Z",
+    "firstOfflineAt": "2026-12-27T14:41:09.569Z"
   },
   {
     "roomId": "7723949088609143573",
@@ -4569,7 +4571,8 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-27T13:09:26.080Z"
+    "lastLiveAt": "2026-12-27T13:09:26.080Z",
+    "firstOfflineAt": "2026-12-27T14:39:09.687Z"
   },
   {
     "roomId": "7723965192752597761",
@@ -4581,7 +4584,8 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
-    "lastLiveAt": "2026-12-27T13:09:22.914Z"
+    "lastLiveAt": "2026-12-27T13:09:22.914Z",
+    "firstOfflineAt": "2026-12-27T14:39:07.076Z"
   },
   {
     "roomId": "7723968082879826740",
@@ -4593,6 +4597,31 @@
     "status": "live",
     "name": "天透あわ",
     "title": "雑談",
-    "lastLiveAt": "2026-12-27T13:09:42.042Z"
+    "lastLiveAt": "2026-12-27T13:09:42.042Z",
+    "firstOfflineAt": "2026-12-27T14:39:26.625Z"
+  },
+  {
+    "roomId": "7723976128897714951",
+    "tiktokid": "62ki_10",
+    "talentId": "tal-000058",
+    "firstSeenAt": "2026-12-27T14:40:22.539Z",
+    "date": "2026-12-27T13:32:37.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "無月いお",
+    "title": "まったりはなす＃寝落ち＃パレデミア学園#低音女子",
+    "lastLiveAt": "2026-12-27T14:40:22.539Z"
+  },
+  {
+    "roomId": "7723991285987543814",
+    "tiktokid": "ouun_howari",
+    "talentId": "tal-000050",
+    "firstSeenAt": "2026-12-27T14:40:00.660Z",
+    "date": "2026-12-27T14:31:35.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜雲ほわり",
+    "title": "【もぐ雑談】マックグラコロ第２弾！食べながら雑談🍟",
+    "lastLiveAt": "2026-12-27T14:40:00.660Z"
   }
 ]

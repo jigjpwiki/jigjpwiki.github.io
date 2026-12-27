@@ -1293,5 +1293,31 @@
     "url": "https://www.tiktok.com/@amatoawa/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "無月いお",
+    "tiktokid": "62ki_10",
+    "roomId": "7723976128897714951",
+    "title": "まったりはなす＃寝落ち＃パレデミア学園#低音女子",
+    "date": "2026-12-27T13:32:37.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@62ki_10/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "桜雲ほわり",
+    "tiktokid": "ouun_howari",
+    "roomId": "7723991285987543814",
+    "title": "【もぐ雑談】マックグラコロ第２弾！食べながら雑談🍟",
+    "date": "2026-12-27T14:31:35.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@ouun_howari/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

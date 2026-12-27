@@ -4531,7 +4531,8 @@
     "status": "live",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
-    "lastLiveAt": "2026-12-27T12:40:46.336Z"
+    "lastLiveAt": "2026-12-27T12:40:46.336Z",
+    "firstOfflineAt": "2026-12-27T12:55:41.792Z"
   },
   {
     "roomId": "7723944713790769926",
@@ -4543,7 +4544,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-27T12:40:01.463Z"
+    "lastLiveAt": "2026-12-27T12:54:56.378Z"
   },
   {
     "roomId": "7723944858142296840",
@@ -4555,7 +4556,7 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#麻雀】段位戦をやってく　#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-27T12:41:14.971Z"
+    "lastLiveAt": "2026-12-27T12:56:10.185Z"
   },
   {
     "roomId": "7723949088609143573",
@@ -4567,6 +4568,18 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-27T12:39:13.649Z"
+    "lastLiveAt": "2026-12-27T12:54:09.651Z"
+  },
+  {
+    "roomId": "7723965192752597761",
+    "tiktokid": "satoridoushita",
+    "talentId": "tal-000028",
+    "firstSeenAt": "2026-12-27T12:54:05.789Z",
+    "date": "2026-12-27T12:50:18.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "堂下さとり",
+    "title": "事務所投票イベント！",
+    "lastLiveAt": "2026-12-27T12:54:05.789Z"
   }
 ]

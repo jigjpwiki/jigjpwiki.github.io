@@ -1265,5 +1265,18 @@
     "url": "https://www.tiktok.com/@natsunagi823/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "堂下さとり",
+    "tiktokid": "satoridoushita",
+    "roomId": "7723965192752597761",
+    "title": "事務所投票イベント！",
+    "date": "2026-12-27T12:50:18.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

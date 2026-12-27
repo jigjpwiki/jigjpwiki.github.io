@@ -4478,5 +4478,17 @@
     "lastLiveAt": "2026-12-27T02:56:37.028Z",
     "endedNotBefore": "2026-12-27T02:56:37.028Z",
     "endedNotAfter": "2026-12-27T03:11:08.413Z"
+  },
+  {
+    "roomId": "7723825460982991622",
+    "tiktokid": "pekemmobznd",
+    "talentId": "tal-000057",
+    "firstSeenAt": "2026-12-27T03:55:22.416Z",
+    "date": "2026-12-27T03:47:49.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "灯野ぺけ。",
+    "title": "ありがとう！",
+    "lastLiveAt": "2026-12-27T03:55:22.416Z"
   }
 ]

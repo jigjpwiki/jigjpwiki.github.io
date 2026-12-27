@@ -1168,5 +1168,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-27T02:56:37.028Z",
     "endedNotAfter": "2026-12-27T03:11:08.413Z"
+  },
+  {
+    "name": "灯野ぺけ。",
+    "tiktokid": "pekemmobznd",
+    "roomId": "7723825460982991622",
+    "title": "ありがとう！",
+    "date": "2026-12-27T03:47:49.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@pekemmobznd/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

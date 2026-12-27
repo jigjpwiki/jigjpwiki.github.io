@@ -4500,10 +4500,11 @@
     "firstSeenAt": "2026-12-27T06:25:26.381Z",
     "date": "2026-12-27T06:16:47.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "犬丸なでこ",
     "title": "作業配信(*^_^*)",
     "lastLiveAt": "2026-12-27T06:55:54.065Z",
-    "firstOfflineAt": "2026-12-27T07:10:21.229Z"
+    "endedNotBefore": "2026-12-27T06:55:54.065Z",
+    "endedNotAfter": "2026-12-27T07:10:21.229Z"
   }
 ]

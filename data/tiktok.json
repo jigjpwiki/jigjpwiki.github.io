@@ -1191,10 +1191,12 @@
     "title": "作業配信(*^_^*)",
     "date": "2026-12-27T06:16:47.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nadeko_inumaru/live",
+    "url": "https://www.tiktok.com/@nadeko_inumaru",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T06:55:54.065Z",
+    "endedNotAfter": "2026-12-27T07:10:21.229Z"
   }
 ]

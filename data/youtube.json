@@ -1753,7 +1753,7 @@
     "date": "2026-12-26T14:01:08.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/ME0fqkvzrAs/mqdefault.jpg?v=6b2f3b99",
+    "thumbnail": "https://i.ytimg.com/vi/ME0fqkvzrAs/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=ME0fqkvzrAs"
   },
@@ -1975,6 +1975,18 @@
     "thumbnail": "https://i.ytimg.com/vi/eqwsDsOqmpM/mqdefault.jpg?v=6b308ab2",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=eqwsDsOqmpM"
+  },
+  {
+    "videoId": "dlYgN9naYnI",
+    "name": "陰山アゲハ",
+    "youtubeid": "UCIw8aQVRBwi72yOrPLgkbRQ",
+    "title": "【#apex 】必要なのは落ち着き【陰山アゲハ/#パレデミア学園 】",
+    "date": "2026-12-27T05:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/dlYgN9naYnI/mqdefault.jpg?v=6b309777",
+    "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=dlYgN9naYnI"
   },
   {
     "videoId": "HKHXqAki69Y",

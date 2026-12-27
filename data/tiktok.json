@@ -1224,5 +1224,31 @@
     "url": "https://www.tiktok.com/@hidukirosebraid/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "桜庭羽奈",
+    "tiktokid": "unaunasakura",
+    "roomId": "7723944713790769926",
+    "title": "雑談＆歌枠",
+    "date": "2026-12-27T11:30:29.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "雪紫誉",
+    "tiktokid": "parerapbcc1",
+    "roomId": "7723944858142296840",
+    "title": "【#麻雀】段位戦をやってく　#初見さん大歓迎 ◎",
+    "date": "2026-12-27T11:31:21.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

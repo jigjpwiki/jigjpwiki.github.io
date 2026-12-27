@@ -4612,11 +4612,12 @@
     "firstSeenAt": "2026-12-27T14:40:22.539Z",
     "date": "2026-12-27T13:32:37.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "無月いお",
     "title": "まったりはなす＃寝落ち＃パレデミア学園#低音女子",
     "lastLiveAt": "2026-12-27T14:40:22.539Z",
-    "firstOfflineAt": "2026-12-27T14:55:55.680Z"
+    "endedNotBefore": "2026-12-27T14:40:22.539Z",
+    "endedNotAfter": "2026-12-27T14:55:55.680Z"
   },
   {
     "roomId": "7723991285987543814",
@@ -4628,7 +4629,7 @@
     "status": "live",
     "name": "桜雲ほわり",
     "title": "【もぐ雑談】マックグラコロ第２弾！食べながら雑談🍟",
-    "lastLiveAt": "2026-12-27T14:55:34.117Z"
+    "lastLiveAt": "2026-12-27T15:10:09.354Z"
   },
   {
     "roomId": "7723993675034479412",
@@ -4640,6 +4641,30 @@
     "status": "live",
     "name": "天辻ゆらぐ",
     "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
-    "lastLiveAt": "2026-12-27T14:54:57.853Z"
+    "lastLiveAt": "2026-12-27T15:09:31.011Z"
+  },
+  {
+    "roomId": "7723999516554251015",
+    "tiktokid": "hinagiku_non",
+    "talentId": "tal-000074",
+    "firstSeenAt": "2026-12-27T15:11:14.945Z",
+    "date": "2026-12-27T15:03:19.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雛菊のん",
+    "title": "ぎゃるのすすめ💕",
+    "lastLiveAt": "2026-12-27T15:11:14.945Z"
+  },
+  {
+    "roomId": "7723999989738818322",
+    "tiktokid": "kirara_ginga",
+    "talentId": "tal-000072",
+    "firstSeenAt": "2026-12-27T15:11:09.002Z",
+    "date": "2026-12-27T15:05:17.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "銀河キララ",
+    "title": "CASE 35:お正月どうやって過ごすー？",
+    "lastLiveAt": "2026-12-27T15:11:09.002Z"
   }
 ]

@@ -962,10 +962,12 @@
     "title": "CASE 35:お正月どうやって過ごすー？",
     "date": "2026-12-27T15:05:17.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kirara_ginga/live",
+    "url": "https://www.tiktok.com/@kirara_ginga",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T15:25:54.473Z",
+    "endedNotAfter": "2026-12-27T15:41:00.191Z"
   }
 ]

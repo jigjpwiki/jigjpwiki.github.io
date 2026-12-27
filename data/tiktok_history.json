@@ -4629,7 +4629,8 @@
     "status": "live",
     "name": "桜雲ほわり",
     "title": "【もぐ雑談】マックグラコロ第２弾！食べながら雑談🍟",
-    "lastLiveAt": "2026-12-27T15:39:58.669Z"
+    "lastLiveAt": "2026-12-27T15:39:58.669Z",
+    "firstOfflineAt": "2026-12-27T15:54:58.682Z"
   },
   {
     "roomId": "7723993675034479412",
@@ -4655,7 +4656,7 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-27T15:41:07.177Z"
+    "lastLiveAt": "2026-12-27T15:56:03.900Z"
   },
   {
     "roomId": "7723999989738818322",
@@ -4664,10 +4665,11 @@
     "firstSeenAt": "2026-12-27T15:11:09.002Z",
     "date": "2026-12-27T15:05:17.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "銀河キララ",
     "title": "CASE 35:お正月どうやって過ごすー？",
     "lastLiveAt": "2026-12-27T15:25:54.473Z",
-    "firstOfflineAt": "2026-12-27T15:41:00.191Z"
+    "endedNotBefore": "2026-12-27T15:25:54.473Z",
+    "endedNotAfter": "2026-12-27T15:41:00.191Z"
   }
 ]

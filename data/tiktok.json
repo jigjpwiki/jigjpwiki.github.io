@@ -1198,5 +1198,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-27T06:55:54.065Z",
     "endedNotAfter": "2026-12-27T07:10:21.229Z"
+  },
+  {
+    "name": "亀城ちかり",
+    "tiktokid": "kamekichikari",
+    "roomId": "7723931254186248968",
+    "title": "【雑談】話すよ。",
+    "date": "2026-12-27T10:38:43.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@kamekichikari/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

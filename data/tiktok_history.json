@@ -4506,5 +4506,17 @@
     "lastLiveAt": "2026-12-27T06:55:54.065Z",
     "endedNotBefore": "2026-12-27T06:55:54.065Z",
     "endedNotAfter": "2026-12-27T07:10:21.229Z"
+  },
+  {
+    "roomId": "7723931254186248968",
+    "tiktokid": "kamekichikari",
+    "talentId": "tal-000025",
+    "firstSeenAt": "2026-12-27T10:39:26.528Z",
+    "date": "2026-12-27T10:38:43.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "亀城ちかり",
+    "title": "【雑談】話すよ。",
+    "lastLiveAt": "2026-12-27T10:39:26.528Z"
   }
 ]

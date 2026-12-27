@@ -1101,11 +1101,13 @@
     "title": "日曜！朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "date": "2026-12-26T22:00:51.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "url": "https://www.tiktok.com/@hanaharelila",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T02:56:17.667Z",
+    "endedNotAfter": "2026-12-27T03:10:49.488Z"
   },
   {
     "name": "天堂ライラ",
@@ -1129,11 +1131,13 @@
     "title": "事務所投票イベント！",
     "date": "2026-12-26T23:08:07.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "url": "https://www.tiktok.com/@satoridoushita",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T02:54:36.508Z",
+    "endedNotAfter": "2026-12-27T03:09:10.423Z"
   },
   {
     "name": "水凪るぅ",
@@ -1157,10 +1161,12 @@
     "title": "【#雑談】#歌枠　#初見さん大歓迎 ◎",
     "date": "2026-12-27T01:31:22.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@parerapbcc1",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T02:56:37.028Z",
+    "endedNotAfter": "2026-12-27T03:11:08.413Z"
   }
 ]

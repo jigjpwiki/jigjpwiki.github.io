@@ -4416,11 +4416,12 @@
     "firstSeenAt": "2026-12-26T22:40:53.305Z",
     "date": "2026-12-26T22:00:51.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "花晴りら",
     "title": "日曜！朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "lastLiveAt": "2026-12-27T02:56:17.667Z",
-    "firstOfflineAt": "2026-12-27T03:10:49.488Z"
+    "endedNotBefore": "2026-12-27T02:56:17.667Z",
+    "endedNotAfter": "2026-12-27T03:10:49.488Z"
   },
   {
     "roomId": "7723750176225905429",
@@ -4443,11 +4444,12 @@
     "firstSeenAt": "2026-12-26T23:09:31.942Z",
     "date": "2026-12-26T23:08:07.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
     "lastLiveAt": "2026-12-27T02:54:36.508Z",
-    "firstOfflineAt": "2026-12-27T03:09:10.423Z"
+    "endedNotBefore": "2026-12-27T02:54:36.508Z",
+    "endedNotAfter": "2026-12-27T03:09:10.423Z"
   },
   {
     "roomId": "7723767826691394311",
@@ -4470,10 +4472,11 @@
     "firstSeenAt": "2026-12-27T01:41:22.209Z",
     "date": "2026-12-27T01:31:22.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雪紫誉",
     "title": "【#雑談】#歌枠　#初見さん大歓迎 ◎",
     "lastLiveAt": "2026-12-27T02:56:37.028Z",
-    "firstOfflineAt": "2026-12-27T03:11:08.413Z"
+    "endedNotBefore": "2026-12-27T02:56:37.028Z",
+    "endedNotAfter": "2026-12-27T03:11:08.413Z"
   }
 ]

@@ -1972,7 +1972,7 @@
     "date": "2026-12-27T04:00:56.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/eqwsDsOqmpM/mqdefault.jpg?v=6b308ab2",
+    "thumbnail": "https://i.ytimg.com/vi/eqwsDsOqmpM/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=eqwsDsOqmpM"
   },
@@ -1982,7 +1982,7 @@
     "youtubeid": "UCIw8aQVRBwi72yOrPLgkbRQ",
     "title": "【#apex 】必要なのは落ち着き【陰山アゲハ/#パレデミア学園 】",
     "date": "2026-12-27T05:35:32.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/dlYgN9naYnI/mqdefault.jpg?v=6b309777",
     "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
@@ -2042,7 +2042,7 @@
     "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
     "title": "【VCR STORY】今日も人を助けるぞおおおお【鬼多見アユム🍊👹】",
     "date": "2026-12-27T09:15:17.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/4W453ytQ3dg/mqdefault.jpg?v=6b30d6e0",
     "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
@@ -2073,6 +2073,66 @@
     "url": "https://www.youtube.com/watch?v=XDNptulkoqE"
   },
   {
+    "videoId": "zrOvdRGc7uM",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "1位しか欲しくない。《#パレデミア学園》#新人VTuber#低音女子 ",
+    "date": "2026-12-27T11:03:26.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/zrOvdRGc7uM/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=zrOvdRGc7uM"
+  },
+  {
+    "videoId": "hmU-8ZWMdkI",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "確定申告が得意なロリ #shorts",
+    "date": "2026-12-27T11:22:30.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/hmU-8ZWMdkI/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=hmU-8ZWMdkI"
+  },
+  {
+    "videoId": "zKmp7f6YqfE",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "【チャンネル登録5920人目指す！！】マネージャーとプレイヤーについてどう思う？初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
+    "date": "2026-12-27T11:30:22.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/zKmp7f6YqfE/mqdefault.jpg?v=6b30f5e6",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=zKmp7f6YqfE"
+  },
+  {
+    "videoId": "Wfml9-uIcl0",
+    "name": "雪紫誉",
+    "youtubeid": "UCdbYinKlpkB_uMt_wPmYcsw",
+    "title": "【#麻雀 】段位戦に挑む初心者#初見さん大歓迎 ◎【#ゲーム 】【#パレデミア学園/#ゆきむらじお】＃新人VTuber＃雑談#耐久",
+    "date": "2026-12-27T11:31:28.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/Wfml9-uIcl0/mqdefault.jpg?v=6b30f3f2",
+    "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=Wfml9-uIcl0"
+  },
+  {
+    "videoId": "_U_CGfeu1B8",
+    "name": "銘兎目あう",
+    "youtubeid": "UCpr-9ssUUgSb0EpDA8bRuTA",
+    "title": "【恐応研式 恐怖診断】自分専用のホラーゲーム！？診断してみよう～🎮🐰【#銘兎目あう/#ぷろのゔぁ】 #VTuber",
+    "date": "2026-12-27T11:58:49.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/_U_CGfeu1B8/mqdefault.jpg?v=6b2e8851",
+    "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=_U_CGfeu1B8"
+  },
+  {
     "videoId": "7Ujx2D8a2HM",
     "name": "愛乃宮ゆめ",
     "youtubeid": "UCttSjPiwPYpiPuCrgxK7c1g",
@@ -2085,24 +2145,12 @@
     "url": "https://www.youtube.com/watch?v=7Ujx2D8a2HM"
   },
   {
-    "videoId": "_U_CGfeu1B8",
-    "name": "銘兎目あう",
-    "youtubeid": "UCpr-9ssUUgSb0EpDA8bRuTA",
-    "title": "【恐応研式 恐怖診断】自分専用のホラーゲーム！？診断してみよう～🎮🐰【#銘兎目あう/#ぷろのゔぁ】 #VTuber",
-    "date": "2026-12-27T12:00:00.000Z",
-    "status": "upcoming",
-    "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/_U_CGfeu1B8/mqdefault.jpg?v=6b2e8851",
-    "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=_U_CGfeu1B8"
-  },
-  {
     "videoId": "1SCxUjakeos",
     "name": "猫乃間うと",
     "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
     "title": "【雀魂】3位になる度ばぶ化！？視聴者参加型の三人麻雀❤️‍🔥初見さん歓迎【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
-    "date": "2026-12-27T12:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-27T12:01:59.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/1SCxUjakeos/mqdefault.jpg?v=6b30d9ca",
     "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
@@ -2121,6 +2169,18 @@
     "url": "https://www.youtube.com/watch?v=xU0YUhsOqqQ"
   },
   {
+    "videoId": "7xRMhm_lRxE",
+    "name": "瀬奈りるか",
+    "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
+    "title": "【♯23アイコン描き】アイコン描き！🌟来週のスケジュール決めてアイコンを描く！！！🎶✨【＃パレデミア学園】＃せなりるライブ #vtuber",
+    "date": "2026-12-27T13:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/7xRMhm_lRxE/mqdefault.jpg?v=6b31023c",
+    "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=7xRMhm_lRxE"
+  },
+  {
     "videoId": "vR5n4Gfw_qo",
     "name": "藤森ちとせ",
     "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
@@ -2131,6 +2191,18 @@
     "thumbnail": "https://i.ytimg.com/vi/vR5n4Gfw_qo/mqdefault.jpg?v=6b2fff07",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=vR5n4Gfw_qo"
+  },
+  {
+    "videoId": "9HSAUdjbIAk",
+    "name": "犬丸なでこ",
+    "youtubeid": "UCdJmJxMfXrlnZabUkuss2EA",
+    "title": "【 #朝活】おーはよおおおお(*^_^*)【犬丸なでこ/パレデミア学園】",
+    "date": "2026-12-27T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/9HSAUdjbIAk/mqdefault.jpg?v=6b30f11c",
+    "channelIcon": "https://yt3.ggpht.com/HZPUrbSwGcllAbUtx6xggJ6lKfMfnAWDxWOCc01tpthiDipSqQP48TK5Jqz4GRzUdwKMUsxlsg=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=9HSAUdjbIAk"
   },
   {
     "videoId": "rlz-U-bYt4M",

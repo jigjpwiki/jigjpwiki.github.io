@@ -1236,11 +1236,13 @@
     "title": "雑談＆歌枠",
     "date": "2026-12-27T11:30:29.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T13:10:11.022Z",
+    "endedNotAfter": "2026-12-27T14:39:57.106Z"
   },
   {
     "name": "雪紫誉",
@@ -1249,11 +1251,13 @@
     "title": "【#麻雀】段位戦をやってく　#初見さん大歓迎 ◎",
     "date": "2026-12-27T11:31:21.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@parerapbcc1",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T13:11:19.837Z",
+    "endedNotAfter": "2026-12-27T14:41:09.569Z"
   },
   {
     "name": "夏凪はつみ",
@@ -1262,11 +1266,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-27T11:47:50.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "url": "https://www.tiktok.com/@natsunagi823",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T13:09:26.080Z",
+    "endedNotAfter": "2026-12-27T14:39:09.687Z"
   },
   {
     "name": "堂下さとり",
@@ -1275,11 +1281,13 @@
     "title": "事務所投票イベント！",
     "date": "2026-12-27T12:50:18.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "url": "https://www.tiktok.com/@satoridoushita",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T13:09:22.914Z",
+    "endedNotAfter": "2026-12-27T14:39:07.076Z"
   },
   {
     "name": "天透あわ",
@@ -1288,11 +1296,13 @@
     "title": "雑談",
     "date": "2026-12-27T13:01:10.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@amatoawa/live",
+    "url": "https://www.tiktok.com/@amatoawa",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T13:09:42.042Z",
+    "endedNotAfter": "2026-12-27T14:39:26.625Z"
   },
   {
     "name": "無月いお",
@@ -1317,6 +1327,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@ouun_howari/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "天辻ゆらぐ",
+    "tiktokid": "yuragu_amatsuji",
+    "roomId": "7723993675034479412",
+    "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
+    "date": "2026-12-27T14:40:31.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@yuragu_amatsuji/live",
     "channelIcon": "",
     "thumbnail": ""
   }

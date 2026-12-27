@@ -4542,11 +4542,12 @@
     "firstSeenAt": "2026-12-27T11:39:54.965Z",
     "date": "2026-12-27T11:30:29.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2026-12-27T13:10:11.022Z",
-    "firstOfflineAt": "2026-12-27T14:39:57.106Z"
+    "endedNotBefore": "2026-12-27T13:10:11.022Z",
+    "endedNotAfter": "2026-12-27T14:39:57.106Z"
   },
   {
     "roomId": "7723944858142296840",
@@ -4555,11 +4556,12 @@
     "firstSeenAt": "2026-12-27T11:41:05.638Z",
     "date": "2026-12-27T11:31:21.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雪紫誉",
     "title": "【#麻雀】段位戦をやってく　#初見さん大歓迎 ◎",
     "lastLiveAt": "2026-12-27T13:11:19.837Z",
-    "firstOfflineAt": "2026-12-27T14:41:09.569Z"
+    "endedNotBefore": "2026-12-27T13:11:19.837Z",
+    "endedNotAfter": "2026-12-27T14:41:09.569Z"
   },
   {
     "roomId": "7723949088609143573",
@@ -4568,11 +4570,12 @@
     "firstSeenAt": "2026-12-27T11:54:08.964Z",
     "date": "2026-12-27T11:47:50.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
     "lastLiveAt": "2026-12-27T13:09:26.080Z",
-    "firstOfflineAt": "2026-12-27T14:39:09.687Z"
+    "endedNotBefore": "2026-12-27T13:09:26.080Z",
+    "endedNotAfter": "2026-12-27T14:39:09.687Z"
   },
   {
     "roomId": "7723965192752597761",
@@ -4581,11 +4584,12 @@
     "firstSeenAt": "2026-12-27T12:54:05.789Z",
     "date": "2026-12-27T12:50:18.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
     "lastLiveAt": "2026-12-27T13:09:22.914Z",
-    "firstOfflineAt": "2026-12-27T14:39:07.076Z"
+    "endedNotBefore": "2026-12-27T13:09:22.914Z",
+    "endedNotAfter": "2026-12-27T14:39:07.076Z"
   },
   {
     "roomId": "7723968082879826740",
@@ -4594,11 +4598,12 @@
     "firstSeenAt": "2026-12-27T13:09:42.042Z",
     "date": "2026-12-27T13:01:10.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "天透あわ",
     "title": "雑談",
     "lastLiveAt": "2026-12-27T13:09:42.042Z",
-    "firstOfflineAt": "2026-12-27T14:39:26.625Z"
+    "endedNotBefore": "2026-12-27T13:09:42.042Z",
+    "endedNotAfter": "2026-12-27T14:39:26.625Z"
   },
   {
     "roomId": "7723976128897714951",
@@ -4610,7 +4615,8 @@
     "status": "live",
     "name": "無月いお",
     "title": "まったりはなす＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-27T14:40:22.539Z"
+    "lastLiveAt": "2026-12-27T14:40:22.539Z",
+    "firstOfflineAt": "2026-12-27T14:55:55.680Z"
   },
   {
     "roomId": "7723991285987543814",
@@ -4622,6 +4628,18 @@
     "status": "live",
     "name": "桜雲ほわり",
     "title": "【もぐ雑談】マックグラコロ第２弾！食べながら雑談🍟",
-    "lastLiveAt": "2026-12-27T14:40:00.660Z"
+    "lastLiveAt": "2026-12-27T14:55:34.117Z"
+  },
+  {
+    "roomId": "7723993675034479412",
+    "tiktokid": "yuragu_amatsuji",
+    "talentId": "tal-000035",
+    "firstSeenAt": "2026-12-27T14:54:57.853Z",
+    "date": "2026-12-27T14:40:31.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "天辻ゆらぐ",
+    "title": "雑談歌枠🪼パレデミア学園クゥ寮🕊️",
+    "lastLiveAt": "2026-12-27T14:54:57.853Z"
   }
 ]

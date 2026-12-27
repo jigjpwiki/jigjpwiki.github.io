@@ -1806,18 +1806,6 @@
     "url": "https://www.youtube.com/watch?v=tMYxJ3GdFlI"
   },
   {
-    "videoId": "OwBDsfYbFSg",
-    "name": "香桜あんにん",
-    "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
-    "title": "【クリスマス歌枠】ちょっとのんびりサンタさんの歌枠　#あんにんたいむ #222【パレデミア学園/香桜あんにん/＃新人VTuber】",
-    "date": "2026-12-26T15:24:29.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/OwBDsfYbFSg/mqdefault.jpg?v=6b2fdc2d",
-    "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=OwBDsfYbFSg"
-  },
-  {
     "videoId": "LBBlBnsJrM0",
     "name": "桜堂ねる",
     "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
@@ -2044,7 +2032,7 @@
     "date": "2026-12-27T09:15:17.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/4W453ytQ3dg/mqdefault.jpg?v=6b30d6e0",
+    "thumbnail": "https://i.ytimg.com/vi/4W453ytQ3dg/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=4W453ytQ3dg"
   },
@@ -2157,28 +2145,40 @@
     "url": "https://www.youtube.com/watch?v=1SCxUjakeos"
   },
   {
-    "videoId": "xU0YUhsOqqQ",
-    "name": "香鳴ハノン",
-    "youtubeid": "UCay6Y3oEoiC6ZEE2G0UZu_A",
-    "title": "【雑談】パレプロ6thワンマンライブ「Make it Luminous」を振り返ろう！乾杯しよ～～！！【#パレプロ #香鳴ハノン】",
-    "date": "2026-12-27T13:00:00.000Z",
-    "status": "upcoming",
+    "videoId": "OwBDsfYbFSg",
+    "name": "香桜あんにん",
+    "youtubeid": "UC8zjZBqGnx_j55ZJzluhW8A",
+    "title": "【メン限】1年お疲れ様忘年会！　#あんにんたいむ #223【パレデミア学園/香桜あんにん/＃新人VTuber】",
+    "date": "2026-12-27T12:39:03.000Z",
+    "status": "live",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/xU0YUhsOqqQ/mqdefault.jpg?v=6b30b914",
-    "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=xU0YUhsOqqQ"
+    "thumbnail": "https://i.ytimg.com/vi/OwBDsfYbFSg/mqdefault.jpg?v=6b310592",
+    "channelIcon": "https://yt3.ggpht.com/JRXqD91MsPhrWJ3aAvhpK919pr-WhzNdFUbaFPe-t6CSCnNPLrd1Z74jKYTCiJwp62BaAvrpUQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=OwBDsfYbFSg"
   },
   {
     "videoId": "7xRMhm_lRxE",
     "name": "瀬奈りるか",
     "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
     "title": "【♯23アイコン描き】アイコン描き！🌟来週のスケジュール決めてアイコンを描く！！！🎶✨【＃パレデミア学園】＃せなりるライブ #vtuber",
-    "date": "2026-12-27T13:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-27T12:59:39.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/7xRMhm_lRxE/mqdefault.jpg?v=6b31023c",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=7xRMhm_lRxE"
+  },
+  {
+    "videoId": "xU0YUhsOqqQ",
+    "name": "香鳴ハノン",
+    "youtubeid": "UCay6Y3oEoiC6ZEE2G0UZu_A",
+    "title": "【雑談】パレプロ6thワンマンライブ「Make it Luminous」を振り返ろう！乾杯しよ～～！！【#パレプロ #香鳴ハノン】",
+    "date": "2026-12-27T13:05:27.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/xU0YUhsOqqQ/mqdefault.jpg?v=6b30b914",
+    "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=xU0YUhsOqqQ"
   },
   {
     "videoId": "vR5n4Gfw_qo",

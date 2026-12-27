@@ -1221,11 +1221,13 @@
     "title": "TikTok LIVE",
     "date": "2026-12-27T11:11:14.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "url": "https://www.tiktok.com/@hidukirosebraid",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T12:40:46.336Z",
+    "endedNotAfter": "2026-12-27T12:55:41.792Z"
   },
   {
     "name": "桜庭羽奈",
@@ -1276,6 +1278,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@satoridoushita/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "天透あわ",
+    "tiktokid": "amatoawa",
+    "roomId": "7723968082879826740",
+    "title": "雑談",
+    "date": "2026-12-27T13:01:10.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@amatoawa/live",
     "channelIcon": "",
     "thumbnail": ""
   }

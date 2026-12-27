@@ -4528,11 +4528,12 @@
     "firstSeenAt": "2026-12-27T11:25:46.608Z",
     "date": "2026-12-27T11:11:14.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
     "lastLiveAt": "2026-12-27T12:40:46.336Z",
-    "firstOfflineAt": "2026-12-27T12:55:41.792Z"
+    "endedNotBefore": "2026-12-27T12:40:46.336Z",
+    "endedNotAfter": "2026-12-27T12:55:41.792Z"
   },
   {
     "roomId": "7723944713790769926",
@@ -4544,7 +4545,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-27T12:54:56.378Z"
+    "lastLiveAt": "2026-12-27T13:10:11.022Z"
   },
   {
     "roomId": "7723944858142296840",
@@ -4556,7 +4557,7 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#麻雀】段位戦をやってく　#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-27T12:56:10.185Z"
+    "lastLiveAt": "2026-12-27T13:11:19.837Z"
   },
   {
     "roomId": "7723949088609143573",
@@ -4568,7 +4569,7 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-27T12:54:09.651Z"
+    "lastLiveAt": "2026-12-27T13:09:26.080Z"
   },
   {
     "roomId": "7723965192752597761",
@@ -4580,6 +4581,18 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
-    "lastLiveAt": "2026-12-27T12:54:05.789Z"
+    "lastLiveAt": "2026-12-27T13:09:22.914Z"
+  },
+  {
+    "roomId": "7723968082879826740",
+    "tiktokid": "amatoawa",
+    "talentId": "tal-000036",
+    "firstSeenAt": "2026-12-27T13:09:42.042Z",
+    "date": "2026-12-27T13:01:10.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "天透あわ",
+    "title": "雑談",
+    "lastLiveAt": "2026-12-27T13:09:42.042Z"
   }
 ]

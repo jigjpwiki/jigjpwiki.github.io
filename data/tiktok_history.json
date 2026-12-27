@@ -4514,11 +4514,12 @@
     "firstSeenAt": "2026-12-27T10:39:26.528Z",
     "date": "2026-12-27T10:38:43.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "亀城ちかり",
     "title": "【雑談】話すよ。",
     "lastLiveAt": "2026-12-27T11:53:57.033Z",
-    "firstOfflineAt": "2026-12-27T12:24:22.261Z"
+    "endedNotBefore": "2026-12-27T11:53:57.033Z",
+    "endedNotAfter": "2026-12-27T12:24:22.261Z"
   },
   {
     "roomId": "7723939519062690581",
@@ -4530,7 +4531,7 @@
     "status": "live",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
-    "lastLiveAt": "2026-12-27T12:26:05.258Z"
+    "lastLiveAt": "2026-12-27T12:40:46.336Z"
   },
   {
     "roomId": "7723944713790769926",
@@ -4542,7 +4543,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-27T12:25:21.508Z"
+    "lastLiveAt": "2026-12-27T12:40:01.463Z"
   },
   {
     "roomId": "7723944858142296840",
@@ -4554,7 +4555,7 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#麻雀】段位戦をやってく　#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-27T12:26:32.946Z"
+    "lastLiveAt": "2026-12-27T12:41:14.971Z"
   },
   {
     "roomId": "7723949088609143573",
@@ -4566,6 +4567,6 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-27T12:24:34.154Z"
+    "lastLiveAt": "2026-12-27T12:39:13.649Z"
   }
 ]

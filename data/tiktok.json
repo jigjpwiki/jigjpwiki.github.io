@@ -1206,11 +1206,13 @@
     "title": "【雑談】話すよ。",
     "date": "2026-12-27T10:38:43.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kamekichikari/live",
+    "url": "https://www.tiktok.com/@kamekichikari",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T11:53:57.033Z",
+    "endedNotAfter": "2026-12-27T12:24:22.261Z"
   },
   {
     "name": "緋月・ローズ・ブレイド",

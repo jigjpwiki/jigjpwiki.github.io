@@ -951,11 +951,13 @@
     "title": "ぎゃるのすすめ💕",
     "date": "2026-12-27T15:03:19.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "url": "https://www.tiktok.com/@hinagiku_non",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T17:11:30.240Z",
+    "endedNotAfter": "2026-12-27T17:56:01.972Z"
   },
   {
     "name": "銀河キララ",

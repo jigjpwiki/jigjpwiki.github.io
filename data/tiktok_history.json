@@ -4654,11 +4654,12 @@
     "firstSeenAt": "2026-12-27T15:11:14.945Z",
     "date": "2026-12-27T15:03:19.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
     "lastLiveAt": "2026-12-27T17:11:30.240Z",
-    "firstOfflineAt": "2026-12-27T17:56:01.972Z"
+    "endedNotBefore": "2026-12-27T17:11:30.240Z",
+    "endedNotAfter": "2026-12-27T17:56:01.972Z"
   },
   {
     "roomId": "7723999989738818322",

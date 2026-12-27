@@ -1282,7 +1282,7 @@
     "date": "2026-12-27T05:35:32.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/dlYgN9naYnI/mqdefault.jpg?v=6b309777",
+    "thumbnail": "https://i.ytimg.com/vi/dlYgN9naYnI/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=dlYgN9naYnI"
   },
@@ -1450,7 +1450,7 @@
     "date": "2026-12-27T12:36:27.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/Kdx1kS5FECw/mqdefault.jpg?v=6b3105ee",
+    "thumbnail": "https://i.ytimg.com/vi/Kdx1kS5FECw/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/_pGNq0-SYZiXjomeCnQRygINoA2PKkUJMbRtwuSIL83vUAny58me1QY1WttWypAIwJFrE5hh0w=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Kdx1kS5FECw"
   },
@@ -1496,7 +1496,7 @@
     "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
     "title": "【♯23アイコン描き】アイコン描き！🌟来週のスケジュール決めてアイコンを描く！！！🎶✨【＃パレデミア学園】＃せなりるライブ #vtuber",
     "date": "2026-12-27T12:59:39.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/7xRMhm_lRxE/mqdefault.jpg?v=6b31023c",
     "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
@@ -1551,12 +1551,24 @@
     "url": "https://www.youtube.com/watch?v=KMOiOtlk0Kw"
   },
   {
+    "videoId": "8692pICzP98",
+    "name": "夜雨ねむる",
+    "youtubeid": "UC1hxdM37vjjqr-IfZuDn1iw",
+    "title": "【雑談】　投票イベントありがとう！【夜雨ねむる】",
+    "date": "2026-12-27T13:20:41.000Z",
+    "status": "archive",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/8692pICzP98/mqdefault.jpg?v=6b310aee",
+    "channelIcon": "https://yt3.ggpht.com/1if2rdJdkKHQBsQt5RZ4twlSmWQPwGGt0mxNiloT9Ee7L8caGbGaIVy3HnJdXX-BUhHUeBAo-xY=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=8692pICzP98"
+  },
+  {
     "videoId": "LMp7I4ZtjK8",
     "name": "暁月クララ",
     "youtubeid": "UCn4XvlTXjGSvDynpxpOYZPQ",
     "title": "✧︎*.〖 雑談 〗パレプロ6thワンマンが楽しすぎた！打ち上げしよおおおお✨⋆꙳〖#暁月クララ┊︎#パレプロ〗",
     "date": "2026-12-27T13:32:33.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/LMp7I4ZtjK8/mqdefault.jpg?v=6b30e911",
     "channelIcon": "https://yt3.ggpht.com/8tcStp-WzdZPtf6bPq1DtUnFSd2Eq5AppSd3_CEQ7hNNpnRND8InaWdPCz6T1wIWWkGJuFrbT94=s240-c-k-c0x00ffffff-no-rj",
@@ -1687,6 +1699,18 @@
     "thumbnail": "https://i.ytimg.com/vi/yiD9Ewg8W4E/mqdefault.jpg?v=6b312987",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=yiD9Ewg8W4E"
+  },
+  {
+    "videoId": "T_3CJJNYbRU",
+    "name": "猫乃間うと",
+    "youtubeid": "UCOH9jshsynMeCSRlPhiCSvw",
+    "title": "【朝活】おはよう100人目標✨投票イベントが明日まで！【猫乃間うと/パレデミア学園】 #うとすとりぃむ #新人vtuber",
+    "date": "2026-12-27T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/T_3CJJNYbRU/mqdefault.jpg?v=6b313bb9",
+    "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=T_3CJJNYbRU"
   },
   {
     "videoId": "bglvMxv6zaw",

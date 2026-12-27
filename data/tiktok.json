@@ -1211,5 +1211,18 @@
     "url": "https://www.tiktok.com/@kamekichikari/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "緋月・ローズ・ブレイド",
+    "tiktokid": "hidukirosebraid",
+    "roomId": "7723939519062690581",
+    "title": "TikTok LIVE",
+    "date": "2026-12-27T11:11:14.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -4486,10 +4486,11 @@
     "firstSeenAt": "2026-12-27T03:55:22.416Z",
     "date": "2026-12-27T03:47:49.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "灯野ぺけ。",
     "title": "ありがとう！",
     "lastLiveAt": "2026-12-27T04:10:36.735Z",
-    "firstOfflineAt": "2026-12-27T04:25:21.862Z"
+    "endedNotBefore": "2026-12-27T04:10:36.735Z",
+    "endedNotAfter": "2026-12-27T04:25:21.862Z"
   }
 ]

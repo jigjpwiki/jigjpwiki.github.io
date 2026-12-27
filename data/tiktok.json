@@ -1176,10 +1176,12 @@
     "title": "ありがとう！",
     "date": "2026-12-27T03:47:49.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@pekemmobznd/live",
+    "url": "https://www.tiktok.com/@pekemmobznd",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T04:10:36.735Z",
+    "endedNotAfter": "2026-12-27T04:25:21.862Z"
   }
 ]

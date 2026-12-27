@@ -4685,6 +4685,30 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-27T21:55:03.236Z"
+    "lastLiveAt": "2026-12-27T22:25:26.763Z"
+  },
+  {
+    "roomId": "7724107188763003700",
+    "tiktokid": "hanaharelila",
+    "talentId": "tal-000069",
+    "firstSeenAt": "2026-12-27T22:26:21.051Z",
+    "date": "2026-12-27T22:01:03.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "花晴りら",
+    "title": "土曜！朝活！【パレデミア学園】#雑談 #新人Vtuber",
+    "lastLiveAt": "2026-12-27T22:26:21.051Z"
+  },
+  {
+    "roomId": "7724107913136081682",
+    "tiktokid": "nekonoma_uto",
+    "talentId": "tal-000062",
+    "firstSeenAt": "2026-12-27T22:26:03.841Z",
+    "date": "2026-12-27T22:04:42.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "猫乃間うと",
+    "title": "おはよう100人目標！",
+    "lastLiveAt": "2026-12-27T22:26:03.841Z"
   }
 ]

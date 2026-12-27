@@ -986,5 +986,31 @@
     "url": "https://www.tiktok.com/@unaunasakura/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "花晴りら",
+    "tiktokid": "hanaharelila",
+    "roomId": "7724107188763003700",
+    "title": "土曜！朝活！【パレデミア学園】#雑談 #新人Vtuber",
+    "date": "2026-12-27T22:01:03.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "猫乃間うと",
+    "tiktokid": "nekonoma_uto",
+    "roomId": "7724107913136081682",
+    "title": "おはよう100人目標！",
+    "date": "2026-12-27T22:04:42.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@nekonoma_uto/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -981,17 +981,19 @@
     "title": "雑談＆歌枠",
     "date": "2026-12-27T21:31:24.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-27T22:25:26.763Z",
+    "endedNotAfter": "2026-12-27T22:39:59.704Z"
   },
   {
     "name": "花晴りら",
     "tiktokid": "hanaharelila",
     "roomId": "7724107188763003700",
-    "title": "土曜！朝活！【パレデミア学園】#雑談 #新人Vtuber",
+    "title": "月曜！朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "date": "2026-12-27T22:01:03.000Z",
     "timeBasis": "room_created",
     "status": "live",

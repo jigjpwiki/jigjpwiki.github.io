@@ -4682,11 +4682,12 @@
     "firstSeenAt": "2026-12-27T21:40:02.455Z",
     "date": "2026-12-27T21:31:24.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2026-12-27T22:25:26.763Z",
-    "firstOfflineAt": "2026-12-27T22:39:59.704Z"
+    "endedNotBefore": "2026-12-27T22:25:26.763Z",
+    "endedNotAfter": "2026-12-27T22:39:59.704Z"
   },
   {
     "roomId": "7724107188763003700",
@@ -4697,8 +4698,8 @@
     "timeBasis": "room_created",
     "status": "live",
     "name": "花晴りら",
-    "title": "土曜！朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-27T22:40:50.442Z"
+    "title": "月曜！朝活！【パレデミア学園】#雑談 #新人Vtuber",
+    "lastLiveAt": "2026-12-27T23:40:51.819Z"
   },
   {
     "roomId": "7724107913136081682",
@@ -4710,6 +4711,6 @@
     "status": "live",
     "name": "猫乃間うと",
     "title": "おはよう100人目標！",
-    "lastLiveAt": "2026-12-27T22:40:34.321Z"
+    "lastLiveAt": "2026-12-27T23:40:34.578Z"
   }
 ]

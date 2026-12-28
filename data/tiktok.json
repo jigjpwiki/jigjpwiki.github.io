@@ -1086,11 +1086,13 @@
     "title": "山を消す配信",
     "date": "2026-12-28T04:06:48.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-28T07:55:49.102Z",
+    "endedNotAfter": "2026-12-28T08:10:54.058Z"
   },
   {
     "name": "堂下さとり",

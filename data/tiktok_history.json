@@ -4780,11 +4780,12 @@
     "firstSeenAt": "2026-12-28T04:11:07.336Z",
     "date": "2026-12-28T04:06:48.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "山を消す配信",
     "lastLiveAt": "2026-12-28T07:55:49.102Z",
-    "firstOfflineAt": "2026-12-28T08:10:54.058Z"
+    "endedNotBefore": "2026-12-28T07:55:49.102Z",
+    "endedNotAfter": "2026-12-28T08:10:54.058Z"
   },
   {
     "roomId": "7724219396381575988",

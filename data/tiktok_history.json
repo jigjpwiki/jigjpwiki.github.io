@@ -4699,7 +4699,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "月曜！朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-28T00:10:45.260Z"
+    "lastLiveAt": "2026-12-28T00:25:55.468Z"
   },
   {
     "roomId": "7724107913136081682",
@@ -4708,11 +4708,12 @@
     "firstSeenAt": "2026-12-27T22:26:03.841Z",
     "date": "2026-12-27T22:04:42.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "猫乃間うと",
     "title": "おはよう100人目標！",
     "lastLiveAt": "2026-12-28T00:02:57.548Z",
-    "firstOfflineAt": "2026-12-28T00:10:28.160Z"
+    "endedNotBefore": "2026-12-28T00:02:57.548Z",
+    "endedNotAfter": "2026-12-28T00:10:28.160Z"
   },
   {
     "roomId": "7724138049475136274",
@@ -4724,6 +4725,6 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#麻雀】段位戦をやってく　#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-28T00:11:03.531Z"
+    "lastLiveAt": "2026-12-28T00:26:14.137Z"
   }
 ]

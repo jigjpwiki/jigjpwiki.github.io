@@ -1009,11 +1009,13 @@
     "title": "おはよう100人目標！",
     "date": "2026-12-27T22:04:42.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nekonoma_uto/live",
+    "url": "https://www.tiktok.com/@nekonoma_uto",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-28T00:02:57.548Z",
+    "endedNotAfter": "2026-12-28T00:10:28.160Z"
   },
   {
     "name": "雪紫誉",

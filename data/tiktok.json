@@ -1041,11 +1041,13 @@
     "title": "【#朝活】ちょっと遅めのおはようですよ！",
     "date": "2026-12-28T02:30:33.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "url": "https://www.tiktok.com/@tendo_lyra",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-28T04:39:29.123Z",
+    "endedNotAfter": "2026-12-28T05:09:24.903Z"
   },
   {
     "name": "無月いお",
@@ -1054,11 +1056,13 @@
     "title": "お昼も長めに雑談＃寝落ち＃パレデミア学園#低音女子",
     "date": "2026-12-28T03:15:56.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@62ki_10/live",
+    "url": "https://www.tiktok.com/@62ki_10",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-28T04:40:29.503Z",
+    "endedNotAfter": "2026-12-28T05:10:23.376Z"
   },
   {
     "name": "鈴木沙透",
@@ -1085,6 +1089,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "堂下さとり",
+    "tiktokid": "satoridoushita",
+    "roomId": "7724219396381575988",
+    "title": "事務所投票イベント！",
+    "date": "2026-12-28T05:17:26.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@satoridoushita/live",
     "channelIcon": "",
     "thumbnail": ""
   }

@@ -4948,11 +4948,12 @@
     "firstSeenAt": "2026-12-28T15:25:45.192Z",
     "date": "2026-12-28T15:16:34.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "相栖るじゅ",
     "title": "あいすとおはなし",
     "lastLiveAt": "2026-12-28T17:10:45.308Z",
-    "firstOfflineAt": "2026-12-28T17:26:11.674Z"
+    "endedNotBefore": "2026-12-28T17:10:45.308Z",
+    "endedNotAfter": "2026-12-28T17:26:11.674Z"
   },
   {
     "roomId": "7724374782732864263",
@@ -4961,10 +4962,11 @@
     "firstSeenAt": "2026-12-28T15:26:10.283Z",
     "date": "2026-12-28T15:19:40.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
     "lastLiveAt": "2026-12-28T17:11:09.259Z",
-    "firstOfflineAt": "2026-12-28T17:26:34.568Z"
+    "endedNotBefore": "2026-12-28T17:11:09.259Z",
+    "endedNotAfter": "2026-12-28T17:26:34.568Z"
   }
 ]

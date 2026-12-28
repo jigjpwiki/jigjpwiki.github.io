@@ -906,11 +906,13 @@
     "title": "あいすとおはなし",
     "date": "2026-12-28T15:16:34.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@aisu._.ruju/live",
+    "url": "https://www.tiktok.com/@aisu._.ruju",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-28T17:10:45.308Z",
+    "endedNotAfter": "2026-12-28T17:26:11.674Z"
   },
   {
     "name": "雛菊のん",
@@ -919,10 +921,12 @@
     "title": "ぎゃるのすすめ💕",
     "date": "2026-12-28T15:19:40.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "url": "https://www.tiktok.com/@hinagiku_non",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-28T17:11:09.259Z",
+    "endedNotAfter": "2026-12-28T17:26:34.568Z"
   }
 ]

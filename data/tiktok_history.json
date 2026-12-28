@@ -4811,7 +4811,7 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "歌枠雑談(*^_^*)",
-    "lastLiveAt": "2026-12-28T12:57:23.830Z"
+    "lastLiveAt": "2026-12-28T13:10:37.720Z"
   },
   {
     "roomId": "7724316287807097652",
@@ -4823,7 +4823,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-28T12:56:52.869Z"
+    "lastLiveAt": "2026-12-28T13:10:04.705Z"
   },
   {
     "roomId": "7724330064543927061",
@@ -4835,7 +4835,7 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-28T12:56:04.971Z"
+    "lastLiveAt": "2026-12-28T13:09:18.182Z"
   },
   {
     "roomId": "7724336803846654727",
@@ -4847,6 +4847,30 @@
     "status": "live",
     "name": "無月いお",
     "title": "雑談＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-28T12:57:17.814Z"
+    "lastLiveAt": "2026-12-28T13:10:31.031Z"
+  },
+  {
+    "roomId": "7724338737991158536",
+    "tiktokid": "minagi_ruu",
+    "talentId": "tal-000051",
+    "firstSeenAt": "2026-12-28T13:10:10.677Z",
+    "date": "2026-12-28T12:59:39.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "水凪るぅ",
+    "title": "【雑談】今年のやらかし大暴露!?2026年PON納めｗｗｗ",
+    "lastLiveAt": "2026-12-28T13:10:10.677Z"
+  },
+  {
+    "roomId": "7724338915137571602",
+    "tiktokid": "kako_mui",
+    "talentId": "tal-000056",
+    "firstSeenAt": "2026-12-28T13:10:24.648Z",
+    "date": "2026-12-28T13:00:20.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "火狐むい",
+    "title": "雑談！！",
+    "lastLiveAt": "2026-12-28T13:10:24.648Z"
   }
 ]

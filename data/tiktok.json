@@ -1160,5 +1160,31 @@
     "url": "https://www.tiktok.com/@62ki_10/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7724338737991158536",
+    "title": "【雑談】今年のやらかし大暴露!?2026年PON納めｗｗｗ",
+    "date": "2026-12-28T12:59:39.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "火狐むい",
+    "tiktokid": "kako_mui",
+    "roomId": "7724338915137571602",
+    "title": "雑談！！",
+    "date": "2026-12-28T13:00:20.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@kako_mui/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

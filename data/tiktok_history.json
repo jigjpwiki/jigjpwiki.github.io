@@ -4976,11 +4976,12 @@
     "firstSeenAt": "2026-12-28T21:39:59.934Z",
     "date": "2026-12-28T21:30:13.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2026-12-28T22:55:04.168Z",
-    "firstOfflineAt": "2026-12-28T23:10:06.776Z"
+    "endedNotBefore": "2026-12-28T22:55:04.168Z",
+    "endedNotAfter": "2026-12-28T23:10:06.776Z"
   },
   {
     "roomId": "7724478105946999559",
@@ -4992,7 +4993,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "月曜！朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-28T23:10:56.767Z"
+    "lastLiveAt": "2026-12-28T23:25:50.902Z"
   },
   {
     "roomId": "7724479277425249031",
@@ -5004,7 +5005,7 @@
     "status": "live",
     "name": "猫乃間うと",
     "title": "おはよう100人目標！",
-    "lastLiveAt": "2026-12-28T23:10:40.651Z"
+    "lastLiveAt": "2026-12-28T23:25:34.845Z"
   },
   {
     "roomId": "7724488778568272660",
@@ -5016,6 +5017,6 @@
     "status": "live",
     "name": "緋月・ローズ・ブレイド",
     "title": "TikTok LIVE",
-    "lastLiveAt": "2026-12-28T23:10:48.748Z"
+    "lastLiveAt": "2026-12-28T23:25:42.805Z"
   }
 ]

@@ -1026,9 +1026,24 @@
     "title": "【#麻雀】段位戦をやってく　#初見さん大歓迎 ◎",
     "date": "2026-12-28T00:01:25.000Z",
     "timeBasis": "room_created",
+    "status": "archive",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@parerapbcc1",
+    "channelIcon": "",
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-28T01:26:10.897Z",
+    "endedNotAfter": "2026-12-28T01:41:11.030Z"
+  },
+  {
+    "name": "天堂ライラ",
+    "tiktokid": "tendo_lyra",
+    "roomId": "7724176446575561492",
+    "title": "【#朝活】ちょっと遅めのおはようですよ！",
+    "date": "2026-12-28T02:30:33.000Z",
+    "timeBasis": "room_created",
     "status": "live",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@tendo_lyra/live",
     "channelIcon": "",
     "thumbnail": ""
   }

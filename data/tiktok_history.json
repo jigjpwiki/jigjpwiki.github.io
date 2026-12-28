@@ -4724,10 +4724,23 @@
     "firstSeenAt": "2026-12-28T00:03:32.405Z",
     "date": "2026-12-28T00:01:25.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雪紫誉",
     "title": "【#麻雀】段位戦をやってく　#初見さん大歓迎 ◎",
     "lastLiveAt": "2026-12-28T01:26:10.897Z",
-    "firstOfflineAt": "2026-12-28T01:41:11.030Z"
+    "endedNotBefore": "2026-12-28T01:26:10.897Z",
+    "endedNotAfter": "2026-12-28T01:41:11.030Z"
+  },
+  {
+    "roomId": "7724176446575561492",
+    "tiktokid": "tendo_lyra",
+    "talentId": "tal-000034",
+    "firstSeenAt": "2026-12-28T02:39:20.778Z",
+    "date": "2026-12-28T02:30:33.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "天堂ライラ",
+    "title": "【#朝活】ちょっと遅めのおはようですよ！",
+    "lastLiveAt": "2026-12-28T02:39:20.778Z"
   }
 ]

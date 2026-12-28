@@ -1141,7 +1141,7 @@
     "date": "2026-12-28T05:27:50.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/E97rIMbPo44/mqdefault.jpg?v=6b31f26c",
+    "thumbnail": "https://i.ytimg.com/vi/E97rIMbPo44/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Cu6AMAZAEC_DTANKoaloA_4iLCuEUQ8BiAwyHGuOUG9GtoIw6s7mXCv1-49LV1IgODYZfGowzQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=E97rIMbPo44"
   },
@@ -1153,7 +1153,7 @@
     "date": "2026-12-28T06:02:38.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/1rDyKrceh-k/mqdefault.jpg?v=6b31746a",
+    "thumbnail": "https://i.ytimg.com/vi/1rDyKrceh-k/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/iktv-39nC7NDASD1WeXms-DEuHuVqB5RhwTtdDe26w-BCvqf6yq3r_8zBiv2i2CfNXCK0uE8=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=1rDyKrceh-k"
   },
@@ -1441,7 +1441,7 @@
     "date": "2026-12-28T12:59:17.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/hwvQnT1MnPY/mqdefault.jpg?v=6b324df2",
+    "thumbnail": "https://i.ytimg.com/vi/hwvQnT1MnPY/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/YuJRsXSyHIynSK5aH1253OBr92rKWvJFTLtED75w2KOY8dyS2DczAFECSGdeC4XV4D_Y_MYh=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=hwvQnT1MnPY"
   },
@@ -1499,7 +1499,7 @@
     "youtubeid": "UCl-qrfygvCjyA_lMR5lJzig",
     "title": "【 #遊戯王MD / 参加型 】キミの名勝負を見せてくれ！ハイライト試合鑑賞会第2回！初見さんも参加大歓迎◎【 牡丹雪 / #パレデミア学園 】#牡丹の雪宿り",
     "date": "2026-12-28T13:03:01.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/-EE8uC4PI-k/mqdefault.jpg?v=6b32495c",
     "channelIcon": "https://yt3.ggpht.com/K9NG8yMDYt1GGoQjhc9c-XEBm1PxGVkEhIQxos6ODhB_pk5HpUvETjUOe5LLkzzJ3biot_nWwQ=s240-c-k-c0x00ffffff-no-rj",
@@ -1714,6 +1714,18 @@
     "thumbnail": "https://i.ytimg.com/vi/G12oCM6F8p4/mqdefault.jpg?v=6b3278f7",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=G12oCM6F8p4"
+  },
+  {
+    "videoId": "c9ocC0lGuaM",
+    "name": "藤森ちとせ",
+    "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
+    "title": "かわいい動物たちと熾烈なバトルを繰り広げるゲームで遊ぶのもり💪⭐｜ちと☆ねるコラボ💬🌸【パーティーアニマルズ】【#vtuber 】#ちとせらいぶ #パレデミア学園 #ちとねる",
+    "date": "2026-12-29T14:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/c9ocC0lGuaM/mqdefault.jpg?v=6b32b46b",
+    "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=c9ocC0lGuaM"
   },
   {
     "videoId": "m1ZI7BJepV8",

@@ -1046,5 +1046,31 @@
     "url": "https://www.tiktok.com/@tendo_lyra/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "無月いお",
+    "tiktokid": "62ki_10",
+    "roomId": "7724188182358608658",
+    "title": "お昼も長めに雑談＃寝落ち＃パレデミア学園#低音女子",
+    "date": "2026-12-28T03:15:56.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@62ki_10/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "鈴木沙透",
+    "tiktokid": "seabass_sugar",
+    "roomId": "7724188326252563218",
+    "title": "ほりにし食べる",
+    "date": "2026-12-28T03:15:57.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@seabass_sugar/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

@@ -4741,6 +4741,30 @@
     "status": "live",
     "name": "天堂ライラ",
     "title": "【#朝活】ちょっと遅めのおはようですよ！",
-    "lastLiveAt": "2026-12-28T03:09:26.055Z"
+    "lastLiveAt": "2026-12-28T03:39:50.882Z"
+  },
+  {
+    "roomId": "7724188182358608658",
+    "tiktokid": "62ki_10",
+    "talentId": "tal-000058",
+    "firstSeenAt": "2026-12-28T03:40:52.144Z",
+    "date": "2026-12-28T03:15:56.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "無月いお",
+    "title": "お昼も長めに雑談＃寝落ち＃パレデミア学園#低音女子",
+    "lastLiveAt": "2026-12-28T03:40:52.144Z"
+  },
+  {
+    "roomId": "7724188326252563218",
+    "tiktokid": "seabass_sugar",
+    "talentId": "tal-000071",
+    "firstSeenAt": "2026-12-28T03:41:26.593Z",
+    "date": "2026-12-28T03:15:57.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "鈴木沙透",
+    "title": "ほりにし食べる",
+    "lastLiveAt": "2026-12-28T03:41:26.593Z"
   }
 ]

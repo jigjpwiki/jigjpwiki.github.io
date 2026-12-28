@@ -4836,11 +4836,12 @@
     "firstSeenAt": "2026-12-28T12:39:13.281Z",
     "date": "2026-12-28T12:26:19.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
     "lastLiveAt": "2026-12-28T14:24:04.540Z",
-    "firstOfflineAt": "2026-12-28T14:54:15.467Z"
+    "endedNotBefore": "2026-12-28T14:24:04.540Z",
+    "endedNotAfter": "2026-12-28T14:54:15.467Z"
   },
   {
     "roomId": "7724336803846654727",
@@ -4849,11 +4850,12 @@
     "firstSeenAt": "2026-12-28T12:57:17.814Z",
     "date": "2026-12-28T12:52:21.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "無月いお",
     "title": "雑談＃寝落ち＃パレデミア学園#低音女子",
     "lastLiveAt": "2026-12-28T14:25:16.983Z",
-    "firstOfflineAt": "2026-12-28T14:55:28.161Z"
+    "endedNotBefore": "2026-12-28T14:25:16.983Z",
+    "endedNotAfter": "2026-12-28T14:55:28.161Z"
   },
   {
     "roomId": "7724338737991158536",
@@ -4865,7 +4867,7 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "【雑談】今年のやらかし大暴露!?2026年PON納めｗｗｗ",
-    "lastLiveAt": "2026-12-28T14:55:09.285Z"
+    "lastLiveAt": "2026-12-28T15:09:15.444Z"
   },
   {
     "roomId": "7724338915137571602",
@@ -4888,11 +4890,12 @@
     "firstSeenAt": "2026-12-28T14:10:29.865Z",
     "date": "2026-12-28T14:00:01.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜堂ねる",
     "title": "ちとねる雑談",
     "lastLiveAt": "2026-12-28T14:24:48.495Z",
-    "firstOfflineAt": "2026-12-28T14:55:00.275Z"
+    "endedNotBefore": "2026-12-28T14:24:48.495Z",
+    "endedNotAfter": "2026-12-28T14:55:00.275Z"
   },
   {
     "roomId": "7724354348344527617",
@@ -4901,10 +4904,35 @@
     "firstSeenAt": "2026-12-28T14:11:29.725Z",
     "date": "2026-12-28T14:00:04.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "ちと☆ねる雑談🪅⭐🌸💬",
     "lastLiveAt": "2026-12-28T14:25:47.729Z",
-    "firstOfflineAt": "2026-12-28T14:55:57.669Z"
+    "endedNotBefore": "2026-12-28T14:25:47.729Z",
+    "endedNotAfter": "2026-12-28T14:55:57.669Z"
+  },
+  {
+    "roomId": "7724369668672195346",
+    "tiktokid": "parerapbcc1",
+    "talentId": "tal-000076",
+    "firstSeenAt": "2026-12-28T15:10:23.663Z",
+    "date": "2026-12-28T15:00:00.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雪紫誉",
+    "title": "【#歌枠】歌ってくよー！#初見さん大歓迎 ◎",
+    "lastLiveAt": "2026-12-28T15:10:23.663Z"
+  },
+  {
+    "roomId": "7724370386709023506",
+    "tiktokid": "kirara_ginga",
+    "talentId": "tal-000072",
+    "firstSeenAt": "2026-12-28T15:10:11.318Z",
+    "date": "2026-12-28T15:02:43.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "銀河キララ",
+    "title": "CASE 36:今年の一番を語ろう〜",
+    "lastLiveAt": "2026-12-28T15:10:11.318Z"
   }
 ]

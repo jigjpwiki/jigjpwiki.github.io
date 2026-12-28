@@ -4811,7 +4811,7 @@
     "status": "live",
     "name": "犬丸なでこ",
     "title": "歌枠雑談(*^_^*)",
-    "lastLiveAt": "2026-12-28T12:21:57.199Z"
+    "lastLiveAt": "2026-12-28T12:40:35.740Z"
   },
   {
     "roomId": "7724316287807097652",
@@ -4823,6 +4823,18 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-28T12:21:28.057Z"
+    "lastLiveAt": "2026-12-28T12:40:03.734Z"
+  },
+  {
+    "roomId": "7724330064543927061",
+    "tiktokid": "natsunagi823",
+    "talentId": "tal-000029",
+    "firstSeenAt": "2026-12-28T12:39:13.281Z",
+    "date": "2026-12-28T12:26:19.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "夏凪はつみ",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-28T12:39:13.281Z"
   }
 ]

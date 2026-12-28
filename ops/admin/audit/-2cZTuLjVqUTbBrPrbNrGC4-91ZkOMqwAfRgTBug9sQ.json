@@ -1,0 +1,83 @@
+{
+  "version": 2,
+  "batchId": "-2cZTuLjVqUTbBrPrbNrGC4-91ZkOMqwAfRgTBug9sQ",
+  "actor": "900122208316251340881522085640042137117242",
+  "createdAt": "2026-12-28T12:38:21.047Z",
+  "baseCommit": "c4bbf0d74eb5430944a12c15c8f5842dc1de5394",
+  "reason": null,
+  "submissionId": "-2cZTuLjVqUTbBrPrbNrGC4-91ZkOMqwAfRgTBug9sQ",
+  "branch": "admin/change--2cZTuLjVqUTbBrPrbNrGC4-91ZkOMqwAfRgTBug9sQ",
+  "operations": [
+    {
+      "operationId": "cms-song-18117dd41b674db29b819239",
+      "entity": "song",
+      "recordId": "song-000134",
+      "action": "edit",
+      "changedFields": [
+        "originalArtists"
+      ],
+      "before": {
+        "title": "Make it Luminous",
+        "originalArtists": [
+          "Palette Project"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=FBFt8-3_03s",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000134"
+      },
+      "after": {
+        "title": "Make it Luminous",
+        "originalArtists": [
+          "Palette Project（暁月クララ、七海ロナ、藤宮コトハ、常磐カナメ、江波キョウカ、鬼多見アユム、香鳴ハノン、夏渚まはろ）"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=FBFt8-3_03s",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000134"
+      }
+    },
+    {
+      "operationId": "cms-musicvideo-de00c2d3fbcd4f4682c0ad2e",
+      "entity": "musicVideo",
+      "recordId": "mv-000081",
+      "action": "edit",
+      "changedFields": [
+        "talentIds"
+      ],
+      "before": {
+        "talentIds": [
+          "tal-000008"
+        ],
+        "visibility": "public",
+        "youtubeId": "FBFt8-3_03s",
+        "type": "original",
+        "songId": "song-000134",
+        "registeredAt": "2026-12-28T12:09:47.547Z",
+        "rawSongTitle": "Make it Luminous",
+        "id": "mv-000081"
+      },
+      "after": {
+        "talentIds": [
+          "tal-000008",
+          "tal-000005",
+          "tal-000007",
+          "tal-000009",
+          "tal-000010",
+          "tal-000011",
+          "tal-000006",
+          "tal-000012"
+        ],
+        "visibility": "public",
+        "youtubeId": "FBFt8-3_03s",
+        "type": "original",
+        "songId": "song-000134",
+        "registeredAt": "2026-12-28T12:09:47.547Z",
+        "rawSongTitle": "Make it Luminous",
+        "id": "mv-000081"
+      }
+    }
+  ]
+}

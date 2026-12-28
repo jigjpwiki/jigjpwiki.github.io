@@ -1636,7 +1636,7 @@
     {
       "title": "Make it Luminous",
       "originalArtists": [
-        "Palette Project"
+        "Palette Project（暁月クララ、七海ロナ、藤宮コトハ、常磐カナメ、江波キョウカ、鬼多見アユム、香鳴ハノン、夏渚まはろ）"
       ],
       "identityUrl": "https://www.youtube.com/watch?v=FBFt8-3_03s",
       "aliases": [],
@@ -2705,7 +2705,14 @@
     },
     {
       "talentIds": [
-        "tal-000008"
+        "tal-000008",
+        "tal-000005",
+        "tal-000007",
+        "tal-000009",
+        "tal-000010",
+        "tal-000011",
+        "tal-000006",
+        "tal-000012"
       ],
       "visibility": "public",
       "youtubeId": "FBFt8-3_03s",

@@ -4741,7 +4741,7 @@
     "status": "live",
     "name": "天堂ライラ",
     "title": "【#朝活】ちょっと遅めのおはようですよ！",
-    "lastLiveAt": "2026-12-28T03:54:17.786Z"
+    "lastLiveAt": "2026-12-28T04:09:34.780Z"
   },
   {
     "roomId": "7724188182358608658",
@@ -4753,7 +4753,7 @@
     "status": "live",
     "name": "無月いお",
     "title": "お昼も長めに雑談＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-28T03:55:15.800Z"
+    "lastLiveAt": "2026-12-28T04:10:36.627Z"
   },
   {
     "roomId": "7724188326252563218",
@@ -4765,6 +4765,19 @@
     "status": "live",
     "name": "鈴木沙透",
     "title": "ほりにし食べる",
-    "lastLiveAt": "2026-12-28T03:55:50.615Z"
+    "lastLiveAt": "2026-12-28T03:55:50.615Z",
+    "firstOfflineAt": "2026-12-28T04:11:09.868Z"
+  },
+  {
+    "roomId": "7724201394651106100",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-28T04:11:07.336Z",
+    "date": "2026-12-28T04:06:48.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "山を消す配信",
+    "lastLiveAt": "2026-12-28T04:11:07.336Z"
   }
 ]

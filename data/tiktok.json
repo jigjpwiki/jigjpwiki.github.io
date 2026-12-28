@@ -1072,5 +1072,18 @@
     "url": "https://www.tiktok.com/@seabass_sugar/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7724201394651106100",
+    "title": "山を消す配信",
+    "date": "2026-12-28T04:06:48.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

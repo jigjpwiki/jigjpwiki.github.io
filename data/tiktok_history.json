@@ -4867,7 +4867,8 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "【雑談】今年のやらかし大暴露!?2026年PON納めｗｗｗ",
-    "lastLiveAt": "2026-12-28T15:09:15.444Z"
+    "lastLiveAt": "2026-12-28T15:09:15.444Z",
+    "firstOfflineAt": "2026-12-28T15:25:08.747Z"
   },
   {
     "roomId": "7724338915137571602",
@@ -4921,7 +4922,7 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#歌枠】歌ってくよー！#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-28T15:10:23.663Z"
+    "lastLiveAt": "2026-12-28T15:26:16.227Z"
   },
   {
     "roomId": "7724370386709023506",
@@ -4933,6 +4934,30 @@
     "status": "live",
     "name": "銀河キララ",
     "title": "CASE 36:今年の一番を語ろう〜",
-    "lastLiveAt": "2026-12-28T15:10:11.318Z"
+    "lastLiveAt": "2026-12-28T15:26:04.395Z"
+  },
+  {
+    "roomId": "7724373918559030036",
+    "tiktokid": "aisu._.ruju",
+    "talentId": "tal-000065",
+    "firstSeenAt": "2026-12-28T15:25:45.192Z",
+    "date": "2026-12-28T15:16:34.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "相栖るじゅ",
+    "title": "あいすとおはなし",
+    "lastLiveAt": "2026-12-28T15:25:45.192Z"
+  },
+  {
+    "roomId": "7724374782732864263",
+    "tiktokid": "hinagiku_non",
+    "talentId": "tal-000074",
+    "firstSeenAt": "2026-12-28T15:26:10.283Z",
+    "date": "2026-12-28T15:19:40.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雛菊のん",
+    "title": "ぎゃるのすすめ💕",
+    "lastLiveAt": "2026-12-28T15:26:10.283Z"
   }
 ]

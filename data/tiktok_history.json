@@ -4696,11 +4696,12 @@
     "firstSeenAt": "2026-12-27T22:26:21.051Z",
     "date": "2026-12-27T22:01:03.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "花晴りら",
     "title": "月曜！朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "lastLiveAt": "2026-12-28T00:55:56.316Z",
-    "firstOfflineAt": "2026-12-28T01:11:08.478Z"
+    "endedNotBefore": "2026-12-28T00:55:56.316Z",
+    "endedNotAfter": "2026-12-28T01:11:08.478Z"
   },
   {
     "roomId": "7724107913136081682",
@@ -4726,6 +4727,6 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#麻雀】段位戦をやってく　#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-28T01:11:28.176Z"
+    "lastLiveAt": "2026-12-28T01:26:10.897Z"
   }
 ]

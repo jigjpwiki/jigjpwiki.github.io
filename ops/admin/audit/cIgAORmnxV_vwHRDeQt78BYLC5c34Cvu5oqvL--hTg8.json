@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "batchId": "cIgAORmnxV_vwHRDeQt78BYLC5c34Cvu5oqvL--hTg8",
+  "actor": "900122208316251340881522085640042137117242",
+  "createdAt": "2026-12-28T12:45:59.598Z",
+  "baseCommit": "c165469edf7be2d74f8141c68185b031c31f8580",
+  "reason": null,
+  "submissionId": "cIgAORmnxV_vwHRDeQt78BYLC5c34Cvu5oqvL--hTg8",
+  "branch": "admin/change-cIgAORmnxV_vwHRDeQt78BYLC5c34Cvu5oqvL--hTg8",
+  "operations": [
+    {
+      "operationId": "cms-musicvideo-ece3e72567544453995144b7",
+      "entity": "musicVideo",
+      "recordId": "mv-000024",
+      "action": "edit",
+      "changedFields": [
+        "talentIds"
+      ],
+      "before": {
+        "talentIds": [
+          "tal-000005",
+          "tal-000007",
+          "tal-000010",
+          "tal-000011",
+          "tal-000009",
+          "tal-000012"
+        ],
+        "visibility": "public",
+        "youtubeId": "raoZnNq1ZIU",
+        "type": "original",
+        "songId": "song-000077",
+        "registeredAt": "2026-11-25T10:38:44.481Z",
+        "rawSongTitle": "ギミラビ",
+        "id": "mv-000024"
+      },
+      "after": {
+        "talentIds": [
+          "tal-000005",
+          "tal-000007",
+          "tal-000010",
+          "tal-000011",
+          "tal-000009",
+          "tal-000012",
+          "tal-000008"
+        ],
+        "visibility": "public",
+        "youtubeId": "raoZnNq1ZIU",
+        "type": "original",
+        "songId": "song-000077",
+        "registeredAt": "2026-11-25T10:38:44.481Z",
+        "rawSongTitle": "ギミラビ",
+        "id": "mv-000024"
+      }
+    }
+  ]
+}

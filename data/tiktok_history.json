@@ -4920,11 +4920,12 @@
     "firstSeenAt": "2026-12-28T15:10:23.663Z",
     "date": "2026-12-28T15:00:00.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雪紫誉",
     "title": "【#歌枠】歌ってくよー！#初見さん大歓迎 ◎",
     "lastLiveAt": "2026-12-28T16:11:51.033Z",
-    "firstOfflineAt": "2026-12-28T16:26:16.362Z"
+    "endedNotBefore": "2026-12-28T16:11:51.033Z",
+    "endedNotAfter": "2026-12-28T16:26:16.362Z"
   },
   {
     "roomId": "7724370386709023506",
@@ -4950,7 +4951,7 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "あいすとおはなし",
-    "lastLiveAt": "2026-12-28T16:25:43.315Z"
+    "lastLiveAt": "2026-12-28T16:40:47.245Z"
   },
   {
     "roomId": "7724374782732864263",
@@ -4962,6 +4963,6 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-28T16:26:10.577Z"
+    "lastLiveAt": "2026-12-28T16:41:15.707Z"
   }
 ]

@@ -876,11 +876,13 @@
     "title": "【#歌枠】歌ってくよー！#初見さん大歓迎 ◎",
     "date": "2026-12-28T15:00:00.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@parerapbcc1",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-28T16:11:51.033Z",
+    "endedNotAfter": "2026-12-28T16:26:16.362Z"
   },
   {
     "name": "銀河キララ",

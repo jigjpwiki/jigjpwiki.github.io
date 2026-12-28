@@ -967,5 +967,18 @@
     "url": "https://www.tiktok.com/@nekonoma_uto/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "緋月・ローズ・ブレイド",
+    "tiktokid": "hidukirosebraid",
+    "roomId": "7724488778568272660",
+    "title": "TikTok LIVE",
+    "date": "2026-12-28T22:42:45.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hidukirosebraid/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

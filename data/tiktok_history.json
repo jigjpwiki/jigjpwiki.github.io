@@ -4923,7 +4923,7 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#歌枠】歌ってくよー！#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-28T15:56:23.153Z"
+    "lastLiveAt": "2026-12-28T16:11:51.033Z"
   },
   {
     "roomId": "7724370386709023506",
@@ -4932,11 +4932,12 @@
     "firstSeenAt": "2026-12-28T15:10:11.318Z",
     "date": "2026-12-28T15:02:43.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "銀河キララ",
     "title": "CASE 36:今年の一番を語ろう〜",
     "lastLiveAt": "2026-12-28T15:41:09.086Z",
-    "firstOfflineAt": "2026-12-28T15:56:11.064Z"
+    "endedNotBefore": "2026-12-28T15:41:09.086Z",
+    "endedNotAfter": "2026-12-28T15:56:11.064Z"
   },
   {
     "roomId": "7724373918559030036",
@@ -4948,7 +4949,7 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "あいすとおはなし",
-    "lastLiveAt": "2026-12-28T15:55:51.706Z"
+    "lastLiveAt": "2026-12-28T16:11:18.392Z"
   },
   {
     "roomId": "7724374782732864263",
@@ -4960,6 +4961,6 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-28T15:56:17.528Z"
+    "lastLiveAt": "2026-12-28T16:11:44.367Z"
   }
 ]

@@ -889,11 +889,13 @@
     "title": "CASE 36:今年の一番を語ろう〜",
     "date": "2026-12-28T15:02:43.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kirara_ginga/live",
+    "url": "https://www.tiktok.com/@kirara_ginga",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-28T15:41:09.086Z",
+    "endedNotAfter": "2026-12-28T15:56:11.064Z"
   },
   {
     "name": "相栖るじゅ",

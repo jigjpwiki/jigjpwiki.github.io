@@ -1,0 +1,84 @@
+{
+  "version": 2,
+  "batchId": "RFGvgkz_YBOC4iMx8Y9v2xBvxtpNH30Q-DyAEAEnCNM",
+  "actor": "900122208316251340881522085640042137117242",
+  "createdAt": "2026-12-28T15:01:57.230Z",
+  "baseCommit": "11828868fc2504a81ce0addce74537d8c40fea85",
+  "reason": null,
+  "submissionId": "RFGvgkz_YBOC4iMx8Y9v2xBvxtpNH30Q-DyAEAEnCNM",
+  "branch": "admin/change-RFGvgkz_YBOC4iMx8Y9v2xBvxtpNH30Q-DyAEAEnCNM",
+  "operations": [
+    {
+      "operationId": "cms-event-8ac49721c2c84c75a393db41",
+      "entity": "event",
+      "recordId": "evt-000010",
+      "action": "create",
+      "changedFields": [
+        "type",
+        "timing",
+        "starts",
+        "ends",
+        "organizerIds",
+        "relatedOrganizationIds",
+        "groupIds",
+        "talentIds",
+        "lineupComplete",
+        "slots",
+        "videoIds",
+        "streamUrls",
+        "format",
+        "fee",
+        "visibility",
+        "title",
+        "venue",
+        "announcementUrl",
+        "summary",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "type": "other",
+        "timing": "unknown",
+        "starts": {
+          "precision": "instant",
+          "value": "2027-08-07T09:00:00.000Z"
+        },
+        "ends": {
+          "precision": "instant",
+          "value": "2027-08-07T11:00:00.000Z"
+        },
+        "organizerIds": [],
+        "relatedOrganizationIds": [
+          "org-000003"
+        ],
+        "groupIds": [],
+        "talentIds": [
+          "tal-000005",
+          "tal-000006",
+          "tal-000007",
+          "tal-000008",
+          "tal-000009",
+          "tal-000010",
+          "tal-000011",
+          "tal-000012"
+        ],
+        "lineupComplete": false,
+        "slots": [],
+        "videoIds": [],
+        "streamUrls": [],
+        "format": "hybrid",
+        "fee": {
+          "amount": null,
+          "currency": null,
+          "note": null
+        },
+        "visibility": "public",
+        "title": "Palette Project Summer Live 　～Jump into Summer～",
+        "venue": "白金高輪SELENE STUDIO SELENE b2",
+        "announcementUrl": "https://x.com/PaletteProject_/status/2136789905644863983",
+        "summary": "今回はオールスタンディングライブです！\n楽しい夏の思い出作りましょう！",
+        "id": "evt-000010"
+      }
+    }
+  ]
+}

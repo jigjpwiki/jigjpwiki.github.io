@@ -4800,5 +4800,17 @@
     "lastLiveAt": "2026-12-28T05:39:09.798Z",
     "endedNotBefore": "2026-12-28T05:39:09.798Z",
     "endedNotAfter": "2026-12-28T05:54:04.987Z"
+  },
+  {
+    "roomId": "7724313221620550407",
+    "tiktokid": "nadeko_inumaru",
+    "talentId": "tal-000060",
+    "firstSeenAt": "2026-12-28T11:25:55.281Z",
+    "date": "2026-12-28T11:21:01.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "犬丸なでこ",
+    "title": "歌枠雑談(*^_^*)",
+    "lastLiveAt": "2026-12-28T11:25:55.281Z"
   }
 ]

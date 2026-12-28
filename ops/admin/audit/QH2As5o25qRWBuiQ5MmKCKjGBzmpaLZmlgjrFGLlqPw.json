@@ -1,0 +1,97 @@
+{
+  "version": 2,
+  "batchId": "QH2As5o25qRWBuiQ5MmKCKjGBzmpaLZmlgjrFGLlqPw",
+  "actor": "900122208316251340881522085640042137117242",
+  "createdAt": "2026-12-28T12:14:24.399Z",
+  "baseCommit": "d36361833fa196908d51dcee1efa9a35b56278b7",
+  "reason": null,
+  "submissionId": "QH2As5o25qRWBuiQ5MmKCKjGBzmpaLZmlgjrFGLlqPw",
+  "branch": "admin/change-QH2As5o25qRWBuiQ5MmKCKjGBzmpaLZmlgjrFGLlqPw",
+  "operations": [
+    {
+      "operationId": "cms-musicvideo-ffbaadb3f9bf44fd80a65ba5",
+      "entity": "musicVideo",
+      "recordId": "mv-000081",
+      "action": "create",
+      "changedFields": [
+        "talentIds",
+        "visibility",
+        "youtubeId",
+        "type",
+        "songId",
+        "registeredAt",
+        "rawSongTitle",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "talentIds": [
+          "tal-000008"
+        ],
+        "visibility": "public",
+        "youtubeId": "FBFt8-3_03s",
+        "type": "original",
+        "songId": "song-000134",
+        "registeredAt": "2026-12-28T12:09:47.547Z",
+        "rawSongTitle": "Make it Luminous",
+        "id": "mv-000081"
+      }
+    },
+    {
+      "operationId": "cms-media-ffbaadb3f9bf44fd80a65ba5",
+      "entity": "video",
+      "recordId": "FBFt8-3_03s",
+      "action": "create",
+      "changedFields": [
+        "youtubeId",
+        "channelId",
+        "title",
+        "publishedAt",
+        "startedAt",
+        "endedAt",
+        "durationSeconds",
+        "availability",
+        "visibility"
+      ],
+      "before": null,
+      "after": {
+        "youtubeId": "FBFt8-3_03s",
+        "channelId": "UC_cCW1xmXwRFp1tX-RD2X1Q",
+        "title": "【オリジナル曲】Make it Luminous / Palette Project 15th Single【パレプロ / MV】",
+        "publishedAt": "2026-12-27T10:00:08.000Z",
+        "startedAt": null,
+        "endedAt": null,
+        "durationSeconds": null,
+        "availability": "public",
+        "visibility": "public"
+      }
+    },
+    {
+      "operationId": "cms-new-song-ffbaadb3f9bf44fd80a65ba5",
+      "entity": "song",
+      "recordId": "song-000134",
+      "action": "create",
+      "changedFields": [
+        "title",
+        "originalArtists",
+        "identityUrl",
+        "aliases",
+        "readings",
+        "visibility",
+        "id"
+      ],
+      "before": null,
+      "after": {
+        "title": "Make it Luminous",
+        "originalArtists": [
+          "Palette Project"
+        ],
+        "identityUrl": "https://www.youtube.com/watch?v=FBFt8-3_03s",
+        "aliases": [],
+        "readings": [],
+        "visibility": "public",
+        "id": "song-000134"
+      }
+    }
+  ]
+}

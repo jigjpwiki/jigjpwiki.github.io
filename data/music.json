@@ -1632,6 +1632,17 @@
       "readings": [],
       "visibility": "public",
       "id": "song-000133"
+    },
+    {
+      "title": "Make it Luminous",
+      "originalArtists": [
+        "Palette Project"
+      ],
+      "identityUrl": "https://www.youtube.com/watch?v=FBFt8-3_03s",
+      "aliases": [],
+      "readings": [],
+      "visibility": "public",
+      "id": "song-000134"
     }
   ],
   "musicVideos": [
@@ -2691,6 +2702,18 @@
       "registeredAt": "2026-12-11T15:21:09.396Z",
       "rawSongTitle": "僕のモットー",
       "id": "mv-000080"
+    },
+    {
+      "talentIds": [
+        "tal-000008"
+      ],
+      "visibility": "public",
+      "youtubeId": "FBFt8-3_03s",
+      "type": "original",
+      "songId": "song-000134",
+      "registeredAt": "2026-12-28T12:09:47.547Z",
+      "rawSongTitle": "Make it Luminous",
+      "id": "mv-000081"
     }
   ]
 }

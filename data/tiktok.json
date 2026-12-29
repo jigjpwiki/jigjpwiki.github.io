@@ -1026,11 +1026,13 @@
     "title": "【#雑談】ごはんは食べたかなー#初見さん大歓迎 ◎",
     "date": "2026-12-29T03:57:27.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@parerapbcc1/live",
+    "url": "https://www.tiktok.com/@parerapbcc1",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-29T06:26:45.003Z",
+    "endedNotAfter": "2026-12-29T06:41:06.161Z"
   },
   {
     "name": "陰山アゲハ",

@@ -5060,11 +5060,12 @@
     "firstSeenAt": "2026-12-29T04:11:17.397Z",
     "date": "2026-12-29T03:57:27.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雪紫誉",
     "title": "【#雑談】ごはんは食べたかなー#初見さん大歓迎 ◎",
     "lastLiveAt": "2026-12-29T06:26:45.003Z",
-    "firstOfflineAt": "2026-12-29T06:41:06.161Z"
+    "endedNotBefore": "2026-12-29T06:26:45.003Z",
+    "endedNotAfter": "2026-12-29T06:41:06.161Z"
   },
   {
     "roomId": "7724602163905055506",
@@ -5076,6 +5077,6 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "時間さあ",
-    "lastLiveAt": "2026-12-29T06:40:58.582Z"
+    "lastLiveAt": "2026-12-29T06:56:01.259Z"
   }
 ]

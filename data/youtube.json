@@ -1735,7 +1735,7 @@
     "date": "2026-12-29T03:57:32.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/kkxCdpdwm44/mqdefault.jpg?v=6b33288a",
+    "thumbnail": "https://i.ytimg.com/vi/kkxCdpdwm44/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=kkxCdpdwm44"
   },
@@ -1745,7 +1745,7 @@
     "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
     "title": "#7　完全初見プレイ！新人Vtuberがテイルズシリーズを実況プレイしてみた！【テイルズ オブ グレイセス エフ リマスター／ゲーム実況配信】",
     "date": "2026-12-29T04:00:54.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/Wh3pMCD8w88/mqdefault.jpg?v=6b332d72",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
@@ -1774,6 +1774,18 @@
     "thumbnail": "https://i.ytimg.com/vi/PZFTp_y9W2A/mqdefault.jpg?v=6b33444c",
     "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=PZFTp_y9W2A"
+  },
+  {
+    "videoId": "6vTqj-dc0pA",
+    "name": "夕凪万夜",
+    "youtubeid": "UCJLYktDEOak1rSOGRVRKlLQ",
+    "title": "【ブルーアーカイブ・メインストーリー】初見プレイ！エデン条約編 1章11話～【パレデミア学園/夕凪万夜】",
+    "date": "2026-12-29T05:30:32.000Z",
+    "status": "archive",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/6vTqj-dc0pA/mqdefault.jpg?v=6b3340c6",
+    "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=6vTqj-dc0pA"
   },
   {
     "videoId": "TEySpcGaTAY",
@@ -1812,6 +1824,18 @@
     "url": "https://www.youtube.com/watch?v=pFoqqzUGK0o"
   },
   {
+    "videoId": "EW1jKZkbY5M",
+    "name": "鬼多見アユム",
+    "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
+    "title": "【VCR STORY】今日も町の平和はアユムが守る‼【鬼多見アユム🍊👹】",
+    "date": "2026-12-29T08:55:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/EW1jKZkbY5M/mqdefault.jpg?v=6b3374f4",
+    "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=EW1jKZkbY5M"
+  },
+  {
     "videoId": "_5U_WIY6z4A",
     "name": "愛上オハナ",
     "youtubeid": "UCwxQdxFJW67WGv-s5_z030w",
@@ -1822,6 +1846,30 @@
     "thumbnail": "https://i.ytimg.com/vi/_5U_WIY6z4A/mqdefault.jpg?v=6b31deea",
     "channelIcon": "https://yt3.ggpht.com/neZ2Mw2PcuimtH172AaHAlm5eKk_O17aEJ8aMGhme708zPqxyZB6QhS89qzSt30uXnGLLbgdliw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=_5U_WIY6z4A"
+  },
+  {
+    "videoId": "tFEV_89bzqk",
+    "name": "夕凪万夜",
+    "youtubeid": "UCJLYktDEOak1rSOGRVRKlLQ",
+    "title": "【#マイクラ/初見さん◎ 】年末だしドラゴンに会いに行ってくるか【パレデミア学園/夕凪万夜】",
+    "date": "2026-12-29T09:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/tFEV_89bzqk/mqdefault.jpg?v=6b3341f3",
+    "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=tFEV_89bzqk"
+  },
+  {
+    "videoId": "hmfhBkOO5H0",
+    "name": "花晴りら",
+    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
+    "title": "【 目指せ1位🥇/22時～メン限 】事務所イベ：投票イベ最終日！結果を見届ける配信✊❤️‍🔥【花晴りら/パレデミア学園 】#れりライブ #新人vtuber",
+    "date": "2026-12-29T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/hmfhBkOO5H0/mqdefault.jpg?v=6b3369d7",
+    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=hmfhBkOO5H0"
   },
   {
     "videoId": "G12oCM6F8p4",

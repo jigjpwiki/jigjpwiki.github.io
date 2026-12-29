@@ -1086,11 +1086,13 @@
     "title": "雑談＆歌枠",
     "date": "2026-12-29T11:30:28.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-29T13:25:02.408Z",
+    "endedNotAfter": "2026-12-29T13:40:13.070Z"
   },
   {
     "name": "夏凪はつみ",
@@ -1115,6 +1117,32 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@62ki_10/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "桜堂ねる",
+    "tiktokid": "neruoudo_wh006",
+    "roomId": "7724726036995148596",
+    "title": "ちとねる雑談",
+    "date": "2026-12-29T14:02:31.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7724726069798636289",
+    "title": "パーティーアニマルズで遊ぶちと☆ねる",
+    "date": "2026-12-29T14:02:32.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
     "channelIcon": "",
     "thumbnail": ""
   }

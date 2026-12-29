@@ -5242,11 +5242,12 @@
     "firstSeenAt": "2026-12-29T21:39:56.846Z",
     "date": "2026-12-29T21:30:20.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2026-12-29T22:39:58.528Z",
-    "firstOfflineAt": "2026-12-29T22:55:02.617Z"
+    "endedNotBefore": "2026-12-29T22:39:58.528Z",
+    "endedNotAfter": "2026-12-29T22:55:02.617Z"
   },
   {
     "roomId": "7724849240995941127",
@@ -5258,7 +5259,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "水曜！朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-29T22:55:52.311Z"
+    "lastLiveAt": "2026-12-29T23:11:17.790Z"
   },
   {
     "roomId": "7724853493773273877",
@@ -5270,6 +5271,6 @@
     "status": "live",
     "name": "天堂ライラ",
     "title": "【#朝活】今日も元気におはよう！仕事納めしてくるよ！",
-    "lastLiveAt": "2026-12-29T22:54:29.696Z"
+    "lastLiveAt": "2026-12-29T23:09:52.526Z"
   }
 ]

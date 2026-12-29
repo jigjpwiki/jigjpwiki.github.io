@@ -5091,7 +5091,8 @@
     "status": "live",
     "name": "愛上オハナ",
     "title": "【縦型雑談】3Dオハナ！？とのんびり雑談【パレデミア学園】",
-    "lastLiveAt": "2026-12-29T11:54:50.814Z"
+    "lastLiveAt": "2026-12-29T11:54:50.814Z",
+    "firstOfflineAt": "2026-12-29T12:09:59.382Z"
   },
   {
     "roomId": "7724662673854073608",
@@ -5103,7 +5104,7 @@
     "status": "live",
     "name": "亀城ちかり",
     "title": "【雑談】今日も話す。",
-    "lastLiveAt": "2026-12-29T11:54:07.003Z"
+    "lastLiveAt": "2026-12-29T12:09:14.768Z"
   },
   {
     "roomId": "7724686861067356934",
@@ -5115,6 +5116,18 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-29T11:55:08.686Z"
+    "lastLiveAt": "2026-12-29T12:10:17.086Z"
+  },
+  {
+    "roomId": "7724694600451083014",
+    "tiktokid": "natsunagi823",
+    "talentId": "tal-000029",
+    "firstSeenAt": "2026-12-29T12:09:26.646Z",
+    "date": "2026-12-29T12:01:12.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "夏凪はつみ",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-29T12:09:26.646Z"
   }
 ]

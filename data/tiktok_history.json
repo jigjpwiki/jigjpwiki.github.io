@@ -5102,11 +5102,12 @@
     "firstSeenAt": "2026-12-29T10:08:54.097Z",
     "date": "2026-12-29T09:56:58.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "亀城ちかり",
     "title": "【雑談】今日も話す。",
     "lastLiveAt": "2026-12-29T12:24:05.542Z",
-    "firstOfflineAt": "2026-12-29T12:39:00.745Z"
+    "endedNotBefore": "2026-12-29T12:24:05.542Z",
+    "endedNotAfter": "2026-12-29T12:39:00.745Z"
   },
   {
     "roomId": "7724686861067356934",
@@ -5118,7 +5119,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-29T12:40:01.190Z"
+    "lastLiveAt": "2026-12-29T12:55:06.544Z"
   },
   {
     "roomId": "7724694600451083014",
@@ -5130,6 +5131,6 @@
     "status": "live",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-29T12:39:12.416Z"
+    "lastLiveAt": "2026-12-29T12:54:15.747Z"
   }
 ]

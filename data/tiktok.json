@@ -1048,5 +1048,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-29T07:26:00.072Z",
     "endedNotAfter": "2026-12-29T07:41:17.028Z"
+  },
+  {
+    "name": "愛上オハナ",
+    "tiktokid": "aiue_ohana",
+    "roomId": "7724649030633933620",
+    "title": "【縦型雑談】3Dオハナ！？とのんびり雑談【パレデミア学園】",
+    "date": "2026-12-29T09:03:57.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@aiue_ohana/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

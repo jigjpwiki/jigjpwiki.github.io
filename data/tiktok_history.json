@@ -5080,5 +5080,17 @@
     "lastLiveAt": "2026-12-29T07:26:00.072Z",
     "endedNotBefore": "2026-12-29T07:26:00.072Z",
     "endedNotAfter": "2026-12-29T07:41:17.028Z"
+  },
+  {
+    "roomId": "7724649030633933620",
+    "tiktokid": "aiue_ohana",
+    "talentId": "tal-000043",
+    "firstSeenAt": "2026-12-29T09:24:37.962Z",
+    "date": "2026-12-29T09:03:57.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "愛上オハナ",
+    "title": "【縦型雑談】3Dオハナ！？とのんびり雑談【パレデミア学園】",
+    "lastLiveAt": "2026-12-29T09:24:37.962Z"
   }
 ]

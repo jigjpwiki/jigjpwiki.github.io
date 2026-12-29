@@ -5228,10 +5228,11 @@
     "firstSeenAt": "2026-12-29T19:39:32.940Z",
     "date": "2026-12-29T19:07:08.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
     "lastLiveAt": "2026-12-29T20:09:16.992Z",
-    "firstOfflineAt": "2026-12-29T20:24:01.510Z"
+    "endedNotBefore": "2026-12-29T20:09:16.992Z",
+    "endedNotAfter": "2026-12-29T20:24:01.510Z"
   }
 ]

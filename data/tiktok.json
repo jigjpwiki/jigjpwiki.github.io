@@ -1009,11 +1009,13 @@
     "title": "事務所投票イベント！",
     "date": "2026-12-29T03:28:15.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "url": "https://www.tiktok.com/@satoridoushita",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-29T04:24:08.253Z",
+    "endedNotAfter": "2026-12-29T04:39:08.882Z"
   },
   {
     "name": "雪紫誉",

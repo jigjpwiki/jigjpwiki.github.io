@@ -5161,7 +5161,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "ちとねる雑談",
-    "lastLiveAt": "2026-12-29T15:55:22.463Z"
+    "lastLiveAt": "2026-12-29T16:10:01.566Z"
   },
   {
     "roomId": "7724726069798636289",
@@ -5173,7 +5173,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "パーティーアニマルズで遊ぶちと☆ねる",
-    "lastLiveAt": "2026-12-29T15:56:21.366Z"
+    "lastLiveAt": "2026-12-29T16:11:03.739Z"
   },
   {
     "roomId": "7724734913043417908",
@@ -5210,10 +5210,11 @@
     "firstSeenAt": "2026-12-29T15:11:10.134Z",
     "date": "2026-12-29T15:03:12.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "銀河キララ",
     "title": "CASE 37；休み前が一番楽しいよね",
     "lastLiveAt": "2026-12-29T15:41:03.018Z",
-    "firstOfflineAt": "2026-12-29T15:56:26.475Z"
+    "endedNotBefore": "2026-12-29T15:41:03.018Z",
+    "endedNotAfter": "2026-12-29T15:56:26.475Z"
   }
 ]

@@ -5032,11 +5032,12 @@
     "firstSeenAt": "2026-12-29T03:10:29.877Z",
     "date": "2026-12-29T03:04:47.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "無月いお",
     "title": "hiru雑談＃寝落ち＃パレデミア学園#低音女子",
     "lastLiveAt": "2026-12-29T05:40:28.214Z",
-    "firstOfflineAt": "2026-12-29T05:55:19.800Z"
+    "endedNotBefore": "2026-12-29T05:40:28.214Z",
+    "endedNotAfter": "2026-12-29T05:55:19.800Z"
   },
   {
     "roomId": "7724562428788869909",
@@ -5062,6 +5063,18 @@
     "status": "live",
     "name": "雪紫誉",
     "title": "【#雑談】ごはんは食べたかなー#初見さん大歓迎 ◎",
-    "lastLiveAt": "2026-12-29T05:56:07.195Z"
+    "lastLiveAt": "2026-12-29T06:11:09.285Z"
+  },
+  {
+    "roomId": "7724602163905055506",
+    "tiktokid": "kageyama_ageha3",
+    "talentId": "tal-000073",
+    "firstSeenAt": "2026-12-29T06:11:01.061Z",
+    "date": "2026-12-29T06:01:50.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "陰山アゲハ",
+    "title": "時間さあ",
+    "lastLiveAt": "2026-12-29T06:11:01.061Z"
   }
 ]

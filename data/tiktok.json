@@ -1041,10 +1041,12 @@
     "title": "時間さあ",
     "date": "2026-12-29T06:01:50.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kageyama_ageha3/live",
+    "url": "https://www.tiktok.com/@kageyama_ageha3",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-29T07:26:00.072Z",
+    "endedNotAfter": "2026-12-29T07:41:17.028Z"
   }
 ]

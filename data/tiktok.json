@@ -964,11 +964,13 @@
     "title": "おはよう100人目標！",
     "date": "2026-12-28T22:05:38.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nekonoma_uto/live",
+    "url": "https://www.tiktok.com/@nekonoma_uto",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-28T23:56:00.588Z",
+    "endedNotAfter": "2026-12-29T00:16:53.554Z"
   },
   {
     "name": "緋月・ローズ・ブレイド",

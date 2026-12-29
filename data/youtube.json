@@ -1699,7 +1699,7 @@
     "date": "2026-12-29T03:06:06.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/3Pds5sbn6g0/mqdefault.jpg?v=6b3275c9",
+    "thumbnail": "https://i.ytimg.com/vi/3Pds5sbn6g0/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=3Pds5sbn6g0"
   },
@@ -1781,11 +1781,23 @@
     "youtubeid": "UCXI0W_Os-BCIngpCb1YnOow",
     "title": "【縦型雑談】初見さん歓迎🍊みかん食べながらのんびりお話していくよ💬🧡【天透あわ/パレデミア学園】",
     "date": "2026-12-29T06:14:58.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/TEySpcGaTAY/mqdefault.jpg?v=6b334ce4",
     "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=TEySpcGaTAY"
+  },
+  {
+    "videoId": "4n5Lz3FYM5I",
+    "name": "しーはむ",
+    "youtubeid": "UC5xSDiB2WG4pO_zUZ_t-n0Q",
+    "title": "瞬間、シンフォニー。 / covered by しーはむ",
+    "date": "2026-12-29T06:26:44.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/4n5Lz3FYM5I/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/y0zP0Uz7HSLx5dv3xo488Suxk8rJQQUC1wXaymjUBIQIwa25WlVu_VmrsT1xAyVD-jgeL7hs=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=4n5Lz3FYM5I"
   },
   {
     "videoId": "pFoqqzUGK0o",
@@ -1982,6 +1994,18 @@
     "thumbnail": "https://i.ytimg.com/vi/VMSPMWXsMTY/mqdefault.jpg?v=6b295561",
     "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=VMSPMWXsMTY"
+  },
+  {
+    "videoId": "qikpfLVQNeQ",
+    "name": "しーはむ",
+    "youtubeid": "UC5xSDiB2WG4pO_zUZ_t-n0Q",
+    "title": "誕生日グッズ受付中🐹1月18日まで限定",
+    "date": "2027-01-18T15:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/qikpfLVQNeQ/mqdefault.jpg?v=6b335802",
+    "channelIcon": "https://yt3.ggpht.com/y0zP0Uz7HSLx5dv3xo488Suxk8rJQQUC1wXaymjUBIQIwa25WlVu_VmrsT1xAyVD-jgeL7hs=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=qikpfLVQNeQ"
   },
   {
     "videoId": "vvvMii8K900",

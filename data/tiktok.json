@@ -872,11 +872,13 @@
     "title": "投票イベントＦＩＮＡＬ！！見守り",
     "date": "2026-12-29T14:41:24.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-29T15:25:06.603Z",
+    "endedNotAfter": "2026-12-29T15:40:06.736Z"
   },
   {
     "name": "銀河キララ",

@@ -4990,11 +4990,12 @@
     "firstSeenAt": "2026-12-28T22:10:49.374Z",
     "date": "2026-12-28T22:00:32.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "花晴りら",
     "title": "月曜！朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "lastLiveAt": "2026-12-29T00:55:49.863Z",
-    "firstOfflineAt": "2026-12-29T01:11:08.392Z"
+    "endedNotBefore": "2026-12-29T00:55:49.863Z",
+    "endedNotAfter": "2026-12-29T01:11:08.392Z"
   },
   {
     "roomId": "7724479277425249031",

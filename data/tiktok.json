@@ -939,5 +939,18 @@
     "url": "https://www.tiktok.com/@hanaharelila/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "天堂ライラ",
+    "tiktokid": "tendo_lyra",
+    "roomId": "7724853493773273877",
+    "title": "【#朝活】今日も元気におはよう！仕事納めしてくるよ！",
+    "date": "2026-12-29T22:18:05.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

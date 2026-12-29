@@ -5091,7 +5091,7 @@
     "status": "live",
     "name": "愛上オハナ",
     "title": "【縦型雑談】3Dオハナ！？とのんびり雑談【パレデミア学園】",
-    "lastLiveAt": "2026-12-29T11:09:43.105Z"
+    "lastLiveAt": "2026-12-29T11:40:18.007Z"
   },
   {
     "roomId": "7724662673854073608",
@@ -5103,6 +5103,18 @@
     "status": "live",
     "name": "亀城ちかり",
     "title": "【雑談】今日も話す。",
-    "lastLiveAt": "2026-12-29T11:09:02.272Z"
+    "lastLiveAt": "2026-12-29T11:39:35.566Z"
+  },
+  {
+    "roomId": "7724686861067356934",
+    "tiktokid": "unaunasakura",
+    "talentId": "tal-000049",
+    "firstSeenAt": "2026-12-29T11:40:35.602Z",
+    "date": "2026-12-29T11:30:28.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜庭羽奈",
+    "title": "雑談＆歌枠",
+    "lastLiveAt": "2026-12-29T11:40:35.602Z"
   }
 ]

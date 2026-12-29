@@ -1788,6 +1788,18 @@
     "url": "https://www.youtube.com/watch?v=6vTqj-dc0pA"
   },
   {
+    "videoId": "KgsQ2HpWgR0",
+    "name": "陰山アゲハ",
+    "youtubeid": "UCIw8aQVRBwi72yOrPLgkbRQ",
+    "title": "【#雑談 #昼活】どういう時間だよ【陰山アゲハ #パレデミア学園 】",
+    "date": "2026-12-29T06:00:59.000Z",
+    "status": "archive",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/KgsQ2HpWgR0/mqdefault.jpg?v=6b33479b",
+    "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=KgsQ2HpWgR0"
+  },
+  {
     "videoId": "TEySpcGaTAY",
     "name": "天透あわ",
     "youtubeid": "UCXI0W_Os-BCIngpCb1YnOow",
@@ -1889,11 +1901,71 @@
     "youtubeid": "UCXI0W_Os-BCIngpCb1YnOow",
     "title": "【久しぶり過ぎて覚えてない】やりたい放題 Detroit Become Human3周目実況【Vtuber/パレデミア学園】",
     "date": "2026-12-29T10:02:47.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/3_XuiU70guI/mqdefault.jpg?v=6b337f4b",
     "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=3_XuiU70guI"
+  },
+  {
+    "videoId": "uzbj-n9Vi1g",
+    "name": "水凪るぅ",
+    "youtubeid": "UCxAVEiT5nj07iqZo4Ymka0Q",
+    "title": "【睡眠導入】雨音と子守唄#02",
+    "date": "2026-12-29T11:00:29.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/uzbj-n9Vi1g/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/YuJRsXSyHIynSK5aH1253OBr92rKWvJFTLtED75w2KOY8dyS2DczAFECSGdeC4XV4D_Y_MYh=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=uzbj-n9Vi1g"
+  },
+  {
+    "videoId": "RJqrywTrxCo",
+    "name": "牡丹雪",
+    "youtubeid": "UCl-qrfygvCjyA_lMR5lJzig",
+    "title": "怖くないって言ったのに絶叫連発の8番出口 #8番出口 #ホラーゲーム #新人vtuber #切り抜き",
+    "date": "2026-12-29T11:00:30.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/RJqrywTrxCo/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/K9NG8yMDYt1GGoQjhc9c-XEBm1PxGVkEhIQxos6ODhB_pk5HpUvETjUOe5LLkzzJ3biot_nWwQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=RJqrywTrxCo"
+  },
+  {
+    "videoId": "T4KqSB2KA9I",
+    "name": "暁月クララ",
+    "youtubeid": "UCn4XvlTXjGSvDynpxpOYZPQ",
+    "title": "✧︎*.〖雑談 〗毎月25日()はプリフェス🍮💗POPOCATEさんの「POPOやわ」「POPOかた」꙳〖#暁月クララ┊︎#パレプロ〗",
+    "date": "2026-12-29T11:03:24.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/T4KqSB2KA9I/mqdefault.jpg?v=6b339163",
+    "channelIcon": "https://yt3.ggpht.com/8tcStp-WzdZPtf6bPq1DtUnFSd2Eq5AppSd3_CEQ7hNNpnRND8InaWdPCz6T1wIWWkGJuFrbT94=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=T4KqSB2KA9I"
+  },
+  {
+    "videoId": "OkmIs5vix8s",
+    "name": "香鳴ハノン",
+    "youtubeid": "UCay6Y3oEoiC6ZEE2G0UZu_A",
+    "title": "【同時視聴】パレプロ6thワンマンを一緒に観よう！裏話も…？【#パレプロ #香鳴ハノン】",
+    "date": "2026-12-29T11:17:02.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/OkmIs5vix8s/mqdefault.jpg?v=6b339211",
+    "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=OkmIs5vix8s"
+  },
+  {
+    "videoId": "vjvBbktopFI",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "【チャンネル登録6000人目指す！】平成アニソン歌枠！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
+    "date": "2026-12-29T11:30:29.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/vjvBbktopFI/mqdefault.jpg?v=6b339233",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=vjvBbktopFI"
   },
   {
     "videoId": "hmfhBkOO5H0",
@@ -1918,6 +1990,42 @@
     "thumbnail": "https://i.ytimg.com/vi/a3beFnemvDU/mqdefault.jpg?v=6b33863b",
     "channelIcon": "https://yt3.ggpht.com/pw6y7HJujHiLyRU75pZVmqvvl-eiers8uPdV69CSxYaxjJZ_32TAWrvRRpTn-sEjAWdXMRTAx8Y=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=a3beFnemvDU"
+  },
+  {
+    "videoId": "DFqsnStTqNo",
+    "name": "七海ロナ",
+    "youtubeid": "UCIaZylf5L9MsCMOJX3BdTEg",
+    "title": "【Librarian: Tidy Up the Arcane Library!】図書館整理しながら2026年配信納め📚【パレプロ／七海ロナ】",
+    "date": "2026-12-29T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/DFqsnStTqNo/mqdefault.jpg?v=6b338f7b",
+    "channelIcon": "https://yt3.ggpht.com/86cM_4q1A56pIYgdKxh776hM0nropjiZIlmXbfroWHXQ-MjdGGsjLcL5hMDOFL-T2EJHmybT=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=DFqsnStTqNo"
+  },
+  {
+    "videoId": "EA0JhO70044",
+    "name": "陰山アゲハ",
+    "youtubeid": "UCIw8aQVRBwi72yOrPLgkbRQ",
+    "title": "【#apex 】ソロランエペ#5【陰山アゲハ/#パレデミア学園 】",
+    "date": "2026-12-29T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/EA0JhO70044/mqdefault.jpg?v=6b3365f3",
+    "channelIcon": "https://yt3.ggpht.com/XWKUawU_WoX_xINkx3TMSF3fj0RbdiwNezFiEAGcmHfQYvwkjMUM1mvyOmgsbK8LxHoo6aEKJA=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=EA0JhO70044"
+  },
+  {
+    "videoId": "TLg6pP4utyo",
+    "name": "天透あわ",
+    "youtubeid": "UCXI0W_Os-BCIngpCb1YnOow",
+    "title": "【久しぶり過ぎて覚えてない】再開！やりたい放題 Detroit Become Human3周目実況【Vtuber/パレデミア学園】",
+    "date": "2026-12-29T12:15:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/TLg6pP4utyo/mqdefault.jpg?v=6b3398fa",
+    "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=TLg6pP4utyo"
   },
   {
     "videoId": "G12oCM6F8p4",
@@ -2008,6 +2116,18 @@
     "url": "https://www.youtube.com/watch?v=LxuNJ0tGUWA"
   },
   {
+    "videoId": "m6te7OtiOpQ",
+    "name": "銘兎目あう",
+    "youtubeid": "UCpr-9ssUUgSb0EpDA8bRuTA",
+    "title": "【Twitch同時配信】2026年振り返り＆年越しカウントダウン🐰⏰【#銘兎目あう/ぷろのゔぁ】#VTuber",
+    "date": "2026-12-31T13:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/m6te7OtiOpQ/mqdefault.jpg?v=6b334979",
+    "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=m6te7OtiOpQ"
+  },
+  {
     "videoId": "Ji71LqgpcA4",
     "name": "天堂ライラ",
     "youtubeid": "UCpdWNjSU-onhmcARqgHIfpg",
@@ -2054,6 +2174,18 @@
     "thumbnail": "https://i.ytimg.com/vi/XmPAUxx2Goc/mqdefault.jpg?v=6b31df98",
     "channelIcon": "https://yt3.ggpht.com/neZ2Mw2PcuimtH172AaHAlm5eKk_O17aEJ8aMGhme708zPqxyZB6QhS89qzSt30uXnGLLbgdliw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=XmPAUxx2Goc"
+  },
+  {
+    "videoId": "GbZ2dij7e4U",
+    "name": "銘兎目あう",
+    "youtubeid": "UCpr-9ssUUgSb0EpDA8bRuTA",
+    "title": "【Prison Escape Simulator: Dig Out】年始は、刑務所から脱獄だぁ🥄🐰🎍【#銘兎目あう/ぷろのゔぁ】 #VTuber",
+    "date": "2027-01-02T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/GbZ2dij7e4U/mqdefault.jpg?v=6b334b19",
+    "channelIcon": "https://yt3.ggpht.com/VB97J8AMHex_rkfd6hDhfiGhhVvrL-NNkseP2mMYSWh75sxA_oXctmxK5tV4FYgkM17RUAx6GQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=GbZ2dij7e4U"
   },
   {
     "videoId": "nCtXkUNV3fY",

@@ -1533,21 +1533,6 @@
     "url": "https://www.youtube.com/watch?v=df4nZudtULw"
   },
   {
-    "videoId": "nZk3mdR9pN4",
-    "name": "桜堂ねる",
-    "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
-    "title": "ちとねる雑談1228",
-    "date": "2026-12-28T14:41:53.000Z",
-    "status": "archive",
-    "type": "video",
-    "thumbnail": "https://i.ytimg.com/vi/nZk3mdR9pN4/mqdefault.jpg?v=6b327531",
-    "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
-    "url": "https://www.youtube.com/watch?v=nZk3mdR9pN4",
-    "descriptionPartnerIds": [
-      "tal-000070"
-    ]
-  },
-  {
     "videoId": "Gxdb10bktAg",
     "name": "雪紫誉",
     "youtubeid": "UCdbYinKlpkB_uMt_wPmYcsw",
@@ -2100,16 +2085,43 @@
     "url": "https://www.youtube.com/watch?v=G12oCM6F8p4"
   },
   {
+    "videoId": "nZk3mdR9pN4",
+    "name": "桜堂ねる",
+    "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
+    "title": "ちとねる２人でPARTY ANIMALS!!",
+    "date": "2026-12-29T14:02:22.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/nZk3mdR9pN4/mqdefault.jpg?v=6b33ba79",
+    "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=nZk3mdR9pN4",
+    "descriptionPartnerIds": [
+      "tal-000070"
+    ]
+  },
+  {
     "videoId": "c9ocC0lGuaM",
     "name": "藤森ちとせ",
     "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
     "title": "かわいい動物たちと熾烈なバトルを繰り広げるゲームで遊ぶのもり💪⭐｜ちと☆ねるコラボ💬🌸【パーティーアニマルズ】【#vtuber 】#ちとせらいぶ #パレデミア学園 #ちとねる",
-    "date": "2026-12-29T14:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-29T14:02:24.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/c9ocC0lGuaM/mqdefault.jpg?v=6b32b46b",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=c9ocC0lGuaM"
+  },
+  {
+    "videoId": "YPLad_AM-BQ",
+    "name": "瀬奈りるか",
+    "youtubeid": "UCWi_ztz8Xuz4XfzhoG6ZfyA",
+    "title": "【ETS2】冬イベする！✨とても久しぶりにトラック運転手さんのお仕事します！🌟深夜のチルドライブ！⛄✨【パレデミア学園】 ＃せなりるライブ",
+    "date": "2026-12-29T14:15:36.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/YPLad_AM-BQ/mqdefault.jpg?v=6b33bbf4",
+    "channelIcon": "https://yt3.ggpht.com/BaxFKUrCc4gGKc1wwAHt4ebjk8C69NdTl3fMz9LoR5SUm_Tpvv2yixsbJhp8qsld6S0tdgup=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=YPLad_AM-BQ"
   },
   {
     "videoId": "qOUbN-TMANI",

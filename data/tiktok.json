@@ -801,11 +801,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-29T12:01:12.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@natsunagi823/live",
+    "url": "https://www.tiktok.com/@natsunagi823",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-29T14:54:12.799Z",
+    "endedNotAfter": "2026-12-29T15:09:18.540Z"
   },
   {
     "name": "無月いお",
@@ -853,11 +855,13 @@
     "title": "投票イベント見守りたい",
     "date": "2026-12-29T14:36:50.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@seabass_sugar/live",
+    "url": "https://www.tiktok.com/@seabass_sugar",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-29T14:56:02.901Z",
+    "endedNotAfter": "2026-12-29T15:11:06.796Z"
   },
   {
     "name": "水凪るぅ",

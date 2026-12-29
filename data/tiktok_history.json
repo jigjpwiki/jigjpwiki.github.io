@@ -5130,11 +5130,12 @@
     "firstSeenAt": "2026-12-29T12:09:26.646Z",
     "date": "2026-12-29T12:01:12.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "夏凪はつみ",
     "title": "Lets Go LIVE!",
     "lastLiveAt": "2026-12-29T14:54:12.799Z",
-    "firstOfflineAt": "2026-12-29T15:09:18.540Z"
+    "endedNotBefore": "2026-12-29T14:54:12.799Z",
+    "endedNotAfter": "2026-12-29T15:09:18.540Z"
   },
   {
     "roomId": "7724714926509427464",
@@ -5146,7 +5147,8 @@
     "status": "live",
     "name": "無月いお",
     "title": "イベ最終日＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-29T15:10:32.199Z"
+    "lastLiveAt": "2026-12-29T15:10:32.199Z",
+    "firstOfflineAt": "2026-12-29T15:25:25.418Z"
   },
   {
     "roomId": "7724726036995148596",
@@ -5158,7 +5160,7 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "ちとねる雑談",
-    "lastLiveAt": "2026-12-29T15:10:04.034Z"
+    "lastLiveAt": "2026-12-29T15:24:57.309Z"
   },
   {
     "roomId": "7724726069798636289",
@@ -5170,7 +5172,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "パーティーアニマルズで遊ぶちと☆ねる",
-    "lastLiveAt": "2026-12-29T15:11:03.899Z"
+    "lastLiveAt": "2026-12-29T15:25:56.839Z"
   },
   {
     "roomId": "7724734913043417908",
@@ -5179,11 +5181,12 @@
     "firstSeenAt": "2026-12-29T14:40:59.606Z",
     "date": "2026-12-29T14:36:50.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "鈴木沙透",
     "title": "投票イベント見守りたい",
     "lastLiveAt": "2026-12-29T14:56:02.901Z",
-    "firstOfflineAt": "2026-12-29T15:11:06.796Z"
+    "endedNotBefore": "2026-12-29T14:56:02.901Z",
+    "endedNotAfter": "2026-12-29T15:11:06.796Z"
   },
   {
     "roomId": "7724735983204027144",
@@ -5195,7 +5198,7 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "投票イベントＦＩＮＡＬ！！見守り",
-    "lastLiveAt": "2026-12-29T15:10:12.484Z"
+    "lastLiveAt": "2026-12-29T15:25:06.603Z"
   },
   {
     "roomId": "7724741629782084404",
@@ -5207,6 +5210,6 @@
     "status": "live",
     "name": "銀河キララ",
     "title": "CASE 37；休み前が一番楽しいよね",
-    "lastLiveAt": "2026-12-29T15:11:10.134Z"
+    "lastLiveAt": "2026-12-29T15:26:02.946Z"
   }
 ]

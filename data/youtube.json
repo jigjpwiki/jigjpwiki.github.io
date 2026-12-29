@@ -1567,7 +1567,7 @@
     "date": "2026-12-28T15:00:05.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/Gxdb10bktAg/mqdefault.jpg?v=6b326661",
+    "thumbnail": "https://i.ytimg.com/vi/Gxdb10bktAg/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/kc8qx6FtYx06iGCCSrpiWKAxzIVVbLeADEuF2JEPwkqv_HCMQpb2jxGhgjLi5EFi9bytVp_o=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Gxdb10bktAg"
   },
@@ -1627,7 +1627,7 @@
     "date": "2026-12-28T15:46:29.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/DadQr6ujZzE/mqdefault.jpg?v=6b328312",
+    "thumbnail": "https://i.ytimg.com/vi/DadQr6ujZzE/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/HS-52_p7fIqMPokM5Wq_16ALyGWaJMB31ChyEb02uLUl-GpABw-FVtvMCQrkLrJ4i1xrmRS4Ug=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=DadQr6ujZzE"
   },
@@ -1752,6 +1752,42 @@
     "url": "https://www.youtube.com/watch?v=Wh3pMCD8w88"
   },
   {
+    "videoId": "MNsXlqvEA_0",
+    "name": "緋雨柚",
+    "youtubeid": "UCrB-SfrqB5ChY8aAT99grXw",
+    "title": "【#雑談】あと三日で2026終わるってマ？【パレデミア学園/緋雨柚】",
+    "date": "2026-12-29T04:01:31.000Z",
+    "status": "archive",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/MNsXlqvEA_0/mqdefault.jpg?v=6b332dd7",
+    "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=MNsXlqvEA_0"
+  },
+  {
+    "videoId": "PZFTp_y9W2A",
+    "name": "緋雨柚",
+    "youtubeid": "UCrB-SfrqB5ChY8aAT99grXw",
+    "title": "【#雑談】あと三日で2026終わるってマ？【パレデミア学園/緋雨柚】",
+    "date": "2026-12-29T05:25:32.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/PZFTp_y9W2A/mqdefault.jpg?v=6b33444c",
+    "channelIcon": "https://yt3.ggpht.com/dPJHngNTeEfD_K0Mus141-We4xIuAhttm2pgEBl3VdGXqWvxGfy5mJfDMDbBmwI6UGc17dXb-g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=PZFTp_y9W2A"
+  },
+  {
+    "videoId": "TEySpcGaTAY",
+    "name": "天透あわ",
+    "youtubeid": "UCXI0W_Os-BCIngpCb1YnOow",
+    "title": "【縦型雑談】初見さん歓迎🍊みかん食べながらのんびりお話していくよ💬🧡【天透あわ/パレデミア学園】",
+    "date": "2026-12-29T06:14:58.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/TEySpcGaTAY/mqdefault.jpg?v=6b334ce4",
+    "channelIcon": "https://yt3.ggpht.com/Me8I_Op8OlIy8Vuj387_Hdi6gnrZ-qiY1yDDt1Q5yKMKA51ISagT76HE01gw8xbLcef0vpsPgoc=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=TEySpcGaTAY"
+  },
+  {
     "videoId": "pFoqqzUGK0o",
     "name": "鬼多見アユム",
     "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
@@ -1786,6 +1822,18 @@
     "thumbnail": "https://i.ytimg.com/vi/G12oCM6F8p4/mqdefault.jpg?v=6b3278f7",
     "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=G12oCM6F8p4"
+  },
+  {
+    "videoId": "Kw7NAhF6-Nc",
+    "name": "常磐カナメ",
+    "youtubeid": "UCbNEgJIF_ADD9e8-q7SoxCg",
+    "title": "【DOPAGAKI FINAL FLASH】ドパガキです。やらせてください。【パレプロ/常磐カナメ】",
+    "date": "2026-12-29T13:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/Kw7NAhF6-Nc/mqdefault.jpg?v=6b334edc",
+    "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=Kw7NAhF6-Nc"
   },
   {
     "videoId": "c9ocC0lGuaM",

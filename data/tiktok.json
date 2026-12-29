@@ -831,11 +831,13 @@
     "title": "ちとねる雑談",
     "date": "2026-12-29T14:02:31.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "url": "https://www.tiktok.com/@neruoudo_wh006",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-29T18:55:02.121Z",
+    "endedNotAfter": "2026-12-29T19:40:25.261Z"
   },
   {
     "name": "藤森ちとせ",
@@ -844,11 +846,13 @@
     "title": "パーティーアニマルズで遊ぶちと☆ねる",
     "date": "2026-12-29T14:02:32.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-29T18:56:02.623Z",
+    "endedNotAfter": "2026-12-29T19:41:20.187Z"
   },
   {
     "name": "鈴木沙透",

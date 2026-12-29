@@ -5158,11 +5158,12 @@
     "firstSeenAt": "2026-12-29T14:10:01.137Z",
     "date": "2026-12-29T14:02:31.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜堂ねる",
     "title": "ちとねる雑談",
     "lastLiveAt": "2026-12-29T18:55:02.121Z",
-    "firstOfflineAt": "2026-12-29T19:40:25.261Z"
+    "endedNotBefore": "2026-12-29T18:55:02.121Z",
+    "endedNotAfter": "2026-12-29T19:40:25.261Z"
   },
   {
     "roomId": "7724726069798636289",
@@ -5171,11 +5172,12 @@
     "firstSeenAt": "2026-12-29T14:11:03.231Z",
     "date": "2026-12-29T14:02:32.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "パーティーアニマルズで遊ぶちと☆ねる",
     "lastLiveAt": "2026-12-29T18:56:02.623Z",
-    "firstOfflineAt": "2026-12-29T19:41:20.187Z"
+    "endedNotBefore": "2026-12-29T18:56:02.623Z",
+    "endedNotAfter": "2026-12-29T19:41:20.187Z"
   },
   {
     "roomId": "7724734913043417908",
@@ -5229,6 +5231,6 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-29T19:39:32.940Z"
+    "lastLiveAt": "2026-12-29T19:54:14.916Z"
   }
 ]

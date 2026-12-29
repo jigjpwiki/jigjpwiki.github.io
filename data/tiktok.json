@@ -1056,11 +1056,13 @@
     "title": "【縦型雑談】3Dオハナ！？とのんびり雑談【パレデミア学園】",
     "date": "2026-12-29T09:03:57.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@aiue_ohana/live",
+    "url": "https://www.tiktok.com/@aiue_ohana",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-29T11:54:50.814Z",
+    "endedNotAfter": "2026-12-29T12:09:59.382Z"
   },
   {
     "name": "亀城ちかり",

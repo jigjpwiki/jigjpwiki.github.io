@@ -5427,7 +5427,7 @@
     "status": "live",
     "name": "無月いお",
     "title": "スパファン忘年会＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-30T19:10:55.934Z"
+    "lastLiveAt": "2026-12-30T19:25:23.452Z"
   },
   {
     "roomId": "7725100214457076481",
@@ -5436,11 +5436,12 @@
     "firstSeenAt": "2026-12-30T14:26:04.019Z",
     "date": "2026-12-30T14:14:26.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "三人でハードコアエンドラ討伐🐲",
     "lastLiveAt": "2026-12-30T18:55:53.496Z",
-    "firstOfflineAt": "2026-12-30T19:11:24.684Z"
+    "endedNotBefore": "2026-12-30T18:55:53.496Z",
+    "endedNotAfter": "2026-12-30T19:11:24.684Z"
   },
   {
     "roomId": "7725113018396969735",
@@ -5480,6 +5481,6 @@
     "status": "live",
     "name": "夕凪万夜",
     "title": "ざっつだーん",
-    "lastLiveAt": "2026-12-30T19:09:49.950Z"
+    "lastLiveAt": "2026-12-30T19:24:15.249Z"
   }
 ]

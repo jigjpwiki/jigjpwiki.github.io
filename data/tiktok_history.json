@@ -5385,7 +5385,7 @@
     "status": "live",
     "name": "猫乃間うと",
     "title": "2026年振り返り",
-    "lastLiveAt": "2026-12-30T14:55:40.732Z"
+    "lastLiveAt": "2026-12-30T15:26:09.514Z"
   },
   {
     "roomId": "7725083515003407111",
@@ -5397,7 +5397,8 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "100均ベストバイ2026！",
-    "lastLiveAt": "2026-12-30T14:55:09.817Z"
+    "lastLiveAt": "2026-12-30T14:55:09.817Z",
+    "firstOfflineAt": "2026-12-30T15:25:38.165Z"
   },
   {
     "roomId": "7725088478060432135",
@@ -5409,7 +5410,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "年納め！！",
-    "lastLiveAt": "2026-12-30T14:56:28.899Z"
+    "lastLiveAt": "2026-12-30T15:27:00.288Z"
   },
   {
     "roomId": "7725091310986251016",
@@ -5421,7 +5422,7 @@
     "status": "live",
     "name": "無月いお",
     "title": "スパファン忘年会＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-30T14:55:29.268Z"
+    "lastLiveAt": "2026-12-30T15:25:58.537Z"
   },
   {
     "roomId": "7725100214457076481",
@@ -5433,6 +5434,30 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "三人でハードコアエンドラ討伐🐲",
-    "lastLiveAt": "2026-12-30T14:56:00.710Z"
+    "lastLiveAt": "2026-12-30T15:26:31.252Z"
+  },
+  {
+    "roomId": "7725113018396969735",
+    "tiktokid": "kirara_ginga",
+    "talentId": "tal-000072",
+    "firstSeenAt": "2026-12-30T15:26:37.519Z",
+    "date": "2026-12-30T15:04:17.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "銀河キララ",
+    "title": "CASE 38:良いお年を〜",
+    "lastLiveAt": "2026-12-30T15:26:37.519Z"
+  },
+  {
+    "roomId": "7725114959968897798",
+    "tiktokid": "aisu._.ruju",
+    "talentId": "tal-000065",
+    "firstSeenAt": "2026-12-30T15:26:15.755Z",
+    "date": "2026-12-30T15:11:37.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "相栖るじゅ",
+    "title": "配信納め！",
+    "lastLiveAt": "2026-12-30T15:26:15.755Z"
   }
 ]

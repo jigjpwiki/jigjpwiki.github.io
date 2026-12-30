@@ -1070,5 +1070,18 @@
     "url": "https://www.tiktok.com/@nekonoma_uto/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7725083515003407111",
+    "title": "100均ベストバイ2026！",
+    "date": "2026-12-30T13:09:56.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

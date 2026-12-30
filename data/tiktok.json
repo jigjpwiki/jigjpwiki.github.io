@@ -966,11 +966,13 @@
     "title": "山を削り切りたいのもり🤔",
     "date": "2026-12-30T04:00:00.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-30T06:25:54.939Z",
+    "endedNotAfter": "2026-12-30T06:41:14.695Z"
   },
   {
     "name": "冬星れんこん",

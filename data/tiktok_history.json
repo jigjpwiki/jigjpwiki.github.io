@@ -5284,11 +5284,12 @@
     "firstSeenAt": "2026-12-30T04:11:02.208Z",
     "date": "2026-12-30T04:00:00.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "山を削り切りたいのもり🤔",
     "lastLiveAt": "2026-12-30T06:25:54.939Z",
-    "firstOfflineAt": "2026-12-30T06:41:14.695Z"
+    "endedNotBefore": "2026-12-30T06:25:54.939Z",
+    "endedNotAfter": "2026-12-30T06:41:14.695Z"
   },
   {
     "roomId": "7724962897960520456",

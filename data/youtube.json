@@ -1864,7 +1864,7 @@
     "date": "2026-12-30T03:58:38.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/OPyAQxVq5NE/mqdefault.jpg?v=6b340d61",
+    "thumbnail": "https://i.ytimg.com/vi/OPyAQxVq5NE/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=OPyAQxVq5NE"
   },
@@ -1934,23 +1934,62 @@
     "youtubeid": "UCbNEgJIF_ADD9e8-q7SoxCg",
     "title": "部屋の片づけに飽きたので図書館を片付けます【司書のお仕事：魔導図書館を片付けろ！】【パレプロ/常磐カナメ】",
     "date": "2026-12-30T07:00:07.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/tET-dq9XXtc/mqdefault.jpg?v=6b34aa29",
     "channelIcon": "https://yt3.ggpht.com/vb_kLF_4hQ7UdEtOnEtL-_pI320ZMQ-lVQ9OV3xMvdTQitHXX1zk0b6GKQ977dawvfoB5Sb8OQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=tET-dq9XXtc"
   },
   {
+    "videoId": "rwzzRyFE94Q",
+    "name": "香鳴ハノン",
+    "youtubeid": "UCay6Y3oEoiC6ZEE2G0UZu_A",
+    "title": "【スーパーマリオワールド】年内ラストプレイ！いけるとこまで！！！【#パレプロ #香鳴ハノン】",
+    "date": "2026-12-30T08:04:00.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/rwzzRyFE94Q/mqdefault.jpg?v=6b34ba2c",
+    "channelIcon": "https://yt3.ggpht.com/qvbeb9E-gYc822fxxzi6Ug5QyjhqZAWbUskHANcwDWP5W8iTsK3LcQJnjS4CVBuFJ6fONsM9F7M=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=rwzzRyFE94Q"
+  },
+  {
+    "videoId": "2U9huhu7IWM",
+    "name": "鬼多見アユム",
+    "youtubeid": "UCnrJK-sb3gSn3kRLkmpmzaw",
+    "title": "【VCR STORY】本日ついに最終日‼【鬼多見アユム🍊👹】",
+    "date": "2026-12-30T08:47:07.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/2U9huhu7IWM/mqdefault.jpg?v=6b34c4c9",
+    "channelIcon": "https://yt3.ggpht.com/MwFtS4Atq-VZX_p-mgdnGa95NMQAnQCz9boYbtkLbNvkbA_kgvqLMOMU3J34uFX1FCrvzyP3_g=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=2U9huhu7IWM"
+  },
+  {
     "videoId": "Pr_dDQTk_pw",
     "name": "藤森ちとせ",
     "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
     "title": "【#minecraft  】きるきるきるっぴの3人でたくさん山削っちゃいましょうね～⛰｜山削り雑談配信💬作業用にも☺ROM歓迎🎉【#vtuber 】#ちとせらいぶ #パレデミア学園",
-    "date": "2026-12-30T09:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-30T08:59:09.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/Pr_dDQTk_pw/mqdefault.jpg?v=6b340eb3",
     "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=Pr_dDQTk_pw"
+  },
+  {
+    "videoId": "8GM98qcGMa4",
+    "name": "桜堂ねる",
+    "youtubeid": "UC0H7dRRqhfOifbYQ2TURdAg",
+    "title": "きるっぴマイクラ？山を消す！",
+    "date": "2026-12-30T09:00:19.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/8GM98qcGMa4/mqdefault.jpg?v=6b34c73f",
+    "channelIcon": "https://yt3.ggpht.com/hBz75E3AEST1Dzv5vOTHAqoJfayd30WIWWQ3ZFLlWMHDsyZ_QD6ZVVUtLTKSizalT3APPtdpFGI=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=8GM98qcGMa4",
+    "descriptionPartnerIds": [
+      "tal-000070"
+    ]
   },
   {
     "videoId": "qTYJL0I8XhQ",
@@ -1963,6 +2002,30 @@
     "thumbnail": "https://i.ytimg.com/vi/qTYJL0I8XhQ/mqdefault.jpg?v=6b33e8f3",
     "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=qTYJL0I8XhQ"
+  },
+  {
+    "videoId": "LCWxGZlBG7Y",
+    "name": "夏渚まはろ",
+    "youtubeid": "UC_a00ml_EVDXSrtY8ZuyqGQ",
+    "title": "【歌枠】もう一度聴きたい曲TOP20！視聴者投票で選ばれた第1位は！？｜くじら隊が選ぶまはろ歌謡祭2026【#夏渚まはろ￤#パレプロ】",
+    "date": "2026-12-30T10:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/LCWxGZlBG7Y/mqdefault.jpg?v=6b34c1e3",
+    "channelIcon": "https://yt3.ggpht.com/iktv-39nC7NDASD1WeXms-DEuHuVqB5RhwTtdDe26w-BCvqf6yq3r_8zBiv2i2CfNXCK0uE8=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=LCWxGZlBG7Y"
+  },
+  {
+    "videoId": "WRrNl20MQvs",
+    "name": "花晴りら",
+    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
+    "title": "【 2026振り返り雑談 】2026年もありがとう！みんなで振り返る忘年会🥂【花晴りら/パレデミア学園 】#れりライブ #新人vtuber",
+    "date": "2026-12-30T12:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/WRrNl20MQvs/mqdefault.jpg?v=6b34c7c0",
+    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=WRrNl20MQvs"
   },
   {
     "videoId": "m1ZI7BJepV8",

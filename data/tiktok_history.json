@@ -5424,11 +5424,12 @@
     "firstSeenAt": "2026-12-30T13:40:26.948Z",
     "date": "2026-12-30T13:40:02.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "無月いお",
     "title": "スパファン忘年会＃寝落ち＃パレデミア学園#低音女子",
     "lastLiveAt": "2026-12-30T19:40:14.842Z",
-    "firstOfflineAt": "2026-12-30T19:55:14.322Z"
+    "endedNotBefore": "2026-12-30T19:40:14.842Z",
+    "endedNotAfter": "2026-12-30T19:55:14.322Z"
   },
   {
     "roomId": "7725100214457076481",
@@ -5482,6 +5483,6 @@
     "status": "live",
     "name": "夕凪万夜",
     "title": "ざっつだーん",
-    "lastLiveAt": "2026-12-30T19:54:09.578Z"
+    "lastLiveAt": "2026-12-30T20:09:12.299Z"
   }
 ]

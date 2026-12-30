@@ -799,11 +799,13 @@
     "title": "100均ベストバイ2026！",
     "date": "2026-12-30T13:09:56.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-30T14:55:09.817Z",
+    "endedNotAfter": "2026-12-30T15:25:38.165Z"
   },
   {
     "name": "香桜あんにん",

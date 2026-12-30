@@ -1009,11 +1009,13 @@
     "title": "3人山を削り切りたいのもり🤔",
     "date": "2026-12-30T09:01:46.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-30T13:25:54.717Z",
+    "endedNotAfter": "2026-12-30T13:40:57.417Z"
   },
   {
     "name": "雛菊のん",

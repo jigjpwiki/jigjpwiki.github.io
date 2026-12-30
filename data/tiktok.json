@@ -1014,5 +1014,18 @@
     "url": "https://www.tiktok.com/@fujinomorichitose/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "雛菊のん",
+    "tiktokid": "hinagiku_non",
+    "roomId": "7725043306237528840",
+    "title": "ぎゃるのすすめ💕",
+    "date": "2026-12-30T10:34:03.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

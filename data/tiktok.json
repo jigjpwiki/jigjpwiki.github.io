@@ -996,11 +996,13 @@
     "title": "きるっぴ？マイクラ山消す",
     "date": "2026-12-30T09:01:37.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "url": "https://www.tiktok.com/@neruoudo_wh006",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-30T10:55:00.865Z",
+    "endedNotAfter": "2026-12-30T13:54:56.744Z"
   },
   {
     "name": "藤森ちとせ",

@@ -5497,7 +5497,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2026-12-30T22:09:55.041Z"
+    "lastLiveAt": "2026-12-30T22:25:01.477Z"
   },
   {
     "roomId": "7725220440758635282",
@@ -5509,6 +5509,18 @@
     "status": "live",
     "name": "花晴りら",
     "title": "2026最後の朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-30T22:10:44.308Z"
+    "lastLiveAt": "2026-12-30T22:25:54.907Z"
+  },
+  {
+    "roomId": "7725222837188758279",
+    "tiktokid": "nekonoma_uto",
+    "talentId": "tal-000062",
+    "firstSeenAt": "2026-12-30T22:25:37.071Z",
+    "date": "2026-12-30T22:11:16.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "猫乃間うと",
+    "title": "おはよう１００人目標",
+    "lastLiveAt": "2026-12-30T22:25:37.071Z"
   }
 ]

@@ -937,5 +937,18 @@
     "url": "https://www.tiktok.com/@nekonoma_uto/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "天堂ライラ",
+    "tiktokid": "tendo_lyra",
+    "roomId": "7725234399910611733",
+    "title": "【#朝活】2026年ラストおはようですよ！",
+    "date": "2026-12-30T22:56:34.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

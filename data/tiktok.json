@@ -958,5 +958,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-29T23:54:31.917Z",
     "endedNotAfter": "2026-12-30T00:09:23.381Z"
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7724941829250239233",
+    "title": "山を削り切りたいのもり🤔",
+    "date": "2026-12-30T04:00:00.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

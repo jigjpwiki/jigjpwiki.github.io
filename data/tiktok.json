@@ -855,11 +855,13 @@
     "title": "CASE 38:良いお年を〜",
     "date": "2026-12-30T15:04:17.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kirara_ginga/live",
+    "url": "https://www.tiktok.com/@kirara_ginga",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-30T15:55:58.838Z",
+    "endedNotAfter": "2026-12-30T16:11:04.259Z"
   },
   {
     "name": "相栖るじゅ",

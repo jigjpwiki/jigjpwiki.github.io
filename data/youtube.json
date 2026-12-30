@@ -1852,7 +1852,7 @@
     "date": "2026-12-30T03:05:41.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/lhBIlK-ZBfY/mqdefault.jpg?v=6b347376",
+    "thumbnail": "https://i.ytimg.com/vi/lhBIlK-ZBfY/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/eW_Hug0M6zFk9QSbAmOUWLMSfzBlCHmes-8yAksvfUNzyLgY6TSsE_eW8ncfE4bHYZXKoTWxmQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=lhBIlK-ZBfY"
   },
@@ -1996,20 +1996,44 @@
     "name": "江波キョウカ",
     "youtubeid": "UChpkyQ3O21OnkcMcgCoNHCg",
     "title": "꒰ঌ 歌枠 ┆ 2026年最後の歌枠！いっぱい歌って歌い納めるぞ～！【 #江波キョウカ / パレプロ 】",
-    "date": "2026-12-30T10:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-30T10:00:29.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/qTYJL0I8XhQ/mqdefault.jpg?v=6b33e8f3",
     "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=qTYJL0I8XhQ"
   },
   {
+    "videoId": "PS1GG4o4RIo",
+    "name": "七海ロナ",
+    "youtubeid": "UCIaZylf5L9MsCMOJX3BdTEg",
+    "title": "キミはボクに夢中ッ‼️🌟『キライのちスキ！』#あのちゃん #vtuber #shorts #踊ってみた #ケロロ軍曹",
+    "date": "2026-12-30T10:00:32.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/PS1GG4o4RIo/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/86cM_4q1A56pIYgdKxh776hM0nropjiZIlmXbfroWHXQ-MjdGGsjLcL5hMDOFL-T2EJHmybT=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=PS1GG4o4RIo"
+  },
+  {
+    "videoId": "a15YtLwG4T0",
+    "name": "なる",
+    "youtubeid": "UCMX0Mn5PTjojdQL8MN1B5Vg",
+    "title": "【歌ってみた】春を告げる #vtuber準備中 #Vtuberなる",
+    "date": "2026-12-30T10:01:15.000Z",
+    "status": "archive",
+    "type": "video",
+    "thumbnail": "https://i.ytimg.com/vi/a15YtLwG4T0/mqdefault.jpg",
+    "channelIcon": "https://yt3.ggpht.com/WpUR8zmDIYc32TI4TaCs4phlED_DjAO1EIivl_xFlgtMIvFtgusJGiYN9-PBeLpTkFlq2oUhm1U=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=a15YtLwG4T0"
+  },
+  {
     "videoId": "LCWxGZlBG7Y",
     "name": "夏渚まはろ",
     "youtubeid": "UC_a00ml_EVDXSrtY8ZuyqGQ",
     "title": "【歌枠】もう一度聴きたい曲TOP20！視聴者投票で選ばれた第1位は！？｜くじら隊が選ぶまはろ歌謡祭2026【#夏渚まはろ￤#パレプロ】",
-    "date": "2026-12-30T10:00:00.000Z",
-    "status": "upcoming",
+    "date": "2026-12-30T10:06:19.000Z",
+    "status": "live",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/LCWxGZlBG7Y/mqdefault.jpg?v=6b34c1e3",
     "channelIcon": "https://yt3.ggpht.com/iktv-39nC7NDASD1WeXms-DEuHuVqB5RhwTtdDe26w-BCvqf6yq3r_8zBiv2i2CfNXCK0uE8=s240-c-k-c0x00ffffff-no-rj",
@@ -2042,6 +2066,18 @@
       "tal-000044",
       "tal-000070"
     ]
+  },
+  {
+    "videoId": "dg9nfYYV4AY",
+    "name": "花晴りら",
+    "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
+    "title": "【 毎日朝活/初見歓迎 】大晦日！今年も1年ありがとう✨おはよう350人目標朝活🔆【 花晴りら / パレデミア学園 】#れりライブ #新人vtuber",
+    "date": "2026-12-30T22:00:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/dg9nfYYV4AY/mqdefault.jpg?v=6b34d10c",
+    "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=dg9nfYYV4AY"
   },
   {
     "videoId": "LxuNJ0tGUWA",

@@ -5368,11 +5368,12 @@
     "firstSeenAt": "2026-12-30T11:40:28.745Z",
     "date": "2026-12-30T11:30:32.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2026-12-30T13:55:00.147Z",
-    "firstOfflineAt": "2026-12-30T14:10:30.730Z"
+    "endedNotBefore": "2026-12-30T13:55:00.147Z",
+    "endedNotAfter": "2026-12-30T14:10:30.730Z"
   },
   {
     "roomId": "7725067100498168594",
@@ -5384,7 +5385,7 @@
     "status": "live",
     "name": "猫乃間うと",
     "title": "2026年振り返り",
-    "lastLiveAt": "2026-12-30T14:11:10.375Z"
+    "lastLiveAt": "2026-12-30T14:25:44.509Z"
   },
   {
     "roomId": "7725083515003407111",
@@ -5396,7 +5397,7 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "100均ベストバイ2026！",
-    "lastLiveAt": "2026-12-30T14:10:38.475Z"
+    "lastLiveAt": "2026-12-30T14:25:13.443Z"
   },
   {
     "roomId": "7725088478060432135",
@@ -5408,7 +5409,7 @@
     "status": "live",
     "name": "香桜あんにん",
     "title": "年納め！！",
-    "lastLiveAt": "2026-12-30T14:12:01.992Z"
+    "lastLiveAt": "2026-12-30T14:26:34.190Z"
   },
   {
     "roomId": "7725091310986251016",
@@ -5420,6 +5421,18 @@
     "status": "live",
     "name": "無月いお",
     "title": "スパファン忘年会＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-30T14:10:58.253Z"
+    "lastLiveAt": "2026-12-30T14:25:32.826Z"
+  },
+  {
+    "roomId": "7725100214457076481",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-30T14:26:04.019Z",
+    "date": "2026-12-30T14:14:26.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "三人でハードコアエンドラ討伐🐲",
+    "lastLiveAt": "2026-12-30T14:26:04.019Z"
   }
 ]

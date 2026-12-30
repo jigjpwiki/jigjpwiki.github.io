@@ -1056,11 +1056,13 @@
     "title": "雑談＆歌枠",
     "date": "2026-12-30T11:30:32.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-30T13:55:00.147Z",
+    "endedNotAfter": "2026-12-30T14:10:30.730Z"
   },
   {
     "name": "猫乃間うと",
@@ -1111,6 +1113,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@62ki_10/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7725100214457076481",
+    "title": "三人でハードコアエンドラ討伐🐲",
+    "date": "2026-12-30T14:14:26.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
     "channelIcon": "",
     "thumbnail": ""
   }

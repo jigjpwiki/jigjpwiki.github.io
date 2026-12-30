@@ -786,11 +786,13 @@
     "title": "2026年振り返り",
     "date": "2026-12-30T12:06:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nekonoma_uto/live",
+    "url": "https://www.tiktok.com/@nekonoma_uto",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-30T16:25:39.944Z",
+    "endedNotAfter": "2026-12-30T16:40:57.198Z"
   },
   {
     "name": "水凪るぅ",
@@ -873,6 +875,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@aisu._.ruju/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "夕凪万夜",
+    "tiktokid": "mayo_yunagi",
+    "roomId": "7725140257037191944",
+    "title": "ざっつだーん",
+    "date": "2026-12-30T16:50:09.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@mayo_yunagi/live",
     "channelIcon": "",
     "thumbnail": ""
   }

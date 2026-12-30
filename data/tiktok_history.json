@@ -5382,11 +5382,12 @@
     "firstSeenAt": "2026-12-30T12:10:37.805Z",
     "date": "2026-12-30T12:06:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "猫乃間うと",
     "title": "2026年振り返り",
     "lastLiveAt": "2026-12-30T16:25:39.944Z",
-    "firstOfflineAt": "2026-12-30T16:40:57.198Z"
+    "endedNotBefore": "2026-12-30T16:25:39.944Z",
+    "endedNotAfter": "2026-12-30T16:40:57.198Z"
   },
   {
     "roomId": "7725083515003407111",
@@ -5426,7 +5427,7 @@
     "status": "live",
     "name": "無月いお",
     "title": "スパファン忘年会＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-30T16:40:46.531Z"
+    "lastLiveAt": "2026-12-30T16:55:27.082Z"
   },
   {
     "roomId": "7725100214457076481",
@@ -5438,7 +5439,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "三人でハードコアエンドラ討伐🐲",
-    "lastLiveAt": "2026-12-30T16:41:18.141Z"
+    "lastLiveAt": "2026-12-30T16:55:59.416Z"
   },
   {
     "roomId": "7725113018396969735",
@@ -5464,6 +5465,18 @@
     "status": "live",
     "name": "相栖るじゅ",
     "title": "配信納め！",
-    "lastLiveAt": "2026-12-30T16:41:03.168Z"
+    "lastLiveAt": "2026-12-30T16:55:45.323Z"
+  },
+  {
+    "roomId": "7725140257037191944",
+    "tiktokid": "mayo_yunagi",
+    "talentId": "tal-000030",
+    "firstSeenAt": "2026-12-30T16:54:16.962Z",
+    "date": "2026-12-30T16:50:09.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "夕凪万夜",
+    "title": "ざっつだーん",
+    "lastLiveAt": "2026-12-30T16:54:16.962Z"
   }
 ]

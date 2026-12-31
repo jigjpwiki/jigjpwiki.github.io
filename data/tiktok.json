@@ -947,9 +947,24 @@
     "title": "【#朝活】2026年ラストおはようですよ！",
     "date": "2026-12-30T22:56:34.000Z",
     "timeBasis": "room_created",
+    "status": "archive",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@tendo_lyra",
+    "channelIcon": "",
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-31T00:09:21.345Z",
+    "endedNotAfter": "2026-12-31T00:24:40.485Z"
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7725258025033075463",
+    "title": "2026年お世話になりました！！",
+    "date": "2026-12-31T00:27:25.000Z",
+    "timeBasis": "room_created",
     "status": "live",
     "type": "stream",
-    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
     "channelIcon": "",
     "thumbnail": ""
   }

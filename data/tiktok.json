@@ -786,11 +786,13 @@
     "title": "Lets Go LIVE!",
     "date": "2026-12-31T12:03:39.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-31T15:09:11.353Z",
+    "endedNotAfter": "2026-12-31T15:54:02.685Z"
   },
   {
     "name": "雛菊のん",
@@ -827,11 +829,13 @@
     "title": "年越ししちゃう雑談配信🎍✨",
     "date": "2026-12-31T14:01:07.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-31T15:11:02.262Z",
+    "endedNotAfter": "2026-12-31T15:55:52.804Z"
   },
   {
     "name": "牡丹雪",
@@ -840,11 +844,13 @@
     "title": "年越しカウントダウン！蕎麦食べつつチル雑談。",
     "date": "2026-12-31T14:09:48.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@botan_setu119/live",
+    "url": "https://www.tiktok.com/@botan_setu119",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-31T15:10:34.276Z",
+    "endedNotAfter": "2026-12-31T15:55:26.694Z"
   },
   {
     "name": "陰山アゲハ",

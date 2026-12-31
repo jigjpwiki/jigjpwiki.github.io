@@ -5648,11 +5648,12 @@
     "firstSeenAt": "2026-12-31T12:09:27.226Z",
     "date": "2026-12-31T12:03:39.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
     "lastLiveAt": "2026-12-31T15:09:11.353Z",
-    "firstOfflineAt": "2026-12-31T15:54:02.685Z"
+    "endedNotBefore": "2026-12-31T15:09:11.353Z",
+    "endedNotAfter": "2026-12-31T15:54:02.685Z"
   },
   {
     "roomId": "7725452163756919570",
@@ -5664,7 +5665,7 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-31T15:56:05.196Z"
+    "lastLiveAt": "2026-12-31T16:11:41.623Z"
   },
   {
     "roomId": "7725460131059698433",
@@ -5687,11 +5688,12 @@
     "firstSeenAt": "2026-12-31T14:11:08.876Z",
     "date": "2026-12-31T14:01:07.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "年越ししちゃう雑談配信🎍✨",
     "lastLiveAt": "2026-12-31T15:11:02.262Z",
-    "firstOfflineAt": "2026-12-31T15:55:52.804Z"
+    "endedNotBefore": "2026-12-31T15:11:02.262Z",
+    "endedNotAfter": "2026-12-31T15:55:52.804Z"
   },
   {
     "roomId": "7725470046252452629",
@@ -5700,11 +5702,12 @@
     "firstSeenAt": "2026-12-31T14:10:39.358Z",
     "date": "2026-12-31T14:09:48.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "牡丹雪",
     "title": "年越しカウントダウン！蕎麦食べつつチル雑談。",
     "lastLiveAt": "2026-12-31T15:10:34.276Z",
-    "firstOfflineAt": "2026-12-31T15:55:26.694Z"
+    "endedNotBefore": "2026-12-31T15:10:34.276Z",
+    "endedNotAfter": "2026-12-31T15:55:26.694Z"
   },
   {
     "roomId": "7725470190422608641",
@@ -5716,7 +5719,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "デカみそかだね",
-    "lastLiveAt": "2026-12-31T15:56:01.666Z"
+    "lastLiveAt": "2026-12-31T16:11:38.249Z"
   },
   {
     "roomId": "7725481773627247368",
@@ -5728,6 +5731,6 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "カウントダウン‼️",
-    "lastLiveAt": "2026-12-31T15:55:04.298Z"
+    "lastLiveAt": "2026-12-31T16:10:40.126Z"
   }
 ]

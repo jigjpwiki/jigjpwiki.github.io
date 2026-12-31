@@ -1041,11 +1041,13 @@
     "title": "【雑談】2026年、最後の配信！",
     "date": "2026-12-31T11:36:49.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@flore_blanka/live",
+    "url": "https://www.tiktok.com/@flore_blanka",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-31T12:23:57.738Z",
+    "endedNotAfter": "2026-12-31T12:38:49.026Z"
   },
   {
     "name": "火狐むい",

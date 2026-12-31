@@ -5746,11 +5746,12 @@
     "firstSeenAt": "2026-12-31T22:10:49.739Z",
     "date": "2026-12-31T22:00:44.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "花晴りら",
     "title": "2026最初の朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "lastLiveAt": "2026-12-31T23:25:49.308Z",
-    "firstOfflineAt": "2026-12-31T23:40:45.385Z"
+    "endedNotBefore": "2026-12-31T23:25:49.308Z",
+    "endedNotAfter": "2026-12-31T23:40:45.385Z"
   },
   {
     "roomId": "7725616069167074068",
@@ -5762,6 +5763,6 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
-    "lastLiveAt": "2026-12-31T23:39:06.974Z"
+    "lastLiveAt": "2026-12-31T23:54:04.842Z"
   }
 ]

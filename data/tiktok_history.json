@@ -5637,7 +5637,8 @@
     "status": "live",
     "name": "火狐むい",
     "title": "良いお年を",
-    "lastLiveAt": "2026-12-31T13:10:19.060Z"
+    "lastLiveAt": "2026-12-31T13:10:19.060Z",
+    "firstOfflineAt": "2026-12-31T13:40:24.834Z"
   },
   {
     "roomId": "7725437608369228545",
@@ -5649,7 +5650,7 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-31T13:09:02.472Z"
+    "lastLiveAt": "2026-12-31T13:39:13.005Z"
   },
   {
     "roomId": "7725452163756919570",
@@ -5661,6 +5662,18 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-31T13:11:08.017Z"
+    "lastLiveAt": "2026-12-31T13:41:09.582Z"
+  },
+  {
+    "roomId": "7725460131059698433",
+    "tiktokid": "fujinomorichitose",
+    "talentId": "tal-000070",
+    "firstSeenAt": "2026-12-31T13:40:58.735Z",
+    "date": "2026-12-31T13:31:01.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "藤森ちとせ",
+    "title": "年越しそば食べちゃいましょうね～",
+    "lastLiveAt": "2026-12-31T13:40:58.735Z"
   }
 ]

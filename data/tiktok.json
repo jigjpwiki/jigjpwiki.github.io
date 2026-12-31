@@ -1059,5 +1059,18 @@
     "url": "https://www.tiktok.com/@kako_mui/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "冬星れんこん",
+    "tiktokid": "huyuboshi.renkon",
+    "roomId": "7725437608369228545",
+    "title": "Lets Go LIVE!",
+    "date": "2026-12-31T12:03:39.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

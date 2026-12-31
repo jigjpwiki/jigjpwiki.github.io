@@ -5623,7 +5623,7 @@
     "status": "live",
     "name": "フローレ・ブランカ",
     "title": "【雑談】2026年、最後の配信！",
-    "lastLiveAt": "2026-12-31T11:53:52.186Z"
+    "lastLiveAt": "2026-12-31T12:09:13.441Z"
   },
   {
     "roomId": "7725435383366028084",
@@ -5635,6 +5635,18 @@
     "status": "live",
     "name": "火狐むい",
     "title": "良いお年を",
-    "lastLiveAt": "2026-12-31T11:55:20.597Z"
+    "lastLiveAt": "2026-12-31T12:10:38.864Z"
+  },
+  {
+    "roomId": "7725437608369228545",
+    "tiktokid": "huyuboshi.renkon",
+    "talentId": "tal-000026",
+    "firstSeenAt": "2026-12-31T12:09:27.226Z",
+    "date": "2026-12-31T12:03:39.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "冬星れんこん",
+    "title": "Lets Go LIVE!",
+    "lastLiveAt": "2026-12-31T12:09:27.226Z"
   }
 ]

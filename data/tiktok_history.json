@@ -5511,7 +5511,8 @@
     "status": "live",
     "name": "花晴りら",
     "title": "2026最後の朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-31T02:56:21.813Z"
+    "lastLiveAt": "2026-12-31T02:56:21.813Z",
+    "firstOfflineAt": "2026-12-31T03:10:57.042Z"
   },
   {
     "roomId": "7725222837188758279",
@@ -5565,6 +5566,18 @@
     "status": "live",
     "name": "天堂ライラ",
     "title": "【#歌枠】2026年ラスト歌枠やってくよ！！",
-    "lastLiveAt": "2026-12-31T02:54:56.815Z"
+    "lastLiveAt": "2026-12-31T03:09:29.944Z"
+  },
+  {
+    "roomId": "7725299093875493639",
+    "tiktokid": "aiue_ohana",
+    "talentId": "tal-000043",
+    "firstSeenAt": "2026-12-31T03:09:50.058Z",
+    "date": "2026-12-31T03:06:51.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "愛上オハナ",
+    "title": "【縦型雑談】2026年も最終日！おつかれさま雑談【パレデミア学園",
+    "lastLiveAt": "2026-12-31T03:09:50.058Z"
   }
 ]

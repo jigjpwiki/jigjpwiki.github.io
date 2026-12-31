@@ -1822,7 +1822,7 @@
     "youtubeid": "UCqcnlq8uJqnGml6hcIrMCZw",
     "title": "【 毎日朝活/初見歓迎 】大晦日！今年も1年ありがとう✨おはよう350人目標朝活🔆【 花晴りら / パレデミア学園 】#れりライブ #新人vtuber",
     "date": "2026-12-30T22:00:03.000Z",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
     "thumbnail": "https://i.ytimg.com/vi/dg9nfYYV4AY/mqdefault.jpg?v=6b34d10c",
     "channelIcon": "https://yt3.ggpht.com/CH5JMWVQZ_RtloaXoj6W-yXjo9x8UxXSBG_vMyDnfk7M2QTOApVE1zOesu_aDrSAqvDbGrUyxs0=s240-c-k-c0x00ffffff-no-rj",
@@ -1913,6 +1913,18 @@
     "url": "https://www.youtube.com/watch?v=jbuxFYcfIhM"
   },
   {
+    "videoId": "M6acsbZG1Xo",
+    "name": "黄金つむぎ",
+    "youtubeid": "UCCqDErkWNs8yWjKS7zHYZBA",
+    "title": "【大晦日ボッチへ捧ぐ】年内ラスト！わいわい雑談",
+    "date": "2026-12-31T03:03:31.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/M6acsbZG1Xo/mqdefault.jpg?v=6b35c57e",
+    "channelIcon": "https://yt3.ggpht.com/lTdispopc8pOEncTx9kn4np7w6VU3-cPBCzBs9ZGkfC2n57SHCgY9XyqR_Gs6cpBD7aqpYPGdHE=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=M6acsbZG1Xo"
+  },
+  {
     "videoId": "LxuNJ0tGUWA",
     "name": "愛上オハナ",
     "youtubeid": "UCwxQdxFJW67WGv-s5_z030w",
@@ -1923,6 +1935,30 @@
     "thumbnail": "https://i.ytimg.com/vi/LxuNJ0tGUWA/mqdefault.jpg?v=6b31df43",
     "channelIcon": "https://yt3.ggpht.com/neZ2Mw2PcuimtH172AaHAlm5eKk_O17aEJ8aMGhme708zPqxyZB6QhS89qzSt30uXnGLLbgdliw=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=LxuNJ0tGUWA"
+  },
+  {
+    "videoId": "Wm7-iU1i_LQ",
+    "name": "無月いお",
+    "youtubeid": "UC2X_mAVGw8e3N9JQZZDVBfQ",
+    "title": "2026最後の雑談《#パレデミア学園》#雑談#新人VTuber#vtuber#縦型Live#初見さん大歓迎#低音女子",
+    "date": "2026-12-31T03:12:36.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/Wm7-iU1i_LQ/mqdefault.jpg?v=6b35c78e",
+    "channelIcon": "https://yt3.ggpht.com/Z7PlAWhweuycNXNXoQ6etyDTkduySM-Kqy8kQW-AD19JuRdxT3HSdIxogPw3GPD5NHw_vZlf=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=Wm7-iU1i_LQ"
+  },
+  {
+    "videoId": "2cNG-KEInHA",
+    "name": "夕凪万夜",
+    "youtubeid": "UCJLYktDEOak1rSOGRVRKlLQ",
+    "title": "【#マイクラ/初見さん◎ 】2026年大晦日だし、エンドラで〆ようか【パレデミア学園/夕凪万夜】",
+    "date": "2026-12-31T04:30:00.000Z",
+    "status": "upcoming",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/2cNG-KEInHA/mqdefault.jpg?v=6b35d109",
+    "channelIcon": "https://yt3.ggpht.com/pK9UX6scblRGuvFWEpaABpG_PujpclMwfuBsdfByEuG5SyCZIyfRCHr9nY7Z1JL6olzXSDL8=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=2cNG-KEInHA"
   },
   {
     "videoId": "baroQQVOtJc",

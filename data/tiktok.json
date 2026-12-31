@@ -981,11 +981,13 @@
     "title": "【#歌枠】2026年ラスト歌枠やってくよ！！",
     "date": "2026-12-31T02:13:02.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "url": "https://www.tiktok.com/@tendo_lyra",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-31T04:09:19.916Z",
+    "endedNotAfter": "2026-12-31T04:24:49.591Z"
   },
   {
     "name": "愛上オハナ",

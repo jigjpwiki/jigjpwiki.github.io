@@ -5606,10 +5606,11 @@
     "firstSeenAt": "2026-12-31T09:40:19.229Z",
     "date": "2026-12-31T09:30:40.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2026-12-31T10:24:57.166Z",
-    "firstOfflineAt": "2026-12-31T10:39:55.979Z"
+    "endedNotBefore": "2026-12-31T10:24:57.166Z",
+    "endedNotAfter": "2026-12-31T10:39:55.979Z"
   }
 ]

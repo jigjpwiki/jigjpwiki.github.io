@@ -5612,5 +5612,17 @@
     "lastLiveAt": "2026-12-31T10:24:57.166Z",
     "endedNotBefore": "2026-12-31T10:24:57.166Z",
     "endedNotAfter": "2026-12-31T10:39:55.979Z"
+  },
+  {
+    "roomId": "7725430484704004885",
+    "tiktokid": "flore_blanka",
+    "talentId": "tal-000021",
+    "firstSeenAt": "2026-12-31T11:38:47.469Z",
+    "date": "2026-12-31T11:36:49.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "フローレ・ブランカ",
+    "title": "【雑談】2026年、最後の配信！",
+    "lastLiveAt": "2026-12-31T11:38:47.469Z"
   }
 ]

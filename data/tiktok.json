@@ -1033,5 +1033,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-31T10:24:57.166Z",
     "endedNotAfter": "2026-12-31T10:39:55.979Z"
+  },
+  {
+    "name": "フローレ・ブランカ",
+    "tiktokid": "flore_blanka",
+    "roomId": "7725430484704004885",
+    "title": "【雑談】2026年、最後の配信！",
+    "date": "2026-12-31T11:36:49.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@flore_blanka/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

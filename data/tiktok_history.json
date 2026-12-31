@@ -5578,11 +5578,12 @@
     "firstSeenAt": "2026-12-31T03:09:50.058Z",
     "date": "2026-12-31T03:06:51.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "愛上オハナ",
     "title": "【縦型雑談】2026年も最終日！おつかれさま雑談【パレデミア学園",
     "lastLiveAt": "2026-12-31T04:25:09.588Z",
-    "firstOfflineAt": "2026-12-31T04:54:38.677Z"
+    "endedNotBefore": "2026-12-31T04:25:09.588Z",
+    "endedNotAfter": "2026-12-31T04:54:38.677Z"
   },
   {
     "roomId": "7725300381957540615",
@@ -5594,6 +5595,7 @@
     "status": "live",
     "name": "無月いお",
     "title": "年末最後＃寝落ち＃パレデミア学園#低音女子",
-    "lastLiveAt": "2026-12-31T04:55:20.125Z"
+    "lastLiveAt": "2026-12-31T04:55:20.125Z",
+    "firstOfflineAt": "2026-12-31T05:10:23.898Z"
   }
 ]

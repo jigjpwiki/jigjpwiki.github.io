@@ -5637,7 +5637,7 @@
     "status": "live",
     "name": "火狐むい",
     "title": "良いお年を",
-    "lastLiveAt": "2026-12-31T12:55:19.961Z"
+    "lastLiveAt": "2026-12-31T13:10:19.060Z"
   },
   {
     "roomId": "7725437608369228545",
@@ -5649,6 +5649,18 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-31T12:54:01.696Z"
+    "lastLiveAt": "2026-12-31T13:09:02.472Z"
+  },
+  {
+    "roomId": "7725452163756919570",
+    "tiktokid": "hinagiku_non",
+    "talentId": "tal-000074",
+    "firstSeenAt": "2026-12-31T13:11:08.017Z",
+    "date": "2026-12-31T13:00:21.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "雛菊のん",
+    "title": "ぎゃるのすすめ💕",
+    "lastLiveAt": "2026-12-31T13:11:08.017Z"
   }
 ]

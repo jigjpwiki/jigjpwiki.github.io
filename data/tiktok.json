@@ -1074,5 +1074,18 @@
     "url": "https://www.tiktok.com/@huyuboshi.renkon/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "雛菊のん",
+    "tiktokid": "hinagiku_non",
+    "roomId": "7725452163756919570",
+    "title": "ぎゃるのすすめ💕",
+    "date": "2026-12-31T13:00:21.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

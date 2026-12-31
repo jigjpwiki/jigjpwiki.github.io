@@ -801,11 +801,13 @@
     "title": "ぎゃるのすすめ💕",
     "date": "2026-12-31T13:00:21.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hinagiku_non/live",
+    "url": "https://www.tiktok.com/@hinagiku_non",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-31T16:11:41.623Z",
+    "endedNotAfter": "2026-12-31T16:26:06.952Z"
   },
   {
     "name": "藤森ちとせ",
@@ -872,10 +874,12 @@
     "title": "カウントダウン‼️",
     "date": "2026-12-31T14:55:09.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-31T16:10:40.126Z",
+    "endedNotAfter": "2026-12-31T16:25:04.469Z"
   }
 ]

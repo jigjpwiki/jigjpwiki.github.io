@@ -5662,11 +5662,12 @@
     "firstSeenAt": "2026-12-31T13:11:08.017Z",
     "date": "2026-12-31T13:00:21.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
     "lastLiveAt": "2026-12-31T16:11:41.623Z",
-    "firstOfflineAt": "2026-12-31T16:26:06.952Z"
+    "endedNotBefore": "2026-12-31T16:11:41.623Z",
+    "endedNotAfter": "2026-12-31T16:26:06.952Z"
   },
   {
     "roomId": "7725460131059698433",
@@ -5720,7 +5721,7 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "デカみそかだね",
-    "lastLiveAt": "2026-12-31T16:26:04.322Z"
+    "lastLiveAt": "2026-12-31T16:41:05.411Z"
   },
   {
     "roomId": "7725481773627247368",
@@ -5729,10 +5730,11 @@
     "firstSeenAt": "2026-12-31T14:55:12.047Z",
     "date": "2026-12-31T14:55:09.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "水凪るぅ",
     "title": "カウントダウン‼️",
     "lastLiveAt": "2026-12-31T16:10:40.126Z",
-    "firstOfflineAt": "2026-12-31T16:25:04.469Z"
+    "endedNotBefore": "2026-12-31T16:10:40.126Z",
+    "endedNotAfter": "2026-12-31T16:25:04.469Z"
   }
 ]

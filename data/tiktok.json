@@ -934,11 +934,13 @@
     "title": "おはよう１００人目標",
     "date": "2026-12-30T22:11:16.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@nekonoma_uto/live",
+    "url": "https://www.tiktok.com/@nekonoma_uto",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-31T00:25:51.816Z",
+    "endedNotAfter": "2026-12-31T00:40:31.591Z"
   },
   {
     "name": "天堂ライラ",

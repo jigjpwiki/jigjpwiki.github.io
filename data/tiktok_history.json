@@ -5511,7 +5511,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "2026最後の朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-31T01:41:15.795Z"
+    "lastLiveAt": "2026-12-31T02:10:52.877Z"
   },
   {
     "roomId": "7725222837188758279",
@@ -5548,10 +5548,11 @@
     "firstSeenAt": "2026-12-31T00:40:01.938Z",
     "date": "2026-12-31T00:27:25.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "水凪るぅ",
     "title": "2026年お世話になりました！！",
     "lastLiveAt": "2026-12-31T01:25:11.816Z",
-    "firstOfflineAt": "2026-12-31T01:40:28.113Z"
+    "endedNotBefore": "2026-12-31T01:25:11.816Z",
+    "endedNotAfter": "2026-12-31T01:40:28.113Z"
   }
 ]

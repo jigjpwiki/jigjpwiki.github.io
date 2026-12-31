@@ -5718,11 +5718,12 @@
     "firstSeenAt": "2026-12-31T14:11:17.767Z",
     "date": "2026-12-31T14:10:06.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "陰山アゲハ",
     "title": "デカみそかだね",
     "lastLiveAt": "2026-12-31T17:11:05.894Z",
-    "firstOfflineAt": "2026-12-31T17:25:59.432Z"
+    "endedNotBefore": "2026-12-31T17:11:05.894Z",
+    "endedNotAfter": "2026-12-31T17:25:59.432Z"
   },
   {
     "roomId": "7725481773627247368",

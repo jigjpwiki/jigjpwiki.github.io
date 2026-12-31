@@ -921,11 +921,13 @@
     "title": "2026最後の朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "date": "2026-12-30T22:01:08.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "url": "https://www.tiktok.com/@hanaharelila",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-31T02:56:21.813Z",
+    "endedNotAfter": "2026-12-31T03:10:57.042Z"
   },
   {
     "name": "猫乃間うと",
@@ -995,6 +997,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@aiue_ohana/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "無月いお",
+    "tiktokid": "62ki_10",
+    "roomId": "7725300381957540615",
+    "title": "年末最後＃寝落ち＃パレデミア学園#低音女子",
+    "date": "2026-12-31T03:11:37.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@62ki_10/live",
     "channelIcon": "",
     "thumbnail": ""
   }

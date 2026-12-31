@@ -5749,6 +5749,19 @@
     "status": "live",
     "name": "花晴りら",
     "title": "2026最初の朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-31T23:25:49.308Z"
+    "lastLiveAt": "2026-12-31T23:25:49.308Z",
+    "firstOfflineAt": "2026-12-31T23:40:45.385Z"
+  },
+  {
+    "roomId": "7725616069167074068",
+    "tiktokid": "satoridoushita",
+    "talentId": "tal-000028",
+    "firstSeenAt": "2026-12-31T23:39:06.974Z",
+    "date": "2026-12-31T23:37:03.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "堂下さとり",
+    "title": "事務所投票イベント！",
+    "lastLiveAt": "2026-12-31T23:39:06.974Z"
   }
 ]

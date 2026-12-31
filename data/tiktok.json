@@ -896,5 +896,18 @@
     "url": "https://www.tiktok.com/@hanaharelila/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "堂下さとり",
+    "tiktokid": "satoridoushita",
+    "roomId": "7725616069167074068",
+    "title": "事務所投票イベント！",
+    "date": "2026-12-31T23:37:03.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

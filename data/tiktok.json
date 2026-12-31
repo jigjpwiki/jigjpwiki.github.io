@@ -1056,11 +1056,13 @@
     "title": "良いお年を",
     "date": "2026-12-31T11:55:04.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kako_mui/live",
+    "url": "https://www.tiktok.com/@kako_mui",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2026-12-31T13:10:19.060Z",
+    "endedNotAfter": "2026-12-31T13:40:24.834Z"
   },
   {
     "name": "冬星れんこん",

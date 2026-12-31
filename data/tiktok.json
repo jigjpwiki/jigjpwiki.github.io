@@ -971,5 +971,18 @@
     "thumbnail": "",
     "endedNotBefore": "2026-12-31T01:25:11.816Z",
     "endedNotAfter": "2026-12-31T01:40:28.113Z"
+  },
+  {
+    "name": "天堂ライラ",
+    "tiktokid": "tendo_lyra",
+    "roomId": "7725285218164230964",
+    "title": "【#歌枠】2026年ラスト歌枠やってくよ！！",
+    "date": "2026-12-31T02:13:02.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

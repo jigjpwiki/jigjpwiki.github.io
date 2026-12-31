@@ -5511,7 +5511,7 @@
     "status": "live",
     "name": "花晴りら",
     "title": "2026最後の朝活！【パレデミア学園】#雑談 #新人Vtuber",
-    "lastLiveAt": "2026-12-31T02:10:52.877Z"
+    "lastLiveAt": "2026-12-31T02:25:59.014Z"
   },
   {
     "roomId": "7725222837188758279",
@@ -5554,5 +5554,17 @@
     "lastLiveAt": "2026-12-31T01:25:11.816Z",
     "endedNotBefore": "2026-12-31T01:25:11.816Z",
     "endedNotAfter": "2026-12-31T01:40:28.113Z"
+  },
+  {
+    "roomId": "7725285218164230964",
+    "tiktokid": "tendo_lyra",
+    "talentId": "tal-000034",
+    "firstSeenAt": "2026-12-31T02:24:27.830Z",
+    "date": "2026-12-31T02:13:02.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "天堂ライラ",
+    "title": "【#歌枠】2026年ラスト歌枠やってくよ！！",
+    "lastLiveAt": "2026-12-31T02:24:27.830Z"
   }
 ]

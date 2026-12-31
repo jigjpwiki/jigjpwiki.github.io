@@ -5592,10 +5592,11 @@
     "firstSeenAt": "2026-12-31T03:25:25.750Z",
     "date": "2026-12-31T03:11:37.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "無月いお",
     "title": "年末最後＃寝落ち＃パレデミア学園#低音女子",
     "lastLiveAt": "2026-12-31T04:55:20.125Z",
-    "firstOfflineAt": "2026-12-31T05:10:23.898Z"
+    "endedNotBefore": "2026-12-31T04:55:20.125Z",
+    "endedNotAfter": "2026-12-31T05:10:23.898Z"
   }
 ]

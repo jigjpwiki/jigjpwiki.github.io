@@ -1143,5 +1143,18 @@
     "url": "https://www.tiktok.com/@kageyama_ageha3/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "水凪るぅ",
+    "tiktokid": "minagi_ruu",
+    "roomId": "7725481773627247368",
+    "title": "TikTok LIVE",
+    "date": "2026-12-31T14:55:09.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

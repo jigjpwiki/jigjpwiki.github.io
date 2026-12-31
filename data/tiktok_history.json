@@ -5651,7 +5651,7 @@
     "status": "live",
     "name": "冬星れんこん",
     "title": "Lets Go LIVE!",
-    "lastLiveAt": "2026-12-31T14:39:28.196Z"
+    "lastLiveAt": "2026-12-31T14:54:07.003Z"
   },
   {
     "roomId": "7725452163756919570",
@@ -5663,7 +5663,7 @@
     "status": "live",
     "name": "雛菊のん",
     "title": "ぎゃるのすすめ💕",
-    "lastLiveAt": "2026-12-31T14:41:36.958Z"
+    "lastLiveAt": "2026-12-31T14:56:21.466Z"
   },
   {
     "roomId": "7725460131059698433",
@@ -5689,7 +5689,7 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "年越ししちゃう雑談配信🎍✨",
-    "lastLiveAt": "2026-12-31T14:41:24.273Z"
+    "lastLiveAt": "2026-12-31T14:56:07.067Z"
   },
   {
     "roomId": "7725470046252452629",
@@ -5701,7 +5701,7 @@
     "status": "live",
     "name": "牡丹雪",
     "title": "年越しカウントダウン！蕎麦食べつつチル雑談。",
-    "lastLiveAt": "2026-12-31T14:40:54.409Z"
+    "lastLiveAt": "2026-12-31T14:55:36.929Z"
   },
   {
     "roomId": "7725470190422608641",
@@ -5713,6 +5713,18 @@
     "status": "live",
     "name": "陰山アゲハ",
     "title": "デカみそかだね",
-    "lastLiveAt": "2026-12-31T14:41:33.052Z"
+    "lastLiveAt": "2026-12-31T14:56:17.305Z"
+  },
+  {
+    "roomId": "7725481773627247368",
+    "tiktokid": "minagi_ruu",
+    "talentId": "tal-000051",
+    "firstSeenAt": "2026-12-31T14:55:12.047Z",
+    "date": "2026-12-31T14:55:09.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "水凪るぅ",
+    "title": "TikTok LIVE",
+    "lastLiveAt": "2026-12-31T14:55:12.047Z"
   }
 ]

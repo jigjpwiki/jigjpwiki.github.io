@@ -1025,5 +1025,18 @@
     "url": "https://www.tiktok.com/@satoridoushita/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "火狐むい",
+    "tiktokid": "kako_mui",
+    "roomId": "7725851276475714311",
+    "title": "あけおめ",
+    "date": "2027-01-01T14:49:14.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@kako_mui/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

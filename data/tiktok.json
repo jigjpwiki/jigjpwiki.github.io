@@ -666,11 +666,13 @@
     "title": "あけましておめでとう！",
     "date": "2027-01-01T12:59:07.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "url": "https://www.tiktok.com/@minagi_ruu",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-01T15:25:05.633Z",
+    "endedNotAfter": "2027-01-01T15:40:26.657Z"
   },
   {
     "name": "桜堂ねる",

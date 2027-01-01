@@ -5830,11 +5830,12 @@
     "firstSeenAt": "2027-01-01T13:10:39.212Z",
     "date": "2027-01-01T12:59:07.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "水凪るぅ",
     "title": "あけましておめでとう！",
     "lastLiveAt": "2027-01-01T15:25:05.633Z",
-    "firstOfflineAt": "2027-01-01T15:40:26.657Z"
+    "endedNotBefore": "2027-01-01T15:25:05.633Z",
+    "endedNotAfter": "2027-01-01T15:40:26.657Z"
   },
   {
     "roomId": "7725839125739457332",
@@ -5888,7 +5889,7 @@
     "status": "live",
     "name": "火狐むい",
     "title": "あけおめ",
-    "lastLiveAt": "2027-01-01T15:40:40.456Z"
+    "lastLiveAt": "2027-01-01T15:55:15.407Z"
   },
   {
     "roomId": "7725859163498138389",
@@ -5900,6 +5901,6 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
-    "lastLiveAt": "2027-01-01T15:39:33.668Z"
+    "lastLiveAt": "2027-01-01T15:54:07.392Z"
   }
 ]

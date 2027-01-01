@@ -679,11 +679,13 @@
     "title": "ちとねる雑談新年のごあいさつ",
     "date": "2027-01-01T14:01:52.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "url": "https://www.tiktok.com/@neruoudo_wh006",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-01T14:55:03.444Z",
+    "endedNotAfter": "2027-01-01T15:24:57.029Z"
   },
   {
     "name": "藤森ちとせ",
@@ -692,11 +694,13 @@
     "title": "TikTok LIVE",
     "date": "2027-01-01T14:02:40.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-01T14:56:03.933Z",
+    "endedNotAfter": "2027-01-01T15:25:56.475Z"
   },
   {
     "name": "堂下さとり",

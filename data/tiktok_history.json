@@ -5802,10 +5802,23 @@
     "firstSeenAt": "2027-01-01T10:09:18.117Z",
     "date": "2027-01-01T10:05:46.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
     "lastLiveAt": "2027-01-01T10:54:27.164Z",
-    "firstOfflineAt": "2027-01-01T11:24:10.934Z"
+    "endedNotBefore": "2027-01-01T10:54:27.164Z",
+    "endedNotAfter": "2027-01-01T11:24:10.934Z"
+  },
+  {
+    "roomId": "7725800576839093044",
+    "tiktokid": "unaunasakura",
+    "talentId": "tal-000049",
+    "firstSeenAt": "2027-01-01T11:39:56.432Z",
+    "date": "2027-01-01T11:32:22.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜庭羽奈",
+    "title": "雑談＆歌枠",
+    "lastLiveAt": "2027-01-01T11:39:56.432Z"
   }
 ]

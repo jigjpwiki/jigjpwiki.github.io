@@ -951,9 +951,24 @@
     "title": "事務所投票イベント！",
     "date": "2027-01-01T10:05:46.000Z",
     "timeBasis": "room_created",
+    "status": "archive",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@satoridoushita",
+    "channelIcon": "",
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-01T10:54:27.164Z",
+    "endedNotAfter": "2027-01-01T11:24:10.934Z"
+  },
+  {
+    "name": "桜庭羽奈",
+    "tiktokid": "unaunasakura",
+    "roomId": "7725800576839093044",
+    "title": "雑談＆歌枠",
+    "date": "2027-01-01T11:32:22.000Z",
+    "timeBasis": "room_created",
     "status": "live",
     "type": "stream",
-    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "url": "https://www.tiktok.com/@unaunasakura/live",
     "channelIcon": "",
     "thumbnail": ""
   }

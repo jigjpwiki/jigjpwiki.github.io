@@ -5833,7 +5833,7 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "あけましておめでとう！",
-    "lastLiveAt": "2027-01-01T14:55:13.036Z"
+    "lastLiveAt": "2027-01-01T15:25:05.633Z"
   },
   {
     "roomId": "7725839125739457332",
@@ -5845,7 +5845,8 @@
     "status": "live",
     "name": "桜堂ねる",
     "title": "ちとねる雑談新年のごあいさつ",
-    "lastLiveAt": "2027-01-01T14:55:03.444Z"
+    "lastLiveAt": "2027-01-01T14:55:03.444Z",
+    "firstOfflineAt": "2027-01-01T15:24:57.029Z"
   },
   {
     "roomId": "7725839328165169926",
@@ -5857,7 +5858,8 @@
     "status": "live",
     "name": "藤森ちとせ",
     "title": "TikTok LIVE",
-    "lastLiveAt": "2027-01-01T14:56:03.933Z"
+    "lastLiveAt": "2027-01-01T14:56:03.933Z",
+    "firstOfflineAt": "2027-01-01T15:25:56.475Z"
   },
   {
     "roomId": "7725840880942844692",
@@ -5866,10 +5868,12 @@
     "firstSeenAt": "2027-01-01T14:09:13.250Z",
     "date": "2027-01-01T14:09:04.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
-    "lastLiveAt": "2027-01-01T14:54:15.900Z"
+    "lastLiveAt": "2027-01-01T14:54:15.900Z",
+    "endedNotBefore": "2027-01-01T14:54:15.900Z",
+    "endedNotAfter": "2027-01-01T15:24:11.849Z"
   },
   {
     "roomId": "7725851276475714311",
@@ -5881,6 +5885,18 @@
     "status": "live",
     "name": "火狐むい",
     "title": "あけおめ",
-    "lastLiveAt": "2027-01-01T14:55:27.461Z"
+    "lastLiveAt": "2027-01-01T15:25:20.296Z"
+  },
+  {
+    "roomId": "7725859163498138389",
+    "tiktokid": "satoridoushita",
+    "talentId": "tal-000028",
+    "firstSeenAt": "2027-01-01T15:24:11.849Z",
+    "date": "2027-01-01T15:20:08.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "堂下さとり",
+    "title": "事務所投票イベント！",
+    "lastLiveAt": "2027-01-01T15:24:11.849Z"
   }
 ]

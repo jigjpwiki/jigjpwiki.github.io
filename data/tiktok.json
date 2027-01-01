@@ -966,11 +966,13 @@
     "title": "雑談＆歌枠",
     "date": "2027-01-01T11:32:22.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-01T13:24:55.900Z",
+    "endedNotAfter": "2027-01-01T13:40:09.806Z"
   },
   {
     "name": "水凪るぅ",

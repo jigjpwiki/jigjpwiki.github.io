@@ -921,11 +921,13 @@
     "title": "雑談＆歌枠",
     "date": "2027-01-01T03:01:29.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-01T10:25:05.149Z",
+    "endedNotAfter": "2027-01-01T10:39:54.423Z"
   },
   {
     "name": "夕凪万夜",

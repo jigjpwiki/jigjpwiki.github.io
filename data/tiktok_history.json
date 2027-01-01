@@ -5774,11 +5774,12 @@
     "firstSeenAt": "2027-01-01T03:09:57.778Z",
     "date": "2027-01-01T03:01:29.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
     "lastLiveAt": "2027-01-01T10:25:05.149Z",
-    "firstOfflineAt": "2027-01-01T10:39:54.423Z"
+    "endedNotBefore": "2027-01-01T10:25:05.149Z",
+    "endedNotAfter": "2027-01-01T10:39:54.423Z"
   },
   {
     "roomId": "7725725924981394183",
@@ -5804,6 +5805,6 @@
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
-    "lastLiveAt": "2027-01-01T10:39:06.137Z"
+    "lastLiveAt": "2027-01-01T10:54:27.164Z"
   }
 ]

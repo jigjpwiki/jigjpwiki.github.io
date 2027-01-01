@@ -1956,7 +1956,7 @@
     "date": "2027-01-01T03:01:02.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/EZZ9UL_zRK0/mqdefault.jpg?v=6b371193",
+    "thumbnail": "https://i.ytimg.com/vi/EZZ9UL_zRK0/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=EZZ9UL_zRK0"
   },
@@ -2067,6 +2067,18 @@
     "thumbnail": "https://i.ytimg.com/vi/kFpUXPdn0LQ/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/lTdispopc8pOEncTx9kn4np7w6VU3-cPBCzBs9ZGkfC2n57SHCgY9XyqR_Gs6cpBD7aqpYPGdHE=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=kFpUXPdn0LQ"
+  },
+  {
+    "videoId": "yTG7r4gtW8o",
+    "name": "桜庭羽奈",
+    "youtubeid": "UCPgg_A08ksSYP-VivJGniRw",
+    "title": "【初見さん20人耐久！】元旦は何をしていた？教えて！初見さん大歓迎！💛【新人VTuberの雑談／歌枠】🐻",
+    "date": "2027-01-01T11:32:11.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/yTG7r4gtW8o/mqdefault.jpg?v=6b378e2c",
+    "channelIcon": "https://yt3.ggpht.com/Iqa8kv9Rtxo6WwJDofayPUFNXpzczylLfnLo7PZFqtgBos31fl5FH1bEldVwBn04oSSbmN8D=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=yTG7r4gtW8o"
   },
   {
     "videoId": "4YYbw-9PAXw",

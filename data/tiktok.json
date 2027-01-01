@@ -906,10 +906,12 @@
     "title": "事務所投票イベント！",
     "date": "2026-12-31T23:37:03.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "url": "https://www.tiktok.com/@satoridoushita",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-01T00:54:08.602Z",
+    "endedNotAfter": "2027-01-01T01:09:10.121Z"
   }
 ]

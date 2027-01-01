@@ -5760,10 +5760,11 @@
     "firstSeenAt": "2026-12-31T23:39:06.974Z",
     "date": "2026-12-31T23:37:03.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
     "lastLiveAt": "2027-01-01T00:54:08.602Z",
-    "firstOfflineAt": "2027-01-01T01:09:10.121Z"
+    "endedNotBefore": "2027-01-01T00:54:08.602Z",
+    "endedNotAfter": "2027-01-01T01:09:10.121Z"
   }
 ]

@@ -5777,7 +5777,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2027-01-01T08:54:55.463Z"
+    "lastLiveAt": "2027-01-01T09:09:58.985Z"
   },
   {
     "roomId": "7725725924981394183",
@@ -5786,10 +5786,11 @@
     "firstSeenAt": "2027-01-01T06:54:45.578Z",
     "date": "2027-01-01T06:42:58.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "夕凪万夜",
     "title": "すごろく",
     "lastLiveAt": "2027-01-01T08:39:15.478Z",
-    "firstOfflineAt": "2027-01-01T08:54:12.678Z"
+    "endedNotBefore": "2027-01-01T08:39:15.478Z",
+    "endedNotAfter": "2027-01-01T08:54:12.678Z"
   }
 ]

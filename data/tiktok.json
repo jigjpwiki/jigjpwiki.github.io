@@ -934,10 +934,12 @@
     "title": "すごろく",
     "date": "2027-01-01T06:42:58.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@mayo_yunagi/live",
+    "url": "https://www.tiktok.com/@mayo_yunagi",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-01T08:39:15.478Z",
+    "endedNotAfter": "2027-01-01T08:54:12.678Z"
   }
 ]

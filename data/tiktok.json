@@ -771,11 +771,13 @@
     "title": "雑談＆歌枠",
     "date": "2027-01-01T21:31:18.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-01T22:24:54.015Z",
+    "endedNotAfter": "2027-01-01T22:40:02.340Z"
   },
   {
     "name": "花晴りら",
@@ -787,6 +789,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@hanaharelila/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "天堂ライラ",
+    "tiktokid": "tendo_lyra",
+    "roomId": "7725975462015453972",
+    "title": "【#朝活】2027年初朝活おはようしにきて～",
+    "date": "2027-01-01T22:52:02.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@tendo_lyra/live",
     "channelIcon": "",
     "thumbnail": ""
   }

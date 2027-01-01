@@ -926,5 +926,18 @@
     "url": "https://www.tiktok.com/@unaunasakura/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "夕凪万夜",
+    "tiktokid": "mayo_yunagi",
+    "roomId": "7725725924981394183",
+    "title": "すごろく",
+    "date": "2027-01-01T06:42:58.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@mayo_yunagi/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

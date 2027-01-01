@@ -5886,11 +5886,12 @@
     "firstSeenAt": "2027-01-01T14:55:27.461Z",
     "date": "2027-01-01T14:49:14.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "火狐むい",
     "title": "あけおめ",
     "lastLiveAt": "2027-01-01T15:55:15.407Z",
-    "firstOfflineAt": "2027-01-01T16:10:16.299Z"
+    "endedNotBefore": "2027-01-01T15:55:15.407Z",
+    "endedNotAfter": "2027-01-01T16:10:16.299Z"
   },
   {
     "roomId": "7725859163498138389",
@@ -5899,9 +5900,23 @@
     "firstSeenAt": "2027-01-01T15:24:11.849Z",
     "date": "2027-01-01T15:20:08.000Z",
     "timeBasis": "room_created",
+    "status": "archive",
+    "name": "堂下さとり",
+    "title": "事務所投票イベント！",
+    "lastLiveAt": "2027-01-01T16:09:08.933Z",
+    "endedNotBefore": "2027-01-01T16:09:08.933Z",
+    "endedNotAfter": "2027-01-01T16:24:15.877Z"
+  },
+  {
+    "roomId": "7725875434860776244",
+    "tiktokid": "satoridoushita",
+    "talentId": "tal-000028",
+    "firstSeenAt": "2027-01-01T16:24:15.877Z",
+    "date": "2027-01-01T16:23:21.000Z",
+    "timeBasis": "room_created",
     "status": "live",
     "name": "堂下さとり",
     "title": "事務所投票イベント！",
-    "lastLiveAt": "2027-01-01T16:09:08.933Z"
+    "lastLiveAt": "2027-01-01T16:24:15.877Z"
   }
 ]

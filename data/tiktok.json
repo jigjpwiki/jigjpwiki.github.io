@@ -726,11 +726,13 @@
     "title": "あけおめ",
     "date": "2027-01-01T14:49:14.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@kako_mui/live",
+    "url": "https://www.tiktok.com/@kako_mui",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-01T15:55:15.407Z",
+    "endedNotAfter": "2027-01-01T16:10:16.299Z"
   },
   {
     "name": "堂下さとり",
@@ -738,6 +740,21 @@
     "roomId": "7725859163498138389",
     "title": "事務所投票イベント！",
     "date": "2027-01-01T15:20:08.000Z",
+    "timeBasis": "room_created",
+    "status": "archive",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@satoridoushita",
+    "channelIcon": "",
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-01T16:09:08.933Z",
+    "endedNotAfter": "2027-01-01T16:24:15.877Z"
+  },
+  {
+    "name": "堂下さとり",
+    "tiktokid": "satoridoushita",
+    "roomId": "7725875434860776244",
+    "title": "事務所投票イベント！",
+    "date": "2027-01-01T16:23:21.000Z",
     "timeBasis": "room_created",
     "status": "live",
     "type": "stream",

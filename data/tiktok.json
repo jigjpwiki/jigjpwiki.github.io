@@ -986,5 +986,44 @@
     "url": "https://www.tiktok.com/@minagi_ruu/live",
     "channelIcon": "",
     "thumbnail": ""
+  },
+  {
+    "name": "桜堂ねる",
+    "tiktokid": "neruoudo_wh006",
+    "roomId": "7725839125739457332",
+    "title": "ちとねる雑談新年のごあいさつ",
+    "date": "2027-01-01T14:01:52.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@neruoudo_wh006/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "藤森ちとせ",
+    "tiktokid": "fujinomorichitose",
+    "roomId": "7725839328165169926",
+    "title": "TikTok LIVE",
+    "date": "2027-01-01T14:02:40.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "堂下さとり",
+    "tiktokid": "satoridoushita",
+    "roomId": "7725840880942844692",
+    "title": "事務所投票イベント！",
+    "date": "2027-01-01T14:09:04.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

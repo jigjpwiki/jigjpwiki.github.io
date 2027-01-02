@@ -5970,11 +5970,12 @@
     "firstSeenAt": "2027-01-02T00:10:26.163Z",
     "date": "2027-01-02T00:07:16.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "水凪るぅ",
     "title": "おはよういいたい",
     "lastLiveAt": "2027-01-02T00:55:01.096Z",
-    "firstOfflineAt": "2027-01-02T01:10:00.747Z"
+    "endedNotBefore": "2027-01-02T00:55:01.096Z",
+    "endedNotAfter": "2027-01-02T01:10:00.747Z"
   },
   {
     "roomId": "7726009079789390644",
@@ -5986,6 +5987,6 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2027-01-02T01:09:55.620Z"
+    "lastLiveAt": "2027-01-02T01:25:02.366Z"
   }
 ]

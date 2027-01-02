@@ -844,10 +844,12 @@
     "title": "新年と言えば建築ですね～🎍✨",
     "date": "2027-01-02T04:02:57.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@fujinomorichitose/live",
+    "url": "https://www.tiktok.com/@fujinomorichitose",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-02T06:10:52.412Z",
+    "endedNotAfter": "2027-01-02T06:25:58.309Z"
   }
 ]

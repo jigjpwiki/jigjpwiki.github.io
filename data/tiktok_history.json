@@ -5987,7 +5987,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2027-01-02T06:25:03.503Z"
+    "lastLiveAt": "2027-01-02T06:39:54.942Z"
   },
   {
     "roomId": "7726055812816227124",
@@ -5996,10 +5996,11 @@
     "firstSeenAt": "2027-01-02T04:10:59.722Z",
     "date": "2027-01-02T04:02:57.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "藤森ちとせ",
     "title": "新年と言えば建築ですね～🎍✨",
     "lastLiveAt": "2027-01-02T06:10:52.412Z",
-    "firstOfflineAt": "2027-01-02T06:25:58.309Z"
+    "endedNotBefore": "2027-01-02T06:10:52.412Z",
+    "endedNotAfter": "2027-01-02T06:25:58.309Z"
   }
 ]

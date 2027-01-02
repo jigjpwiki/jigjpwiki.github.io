@@ -831,11 +831,13 @@
     "title": "雑談＆歌枠",
     "date": "2027-01-02T01:01:32.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@unaunasakura/live",
+    "url": "https://www.tiktok.com/@unaunasakura",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-02T09:25:16.393Z",
+    "endedNotAfter": "2027-01-02T09:39:54.477Z"
   },
   {
     "name": "藤森ちとせ",
@@ -859,10 +861,12 @@
     "title": "事務所投票イベント！",
     "date": "2027-01-02T08:01:47.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "url": "https://www.tiktok.com/@satoridoushita",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-02T09:24:29.497Z",
+    "endedNotAfter": "2027-01-02T09:39:06.497Z"
   }
 ]

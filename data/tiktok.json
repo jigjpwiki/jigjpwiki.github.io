@@ -801,11 +801,13 @@
     "title": "【#朝活】2027年初朝活おはようしにきて～",
     "date": "2027-01-01T22:52:02.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@tendo_lyra/live",
+    "url": "https://www.tiktok.com/@tendo_lyra",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-02T00:39:50.159Z",
+    "endedNotAfter": "2027-01-02T00:54:20.437Z"
   },
   {
     "name": "水凪るぅ",
@@ -817,6 +819,19 @@
     "status": "live",
     "type": "stream",
     "url": "https://www.tiktok.com/@minagi_ruu/live",
+    "channelIcon": "",
+    "thumbnail": ""
+  },
+  {
+    "name": "桜庭羽奈",
+    "tiktokid": "unaunasakura",
+    "roomId": "7726009079789390644",
+    "title": "雑談＆歌枠",
+    "date": "2027-01-02T01:01:32.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@unaunasakura/live",
     "channelIcon": "",
     "thumbnail": ""
   }

@@ -5956,11 +5956,12 @@
     "firstSeenAt": "2027-01-01T22:54:25.105Z",
     "date": "2027-01-01T22:52:02.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "name": "天堂ライラ",
     "title": "【#朝活】2027年初朝活おはようしにきて～",
     "lastLiveAt": "2027-01-02T00:39:50.159Z",
-    "firstOfflineAt": "2027-01-02T00:54:20.437Z"
+    "endedNotBefore": "2027-01-02T00:39:50.159Z",
+    "endedNotAfter": "2027-01-02T00:54:20.437Z"
   },
   {
     "roomId": "7725994865867787026",
@@ -5972,6 +5973,19 @@
     "status": "live",
     "name": "水凪るぅ",
     "title": "おはよういいたい",
-    "lastLiveAt": "2027-01-02T00:55:01.096Z"
+    "lastLiveAt": "2027-01-02T00:55:01.096Z",
+    "firstOfflineAt": "2027-01-02T01:10:00.747Z"
+  },
+  {
+    "roomId": "7726009079789390644",
+    "tiktokid": "unaunasakura",
+    "talentId": "tal-000049",
+    "firstSeenAt": "2027-01-02T01:09:55.620Z",
+    "date": "2027-01-02T01:01:32.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "桜庭羽奈",
+    "title": "雑談＆歌枠",
+    "lastLiveAt": "2027-01-02T01:09:55.620Z"
   }
 ]

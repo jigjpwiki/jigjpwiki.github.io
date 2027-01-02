@@ -851,5 +851,18 @@
     "thumbnail": "",
     "endedNotBefore": "2027-01-02T06:10:52.412Z",
     "endedNotAfter": "2027-01-02T06:25:58.309Z"
+  },
+  {
+    "name": "堂下さとり",
+    "tiktokid": "satoridoushita",
+    "roomId": "7726117036409735956",
+    "title": "事務所投票イベント！",
+    "date": "2027-01-02T08:01:47.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "type": "stream",
+    "url": "https://www.tiktok.com/@satoridoushita/live",
+    "channelIcon": "",
+    "thumbnail": ""
   }
 ]

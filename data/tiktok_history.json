@@ -5987,7 +5987,7 @@
     "status": "live",
     "name": "桜庭羽奈",
     "title": "雑談＆歌枠",
-    "lastLiveAt": "2027-01-02T07:54:49.563Z"
+    "lastLiveAt": "2027-01-02T08:10:22.084Z"
   },
   {
     "roomId": "7726055812816227124",
@@ -6002,5 +6002,17 @@
     "lastLiveAt": "2027-01-02T06:10:52.412Z",
     "endedNotBefore": "2027-01-02T06:10:52.412Z",
     "endedNotAfter": "2027-01-02T06:25:58.309Z"
+  },
+  {
+    "roomId": "7726117036409735956",
+    "tiktokid": "satoridoushita",
+    "talentId": "tal-000028",
+    "firstSeenAt": "2027-01-02T08:09:35.773Z",
+    "date": "2027-01-02T08:01:47.000Z",
+    "timeBasis": "room_created",
+    "status": "live",
+    "name": "堂下さとり",
+    "title": "事務所投票イベント！",
+    "lastLiveAt": "2027-01-02T08:09:35.773Z"
   }
 ]

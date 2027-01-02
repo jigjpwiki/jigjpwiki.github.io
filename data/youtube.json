@@ -1572,7 +1572,7 @@
     "date": "2027-01-01T14:48:32.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/wvffNbXZOqg/mqdefault.jpg?v=6b37bc9c",
+    "thumbnail": "https://i.ytimg.com/vi/wvffNbXZOqg/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/hl89JE2NAP5BVl-HV8uv5_W8GUXgnmJdhxXZv6En8GqzHMsdWHWRbxLsti6amESp6V-Uu0oZBmc=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=wvffNbXZOqg"
   },
@@ -1608,7 +1608,7 @@
     "date": "2027-01-01T15:04:20.000Z",
     "status": "archive",
     "type": "stream",
-    "thumbnail": "https://i.ytimg.com/vi/gTYdddn1KQs/mqdefault.jpg?v=6b37bef8",
+    "thumbnail": "https://i.ytimg.com/vi/gTYdddn1KQs/mqdefault.jpg",
     "channelIcon": "https://yt3.ggpht.com/62ws-Q3hPuNjc64T5sz41MNbFqxlI7Gefwnsrysdn2FNYqlxH5E5VifRCMtsFIUyZe5lsHJmxA=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=gTYdddn1KQs"
   },
@@ -1695,6 +1695,18 @@
     "thumbnail": "https://i.ytimg.com/vi/s1-fu7Mc7T0/mqdefault.jpg?v=6b37a8e7",
     "channelIcon": "https://yt3.ggpht.com/pM4ZefnBFJ2qlBEqknYCFHdW6dLH29KptwG0OYSu1-mAVAIy5M1IjwpMwC24-A_v07nluGGrlQ=s240-c-k-c0x00ffffff-no-rj",
     "url": "https://www.youtube.com/watch?v=s1-fu7Mc7T0"
+  },
+  {
+    "videoId": "0olcx2gI3oE",
+    "name": "藤森ちとせ",
+    "youtubeid": "UCAhdxmsdngH4noySdpVAVWQ",
+    "title": "【#minecraft 】今日は氷の建築をたくさんしちゃいましょうね～❄【統合版参加型ワールド】【#新人vtuber 】#ちとせらいぶ",
+    "date": "2027-01-02T04:01:51.000Z",
+    "status": "live",
+    "type": "stream",
+    "thumbnail": "https://i.ytimg.com/vi/0olcx2gI3oE/mqdefault.jpg?v=6b3875db",
+    "channelIcon": "https://yt3.ggpht.com/traR_yWe-AOGyM2wjo8h2FJO9JWBcbjfrL13X-umeD6BtNPopSZ2Q3YmdJq_5K9gWgHf_j64iQ=s240-c-k-c0x00ffffff-no-rj",
+    "url": "https://www.youtube.com/watch?v=0olcx2gI3oE"
   },
   {
     "videoId": "MzEOi9UWm8E",

@@ -786,11 +786,13 @@
     "title": "2026最初の朝活！【パレデミア学園】#雑談 #新人Vtuber",
     "date": "2027-01-01T22:00:23.000Z",
     "timeBasis": "room_created",
-    "status": "live",
+    "status": "archive",
     "type": "stream",
-    "url": "https://www.tiktok.com/@hanaharelila/live",
+    "url": "https://www.tiktok.com/@hanaharelila",
     "channelIcon": "",
-    "thumbnail": ""
+    "thumbnail": "",
+    "endedNotBefore": "2027-01-01T23:55:50.404Z",
+    "endedNotAfter": "2027-01-02T00:11:11.545Z"
   },
   {
     "name": "天堂ライラ",
